@@ -1,0 +1,64 @@
+{
+  "id": "df_002_sg552_budget_king",
+  "engine": "doc_v3",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "title": "Khẩu Súng Giá Rẻ 180K Đang Hủy Diệt Cả Đội Giáp T5 Trong Delta Force!",
+  "niche": "delta_force_gaming",
+  "description": "Không cần đốt 600K độ súng đắt đỏ! Khẩu SG552 bản tối ưu ngân sách dưới 200K có tốc độ bắn cực gắt và độ giật siêu thấp — lựa chọn số 1 để đi Zero Dam kiếm tiền trong Delta Force.",
+  "hashtags": ["#deltaforce", "#sg552", "#loadoutdeltaforce", "#deltaforcevn", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#A3E635",
+  "bgm_volume": 0.24,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "assault rifle tactical weapon scope dark",
+      "data": {
+        "tag": "VUA SÚNG GIÁ RẺ OPERATIONS",
+        "line1": "BUILD SG552 180K",
+        "line2": "BẮN NHƯ LASER!",
+        "sub": "Hạ gục cả squad giáp T5 mà không sợ cháy túi"
+      },
+      "narration": "Bạn nghĩ phải bỏ ra 600 nghìn độ súng mới đánh lại được đội giáp T5 trong Delta Force? Khẩu SG552 chỉ 180 nghìn này sẽ khiến bạn nghĩ lại!"
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "SO SÁNH CHI PHÍ ĐỘ SÚNG OPERATIONS (NGHÌN TEKNIQ)",
+        "bars": [
+          { "label": "SG552 BUDGET", "value": 180, "suffix": "K", "style": "green" },
+          { "label": "M4A1 FULL", "value": 450, "suffix": "K", "style": "gold" },
+          { "label": "CI-19 / MCX META", "value": 620, "suffix": "K", "style": "red" }
+        ]
+      },
+      "narration": "Trong khi một khẩu CI-19 hay MCX full phụ kiện ngốn tới 600 nghìn, SG552 bản tối ưu chỉ tốn chưa tới một phần ba nhưng tốc độ xả đạn cực rát ở tầm gần và trung."
+    },
+    {
+      "beat_type": "phone_alerts",
+      "data": {
+        "time": "ZERO DAM",
+        "alerts": [
+          { "icon": "1", "app": "NÒNG & ĐẦU NÒNG", "msg": "Ưu tiên Giảm Giật Dọc + Ổn Định Ngắm", "amount": "CONTROL", "good": true },
+          { "icon": "2", "app": "TAY CẦM & BÁNG", "msg": "Tăng tốc độ mở tâm ADS đấu tầm gần", "amount": "HANDLING", "good": true },
+          { "icon": "3", "app": "BÍ QUYẾT ĐẠN", "msg": "Tiết kiệm tiền súng — dồn mua Đạn Tím/Vàng!", "amount": "T4 AMMO", "good": true }
+        ]
+      },
+      "narration": "Bí quyết nằm ở 3 điểm: gắn phụ kiện giảm giật dọc kết hợp tăng tốc mở tâm cho giao tranh trong nhà, và quan trọng nhất là dùng tiền dư để nạp đạn T4 xuyên giáp."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ SÚNG ĐẮT + ĐẠN RẺ",
+        "top_val": "GÃI NGỨA GIÁP T5",
+        "top_sub": "Thua 1 trận bay luôn nửa triệu Tekniq Alloy",
+        "bot_label": "✅ SG552 180K + ĐẠN XUYÊN T4",
+        "bot_val": "LÃI TO MỌI TRẬN",
+        "bot_sub": "Comment khẩu súng bạn muốn mình tối ưu tiếp theo & Follow kênh ngay!"
+      },
+      "narration": "Súng đắt mà bắn đạn rẻ thì chỉ gãi ngứa giáp T5. Cầm SG552 180K kèm đạn T4 mới là chân ái cày tiền. Comment khẩu súng bạn muốn xem tiếp theo và đăng ký kênh ngay nhé!"
+    }
+  ]
+}
