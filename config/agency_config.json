@@ -1,0 +1,42 @@
+{
+  "studio_name": "Hung Media Auto Studio",
+  "studio_root": "E:\\AutoChannelStudio",
+  "owner_role": "Tổng Biên Tập & Người Kiểm Duyệt Cuối",
+  "google_drive": {
+    "account_email": "hung.hr6@gmail.com",
+    "root_folder_name": "AutoChannelStudio",
+    "subfolders": [
+      "01_Strategy",
+      "02_Research_Trends",
+      "03_Scripts",
+      "04_Approved_Videos",
+      "05_Analytics_Reports"
+    ],
+    "sync_mode": "via_gdrive_plugin_or_local_export"
+  },
+  "default_production": {
+    "language": "vi",
+    "default_voice": "vi-VN-NamMinhNeural",
+    "alt_voices": [
+      "vi-VN-HoaiMyNeural",
+      "en-US-AndrewNeural",
+      "en-US-EmmaNeural"
+    ],
+    "shorts_format": "vertical_9x16",
+    "long_format": "horizontal_16x9",
+    "target_shorts_duration_sec": [30, 55],
+    "posting_slots_vn": ["11:30", "19:30", "21:00"]
+  },
+  "qa_policy": {
+    "require_human_approval_before_publish": true,
+    "min_duration_sec": 15,
+    "max_shorts_duration_sec": 60,
+    "forbidden_keywords": [
+      "cá độ",
+      "cờ bạc",
+      "lừa đảo",
+      "hack tài khoản",
+      "thuốc chữa bách bệnh"
+    ]
+  }
+}
