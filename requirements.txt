@@ -1,0 +1,9 @@
+imageio-ffmpeg
+Pillow
+edge-tts
+numpy
+playwright
+pydantic
+httpx
+google-api-python-client
+google-auth-oauthlib
