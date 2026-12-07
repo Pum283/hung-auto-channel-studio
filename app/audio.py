@@ -113,18 +113,32 @@ def synthesize_speech(
     rate: str = "+8%",
     pitch: str = "+0Hz",
 ) -> SpeechResult:
+    import os
+    import time
+
     out_mp3 = out_path_stem.with_suffix(".mp3")
     words: list[WordTiming] = []
     audio_file = out_mp3
+    last_err: Exception | None = None
 
-    try:
-        words = asyncio.run(_synthesize_edge_async(text, out_mp3, voice=voice, rate=rate, pitch=pitch))
-        if not out_mp3.exists() or out_mp3.stat().st_size < 100:
-            raise RuntimeError("Empty audio from edge-tts")
-    except Exception:
-        audio_file = out_path_stem.with_suffix(".wav")
-        _synthesize_sapi_offline(text, audio_file)
-        words = []
+    for attempt in range(1, 6):
+        try:
+            words = asyncio.run(_synthesize_edge_async(text, out_mp3, voice=voice, rate=rate, pitch=pitch))
+            if not out_mp3.exists() or out_mp3.stat().st_size < 100:
+                raise RuntimeError("Empty audio from edge-tts")
+            last_err = None
+            break
+        except Exception as e:
+            last_err = e
+            time.sleep(1.5 * attempt)
+
+    if last_err is not None:
+        if os.name == "nt":
+            audio_file = out_path_stem.with_suffix(".wav")
+            _synthesize_sapi_offline(text, audio_file)
+            words = []
+        else:
+            raise RuntimeError(f"edge-tts failed after 5 retries on Linux Cloud: {last_err}") from last_err
 
     duration = probe_duration_ffmpeg(ffmpeg_exe, audio_file)
     if duration <= 0.05:
