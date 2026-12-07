@@ -48,4 +48,5 @@ jobs:
           path: |
             output/*.mp4
             output/*_thumb.png
+            output/*_qa_sheet.jpg
           retention-days: 14
