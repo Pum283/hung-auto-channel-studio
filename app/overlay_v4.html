@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: transparent !important;
+  font-family: 'Noto Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #ffffff;
+}
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: transparent;
+}
+
+/* Subtle cinema vignette ONLY on top/bottom edges so center 80% stays bright real video */
+.edge-grad-top {
+  position: absolute; top: 0; left: 0; right: 0; height: 220px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.52) 0%, rgba(0,0,0,0) 100%);
+  pointer-events: none;
+}
+.edge-grad-bot {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 470px;
+  background: linear-gradient(0deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.28) 55%, rgba(0,0,0,0) 100%);
+  pointer-events: none;
+}
+
+/* Top thin progress bar + tiny channel watermark */
+.prog-track {
+  position: absolute; top: 0; left: 0; right: 0; height: 10px;
+  background: rgba(255,255,255,0.18); z-index: 50;
+}
+.prog-fill {
+  height: 100%; width: 0%;
+  background: linear-gradient(90deg, #ffe600, #ff204e);
+  box-shadow: 0 0 14px rgba(255,230,0,0.85);
+}
+.wm-pill {
+  position: absolute; top: 44px; left: 38px; z-index: 40;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 8px 18px; border-radius: 999px;
+  background: rgba(12,14,18,0.72); border: 2px solid rgba(255,230,0,0.75);
+  font-size: 22px; font-weight: 900; letter-spacing: 1px; color: #ffe600;
+  text-transform: uppercase; backdrop-filter: blur(8px);
+}
+.wm-dot {
+  width: 12px; height: 12px; border-radius: 50%; background: #ff204e;
+  box-shadow: 0 0 10px #ff204e;
+}
+.cut-badge {
+  position: absolute; top: 44px; right: 38px; z-index: 40;
+  padding: 8px 16px; border-radius: 8px;
+  background: rgba(12,14,18,0.68); border: 2px solid rgba(255,255,255,0.25);
+  font-size: 20px; font-weight: 800; color: rgba(255,255,255,0.9);
+  font-family: ui-monospace, 'Consolas', monospace;
+}
+
+/* White flash overlay on rapid cut impact */
+#flash-layer {
+  position: absolute; inset: 0; background: #ffffff;
+  opacity: 0; pointer-events: none; z-index: 60;
+}
+
+/* Dynamic overlay stage (keeps video visible!) */
+#stage {
+  position: absolute; inset: 0; z-index: 20; pointer-events: none;
+}
+
+/* 1. HOOK BANNER */
+.hook-wrap {
+  position: absolute; top: 240px; left: 54px; right: 54px;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+}
+.hook-tag {
+  padding: 10px 26px; border-radius: 8px;
+  background: #ffe600; color: #0c0d10;
+  font-size: 28px; font-weight: 900; letter-spacing: 2px;
+  box-shadow: 8px 8px 0 #000; transform: rotate(-2deg);
+  margin-bottom: 20px;
+}
+.hook-l1 {
+  font-size: 96px; font-weight: 900; line-height: 1.02; color: #ffffff;
+  -webkit-text-stroke: 6px #000; paint-order: stroke fill;
+  text-shadow: 0 10px 0 #000, 0 16px 32px rgba(0,0,0,0.8);
+  text-transform: uppercase; transform: rotate(-1.5deg);
+}
+.hook-l2 {
+  font-size: 104px; font-weight: 900; line-height: 1.02; color: var(--accent, #ffe600);
+  -webkit-text-stroke: 6px #000; paint-order: stroke fill;
+  text-shadow: 0 10px 0 #000, 0 16px 32px rgba(0,0,0,0.8);
+  text-transform: uppercase; transform: rotate(-1.5deg); margin-top: 6px;
+}
+
+/* 2. TACTICAL CALLOUT / PRICE TAG */
+.callout-box {
+  position: absolute; top: 220px; left: 56px; right: 56px;
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+}
+.callout-pill {
+  padding: 16px 34px; border-radius: 16px;
+  background: rgba(12,14,18,0.82); border: 5px solid var(--accent, #ffe600);
+  box-shadow: 10px 10px 0 #000; text-align: center;
+}
+.callout-num {
+  font-size: 110px; font-weight: 900; line-height: 1.0; color: var(--accent, #ffe600);
+  -webkit-text-stroke: 5px #000; paint-order: stroke fill;
+  text-shadow: 0 8px 0 #000;
+}
+.callout-sub {
+  font-size: 34px; font-weight: 900; color: #ffffff; margin-top: 8px;
+  text-transform: uppercase; letter-spacing: 1px;
+  text-shadow: 0 3px 8px #000;
+}
+
+/* 3. FLOATING NOTIFICATION TOAST */
+.toast {
+  position: absolute; top: 150px; left: 48px; right: 48px;
+  display: flex; align-items: center; gap: 22px;
+  padding: 24px 28px; border-radius: 24px;
+  background: rgba(16, 20, 28, 0.88);
+  border: 3px solid rgba(255,255,255,0.28);
+  box-shadow: 0 18px 46px rgba(0,0,0,0.65);
+}
+.toast-ico {
+  width: 72px; height: 72px; border-radius: 18px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #ff204e; color: #fff; font-size: 38px; font-weight: 900;
+}
+.toast-app { font-size: 24px; font-weight: 900; color: #ffe600; letter-spacing: 1px; }
+.toast-msg { font-size: 32px; font-weight: 800; color: #ffffff; line-height: 1.25; margin-top: 4px; }
+
+/* 4. COMPACT FLOATING AI TERMINAL STRIP */
+.term-strip {
+  position: absolute; top: 185px; left: 46px; right: 46px;
+  border-radius: 20px; overflow: hidden;
+  background: rgba(10, 14, 24, 0.88);
+  border: 3px solid #38bdf8;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.75);
+}
+.term-head {
+  display: flex; align-items: center; gap: 10px; padding: 14px 20px;
+  background: rgba(56,189,248,0.16); border-bottom: 2px solid rgba(56,189,248,0.35);
+  font-size: 22px; font-weight: 900; color: #7dd3fc;
+}
+.term-dot { width: 14px; height: 14px; border-radius: 50%; }
+.term-body { padding: 22px 26px; font-family: ui-monospace, 'Consolas', monospace; }
+.term-prompt { font-size: 28px; font-weight: 700; color: #f8fafc; line-height: 1.38; }
+.term-res {
+  margin-top: 16px; padding: 12px 18px; border-radius: 12px;
+  background: rgba(34,197,94,0.22); border: 2px solid #22c55e;
+  font-size: 26px; font-weight: 900; color: #86efac;
+}
+
+/* 5. SPLIT-SCREEN VS OVERLAY */
+.split-line {
+  position: absolute; top: 954px; left: 0; right: 0; height: 12px;
+  background: #ffe600; box-shadow: 0 0 28px rgba(255,230,0,0.95);
+}
+.split-vs {
+  position: absolute; top: 896px; left: 50%; transform: translateX(-50%);
+  width: 126px; height: 126px; border-radius: 50%;
+  background: #ff204e; border: 7px solid #ffe600;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 50px; font-weight: 900; color: #fff;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.85);
+}
+.split-top-tag {
+  position: absolute; top: 150px; left: 44px;
+  padding: 14px 26px; border-radius: 12px;
+  background: rgba(220, 38, 38, 0.92); border: 4px solid #fff;
+  font-size: 34px; font-weight: 900; color: #fff;
+  box-shadow: 8px 8px 0 #000; transform: rotate(-1.5deg);
+}
+.split-bot-tag {
+  position: absolute; top: 1020px; left: 44px;
+  padding: 14px 26px; border-radius: 12px;
+  background: rgba(22, 163, 74, 0.94); border: 4px solid #ffe600;
+  font-size: 34px; font-weight: 900; color: #fff;
+  box-shadow: 8px 8px 0 #000; transform: rotate(1deg);
+}
+
+/* 6. RUBBER STAMP SLAM */
+.stamp-slam {
+  position: absolute; top: 340px; left: 50%;
+  padding: 18px 42px; border-radius: 16px;
+  border: 10px solid #ff204e; color: #ff204e;
+  background: rgba(10, 12, 16, 0.86);
+  font-size: 66px; font-weight: 900; letter-spacing: 3px;
+  text-transform: uppercase; white-space: nowrap;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.8);
+}
+
+/* 7. DEADPAN ANIMATED MASCOT PUPPET */
+.mascot-wrap {
+  position: absolute; bottom: 420px; z-index: 30;
+  display: flex; flex-direction: column; align-items: center;
+  filter: drop-shadow(0 18px 26px rgba(0,0,0,0.85));
+}
+.speech-bubble {
+  max-width: 560px; padding: 16px 26px; border-radius: 22px;
+  background: #ffffff; color: #0f172a; border: 5px solid #000;
+  font-size: 32px; font-weight: 900; line-height: 1.2; text-align: center;
+  box-shadow: 8px 8px 0 #000; margin-bottom: 14px;
+}
+
+/* 8. HORMOZI KINETIC CAPTIONS (ALWAYS CRISP & READABLE) */
+.cap-zone {
+  position: absolute; bottom: 205px; left: 42px; right: 42px; z-index: 45;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 16px 28px; min-height: 130px;
+}
+.cap-word {
+  font-size: 68px; font-weight: 900; text-transform: uppercase;
+  color: #ffffff; line-height: 1.08;
+  -webkit-text-stroke: 6px #000000; paint-order: stroke fill;
+  text-shadow: 0 7px 0 #000000, 0 12px 24px rgba(0,0,0,0.85);
+  transform-origin: center center;
+}
+.cap-word.active {
+  color: var(--accent, #ffe600);
+  transform: scale(1.13) rotate(-1.5deg);
+  text-shadow: 0 8px 0 #000000, 0 0 28px rgba(255,230,0,0.7);
+}
+</style>
+</head>
+<body>
+<div id="root">
+  <div class="edge-grad-top"></div>
+  <div class="edge-grad-bot"></div>
+  <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+  <div class="wm-pill" id="wm"><span class="wm-dot"></span><span id="wm-text">TRÍCK LỎR</span></div>
+  <div class="cut-badge" id="cut-badge">CUT 01/18</div>
+  <div id="stage"></div>
+  <div class="cap-zone" id="captions"></div>
+  <div id="flash-layer"></div>
+</div>
+
+<script>
+let DATA = null;
+
+function esc(s) {
+  return String(s || '')
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function mascotSVG(persona) {
+  if (persona === 'office') {
+    return `<svg width="260" height="245" viewBox="0 0 370 340">
+      <rect x="98" y="62" width="174" height="186" rx="52" fill="#f3c6a0" stroke="#000" stroke-width="10"/>
+      <path d="M96,125 C96,52 140,36 190,36 C250,36 276,65 274,125 C245,95 140,95 96,125 Z" fill="#181c24" stroke="#000" stroke-width="8"/>
+      <g fill="#05070d"><rect x="110" y="132" width="150" height="12"/><rect x="118" y="144" width="56" height="24"/><rect x="196" y="144" width="56" height="24"/></g>
+      <rect x="126" y="148" width="12" height="6" fill="#38bdf8"/><rect x="204" y="148" width="12" height="6" fill="#38bdf8"/>
+      <line x1="158" y1="206" x2="214" y2="204" stroke="#181c24" stroke-width="9" stroke-linecap="round"/>
+      <path d="M76,330 L108,248 L262,248 L294,330 Z" fill="#f8fafc" stroke="#000" stroke-width="9"/>
+      <polygon points="172,248 198,248 206,330 185,336 164,330" fill="#ff204e" stroke="#000" stroke-width="5"/>
+    </svg>`;
+  }
+  return `<svg width="265" height="255" viewBox="0 0 390 360">
+    <g transform="rotate(-4 195 150)">
+      <path d="M75,165 C75,68 125,36 195,36 C265,36 315,68 315,165 Z" fill="#2f3a2e" stroke="#111" stroke-width="10"/>
+      <rect x="160" y="64" width="70" height="36" rx="8" fill="#181a1f" stroke="#ffe600" stroke-width="6"/>
+      <circle cx="178" cy="82" r="11" fill="#22c55e"/><circle cx="212" cy="82" r="11" fill="#22c55e"/>
+    </g>
+    <rect x="108" y="150" width="174" height="168" rx="46" fill="#262930" stroke="#111" stroke-width="10"/>
+    <rect x="128" y="182" width="134" height="54" rx="18" fill="#f1c29b" stroke="#111" stroke-width="6"/>
+    <g fill="#050608"><rect x="122" y="190" width="146" height="12"/><rect x="130" y="202" width="54" height="24"/><rect x="206" y="202" width="54" height="24"/></g>
+    <rect x="138" y="206" width="12" height="6" fill="#fff"/><rect x="214" y="206" width="12" height="6" fill="#fff"/>
+    <line x1="168" y1="274" x2="226" y2="270" stroke="#ffe600" stroke-width="9" stroke-linecap="round"/>
+    <polygon points="150,316 195,356 240,316" fill="#f8fafc" stroke="#111" stroke-width="6"/>
+    <polygon points="186,318 204,318 209,356 195,360 181,356" fill="#ff204e"/>
+  </svg>`;
+}
+
+function easeOutBack(x) {
+  const c1 = 1.70158, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+}
+function clamp01(x) { return Math.max(0, Math.min(1, x)); }
+
+window.initTimelineV4 = function(payload) {
+  DATA = payload;
+  document.documentElement.style.setProperty('--accent', payload.accent_color || '#ffe600');
+  document.getElementById('wm-text').textContent = payload.watermark || 'TRÍCK LỎR';
+};
+
+window.renderFrameV4 = function(t) {
+  if (!DATA) return;
+  const total = Math.max(0.1, DATA.total_duration);
+  document.getElementById('prog').style.width = (clamp01(t / total) * 100).toFixed(2) + '%';
+
+  // Find active shot
+  let shotIdx = DATA.shots.length - 1;
+  for (let i = 0; i < DATA.shots.length; i++) {
+    if (t >= DATA.shots[i].start && t < DATA.shots[i].end) {
+      shotIdx = i;
+      break;
+    }
+  }
+  const sh = DATA.shots[shotIdx];
+  const localT = Math.max(0, t - sh.start);
+  const dur = Math.max(0.1, sh.end - sh.start);
+  document.getElementById('cut-badge').textContent =
+    `CUT ${String(shotIdx + 1).padStart(2, '0')}/${String(DATA.shots.length).padStart(2, '0')}`;
+
+  // White flash impact on cut entry if enabled
+  const flash = document.getElementById('flash-layer');
+  if (sh.flash && localT < 0.14) {
+    flash.style.opacity = ((1 - localT / 0.14) * 0.72).toFixed(3);
+  } else {
+    flash.style.opacity = '0';
+  }
+
+  // Render shot-specific lightweight transparent overlay (keeps 80% real video clear!)
+  const stage = document.getElementById('stage');
+  const ov = sh.overlay || 'clean';
+  const d = sh.data || {};
+  const pop = easeOutBack(clamp01(localT / 0.28));
+  const bob = Math.sin(t * 7.5) * 8;
+  let html = '';
+
+  if (ov === 'hook_banner') {
+    const sc = (0.75 + 0.25 * pop).toFixed(3);
+    html = `<div class="hook-wrap" style="transform:scale(${sc});">
+      ${d.tag ? `<div class="hook-tag">${esc(d.tag)}</div>` : ''}
+      <div class="hook-l1">${esc(d.line1 || '')}</div>
+      <div class="hook-l2">${esc(d.line2 || '')}</div>
+    </div>`;
+  } else if (ov === 'tactical_callout') {
+    const ty = ((1 - pop) * -60).toFixed(1);
+    const col = d.color || DATA.accent_color || '#ffe600';
+    html = `<div class="callout-box" style="transform:translateY(${ty}px) scale(${(0.85+0.15*pop).toFixed(3)});">
+      <div class="callout-pill" style="border-color:${col};">
+        <div class="callout-num" style="color:${col};">${esc(d.big || '')}</div>
+        ${d.sub ? `<div class="callout-sub">${esc(d.sub)}</div>` : ''}
+      </div>
+    </div>`;
+  } else if (ov === 'notif_toast') {
+    const ty = ((1 - pop) * -140).toFixed(1);
+    html = `<div class="toast" style="transform:translateY(${ty}px);">
+      <div class="toast-ico" style="background:${d.color || '#ff204e'};">${esc(d.icon || '!')}</div>
+      <div>
+        <div class="toast-app">${esc(d.app || 'THÔNG BÁO KHẨN')}</div>
+        <div class="toast-msg">${esc(d.msg || '')}</div>
+      </div>
+    </div>`;
+  } else if (ov === 'mini_terminal') {
+    const promptFull = d.prompt || '';
+    const chars = Math.min(promptFull.length, Math.floor(clamp01(localT / (dur * 0.55)) * promptFull.length));
+    const typed = promptFull.slice(0, chars) + (chars < promptFull.length ? '▌' : '');
+    const showRes = localT > dur * 0.52;
+    html = `<div class="term-strip" style="transform:scale(${(0.88+0.12*pop).toFixed(3)});">
+      <div class="term-head">
+        <span class="term-dot" style="background:#ef4444;"></span>
+        <span class="term-dot" style="background:#f59e0b;"></span>
+        <span class="term-dot" style="background:#22c55e;"></span>
+        <span style="margin-left:8px;">${esc(d.title || 'TRÍCK LỎR AI TERMINAL')}</span>
+      </div>
+      <div class="term-body">
+        <div class="term-prompt">&gt; ${esc(typed)}</div>
+        ${showRes && d.result ? `<div class="term-res">${esc(d.result)}</div>` : ''}
+      </div>
+    </div>`;
+  } else if (ov === 'split_labels') {
+    const vsScale = (0.6 + 0.4 * pop).toFixed(3);
+    html = `
+      <div class="split-line"></div>
+      <div class="split-vs" style="transform:translateX(-50%) scale(${vsScale});">VS</div>
+      ${d.top_label ? `<div class="split-top-tag">${esc(d.top_label)}</div>` : ''}
+      ${d.bot_label ? `<div class="split-bot-tag">${esc(d.bot_label)}</div>` : ''}
+    `;
+  } else if (ov === 'stamp_verdict') {
+    const slam = clamp01(localT / 0.22);
+    const sc = (2.1 - 1.1 * easeOutBack(slam)).toFixed(3);
+    const rot = (d.rot !== undefined ? d.rot : -9);
+    const col = d.color || '#ff204e';
+    html = `<div class="stamp-slam" style="border-color:${col};color:${col};transform:translateX(-50%) rotate(${rot}deg) scale(${sc});">
+      ${esc(d.stamp || '100% LỎR')}
+    </div>`;
+  } else if (ov === 'mascot_react') {
+    const side = d.side === 'left' ? 'left:34px;' : 'right:34px;';
+    const slideY = ((1 - pop) * 180 + bob).toFixed(1);
+    const tilt = (Math.sin(t * 5.0) * 3.5).toFixed(2);
+    html = `<div class="mascot-wrap" style="${side} transform:translateY(${slideY}px) rotate(${tilt}deg);">
+      ${d.bubble ? `<div class="speech-bubble">${esc(d.bubble)}</div>` : ''}
+      ${mascotSVG(DATA.persona || 'delta_force')}
+    </div>`;
+  } else if (ov === 'sticker_badge') {
+    const sc = (0.7 + 0.3 * pop).toFixed(3);
+    html = `<div class="hook-wrap" style="top:180px;transform:scale(${sc});">
+      <div class="hook-tag" style="background:${d.bg || '#ff204e'};color:${d.fg || '#fff'};font-size:34px;">${esc(d.text || '')}</div>
+    </div>`;
+  }
+
+  // Optional corner mascot reaction even on stamp_verdict or hook
+  if (sh.mascot_corner && ov !== 'mascot_react') {
+    const side = sh.mascot_corner === 'left' ? 'left:28px;' : 'right:28px;';
+    html += `<div class="mascot-wrap" style="${side} bottom:400px; transform:translateY(${bob.toFixed(1)}px) scale(0.84);">
+      ${mascotSVG(DATA.persona || 'delta_force')}
+    </div>`;
+  }
+
+  stage.innerHTML = html;
+
+  // Render synced Hormozi captions
+  const capEl = document.getElementById('captions');
+  const chunks = sh.chunks || [];
+  let activeChunk = null;
+  for (const ch of chunks) {
+    if (localT >= ch.start && localT <= ch.end) {
+      activeChunk = ch;
+      break;
+    }
+  }
+  if (!activeChunk && chunks.length > 0) {
+    activeChunk = localT < chunks[0].start ? chunks[0] : chunks[chunks.length - 1];
+  }
+  if (activeChunk) {
+    capEl.innerHTML = activeChunk.words.map((w) => {
+      const isAct = localT >= w.start && localT <= w.end;
+      return `<span class="cap-word ${isAct ? 'active' : ''}">${esc(w.text)}</span>`;
+    }).join('');
+  } else {
+    capEl.innerHTML = '';
+  }
+};
+</script>
+</body>
+</html>
