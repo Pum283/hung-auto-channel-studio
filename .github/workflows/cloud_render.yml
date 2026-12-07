@@ -1,0 +1,51 @@
+name: Cloud Video Render V3 (Zero Local Hardware)
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_files:
+        description: "Danh sách file JSON cách nhau bằng dấu phẩy (VD: jobs/launch_01_ai_excel.json,jobs/launch_02_subscription_trap.json)"
+        required: true
+        default: "jobs/launch_01_ai_excel.json,jobs/launch_02_subscription_trap.json,jobs/launch_03_costco_secret.json"
+
+jobs:
+  cloud-render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout Studio Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install FFmpeg & Vietnamese/English Fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto fonts-dejavu-core
+
+      - name: Install Studio Python Dependencies & Chromium
+        run: |
+          pip install -q imageio-ffmpeg Pillow edge-tts numpy playwright pydantic httpx google-api-python-client google-auth-oauthlib
+          playwright install chromium --with-deps
+
+      - name: Render All Queued V3 Videos on GitHub Cloud (0% Local PC CPU)
+        run: |
+          IFS=',' read -ra FILES <<< "${{ github.event.inputs.job_files }}"
+          for f in "${FILES[@]}"; do
+            f_trim=$(echo "$f" | xargs)
+            echo "=== Cloud Rendering: $f_trim ==="
+            python -m app.cli render "$f_trim"
+          done
+
+      - name: Upload Rendered V3 Videos + Thumbnails
+        uses: actions/upload-artifact@v4
+        with:
+          name: v3-launch-videos-${{ github.run_number }}
+          path: |
+            output/*.mp4
+            output/*_thumb.png
+          retention-days: 14
