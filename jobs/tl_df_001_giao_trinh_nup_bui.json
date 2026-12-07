@@ -1,0 +1,70 @@
+{
+  "id": "tl_df_001_giao_trinh_nup_bui",
+  "engine": "doc_v3",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "title": "Giáo Trình Khoa Học: Tại Sao 180K Núp Bụi Zero Dam Thắng Đội Giáp 3 Triệu?",
+  "niche": "delta_force_gaming",
+  "description": "Luận án kinh tế học cực kỳ nghiêm túc từ Viện Nghiên Cứu Chiến Thuật Lỏr: Tại sao đầu tư 180K súng rách + đạn xuyên T4 kết hợp tâm lý học cửa Extraction lại đạt tỷ suất lợi nhuận 1600% trước đội đại gia giáp T6 3 triệu tại Zero Dam?\n\nĐăng ký Tríck lỏr Delta Force (4 video/ngày) để không trở thành shipper trong tập tiếp theo!",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#deltaforcevn",
+    "#zerodam",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+11%",
+  "accent_color": "#FFE600",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "tactical soldier sniper camouflage forest military dark",
+      "data": {
+        "tag": "VIỆN NGHIÊN CỨU CHIẾN THUẬT LỎR",
+        "line1": "180K NÚP BỤI",
+        "line2": "THẮNG ĐỘI 3 TRIỆU!",
+        "sub": "Luận án kinh tế học tại Zero Dam — Hợp pháp (?)"
+      },
+      "narration": "Chào mừng tới Học viện Tríck Lỏr. Hôm nay chúng ta phân tích định luật kinh tế gây cay cú nhất Delta Force: tại sao bộ đồ 180 nghìn lại dễ dàng tiếp quản tài sản của đội đại gia 3 triệu?"
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "RỦI RO TÀI CHÍNH MỖI TRẬN ZERO DAM (NGHÌN TEKNIQ)",
+        "bars": [
+          { "label": "SÚNG RÁCH + ĐẠN T4", "value": 180, "suffix": "K", "style": "green" },
+          { "label": "ĐỘI ĐẠI GIA FULL T6", "value": 3000, "suffix": "K", "style": "red" },
+          { "label": "TỶ SUẤT LÃI NẾU HÚP", "value": 1660, "suffix": "%", "style": "gold" }
+        ]
+      },
+      "narration": "Về mặt toán học, đội giáp T6 bước vào bản đồ với rủi ro mất trắng 3 triệu. Còn bạn mang đúng 180 nghìn. Họ thắng thì nhặt được mớ phế liệu. Bạn thắng thì nhận trọn gói viện trợ không hoàn lại."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "TẠP CHÍ TÂM LÝ CHIẾN ZERO DAM",
+        "date": "PHÊ DUYỆT: 100% LỎR",
+        "headline": "Lỗi nhận thức chí mạng của người nhiều tiền",
+        "before": "Sau 15 phút càn quét cả bản đồ, 92% đội giáp T6 bị ảo giác bất tử và chạy thẳng ra cửa rút lui. ",
+        "highlight": "Chỉ cần đứng yên ở góc khuất trước cửa Extraction 90 giây, bạn biến cả 15 phút cày cuốc của họ thành dịch vụ giao đồ đỏ tận cửa.",
+        "after": " Không tốn sức loot, không tốn máu đánh Boss."
+      },
+      "narration": "Nghiên cứu hành vi chỉ ra sau 15 phút càn quét, đội nhiều tiền thường chạy thục mạng ra cửa rút lui. Bạn chỉ cần ngồi im ở góc khuất 90 giây, biến họ thành shipper giao đồ đỏ tận cửa."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ CÀY 15 PHÚT NHƯ NGƯỜI CHÍNH TRỰC",
+        "top_val": "LÀM SHIPPER",
+        "top_sub": "Mở két vất vả rồi đóng gói sẵn cho người ngồi bụi cỏ",
+        "bot_label": "✅ 180K + ĐẠN XUYÊN T4 + KIÊN NHẪN",
+        "bot_val": "LÃI 1600%",
+        "bot_sub": "Đăng ký Tríck lỏr Delta Force ngay — kẻo tập sau bạn làm nhân vật chính!"
+      },
+      "narration": "Kết luận khoa học: sức mạnh không nằm ở bộ giáp 3 triệu, mà nằm ở sự điềm tĩnh của người ngồi bụi cỏ. Đăng ký Tríck Lỏr Delta Force ngay, kẻo tập sau chính bạn lại là shipper!"
+    }
+  ]
+}
