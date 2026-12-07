@@ -1,0 +1,138 @@
+{
+  "id": "v4_df_001_giao_trinh_nup_bui",
+  "engine": "cinema_v4",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "persona": "delta_force",
+  "watermark": "TRÍCK LỎR DELTA FORCE",
+  "title": "Giáo Trình Khoa Học: Tại Sao 180K Núp Bụi Zero Dam Húp Đội Giáp 3 Triệu?",
+  "niche": "delta_force_gaming",
+  "description": "Luận án kinh tế học cực kỳ nghiêm túc từ Viện Nghiên Cứu Chiến Thuật Lỏr (16 cảnh thực chiến): Tại sao bộ súng 180K + đạn xuyên T4 kết hợp kiên nhẫn ở cửa Extraction lại thắng đội giáp T6 trị giá 3 triệu tại Zero Dam?\n\nĐăng ký Tríck lỏr Delta Force (4 video/ngày) kẻo tập sau chính bạn lại làm shipper!",
+  "hashtags": ["#tricklordeltaforce", "#deltaforce", "#deltaforcevn", "#zerodam", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "accent_color": "#FFE600",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "media": "delta_force",
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "hook_banner",
+      "data": { "tag": "VIỆN NGHIÊN CỨU CHIẾN THUẬT LỎR", "line1": "180K NÚP BỤI", "line2": "HÚP ĐỘI 3 TRIỆU!" },
+      "narration": "Tại sao bộ đồ 180 nghìn lại dễ dàng tiếp quản tài sản của đội đại gia 3 triệu?"
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "drift",
+      "overlay": "mascot_react",
+      "data": { "side": "right", "bubble": "Hôm nay ta học Kinh Tế Học Lỏr." },
+      "narration": "Chào mừng tới Học viện Tríck Lỏr, nơi mọi pha ăn rùa đều được phân tích cực kỳ khoa học."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "speed_ramp",
+      "flash": true,
+      "overlay": "tactical_callout",
+      "data": { "big": "3,000K", "sub": "RỦI RO CỦA ĐỘI GIÁP T6", "color": "#ff204e" },
+      "narration": "Nhìn đội full giáp T6 kia: họ bước vào Zero Dam với rủi ro mất trắng 3 triệu Tekniq."
+    },
+    {
+      "media": "money",
+      "cam_fx": "shake_hit",
+      "overlay": "tactical_callout",
+      "data": { "big": "180K", "sub": "VỐN KHỞI NGHIỆP CỦA BẠN", "color": "#22c55e" },
+      "narration": "Còn bạn? Cả gia tài trên người cộng lại chỉ vỏn vẹn đúng 180 nghìn đồng bạc lẻ."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "drift",
+      "overlay": "sticker_badge",
+      "data": { "text": "NẾU HỌ THẮNG -> NHẶT RÁC", "bg": "#1e293b", "fg": "#ffe600" },
+      "narration": "Theo toán học xác suất, nếu họ bắn hạ bạn, thứ họ nhặt được chỉ là một mớ phế liệu."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "tactical_callout",
+      "data": { "big": "+1,660%", "sub": "VIỆN TRỢ KHÔNG HOÀN LẠI", "color": "#ffe600" },
+      "narration": "Nhưng nếu bạn thắng, bạn thu hoạch trọn gói viện trợ không hoàn lại lãi gấp mười sáu lần."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "speed_ramp",
+      "overlay": "notif_toast",
+      "data": { "icon": "!", "app": "CẢNH BÁO TÂM LÝ ZERO DAM", "msg": "Đội T6 vừa càn sạch bản đồ -> Bắt đầu chủ quan!", "color": "#ff204e" },
+      "narration": "Bí mật thứ hai nằm ở tâm lý học: sau 15 phút càn quét cả bản đồ và mở đầy két sắt..."
+    },
+    {
+      "media": "gaming",
+      "cam_fx": "drift",
+      "overlay": "mascot_react",
+      "data": { "side": "left", "bubble": "92% đội nhiều tiền đều quên kiểm tra bụi cỏ." },
+      "narration": "Chín mươi hai phần trăm đội đại gia bị ảo giác bất tử và chạy thẳng ra cửa rút lui."
+    },
+    {
+      "media": "forest",
+      "cam_fx": "slow_mo",
+      "flash": true,
+      "overlay": "sticker_badge",
+      "data": { "text": "BƯỚC 1: HÒA MÌNH VÀO THIÊN NHIÊN", "bg": "#16a34a", "fg": "#ffffff" },
+      "narration": "Bạn không cần đấu súng tay đôi. Chỉ cần chọn đúng góc khuất trước cửa Extraction và thở thật khẽ."
+    },
+    {
+      "media": "soldier",
+      "cam_fx": "drift",
+      "overlay": "tactical_callout",
+      "data": { "big": "90 GIÂY", "sub": "THỜI GIAN ĐỢI SHIPPER TỚI CỬA", "color": "#38bdf8" },
+      "narration": "Kiên nhẫn đúng chín mươi giây. Hãy nghe tiếng bước chân nặng trĩu vì vác quá nhiều đồ đỏ."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "speed_ramp",
+      "overlay": "sticker_badge",
+      "data": { "text": "BÍ QUYẾT: SÚNG RÁCH + ĐẠN XUYÊN T4", "bg": "#ffe600", "fg": "#111111" },
+      "narration": "Nhớ quy tắc vàng: tiết kiệm tiền độ súng để dồn mua đạn xuyên T4 hoặc bắn thẳng vào chân."
+    },
+    {
+      "media": "fire",
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "stamp_verdict",
+      "data": { "stamp": "GIAO HÀNG THÀNH CÔNG!", "color": "#ff204e", "rot": -7 },
+      "narration": "Chưa đầy hai giây xả đạn, toàn bộ công sức 15 phút cày cuốc của họ chính thức đổi chủ."
+    },
+    {
+      "split_media": ["delta_force", "forest"],
+      "overlay": "split_labels",
+      "data": { "top_label": "❌ CÀY 15 PHÚT -> LÀM SHIPPER", "bot_label": "✅ NGỒI BỤI 90 GIÂY -> HÚP ĐỒ ĐỎ" },
+      "narration": "Một bên đổ mồ hôi đánh Boss mở két. Một bên chỉ tốn đúng một băng đạn ngay trước vạch đích."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "drift",
+      "overlay": "mascot_react",
+      "data": { "side": "right", "bubble": "Không hề chơi bẩn. Đây là tái phân phối tài sản." },
+      "narration": "Đừng gọi đây là chơi bẩn. Trong kinh tế học hiện đại, chúng ta gọi đây là tái phân phối tài sản văn minh."
+    },
+    {
+      "media": "money",
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "stamp_verdict",
+      "mascot_corner": "left",
+      "data": { "stamp": "HỢP PHÁP (?)", "color": "#ffe600", "rot": -10 },
+      "narration": "Sức mạnh thực sự không nằm ở bộ giáp 3 triệu, mà ở sự điềm tĩnh của người ngồi trong bụi cỏ."
+    },
+    {
+      "media": "delta_force",
+      "cam_fx": "speed_ramp",
+      "overlay": "hook_banner",
+      "mascot_corner": "right",
+      "data": { "tag": "4 VIDEO LỎR MỖI NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "KẺO LÀM SHIPPER!" },
+      "narration": "Bấm đăng ký Tríck Lỏr Delta Force ngay, kẻo tập sau chính bạn lại trở thành shipper!"
+    }
+  ]
+}
