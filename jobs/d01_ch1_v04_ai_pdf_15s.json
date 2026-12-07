@@ -1,0 +1,49 @@
+{
+  "id": "d01_ch1_v04_ai_pdf_15s",
+  "engine": "doc_v3",
+  "channel_id": "yt_truyen_1",
+  "title": "1 Mẹo AI Tóm Tắt Tài Liệu PDF 100 Trang Trong 15 Giây Không Sót 1 Ý Nào!",
+  "niche": "ai_productivity",
+  "description": "Đừng mất cả buổi tối đọc tài liệu hợp đồng hay báo cáo PDF dài 100 trang! Dùng ngay mẹo AI trích xuất 5 ý cốt lõi, bẫy điều khoản và số liệu quan trọng chỉ trong 15 giây.",
+  "hashtags": ["#aithucchien", "#tomtatpdf", "#notebooklm", "#congcuai", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#38BDF8",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "stack of paper documents desk office stress",
+      "data": {
+        "tag": "MẸO ĐỌC TÀI LIỆU 2026",
+        "line1": "PDF 100 TRANG",
+        "line2": "XONG TRONG 15 GIÂY!",
+        "sub": "Trích xuất đúng số liệu & bẫy điều khoản, không bịa đặt"
+      },
+      "narration": "Sếp vừa ném cho bạn file báo cáo PDF dày 100 trang và đòi tóm tắt trong 10 phút? Đừng đọc từng trang nữa — làm đúng mẹo này trong 15 giây!"
+    },
+    {
+      "beat_type": "ai_terminal",
+      "data": {
+        "window_title": "NotebookLM — Trích Xuất Tài Liệu Chính Xác",
+        "prompt": "Tóm tắt file PDF này thành 5 luận điểm chính, liệt kê mọi con số tài chính quan trọng và cảnh báo 3 rủi ro ẩn kèm số trang trích dẫn.",
+        "result": "✅ Trả kết quả sau 6 giây — Có số trang đối chiếu 100%!"
+      },
+      "narration": "Tải file PDF lên NotebookLM miễn phí của Google rồi dán đúng câu lệnh yêu cầu trích dẫn kèm số trang — AI sẽ không bao giờ bịa thông tin."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ ĐỌC MẮT THƯỜNG",
+        "top_val": "3 TIẾNG MỆT MỎI",
+        "top_sub": "Dễ bỏ sót điều khoản rủi ro ở trang 78",
+        "bot_label": "✅ CÂU LỆNH TRÍCH DẪN SỐ TRANG",
+        "bot_val": "15 GIÂY CHUẨN XÁC",
+        "bot_sub": "Bấm lưu lại ngay & Follow Trạm AI Thực Chiến!"
+      },
+      "narration": "Từ 3 tiếng căng mắt xuống đúng 15 giây mà vẫn nắm trọn mọi con số và bẫy ẩn. Lưu video lại dùng ngay và follow kênh để nhận thêm mẹo AI thực chiến mỗi ngày nhé!"
+    }
+  ]
+}
