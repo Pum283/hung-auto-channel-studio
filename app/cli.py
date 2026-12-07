@@ -52,7 +52,8 @@ def main() -> None:
     p_seed.add_argument("json_file", type=str)
 
     sub.add_parser("sync-analytics", help="Sync YouTube video stats")
-    sub.add_parser("auth-youtube", help="OAuth2 setup for YouTube Data API v3")
+    p_auth = sub.add_parser("auth-youtube", help="OAuth2 setup for YouTube Data API v3 (per channel)")
+    p_auth.add_argument("--channel", type=str, default=None, help="Channel ID (e.g. yt_truyen_1, yt_us_mil_4, yt_us_mil_1)")
     sub.add_parser("status", help="Studio status summary")
 
     p_serve = sub.add_parser("serve", help="Run Trung Tâm Điều Hành web dashboard")
@@ -95,7 +96,7 @@ def main() -> None:
     elif args.command == "sync-analytics":
         print(json.dumps(sync_youtube_stats(), ensure_ascii=False, indent=2))
     elif args.command == "auth-youtube":
-        tok = authenticate_youtube_interactive()
+        tok = authenticate_youtube_interactive(channel_id=args.channel)
         print(f"Saved YouTube token: {tok}")
     elif args.command == "status":
         print(
