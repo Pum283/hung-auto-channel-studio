@@ -1,0 +1,72 @@
+{
+  "id": "w1_ch1_d02_ai_slide",
+  "engine": "doc_v3",
+  "channel_id": "yt_truyen_1",
+  "title": "Làm 20 trang Slide PowerPoint đẹp như Designer trong 2 phút bằng AI!",
+  "niche": "ai_productivity",
+  "description": "Hết cảnh thức đến 1 giờ sáng căn chỉnh từng hộp chữ trong PowerPoint! Áp dụng ngay quy trình 2 bước dùng AI tạo trọn bộ Slide thuyết trình đẹp mắt chỉ trong 2 phút.",
+  "hashtags": ["#aithucchien", "#powerpoint", "#slideai", "#vanphong", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#38BDF8",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "business presentation laptop screen office",
+      "data": {
+        "tag": "TIẾT KIỆM 4 TIẾNG",
+        "line1": "20 SLIDE ĐẸP",
+        "line2": "TRONG 2 PHÚT!",
+        "sub": "Không cần thức đêm căn chỉnh PowerPoint nữa"
+      },
+      "narration": "Sếp giao sáng mai thuyết trình 20 trang Slide mà bây giờ bạn vẫn đang ngồi căn từng khung chữ? Bỏ ngay cách cũ đi!"
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "THỜI GIAN LÀM SLIDE THỦ CÔNG",
+        "from_value": 0,
+        "to_value": 4,
+        "suffix": " TIẾNG",
+        "note": "70% thời gian bị đốt chỉ để chỉnh bố cục và tìm ảnh!"
+      },
+      "narration": "Một bộ Slide 20 trang làm thủ công mất trung bình 4 tiếng, nhưng tới 70 phần trăm thời gian chỉ để chọn màu và căn chỉnh bố cục."
+    },
+    {
+      "beat_type": "ai_terminal",
+      "data": {
+        "window_title": "Bước 1: Tạo Dàn Ý Slide Chuẩn",
+        "prompt": "Đóng vai Giám đốc Chiến lược. Lập dàn ý 10 slide về [Chủ đề]. Mỗi slide tối đa 3 gạch đầu dòng ngắn gọn + gợi ý biểu đồ.",
+        "result": "✅ Xong dàn ý 10 slide sắc gọn chỉ sau 8 giây!"
+      },
+      "narration": "Bước 1, dùng câu lệnh này bắt AI viết dàn ý siêu gọn, mỗi trang tối đa 3 ý chính kèm gợi ý hình minh họa."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "QUY TRÌNH AI VĂN PHÒNG",
+        "date": "BƯỚC 2 QUYẾT ĐỊNH",
+        "headline": "Đổ thẳng dàn ý vào Gamma hoặc Canva Magic Design",
+        "before": "Thay vì copy từng dòng vào PowerPoint trắng trơn, ",
+        "highlight": "dán toàn bộ dàn ý vào công cụ tạo Slide AI, chọn tông màu tối sang và bấm xuất thẳng ra file PPTX.",
+        "after": " Toàn bộ hình ảnh, biểu đồ và font chữ tự động căn đều chuẩn designer."
+      },
+      "narration": "Bước 2, dán dàn ý đó vào Gamma hoặc Canva, chọn mẫu thiết kế rồi bấm xuất thẳng ra file PowerPoint chỉ trong một cú click."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ TỰ CĂN CHỈNH POWERPOINT",
+        "top_val": "4 TIẾNG ĐÊM",
+        "top_sub": "Chữ dày đặc, rối mắt, dễ lệch khung",
+        "bot_label": "✅ QUY TRÌNH 2 BƯỚC AI",
+        "bot_val": "2 PHÚT XONG",
+        "bot_sub": "Lưu lại ngay & Follow Trạm AI Thực Chiến để nhận mẹo hay mỗi tối!"
+      },
+      "narration": "Từ 4 tiếng thức khuya rút gọn còn đúng 2 phút mà sếp nhìn là gật gù. Lưu lại dùng ngay và follow kênh để xem mẹo AI mới mỗi tối nhé!"
+    }
+  ]
+}
