@@ -1,0 +1,64 @@
+{
+  "id": "w1_ch1_d03_ai_email",
+  "engine": "doc_v3",
+  "channel_id": "yt_truyen_1",
+  "title": "3 công cụ AI miễn phí 2026 đang âm thầm thay thế cả phòng Hành chính!",
+  "niche": "ai_productivity",
+  "description": "Một người dùng đúng 3 công cụ AI miễn phí này có thể xử lý khối lượng công việc bằng cả team 5 người: tóm tắt cuộc họp, xử lý PDF 100 trang và tự động hóa email báo cáo.",
+  "hashtags": ["#congcuai", "#aithucchien", "#ai2026", "#lamviec", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#38BDF8",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "modern minimal office computer desk technology",
+      "data": {
+        "tag": "TOP 3 AI MIỄN PHÍ 2026",
+        "line1": "1 NGƯỜI LÀM BẰNG",
+        "line2": "CẢ TEAM 5 NGƯỜI!",
+        "sub": "Nhờ 3 công cụ miễn phí ít người biết này"
+      },
+      "narration": "Một người làm năng suất bằng cả team 5 người là chuyện có thật năm 2026 — đây là 3 công cụ AI miễn phí dân văn phòng đang giấu kỹ nhất."
+    },
+    {
+      "beat_type": "phone_alerts",
+      "data": {
+        "time": "19:30",
+        "alerts": [
+          { "icon": "1", "app": "NOTEBOOKLM (GOOGLE)", "msg": "Tóm tắt 50 file PDF & tạo Podcast hỏi đáp", "amount": "FREE", "good": true },
+          { "icon": "2", "app": "PERPLEXITY AI", "msg": "Tra cứu số liệu thị trường kèm nguồn gốc", "amount": "FREE", "good": true },
+          { "icon": "3", "app": "N8N / MAKE AUTO", "msg": "Tự lọc Email & đẩy báo cáo về Telegram", "amount": "FREE", "good": true }
+        ]
+      },
+      "narration": "Số 1 là NotebookLM của Google: ném cả 50 file tài liệu PDF vào, nó tóm tắt và trả lời chính xác từng trang. Số 2 là Perplexity: tìm số liệu báo cáo kèm link nguồn chuẩn xác. Và số 3 là Make tự động đọc email rồi gửi tóm tắt về điện thoại."
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "SỐ GIỜ TIẾT KIỆM MỖI TUẦN KHI DÙNG ĐỦ 3 CÔNG CỤ",
+        "bars": [
+          { "label": "ĐỌC PDF", "value": 4, "suffix": " GIỜ", "style": "" },
+          { "label": "TÌM SỐ LIỆU", "value": 5, "suffix": " GIỜ", "style": "gold" },
+          { "label": "BÁO CÁO", "value": 6, "suffix": " GIỜ", "style": "green" }
+        ]
+      },
+      "narration": "Cộng lại chỉ riêng 3 công cụ miễn phí này giúp bạn tiết kiệm tới 15 giờ làm việc mỗi tuần — tương đương gần 2 ngày nghỉ thêm."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ KHÔNG DÙNG AI",
+        "top_val": "TĂNG CA MỖI TỐI",
+        "top_sub": "Mất hàng giờ đọc tài liệu & tổng hợp thủ công",
+        "bot_label": "✅ KẾT HỢP 3 CÔNG CỤ FREE",
+        "bot_val": "DƯ 15 GIỜ / TUẦN",
+        "bot_sub": "Comment 'AI' để mình làm video hướng dẫn chi tiết từng công cụ nhé!"
+      },
+      "narration": "AI không lấy mất việc của bạn — người biết dùng AI mới làm điều đó. Follow kênh và comment công cụ bạn muốn mình hướng dẫn chi tiết ngày mai nhé!"
+    }
+  ]
+}
