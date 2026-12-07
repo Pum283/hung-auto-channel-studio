@@ -22,12 +22,22 @@ YOUTUBE_SCOPES = [
 TIKTOK_CONFIG_FILE = CREDENTIALS_DIR / "tiktok_config.json"
 
 
+def _youtube_token_path(channel_id: str | None = None) -> Path:
+    if channel_id:
+        p = CREDENTIALS_DIR / f"yt_{channel_id}_token.json"
+        if p.exists():
+            return p
+    return YOUTUBE_TOKEN_FILE
+
+
 def get_credentials_status() -> dict[str, Any]:
+    channel_tokens = sorted(p.stem.replace("yt_", "").replace("_token", "") for p in CREDENTIALS_DIR.glob("yt_*_token.json"))
     return {
         "youtube": {
             "client_secret_present": YOUTUBE_CLIENT_SECRET.exists(),
-            "token_present": YOUTUBE_TOKEN_FILE.exists(),
-            "ready": YOUTUBE_CLIENT_SECRET.exists() and YOUTUBE_TOKEN_FILE.exists(),
+            "token_present": YOUTUBE_TOKEN_FILE.exists() or len(channel_tokens) > 0,
+            "connected_channels": channel_tokens,
+            "ready": YOUTUBE_CLIENT_SECRET.exists() and (YOUTUBE_TOKEN_FILE.exists() or len(channel_tokens) > 0),
             "client_secret_path": str(YOUTUBE_CLIENT_SECRET),
         },
         "tiktok": {
@@ -86,8 +96,8 @@ def export_approved_package(video_id: str) -> Path:
     return dest
 
 
-def authenticate_youtube_interactive() -> Path:
-    """Run local OAuth2 browser consent flow once and save credentials/youtube_token.json."""
+def authenticate_youtube_interactive(channel_id: str | None = None) -> Path:
+    """Run local OAuth2 browser consent flow once and save per-channel token JSON."""
     from google_auth_oauthlib.flow import InstalledAppFlow
 
     if not YOUTUBE_CLIENT_SECRET.exists():
@@ -98,12 +108,13 @@ def authenticate_youtube_interactive() -> Path:
     flow = InstalledAppFlow.from_client_secrets_file(str(YOUTUBE_CLIENT_SECRET), YOUTUBE_SCOPES)
     creds = flow.run_local_server(port=0)
     CREDENTIALS_DIR.mkdir(parents=True, exist_ok=True)
-    YOUTUBE_TOKEN_FILE.write_text(creds.to_json(), encoding="utf-8")
-    return YOUTUBE_TOKEN_FILE
+    target = (CREDENTIALS_DIR / f"yt_{channel_id}_token.json") if channel_id else YOUTUBE_TOKEN_FILE
+    target.write_text(creds.to_json(), encoding="utf-8")
+    return target
 
 
 def upload_to_youtube(video_id: str, privacy_status: str = "private") -> dict[str, Any]:
-    """Upload an approved video to YouTube using official YouTube Data API v3."""
+    """Upload an approved video to its exact YouTube channel using official YouTube Data API v3."""
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
@@ -117,20 +128,22 @@ def upload_to_youtube(video_id: str, privacy_status: str = "private") -> dict[st
     if not video_path.exists():
         raise FileNotFoundError(f"Video file missing: {video_path}")
 
-    if not YOUTUBE_TOKEN_FILE.exists():
+    ch_id = (rec.get("channel_id") or "").strip()
+    token_file = _youtube_token_path(ch_id)
+    if not token_file.exists():
         return {
             "ok": False,
             "needs_setup": True,
             "message": (
-                "Chưa kết nối tài khoản YouTube API. Đặt file OAuth vào "
-                f"{YOUTUBE_CLIENT_SECRET} rồi chạy `python -m app.cli auth-youtube`."
+                f"Chưa cấp quyền OAuth cho kênh `{ch_id or 'default'}`. "
+                f"Đặt file OAuth vào {YOUTUBE_CLIENT_SECRET} rồi chạy `python -m app.cli auth-youtube --channel {ch_id or 'yt_truyen_1'}`."
             ),
         }
 
-    creds = Credentials.from_authorized_user_file(str(YOUTUBE_TOKEN_FILE), YOUTUBE_SCOPES)
+    creds = Credentials.from_authorized_user_file(str(token_file), YOUTUBE_SCOPES)
     if creds.expired and creds.refresh_token:
         creds.refresh(Request())
-        YOUTUBE_TOKEN_FILE.write_text(creds.to_json(), encoding="utf-8")
+        token_file.write_text(creds.to_json(), encoding="utf-8")
 
     youtube = build("youtube", "v3", credentials=creds)
 
