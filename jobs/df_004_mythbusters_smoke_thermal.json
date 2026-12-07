@@ -1,0 +1,52 @@
+{
+  "id": "df_004_mythbusters_smoke_thermal",
+  "engine": "doc_v3",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "title": "Khói Có Chặn Được Kính Nhiệt Trong Delta Force? Kiểm Chứng 3 Tin Đồn Cực Dị!",
+  "niche": "delta_force_mythbusters",
+  "description": "Đừng tin mù quáng vào mẹo truyền miệng! KHO MẬT DELTA kiểm chứng 3 cơ chế ẩn quan trọng nhất trong Delta Force: Khói vs Kính Nhiệt, Đạn xuyên tường bê tông và Mẹo rút lui không gây tiếng động.",
+  "hashtags": ["#deltaforce", "#khomatdelta", "#mythbusters", "#meodeltaforce", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#FFB800",
+  "bgm_volume": 0.24,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "tactical smoke grenade dark military night",
+      "data": {
+        "tag": "MYTHBUSTERS DELTA #01",
+        "line1": "KHÓI CÓ CHẶN ĐƯỢC",
+        "line2": "KÍNH NHIỆT KHÔNG?!",
+        "sub": "Kiểm chứng 3 tin đồn 90% game thủ hay hiểu sai"
+      },
+      "narration": "Nhiều người ném bom khói xong vẫn bị bắn gục như hack và tưởng đối thủ gian lận? Cùng KHO MẬT DELTA kiểm chứng ngay 3 cơ chế ẩn cực dị trong game!"
+    },
+    {
+      "beat_type": "phone_alerts",
+      "data": {
+        "time": "TEST LAB",
+        "alerts": [
+          { "icon": "✓", "app": "TIN ĐỒN #1: KHÓI VS KÍNH NHIỆT", "msg": "Kính nhiệt NHÌN XUYÊN khói thường — trừ khói đặc biệt!", "amount": "CẨN THẬN" },
+          { "icon": "✓", "app": "TIN ĐỒN #2: ĐỔI GIÁP KHI BỊ SẤY", "msg": "Đổi giáp trên xác địch nhanh hơn hồi máu 3 lần", "amount": "ĐÚNG 100%", "good": true },
+          { "icon": "!", "app": "TIN ĐỒN #3: BƯỚC CHÂN KHI NGỒI", "msg": "Địch đeo tai nghe T5 vẫn nghe thấy nếu bạn quay tâm nhanh!", "amount": "BẪY CHẾT" }
+        ]
+      },
+      "narration": "Số 1: Kính nhiệt vẫn soi xuyên màn khói thường, nên đứng im trong khói là tự nộp mạng. Số 2: Đổi nhanh áo giáp mới từ hộp xác địch nhanh gấp 3 lần ngồi sửa giáp. Và số 3: Đừng tưởng ngồi im là tàng hình — địch đeo tai nghe xịn vẫn nghe tiếng sột soạt khi bạn xoay người quá nhanh!"
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ NÉM KHÓI RỒI ĐỨNG IM HỒI MÁU",
+        "top_val": "MỒI NGON KÍNH NHIỆT",
+        "top_sub": "Bị sấy xuyên khói mất sạch đồ đỏ",
+        "bot_label": "✅ NÉM KHÓI + DI CHUYỂN CHÉO GÓC",
+        "bot_val": "SỐNG SÓT 95%",
+        "bot_sub": "Comment tin đồn bạn muốn mình kiểm chứng ở tập Mythbusters #02!"
+      },
+      "narration": "Ném khói xong hãy luôn di chuyển chéo góc chứ đừng ngồi im một chỗ. Comment ngay mẹo dị bạn muốn mình kiểm chứng ở tập Mythbusters số 2 và đăng ký KHO MẬT DELTA nhé!"
+    }
+  ]
+}
