@@ -1,0 +1,75 @@
+{
+  "id": "w1_ch3_d02_ikea_maze",
+  "engine": "doc_v3",
+  "channel_id": "yt_us_mil_1",
+  "title": "How IKEA's Secret Store Maze Tricks Your Brain Into Spending 3x More",
+  "niche": "business_case_study",
+  "description": "Ever walked into IKEA for one $10 lamp and walked out with $180 of candles and shelves? It is not an accident — IKEA's Gruen Transfer maze is one of the smartest psychological retail engines on Earth.",
+  "hashtags": ["#businessstrategy", "#ikea", "#marketingpsychology", "#casestudy", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+10%",
+  "accent_color": "#F59E0B",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "IKEA furniture store interior showroom",
+      "data": {
+        "tag": "RETAIL PSYCHOLOGY",
+        "line1": "HOW IKEA'S MAZE",
+        "line2": "TRICKS YOUR BRAIN!",
+        "sub": "Why a $10 trip always turns into a $180 receipt"
+      },
+      "narration": "Ever walk into IKEA for one 10-dollar lamp and walk out with 180 dollars of candles and shelves? That wasn't an accident — it's engineered psychology."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "RETAIL ARCHITECTURE STUDY",
+        "date": "THE GRUEN EFFECT",
+        "headline": "One-Way Mazes Force Shoppers Past Every Single Product",
+        "before": "Normal stores use straight aisles so you grab and leave fast. ",
+        "highlight": "IKEA's winding one-way path intentionally slows your pace and cuts off exits, exposing your brain to 90% of the store.",
+        "after": " Nearly 60% of IKEA purchases are unplanned impulse buys."
+      },
+      "narration": "Instead of straight aisles, IKEA traps you in a winding one-way path with hidden shortcuts — forcing your eyes past 90 percent of their catalog."
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "UNPLANNED IMPULSE PURCHASES",
+        "from_value": 0,
+        "to_value": 60,
+        "suffix": "%",
+        "note": "Over half of every IKEA cart wasn't on the shopping list!"
+      },
+      "narration": "Over 60 percent of everything tossed into those giant blue bags was never on the customer's shopping list."
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "THE 3-STEP IKEA PSYCHOLOGY FUNNEL",
+        "bars": [
+          { "label": "NO WINDOWS", "value": 45, "suffix": " MIN", "style": "" },
+          { "label": "$5 MEATBALLS", "value": 75, "suffix": " MIN", "style": "gold" },
+          { "label": "FINAL RECEIPT", "value": 180, "prefix": "$", "style": "green" }
+        ]
+      },
+      "narration": "No windows so you lose track of time, cheap meatballs halfway through to reset your stamina, and tiny 3-dollar items at the end that make you feel like you won."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "WHAT YOU CAME FOR",
+        "top_val": "$10 LAMP",
+        "top_sub": "Quick 5-minute errand",
+        "bot_label": "WHAT IKEA ENGINEERED",
+        "bot_val": "$47B EMPIRE",
+        "bot_sub": "Subscribe to Empire Decoded to uncover another brand secret tomorrow!"
+      },
+      "narration": "IKEA doesn't just sell furniture — it sells an immersive maze designed to make impulse buying feel effortless. Subscribe to decode another billion-dollar empire tomorrow."
+    }
+  ]
+}
