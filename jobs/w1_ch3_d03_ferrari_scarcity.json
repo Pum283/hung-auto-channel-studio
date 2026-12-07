@@ -1,0 +1,75 @@
+{
+  "id": "w1_ch3_d03_ferrari_scarcity",
+  "engine": "doc_v3",
+  "channel_id": "yt_us_mil_1",
+  "title": "Why Ferrari Refuses to Sell Cars Even to Billionaires",
+  "niche": "business_case_study",
+  "description": "Ferrari could easily double its factory output tomorrow and make billions more — yet it deliberately caps production and turns away billionaires. Here is the genius scarcity business model behind Ferrari's insane profit margins.",
+  "hashtags": ["#ferrari", "#luxurybusiness", "#businessstrategy", "#casestudy", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+10%",
+  "accent_color": "#F59E0B",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "red Ferrari supercar sports car",
+      "data": {
+        "tag": "LUXURY SCARCITY ENGINE",
+        "line1": "WHY FERRARI SAYS",
+        "line2": "NO TO BILLIONAIRES!",
+        "sub": "And makes more profit per car than anyone on Earth"
+      },
+      "narration": "You could walk into a Ferrari dealership with a million dollars in cash today — and they will still refuse to sell you their best cars. Here is why."
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "PURE PROFIT PER SINGLE CAR SOLD",
+        "from_value": 0,
+        "to_value": 118000,
+        "prefix": "$",
+        "note": "More than 40x the profit Toyota makes per vehicle!"
+      },
+      "narration": "Ferrari makes over 118,000 dollars in pure operating profit on every single car it delivers — more than 40 times what mass automakers earn."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "ENZO FERRARI'S GOLDEN LAW",
+        "date": "LUXURY ECONOMICS",
+        "headline": "Always Deliver Exactly One Car Less Than the Market Demands",
+        "before": "Every normal automaker tries to sell as many cars as possible. ",
+        "highlight": "Ferrari caps annual production around 13,600 cars — creating 2-year waitlists and forcing buyers to own entry models first.",
+        "after": " Scarcity turns a machine into a status trophy."
+      },
+      "narration": "Founder Enzo Ferrari's rule was simple: always build one car less than the market demands. Even billionaires must buy standard models first just to earn an invite to limited editions."
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "OPERATING PROFIT MARGIN: FERRARI VS MASS CARMAKERS",
+        "bars": [
+          { "label": "FORD", "value": 4, "suffix": "%", "style": "" },
+          { "label": "TOYOTA", "value": 10, "suffix": "%", "style": "" },
+          { "label": "FERRARI", "value": 28, "suffix": "%", "style": "gold" }
+        ]
+      },
+      "narration": "Because buyers beg to get on the list, Ferrari spends almost zero on TV ads and commands a massive 28 percent profit margin — higher than luxury fashion houses."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "MASS AUTOMAKERS",
+        "top_val": "DISCOUNTS & ADS",
+        "top_sub": "Fight for every customer with thin margins",
+        "bot_label": "FERRARI'S SCARCITY MOAT",
+        "bot_val": "2-YEAR WAITLIST",
+        "bot_sub": "Subscribe to Empire Decoded for daily billion-dollar strategies!"
+      },
+      "narration": "Ferrari doesn't sell transportation — it sells permission to enter an exclusive club. Subscribe to decode another billion-dollar empire tomorrow."
+    }
+  ]
+}
