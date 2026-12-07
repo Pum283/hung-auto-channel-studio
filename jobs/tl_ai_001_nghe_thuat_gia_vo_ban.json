@@ -1,0 +1,67 @@
+{
+  "id": "tl_ai_001_nghe_thuat_gia_vo_ban",
+  "engine": "doc_v3",
+  "channel_id": "yt_truyen_1",
+  "title": "Sếp Giao Báo Cáo 2 Tiếng? Cách Cho AI Cày 12 Giây Còn Lại Ngồi Nhìn Màn Hình!",
+  "niche": "ai_office_sarcasm",
+  "description": "Bài giảng số 01 từ Học Viện Lười Có Học Thức (Tríck lỏr Công Sở): Công thức 3 phần ép AI xử lý sạch file Excel & viết sẵn 3 gạch đầu dòng báo cáo chiến lược trong đúng 12 giây — kèm nghệ thuật nộp bài đúng giờ để tránh bị thưởng thêm 3 đầu việc mới.\n\nĐăng ký ngay (4 video/ngày) để về nhà đúng 5 giờ chiều!",
+  "hashtags": [
+    "#tricklorcongso",
+    "#meoai",
+    "#excelai",
+    "#congso",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+11%",
+  "accent_color": "#38BDF8",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "office desk laptop coffee monitor modern workplace",
+      "data": {
+        "tag": "HỌC VIỆN LƯỜI CÓ HỌC THỨC • BÀI 01",
+        "line1": "SẾP GIAO 2 TIẾNG",
+        "line2": "AI CÀY 12 GIÂY!",
+        "sub": "1 tiếng 59 phút còn lại làm gì cho thật chuyên nghiệp?"
+      },
+      "narration": "Định luật sinh tồn số một ở công sở: hoàn thành báo cáo sớm quá không giúp bạn được tăng lương, mà chỉ giúp bạn được thưởng thêm hai cái báo cáo nữa."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "GIÁO TRÌNH NÉ TĂNG CA KHOA HỌC",
+        "date": "PHÊ DUYỆT: AI GÁNH 95%",
+        "headline": "Quy tắc vàng khi bị ném file Excel lúc 4 giờ chiều",
+        "before": "Thay vì cặm cụi dò từng hàm VLOOKUP tới tối mịt, ",
+        "highlight": "hãy dán đúng 5 dòng mẫu vào AI kèm cấu trúc 3 phần: Tên cột + Điều kiện lọc + Bắt nó viết luôn 3 dòng nhận xét nghe thật chiến lược cho sếp.",
+        "after": " Xong gọn toàn bộ trong đúng 12 giây."
+      },
+      "narration": "Thay vì cày VLOOKUP tới tối mịt, hãy dán 5 dòng mẫu vào AI theo cấu trúc: tên cột, điều kiện lọc, và bắt nó viết luôn 3 dòng nhận xét thật nguy hiểm cho sếp đọc."
+    },
+    {
+      "beat_type": "ai_terminal",
+      "data": {
+        "window_title": "Tríck Lỏr AI — Máy Cày KPI 12 Giây",
+        "prompt": "Cột A=Nhân sự, B=KPI, C=Doanh số. Viết hàm Excel xếp hạng tự động và soạn 3 gạch đầu dòng báo cáo nghe thật chiến lược.",
+        "result": "✅ Xong trong 12 giây! (Cảnh báo: Chờ thêm 45 phút mới bấm Gửi cho uy tín)"
+      },
+      "narration": "Gõ đúng cấu trúc trên màn hình này, 12 giây sau AI trả đủ cả hàm Excel lẫn văn mẫu báo cáo. Việc khó nhất của bạn lúc này là kìm chế không bấm nút Gửi ngay lập tức."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ NỘP BÀI SAU 5 PHÚT",
+        "top_val": "TĂNG CA MIỄN PHÍ",
+        "top_sub": "Sếp khen em rảnh quá rồi giao thêm 3 file nữa",
+        "bot_label": "✅ XONG 12 GIÂY, NỘP SAU 50 PHÚT",
+        "bot_val": "VỀ ĐÚNG 5 GIỜ",
+        "bot_sub": "Cau mày nhẹ lúc gửi mail để tăng độ uy tín • Đăng ký ngay!"
+      },
+      "narration": "Nộp sau 5 phút là tự xin thêm việc. Xong trong 12 giây, chờ 50 phút rồi gửi kèm vẻ mặt hơi mệt nhẹ mới là đỉnh cao. Đăng ký Tríck Lỏr Công Sở để về nhà đúng 5 giờ chiều!"
+    }
+  ]
+}
