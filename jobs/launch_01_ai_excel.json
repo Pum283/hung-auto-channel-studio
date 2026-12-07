@@ -1,0 +1,78 @@
+{
+  "id": "launch_01_ai_excel",
+  "engine": "doc_v3",
+  "channel_id": "yt_truyen_1",
+  "title": "1 câu lệnh AI biến 2 tiếng làm báo cáo Excel thành 30 giây!",
+  "niche": "ai_productivity",
+  "description": "Đừng ngồi gõ tay từng hàm VLOOKUP hay Pivot Table suốt 2 tiếng nữa! Chỉ cần 1 câu lệnh chuẩn này, AI sẽ tự làm sạch dữ liệu, tính toán và vẽ biểu đồ trong 30 giây. Lưu lại dùng ngay cho báo cáo tuần này!",
+  "hashtags": [
+    "#aithucchien",
+    "#excel",
+    "#congcuai",
+    "#nangsuat",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#38BDF8",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "office laptop spreadsheet night working desk",
+      "data": {
+        "tag": "MẸO VĂN PHÒNG 2026",
+        "line1": "2 TIẾNG EXCEL",
+        "line2": "CÒN 30 GIÂY!",
+        "sub": "Chỉ bằng đúng 1 câu lệnh AI này"
+      },
+      "narration": "Nếu bạn vẫn đang ngồi gõ tay hàm Excel suốt 2 tiếng mỗi chiều thứ Sáu, dừng lại ngay!"
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "THỜI GIAN BỊ ĐỐT MỖI NĂM",
+        "from_value": 0,
+        "to_value": 420,
+        "suffix": " GIỜ",
+        "note": "Tương đương hơn 50 ngày làm việc chỉ để xử lý bảng tính!"
+      },
+      "narration": "Trung bình một nhân viên văn phòng đốt tới 420 giờ mỗi năm chỉ để dọn dữ liệu và viết công thức lặp đi lặp lại."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "BÁO CÁO NĂNG SUẤT AI",
+        "date": "CẬP NHẬT 2026",
+        "headline": "Sai lầm lớn nhất khi nhờ AI viết hàm Excel",
+        "before": "90% người dùng chỉ hỏi chung chung nên công thức liên tục báo lỗi #REF và #N/A. ",
+        "highlight": "Bí quyết là dán 5 dòng dữ liệu mẫu kèm cấu trúc 3 phần: Mục tiêu + Tên cột + Định dạng đầu ra.",
+        "after": " Tỷ lệ chạy đúng ngay lần đầu tăng vọt lên 98%."
+      },
+      "narration": "Đa số mọi người hỏi AI quá chung chung nên công thức toàn lỗi. Bí quyết là chỉ cần dán 5 dòng mẫu kèm cấu trúc 3 phần: mục tiêu, tên cột và kết quả muốn nhận."
+    },
+    {
+      "beat_type": "ai_terminal",
+      "data": {
+        "window_title": "AI Excel Formula Assistant",
+        "prompt": "Cột A=Ngày, B=Sản phẩm, C=Doanh thu. Tạo công thức tự động lọc Top 5 theo tháng và cảnh báo đỏ nếu giảm >15%.",
+        "result": "✅ Xong trong 4.2 giây: Công thức chuẩn + Hướng dẫn bấm 3 bước!"
+      },
+      "narration": "Nhập đúng tên cột và điều kiện như màn hình này, chưa đầy 5 giây AI trả ra công thức chuẩn xác từng ô, copy dán vào là chạy mượt ngay."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ CÁCH LÀM THỦ CÔNG CŨ",
+        "top_val": "120 PHÚT",
+        "top_sub": "Dễ sai công thức, mệt mắt, tăng ca cuối tuần",
+        "bot_label": "✅ CÁCH DÙNG CÂU LỆNH AI 3 PHẦN",
+        "bot_val": "30 GIÂY",
+        "bot_sub": "Chính xác 98%, về đúng giờ mỗi ngày!"
+      },
+      "narration": "Từ 120 phút cặm cụi xuống chỉ còn đúng 30 giây. Lưu video lại để chiều nay áp dụng thử, và follow kênh để nhận trọn bộ 50 câu lệnh văn phòng miễn phí nhé!"
+    }
+  ]
+}
