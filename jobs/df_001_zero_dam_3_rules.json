@@ -1,0 +1,63 @@
+{
+  "id": "df_001_zero_dam_3_rules",
+  "engine": "doc_v3",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "title": "3 Quy Tắc Sống Còn Ở Zero Dam (Delta Force) Giúp Bạn Mang Đồ Đỏ Về An Toàn!",
+  "niche": "delta_force_gaming",
+  "description": "Đừng mất trắng cả kho đồ chỉ vì dính giao tranh ngay 60 giây đầu ở Zero Dam! Áp dụng ngay 3 quy tắc sinh tồn chế độ Operations trong Delta Force: nhớ 14 điểm hồi sinh, khóa Safe Box và tính giờ rút lui chuẩn xác.",
+  "hashtags": ["#deltaforce", "#deltaforcevn", "#zerodam", "#operations", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "accent_color": "#A3E635",
+  "bgm_volume": 0.24,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "tactical military soldier night vision rifle",
+      "data": {
+        "tag": "DELTA FORCE • OPERATIONS",
+        "line1": "3 QUY TẮC SỐNG CÒN",
+        "line2": "TẠI ZERO DAM!",
+        "sub": "Tránh mất trắng đồ đỏ ngay 60 giây đầu trận"
+      },
+      "narration": "Bạn cứ vào map Zero Dam là bị bắn gục trong chưa đầy 1 phút và mất trắng cả bộ giáp? Đây là 3 quy tắc sống còn dân pro luôn thuộc lòng."
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "BẢN ĐỒ ZERO DAM CÓ CHÍNH XÁC",
+        "from_value": 0,
+        "to_value": 14,
+        "suffix": " SPAWN",
+        "note": "60 giây đầu quyết định 80% tỷ lệ sống sót của cả squad!"
+      },
+      "narration": "Quy tắc 1: Nhớ kỹ 14 điểm hồi sinh. Nếu bạn xuất hiện gần khu Admin hoặc Nhà máy Xi măng, chắc chắn có 1 đội khác đang lao tới trong 20 giây đầu — hãy kê góc trước thay vì cắm đầu đi loot."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "SỔ TAY CHIẾN THUẬT OPERATIONS",
+        "date": "ZERO DAM META 2026",
+        "headline": "Quy Tắc Kinh Tế Safe Box: Nhặt Đồ Đỏ Là Cất Ngay Lập Tức",
+        "before": "Sai lầm đắt giá nhất của người mới là để vật phẩm hiếm ngoài balo để chừa chỗ cho đạn rẻ tiền. ",
+        "highlight": "Mọi vật phẩm tím, vàng, đỏ có giá cao phải đẩy thẳng vào Safe Box trong 2 giây — kể cả thua giao tranh bạn vẫn lãi to.",
+        "after": " Đừng bao giờ đánh cược đồ hiếm ở điểm rút lui."
+      },
+      "narration": "Quy tắc 2: Luật Safe Box bất di bất dịch. Nhặt được đồ vàng hay đồ đỏ là kéo thẳng vào hòm an toàn ngay lập tức, dù có bị phục kích ngoài điểm rút bạn vẫn lời to."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ THAM LOOT PHÚT CUỐI",
+        "top_val": "MẤT TRẮNG 100%",
+        "top_sub": "Bị đội camp chốt chặn sạch ngay cửa Extraction",
+        "bot_label": "✅ RÚT SỚM KHI ĐỦ LỜI 300K+",
+        "bot_val": "GIỮ TRỌN KHO ĐỒ",
+        "bot_sub": "Đăng ký Delta Force Tactical VN để nhận mã súng không giật ngày mai!"
+      },
+      "narration": "Quy tắc 3: Đừng tham ở phút cuối. Đủ lời trên 300K là chủ động rút sớm trước khi các đội camp chốt cửa. Đăng ký kênh ngay để ngày mai lấy mã khẩu SG552 giá rẻ bắn như laser nhé!"
+    }
+  ]
+}
