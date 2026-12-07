@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: #050811; color: #f8fafc;
+    font-family: 'Segoe UI', 'Noto Sans', 'DejaVu Sans', 'Arial', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  #stage {
+    position: relative; width: 100vw; height: 100vh; overflow: hidden;
+    background: #050811;
+  }
+  #bgCanvas {
+    position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1;
+  }
+  #photoLayer {
+    position: absolute; inset: -6%; width: 112%; height: 112%; z-index: 2;
+    background-size: cover; background-position: center;
+    opacity: 0; will-change: transform, opacity;
+    filter: saturate(1.12) contrast(1.06);
+  }
+  #vignette {
+    position: absolute; inset: 0; z-index: 3; pointer-events: none;
+    background:
+      radial-gradient(ellipse at center, rgba(5,8,17,0.12) 0%, rgba(5,8,17,0.72) 85%),
+      linear-gradient(180deg, rgba(5,8,17,0.78) 0%, rgba(5,8,17,0.15) 24%, rgba(5,8,17,0.22) 56%, rgba(5,8,17,0.92) 100%);
+  }
+  #flashLayer {
+    position: absolute; inset: 0; z-index: 20; pointer-events: none;
+    background: radial-gradient(circle at 50% 45%, rgba(255,235,150,0.55), rgba(56,189,248,0.18) 50%, transparent 80%);
+    opacity: 0; mix-blend-mode: screen;
+  }
+
+  /* Top segmented progress bar */
+  #progressTrack {
+    position: absolute; top: 34px; left: 42px; right: 42px; height: 9px;
+    display: flex; gap: 10px; z-index: 15;
+  }
+  .prog-seg {
+    flex: 1; background: rgba(255,255,255,0.18); border-radius: 99px; overflow: hidden;
+    backdrop-filter: blur(4px);
+  }
+  .prog-fill {
+    height: 100%; width: 0%; border-radius: 99px;
+    background: linear-gradient(90deg, var(--accent), #fff4b8);
+    box-shadow: 0 0 14px var(--accent-glow);
+  }
+
+  /* Top channel & section pill */
+  #topHeader {
+    position: absolute; top: 68px; left: 48px; right: 48px; z-index: 12;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  #sceneBadge {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 14px 28px; border-radius: 999px;
+    background: rgba(15, 23, 42, 0.78);
+    border: 2.5px solid var(--accent);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45), 0 0 24px var(--accent-glow);
+    font-size: 30px; font-weight: 800; letter-spacing: 1px;
+    color: var(--accent); text-transform: uppercase;
+  }
+  .badge-dot {
+    width: 14px; height: 14px; border-radius: 50%; background: var(--accent);
+    box-shadow: 0 0 14px var(--accent);
+  }
+  #channelTag {
+    font-size: 26px; font-weight: 700; color: rgba(255,255,255,0.72);
+    background: rgba(15,23,42,0.55); padding: 10px 22px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,0.14);
+  }
+
+  /* Main Motion Graphics Stage (Center Upper/Mid) */
+  #gfxStage {
+    position: absolute; top: 175px; left: 56px; right: 56px; height: 920px;
+    z-index: 10; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+  }
+
+  /* Glassmorphism Hero Card */
+  .hero-box {
+    width: 100%; padding: 54px 44px; border-radius: 38px; text-align: center;
+    background: linear-gradient(145deg, rgba(17,24,39,0.84), rgba(15,23,42,0.62));
+    border: 2.5px solid rgba(255,255,255,0.16);
+    box-shadow: 0 28px 70px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.18);
+  }
+  .hero-kicker {
+    display: inline-block; padding: 10px 26px; border-radius: 999px;
+    background: var(--accent); color: #090d16; font-weight: 900; font-size: 30px;
+    letter-spacing: 1px; margin-bottom: 28px; text-transform: uppercase;
+    box-shadow: 0 0 28px var(--accent-glow);
+  }
+  .hero-big {
+    font-size: 86px; font-weight: 900; line-height: 1.08; letter-spacing: -1.5px;
+    background: linear-gradient(180deg, #ffffff 15%, #e2e8f0 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 8px 18px rgba(0,0,0,0.7));
+  }
+  .hero-accent-num {
+    font-size: 132px; font-weight: 900; line-height: 1.0; margin: 18px 0;
+    color: var(--accent); text-shadow: 0 0 42px var(--accent-glow), 0 10px 22px rgba(0,0,0,0.8);
+  }
+  .hero-sub {
+    margin-top: 24px; font-size: 36px; font-weight: 700; color: #cbd5e1; line-height: 1.35;
+  }
+
+  /* Counter Shock / Drain Gauge */
+  .counter-card {
+    width: 100%; padding: 48px 44px; border-radius: 38px; text-align: center;
+    background: linear-gradient(160deg, rgba(15,23,42,0.88), rgba(9,13,22,0.78));
+    border: 2.5px solid rgba(255,255,255,0.14);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.65);
+  }
+  .counter-label {
+    font-size: 34px; font-weight: 800; color: #94a3b8; text-transform: uppercase; letter-spacing: 2px;
+  }
+  .counter-val {
+    font-size: 120px; font-weight: 900; margin: 20px 0; font-variant-numeric: tabular-nums;
+    letter-spacing: -2px; text-shadow: 0 0 36px currentColor, 0 10px 24px rgba(0,0,0,0.85);
+  }
+  .meter-wrap {
+    width: 100%; height: 42px; background: rgba(255,255,255,0.1); border-radius: 99px;
+    overflow: hidden; margin: 28px 0 18px; border: 2px solid rgba(255,255,255,0.14);
+  }
+  .meter-bar {
+    height: 100%; border-radius: 99px;
+    box-shadow: 0 0 24px currentColor;
+  }
+  .counter-foot {
+    font-size: 34px; font-weight: 700; color: #e2e8f0; margin-top: 12px;
+  }
+
+  /* Staggered Leak / Bullet Stack Cards */
+  .stack-wrap {
+    width: 100%; display: flex; flex-direction: column; gap: 26px;
+  }
+  .stack-card {
+    display: flex; align-items: center; gap: 26px;
+    padding: 30px 32px; border-radius: 28px;
+    background: linear-gradient(135deg, rgba(17,24,39,0.9), rgba(30,41,59,0.72));
+    border: 2.5px solid rgba(255,255,255,0.14);
+    box-shadow: 0 18px 44px rgba(0,0,0,0.55);
+  }
+  .stack-card.active-card {
+    border-color: var(--accent);
+    box-shadow: 0 18px 46px rgba(0,0,0,0.6), 0 0 28px var(--accent-glow);
+  }
+  .stack-num {
+    width: 86px; height: 86px; border-radius: 24px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 40px; font-weight: 900; color: #090d16;
+    background: linear-gradient(135deg, var(--accent), #fff3b0);
+    box-shadow: 0 8px 24px var(--accent-glow);
+  }
+  .stack-body { flex: 1; }
+  .stack-title { font-size: 38px; font-weight: 900; color: #ffffff; margin-bottom: 6px; }
+  .stack-desc { font-size: 28px; font-weight: 600; color: #cbd5e1; line-height: 1.3; }
+  .stack-stat {
+    font-size: 32px; font-weight: 900; padding: 12px 22px; border-radius: 16px;
+    background: rgba(239,68,68,0.22); color: #fca5a5; border: 2px solid rgba(239,68,68,0.55);
+    white-space: nowrap;
+  }
+  .stack-stat.good {
+    background: rgba(34,197,94,0.2); color: #86efac; border-color: rgba(34,197,94,0.55);
+  }
+
+  /* Animated Bar Chart */
+  .chart-card {
+    width: 100%; padding: 42px 38px; border-radius: 34px;
+    background: linear-gradient(160deg, rgba(15,23,42,0.88), rgba(9,13,22,0.8));
+    border: 2px solid rgba(255,255,255,0.14);
+    box-shadow: 0 26px 64px rgba(0,0,0,0.6);
+  }
+  .chart-title {
+    font-size: 38px; font-weight: 900; color: #fff; text-align: center; margin-bottom: 36px;
+  }
+  .bars-area {
+    height: 460px; display: flex; align-items: flex-end; justify-content: space-around; gap: 28px;
+    padding: 0 16px; border-bottom: 3px solid rgba(255,255,255,0.2);
+  }
+  .bar-col {
+    flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center;
+  }
+  .bar-val {
+    font-size: 34px; font-weight: 900; color: #fff; margin-bottom: 12px; white-space: nowrap;
+  }
+  .bar-rect {
+    width: 100%; max-width: 150px; border-radius: 20px 20px 4px 4px;
+    background: linear-gradient(180deg, #38bdf8, #1d4ed8);
+    box-shadow: 0 0 26px rgba(56,189,248,0.35);
+  }
+  .bar-rect.hot {
+    background: linear-gradient(180deg, #ef4444, #991b1b);
+    box-shadow: 0 0 32px rgba(239,68,68,0.55);
+  }
+  .bar-rect.gold {
+    background: linear-gradient(180deg, #ffd93d, #d97706);
+    box-shadow: 0 0 32px rgba(255,217,61,0.5);
+  }
+  .bar-lbl {
+    margin-top: 18px; font-size: 28px; font-weight: 800; color: #cbd5e1; text-align: center;
+  }
+
+  /* Before / After Comparison */
+  .compare-wrap {
+    width: 100%; display: flex; flex-direction: column; gap: 28px; position: relative;
+  }
+  .cmp-box {
+    padding: 36px 38px; border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.55);
+  }
+  .cmp-bad {
+    background: linear-gradient(135deg, rgba(127,29,29,0.55), rgba(15,23,42,0.88));
+    border: 3px solid #ef4444;
+  }
+  .cmp-good {
+    background: linear-gradient(135deg, rgba(6,78,59,0.58), rgba(15,23,42,0.88));
+    border: 3px solid #22c55e;
+    box-shadow: 0 20px 55px rgba(34,197,94,0.22);
+  }
+  .cmp-tag { font-size: 28px; font-weight: 900; letter-spacing: 1px; margin-bottom: 12px; }
+  .cmp-main { font-size: 46px; font-weight: 900; color: #fff; line-height: 1.2; }
+  .cmp-sub { font-size: 30px; font-weight: 600; color: #e2e8f0; margin-top: 10px; }
+
+  /* Voice-Reactive Audio Visualizer */
+  #eqWrap {
+    position: absolute; bottom: 525px; left: 50%; transform: translateX(-50%);
+    height: 76px; display: flex; align-items: center; gap: 10px; z-index: 12;
+  }
+  .eq-bar {
+    width: 10px; height: 12px; border-radius: 99px;
+    background: linear-gradient(180deg, var(--accent), #38bdf8);
+    box-shadow: 0 0 12px var(--accent-glow);
+  }
+
+  /* Viral Hormozi Kinetic Captions */
+  #captionZone {
+    position: absolute; bottom: 265px; left: 48px; right: 48px; height: 230px;
+    z-index: 14; display: flex; align-items: center; justify-content: center;
+    text-align: center;
+  }
+  #captionLine {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 18px 34px;
+    max-width: 960px;
+  }
+  .cap-word {
+    display: inline-block;
+    font-size: 74px; font-weight: 900; text-transform: uppercase; letter-spacing: -0.5px;
+    color: #ffffff;
+    -webkit-text-stroke: 4px #060912;
+    paint-order: stroke fill;
+    text-shadow: 0 8px 0 #060912, 0 14px 28px rgba(0,0,0,0.92);
+    transform-origin: center center;
+  }
+  .cap-word.active {
+    color: var(--accent);
+    text-shadow: 0 8px 0 #060912, 0 0 34px var(--accent-glow), 0 14px 30px rgba(0,0,0,0.95);
+  }
+
+  /* Bottom Safe Footer CTA */
+  #footerHint {
+    position: absolute; bottom: 118px; left: 0; right: 0; text-align: center;
+    font-size: 28px; font-weight: 700; color: rgba(255,255,255,0.58); z-index: 12;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="bgCanvas"></canvas>
+  <div id="photoLayer"></div>
+  <div id="vignette"></div>
+  <div id="progressTrack"></div>
+  <div id="topHeader">
+    <div id="sceneBadge"><span class="badge-dot"></span><span id="badgeText">STUDIO</span></div>
+    <div id="channelTag">@Studio</div>
+  </div>
+  <div id="gfxStage"></div>
+  <div id="eqWrap"></div>
+  <div id="captionZone"><div id="captionLine"></div></div>
+  <div id="footerHint"></div>
+  <div id="flashLayer"></div>
+</div>
+
+<script>
+window.__DATA = null;
+
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function easeOutCubic(x) { return 1 - Math.pow(1 - clamp(x,0,1), 3); }
+function easeOutBack(x) {
+  const t = clamp(x, 0, 1);
+  const c1 = 1.70158, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+}
+function formatNumber(val, suffix, prefix) {
+  const rounded = Math.round(val);
+  return (prefix || '') + rounded.toLocaleString('vi-VN') + (suffix || '');
+}
+
+const particles = [];
+for (let i = 0; i < 48; i++) {
+  particles.push({
+    x: (Math.sin(i * 12.9898) * 43758.5453) % 1,
+    y: (Math.sin(i * 78.233) * 43758.5453) % 1,
+    r: 2 + (i % 6) * 1.4,
+    vx: ((i % 7) - 3) * 0.008,
+    vy: -0.015 - (i % 5) * 0.007,
+    alpha: 0.16 + (i % 5) * 0.09
+  });
+}
+
+window.initTimeline = function(data) {
+  window.__DATA = data;
+  const root = document.documentElement;
+  const acc = data.accent_color || '#FFD93D';
+  root.style.setProperty('--accent', acc);
+  root.style.setProperty('--accent-glow', acc + '88');
+  document.getElementById('channelTag').textContent = '@' + (data.channel_name || 'Studio').replace(/^@/, '');
+  document.getElementById('footerHint').textContent = data.footer_hint || '';
+
+  const pt = document.getElementById('progressTrack');
+  pt.innerHTML = data.scenes.map(() => '<div class="prog-seg"><div class="prog-fill"></div></div>').join('');
+
+  const eq = document.getElementById('eqWrap');
+  eq.innerHTML = Array.from({length: 24}).map(() => '<div class="eq-bar"></div>').join('');
+
+  const canvas = document.getElementById('bgCanvas');
+  canvas.width = data.width;
+  canvas.height = data.height;
+};
+
+function drawBackgroundCanvas(t, data, voiceAmp) {
+  const canvas = document.getElementById('bgCanvas');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0, 0, W, H);
+
+  // Deep base
+  const g0 = ctx.createLinearGradient(0, 0, 0, H);
+  g0.addColorStop(0, '#070c1a');
+  g0.addColorStop(0.5, '#0b1224');
+  g0.addColorStop(1, '#040710');
+  ctx.fillStyle = g0;
+  ctx.fillRect(0, 0, W, H);
+
+  // Beat-synced aurora blobs
+  const beatPulse = 0.5 + 0.5 * Math.sin(t * Math.PI * (112 / 60) * 2);
+  const g1x = W * (0.25 + 0.18 * Math.sin(t * 0.55));
+  const g1y = H * (0.28 + 0.08 * Math.cos(t * 0.45));
+  const r1 = W * (0.55 + 0.06 * beatPulse + 0.08 * voiceAmp);
+  const rad1 = ctx.createRadialGradient(g1x, g1y, 10, g1x, g1y, r1);
+  rad1.addColorStop(0, (data.accent_color || '#FFD93D') + '30');
+  rad1.addColorStop(1, 'transparent');
+  ctx.fillStyle = rad1;
+  ctx.fillRect(0, 0, W, H);
+
+  const g2x = W * (0.78 + 0.15 * Math.cos(t * 0.42));
+  const g2y = H * (0.62 + 0.10 * Math.sin(t * 0.5));
+  const rad2 = ctx.createRadialGradient(g2x, g2y, 10, g2x, g2y, W * 0.62);
+  rad2.addColorStop(0, 'rgba(56,189,248,0.22)');
+  rad2.addColorStop(1, 'transparent');
+  ctx.fillStyle = rad2;
+  ctx.fillRect(0, 0, W, H);
+
+  // Subtle moving editorial grid
+  ctx.strokeStyle = 'rgba(148,163,184,0.06)';
+  ctx.lineWidth = 1.5;
+  const gridSize = 90;
+  const offY = (t * 24) % gridSize;
+  for (let x = 0; x <= W; x += gridSize) {
+    ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+  }
+  for (let y = -gridSize + offY; y <= H; y += gridSize) {
+    ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+  }
+
+  // Drifting glowing bokeh particles
+  for (const p of particles) {
+    let px = ((p.x + p.vx * t) % 1 + 1) % 1;
+    let py = ((p.y + p.vy * t) % 1 + 1) % 1;
+    ctx.beginPath();
+    ctx.arc(px * W, py * H, p.r * (1 + voiceAmp * 0.35), 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255, 240, 180, ${p.alpha})`;
+    ctx.fill();
+  }
+}
+
+function renderSceneVisual(scene, lt, dur) {
+  const stage = document.getElementById('gfxStage');
+  const vt = scene.visual_type || 'hero_hook';
+  const vd = scene.visual_data || {};
+  const enter = easeOutBack(lt / 0.48);
+  const fadeOut = lt > dur - 0.25 ? clamp((dur - lt) / 0.25, 0, 1) : 1;
+
+  if (vt === 'hero_hook') {
+    const scale = 0.72 + 0.28 * enter;
+    const pulse = 1 + 0.025 * Math.sin(lt * 6.5);
+    stage.innerHTML = `
+      <div class="hero-box" style="transform: scale(${(scale * (0.95 + 0.05*fadeOut)).toFixed(4)}); opacity: ${clamp(lt/0.22,0,1)*fadeOut};">
+        ${vd.kicker ? `<div class="hero-kicker">${vd.kicker}</div>` : ''}
+        <div class="hero-big">${vd.title || scene.headline || ''}</div>
+        ${vd.big_number ? `<div class="hero-accent-num" style="transform: scale(${pulse.toFixed(4)});">${vd.big_number}</div>` : ''}
+        ${vd.subtitle ? `<div class="hero-sub">${vd.subtitle}</div>` : ''}
+      </div>
+    `;
+  } else if (vt === 'counter_shock') {
+    const p = easeOutCubic((lt - 0.25) / Math.max(1.2, dur * 0.58));
+    const fromV = Number(vd.from_value ?? 15000000);
+    const toV = Number(vd.to_value ?? 0);
+    const curV = fromV + (toV - fromV) * p;
+    const isDrop = toV < fromV;
+    const meterPct = isDrop ? (100 - 94 * p) : (8 + 92 * p);
+    const col = isDrop
+      ? (p > 0.55 ? '#ef4444' : '#f59e0b')
+      : '#22c55e';
+    const scale = 0.8 + 0.2 * enter;
+    stage.innerHTML = `
+      <div class="counter-card" style="transform: scale(${scale.toFixed(4)}); opacity: ${clamp(lt/0.2,0,1)*fadeOut};">
+        <div class="counter-label">${vd.label || 'BIẾN ĐỘNG THỰC TẾ'}</div>
+        <div class="counter-val" style="color: ${col};">${formatNumber(curV, vd.suffix || 'đ', vd.prefix || '')}</div>
+        <div class="meter-wrap">
+          <div class="meter-bar" style="width:${clamp(meterPct,4,100).toFixed(1)}%; background: linear-gradient(90deg, ${col}, #fff2); color:${col};"></div>
+        </div>
+        <div class="counter-foot">${vd.footer || ''}</div>
+      </div>
+    `;
+  } else if (vt === 'leak_cards') {
+    const items = vd.items || [];
+    const perItem = (dur * 0.72) / Math.max(items.length, 1);
+    const cardsHtml = items.map((it, idx) => {
+      const startAt = idx * perItem;
+      const prog = easeOutBack((lt - startAt) / 0.42);
+      const vis = lt >= startAt ? 1 : 0;
+      const isActive = lt >= startAt && (idx === items.length - 1 || lt < (idx + 1) * perItem);
+      const tx = (1 - prog) * 140;
+      return `
+        <div class="stack-card ${isActive ? 'active-card' : ''}"
+             style="opacity:${(vis * clamp((lt-startAt)/0.18,0,1) * fadeOut).toFixed(3)}; transform: translateX(${tx.toFixed(1)}px) scale(${(0.92 + 0.08*prog).toFixed(3)});">
+          <div class="stack-num">${it.badge || ('0' + (idx + 1))}</div>
+          <div class="stack-body">
+            <div class="stack-title">${it.title || ''}</div>
+            <div class="stack-desc">${it.desc || ''}</div>
+          </div>
+          ${it.stat ? `<div class="stack-stat ${it.good ? 'good' : ''}">${it.stat}</div>` : ''}
+        </div>
+      `;
+    }).join('');
+    stage.innerHTML = `<div class="stack-wrap">${cardsHtml}</div>`;
+  } else if (vt === 'bar_chart') {
+    const bars = vd.bars || [];
+    const maxV = Math.max(...bars.map(b => Number(b.value || 1)), 1);
+    const barsHtml = bars.map((b, idx) => {
+      const p = easeOutBack((lt - 0.18 - idx * 0.22) / 0.65);
+      const hPct = clamp((Number(b.value || 0) / maxV) * 84 * p, 2, 92);
+      const showVal = Math.round(Number(b.value || 0) * clamp(p, 0, 1.05));
+      const cls = b.style || '';
+      return `
+        <div class="bar-col">
+          <div class="bar-val">${showVal.toLocaleString('vi-VN')}${b.suffix || ''}</div>
+          <div class="bar-rect ${cls}" style="height:${hPct.toFixed(1)}%;"></div>
+          <div class="bar-lbl">${b.label || ''}</div>
+        </div>
+      `;
+    }).join('');
+    stage.innerHTML = `
+      <div class="chart-card" style="opacity:${clamp(lt/0.2,0,1)*fadeOut}; transform: scale(${(0.88 + 0.12*enter).toFixed(3)});">
+        <div class="chart-title">${vd.title || ''}</div>
+        <div class="bars-area">${barsHtml}</div>
+      </div>
+    `;
+  } else if (vt === 'before_after') {
+    const p1 = easeOutBack(lt / 0.45);
+    const p2 = easeOutBack((lt - Math.min(1.4, dur * 0.36)) / 0.48);
+    const show2 = lt >= Math.min(1.4, dur * 0.36) ? 1 : 0;
+    stage.innerHTML = `
+      <div class="compare-wrap" style="opacity:${fadeOut};">
+        <div class="cmp-box cmp-bad" style="opacity:${clamp(lt/0.2,0,1)}; transform: translateX(${((1-p1)*-160).toFixed(1)}px);">
+          <div class="cmp-tag" style="color:#f87171;">❌ ${vd.before_tag || 'CÁCH CŨ'}</div>
+          <div class="cmp-main">${vd.before_title || ''}</div>
+          ${vd.before_sub ? `<div class="cmp-sub">${vd.before_sub}</div>` : ''}
+        </div>
+        <div class="cmp-box cmp-good" style="opacity:${show2 * clamp((lt - Math.min(1.4, dur*0.36))/0.2,0,1)}; transform: translateX(${((1-p2)*160).toFixed(1)}px);">
+          <div class="cmp-tag" style="color:#4ade80;">✅ ${vd.after_tag || 'GIẢI PHÁP THÔNG MINH'}</div>
+          <div class="cmp-main">${vd.after_title || ''}</div>
+          ${vd.after_sub ? `<div class="cmp-sub">${vd.after_sub}</div>` : ''}
+        </div>
+      </div>
+    `;
+  } else {
+    stage.innerHTML = '';
+  }
+}
+
+window.renderAt = function(t, frameIdx) {
+  const data = window.__DATA;
+  const voiceAmp = (data.voice_envelope && data.voice_envelope[frameIdx]) || 0.1;
+
+  // 1. Background canvas
+  drawBackgroundCanvas(t, data, voiceAmp);
+
+  // 2. Find active scene
+  let scIdx = data.scenes.length - 1;
+  for (let i = 0; i < data.scenes.length; i++) {
+    if (t >= data.scenes[i].start && t < data.scenes[i].end) {
+      scIdx = i;
+      break;
+    }
+  }
+  const sc = data.scenes[scIdx];
+  const lt = Math.max(0, t - sc.start);
+  const dur = Math.max(0.1, sc.end - sc.start);
+
+  // 3. Optional background photo layer with smooth 3D Ken Burns + punch-in on cut
+  const photoEl = document.getElementById('photoLayer');
+  if (sc.image_data_uri) {
+    if (photoEl.dataset.srcIdx !== String(scIdx)) {
+      photoEl.style.backgroundImage = `url("${sc.image_data_uri}")`;
+      photoEl.dataset.srcIdx = String(scIdx);
+    }
+    const prog = clamp(lt / dur, 0, 1);
+    const punch = lt < 0.28 ? (1 - easeOutCubic(lt / 0.28)) * 0.08 : 0;
+    const z = 1.04 + 0.10 * prog + punch;
+    const dx = (scIdx % 2 === 0 ? 1 : -1) * (prog - 0.5) * 28;
+    photoEl.style.opacity = sc.photo_opacity ?? 0.34;
+    photoEl.style.transform = `scale(${z.toFixed(4)}) translate3d(${dx.toFixed(1)}px, 0, 0)`;
+  } else {
+    photoEl.style.opacity = 0;
+  }
+
+  // 4. Transition light-flash pulse on scene entry
+  const flash = document.getElementById('flashLayer');
+  if (lt < 0.24) {
+    flash.style.opacity = ((1 - lt / 0.24) * 0.65).toFixed(3);
+  } else {
+    flash.style.opacity = 0;
+  }
+
+  // 5. Update top segmented progress bars
+  const fills = document.querySelectorAll('.prog-fill');
+  fills.forEach((f, idx) => {
+    if (idx < scIdx) f.style.width = '100%';
+    else if (idx > scIdx) f.style.width = '0%';
+    else f.style.width = `${clamp((lt / dur) * 100, 0, 100).toFixed(1)}%`;
+  });
+
+  // 6. Top scene badge
+  document.getElementById('badgeText').textContent = sc.headline || data.niche_label || 'STUDIO';
+
+  // 7. Render central motion graphic component
+  renderSceneVisual(sc, lt, dur);
+
+  // 8. Real-time voice-reactive equalizer bars
+  const bars = document.querySelectorAll('.eq-bar');
+  bars.forEach((b, i) => {
+    const centerWeight = 1 - Math.abs(i - 11.5) / 13.0;
+    const wave = 0.55 + 0.45 * Math.sin(t * 14 + i * 0.7);
+    const h = 10 + 62 * voiceAmp * centerWeight * wave;
+    b.style.height = `${h.toFixed(1)}px`;
+    b.style.opacity = (0.35 + 0.65 * centerWeight).toFixed(2);
+  });
+
+  // 9. Viral Hormozi Kinetic Subtitles (exact word highlight with elastic pop)
+  const capEl = document.getElementById('captionLine');
+  const activeChunk = (sc.chunks || []).find(ch => lt >= ch.start && lt <= ch.end);
+  if (activeChunk) {
+    capEl.innerHTML = activeChunk.words.map((w, wi) => {
+      const isAct = lt >= w.start && lt <= w.end;
+      let tr = 'scale(1)';
+      if (isAct) {
+        const wp = easeOutBack((lt - w.start) / 0.16);
+        const scVal = 0.86 + 0.28 * wp;
+        const tilt = (wi % 2 === 0 ? -1.8 : 1.8);
+        tr = `scale(${scVal.toFixed(3)}) rotate(${tilt}deg)`;
+      }
+      return `<span class="cap-word ${isAct ? 'active' : ''}" style="transform:${tr};">${w.text}</span>`;
+    }).join('');
+  } else {
+    capEl.innerHTML = '';
+  }
+};
+</script>
+</body>
+</html>
