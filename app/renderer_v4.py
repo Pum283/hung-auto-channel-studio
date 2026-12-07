@@ -35,6 +35,8 @@ def _build_shot_clip(
     if split_media and isinstance(split_media, list) and len(split_media) == 2:
         p_top, off_top = pool.next_clip(split_media[0], seg_dur + 0.4)
         p_bot, off_bot = pool.next_clip(split_media[1], seg_dur + 0.4)
+        top_pre = "crop=iw:ih*0.76:0:ih*0.12," if "steam_" in p_top.name else ""
+        bot_pre = "crop=iw:ih*0.76:0:ih*0.12," if "steam_" in p_bot.name else ""
         cmd = [
             ffmpeg_exe,
             "-y",
@@ -42,10 +44,10 @@ def _build_shot_clip(
             "-stream_loop", "-1", "-ss", f"{off_bot:.2f}", "-i", str(p_bot),
             "-filter_complex",
             (
-                "[0:v]scale=1080:960:force_original_aspect_ratio=increase,crop=1080:960,"
-                "eq=contrast=1.08:saturation=1.18:brightness=0.01,setsar=1[top];"
-                "[1:v]scale=1080:960:force_original_aspect_ratio=increase,crop=1080:960,"
-                "eq=contrast=1.08:saturation=1.18:brightness=0.01,setsar=1[bot];"
+                f"[0:v]{top_pre}scale=1080:960:force_original_aspect_ratio=increase,crop=1080:960,"
+                "eq=contrast=1.10:saturation=1.20:brightness=0.04,setsar=1[top];"
+                f"[1:v]{bot_pre}scale=1080:960:force_original_aspect_ratio=increase,crop=1080:960,"
+                "eq=contrast=1.08:saturation=1.18:brightness=0.02,setsar=1[bot];"
                 f"[top][bot]vstack=inputs=2,fps={fps},format=yuv420p[v]"
             ),
             "-map", "[v]",
@@ -59,6 +61,14 @@ def _build_shot_clip(
 
     src = shot.get("media") or "office"
     src_path, offset = pool.next_clip(src, seg_dur + 0.5)
+
+    # Strip baked-in cinema letterbox bars from Steam game trailers (21:9 inside 16:9)
+    pre_crop = "crop=iw:ih*0.76:0:ih*0.12," if "steam_" in src_path.name else ""
+    grade = (
+        "eq=contrast=1.10:saturation=1.22:brightness=0.05"
+        if "steam_" in src_path.name
+        else "eq=contrast=1.08:saturation=1.18:brightness=0.02"
+    )
 
     # Speed modifier
     pts_filter = ""
@@ -92,8 +102,8 @@ def _build_shot_clip(
         )
 
     vf = (
-        f"{pts_filter}{scale_crop},"
-        "eq=contrast=1.08:saturation=1.18:brightness=0.01,"
+        f"{pts_filter}{pre_crop}{scale_crop},"
+        f"{grade},"
         f"setsar=1,fps={fps},format=yuv420p"
     )
     cmd = [
