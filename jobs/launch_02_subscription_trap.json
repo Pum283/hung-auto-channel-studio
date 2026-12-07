@@ -1,0 +1,83 @@
+{
+  "id": "launch_02_subscription_trap",
+  "engine": "doc_v3",
+  "channel_id": "yt_us_mil_4",
+  "title": "The $4,000 Subscription Trap Quietly Draining Your Bank Account",
+  "niche": "money_psychology",
+  "description": "Most Americans think they spend $80 a month on subscriptions. The real average is nearly 3 times higher — quietly costing you over $4,000 every year. Here is how companies engineer the silent drain and the 10-minute audit to stop it.",
+  "hashtags": [
+    "#personalfinance",
+    "#moneymistakes",
+    "#wealthpsychology",
+    "#budgeting",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_color": "#FFD93D",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "credit card payment smartphone finance",
+      "data": {
+        "tag": "SILENT MONEY DRAIN",
+        "line1": "THE $4,000",
+        "line2": "SUBSCRIPTION TRAP",
+        "sub": "And why 84% of people wildly underestimate it"
+      },
+      "narration": "Ask most people how much they pay in monthly subscriptions, and they guess around 80 dollars. The real number is shocking."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "CONSUMER FINANCE REPORT",
+        "date": "US SURVEY DATA",
+        "headline": "Americans Underestimate Monthly Recurring Charges by 2.5x",
+        "before": "While respondents estimated spending just $86 per month on apps and memberships, bank statement audits revealed ",
+        "highlight": "the true average exceeds $273 to $330 every single month — nearly $4,000 a year.",
+        "after": " Over 42% admitted paying for services they completely forgot existed."
+      },
+      "narration": "Bank audits show the real average is over 300 dollars every single month — quietly draining nearly 4,000 dollars a year."
+    },
+    {
+      "beat_type": "phone_alerts",
+      "data": {
+        "time": "09:41",
+        "alerts": [
+          { "icon": "▶", "app": "STREAMING BUNDLE", "msg": "Auto-renewed monthly", "amount": "-$24.99" },
+          { "icon": "☁", "app": "CLOUD & AI APPS", "msg": "3 forgotten trials active", "amount": "-$67.00" },
+          { "icon": "★", "app": "DELIVERY & GYM PASS", "msg": "Unused for 64 days", "amount": "-$89.50" },
+          { "icon": "!", "app": "ANNUAL TOTAL DRAIN", "msg": "Compounded silently", "amount": "-$3,980/YR" }
+        ]
+      },
+      "narration": "Companies don't want one big purchase. They split it into tiny 9-dollar and 19-dollar auto-charges engineered to slip right past your mental radar."
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "IF INVESTED AT 8% INSTEAD OF LEAKED",
+        "bars": [
+          { "label": "1 YEAR", "value": 4000, "prefix": "$", "style": "" },
+          { "label": "5 YEARS", "value": 24400, "prefix": "$", "style": "gold" },
+          { "label": "15 YEARS", "value": 117000, "prefix": "$", "style": "red" }
+        ]
+      },
+      "narration": "Invest that leaked 4,000 dollars a year at 8 percent instead, and in 15 years it becomes 117,000 dollars."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ PASSIVE AUTO-RENEW",
+        "top_val": "-$117,000",
+        "top_sub": "Lost wealth over 15 years on unused apps",
+        "bot_label": "✅ THE 10-MINUTE AUDIT RULE",
+        "bot_val": "CANCEL 50% TODAY",
+        "bot_sub": "Check your bank's Recurring Charges tab tonight — subscribe for daily wealth math!"
+      },
+      "narration": "Tonight, open your banking app, tap recurring charges, and kill every app you haven't opened in 14 days. Subscribe for smarter money math every day."
+    }
+  ]
+}
