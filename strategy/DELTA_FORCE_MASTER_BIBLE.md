@@ -1,44 +1,39 @@
-# KHO MẬT DELTA (`@KhoMatDelta`) — Cẩm Nang Sáng Tạo & Bản Sắc Độc Bản
+# TRÍCK LỎR DELTA FORCE (`@TrickLorDeltaForce`) — Cẩm Nang Sáng Tạo & Bản Sắc Độc Bản
 
 **Kênh YouTube**: `https://www.youtube.com/channel/UClvcvfUrRiBJSkfohxuXSnQ` (`hung.hr6@gmail.com`)  
-**Bản sắc cốt lõi**: *“Giải mã mọi bí mật vùng Ahsarah — Từ Đồ Đỏ, Cốt Truyện Boss đến những cú lừa IQ 200.”*  
-**Tông màu thương hiệu**: Đen Carbon (`#080A0E`) + Đỏ Đồ Đỏ / MandelBrick (`#FF2A44`) + Vàng Chiến Thuật (`#FFB800`) + Bản đồ đồng mức địa hình Ahsarah.
+**Tần suất sản xuất**: **4 video / ngày** (Xoay vòng 8 trụ cột — không bao giờ trùng lặp)  
+**Bản sắc cốt lõi**: *“Phân tích cực kỳ nghiêm túc những pha xử lý cực kỳ lỏr tại Zero Dam, Brakkesh & Space City.”*  
+**Phong cách bắt buộc**: **Cợt nhả một cách nghiêm túc (Deadpan Tactical Sarcasm)** — nói chuyện điềm tĩnh như giảng viên Học viện Quân sự / tiến sĩ Kinh tế học, nhưng nội dung là giáo trình núp bụi văn minh, cầm súng rách 180K húp sạch đội giáp T6 3 triệu, và bóc trần sự thật phũ phàng của chiến trường Ahsarah!  
+**Tông màu thương hiệu**: Đen Carbon (`#111214`) + Vàng Cảnh Báo Công Trường (`#FFE600`) + Đỏ Tem Phê Duyệt (`#FF204E`).  
+**Linh vật nhận diện**: Đặc vụ đội mũ lính gắn kính nhìn đêm lệch + kính pixel "Deal With It" + áo sơ mi trắng cà vạt đỏ + con dấu **`PHÊ DUYỆT: 100% LỎR`** (`E:\AutoChannelStudio\brand_kits\06_TrickLor_Universe\`).
 
 ---
 
-## 1. Tại sao tên `KHO MẬT DELTA` thắng đứt 99% kênh Delta Force khác?
-- Tránh hoàn toàn lối mòn đặt tên nhạt nhòa (*Delta Force VN, Delta Force Gaming, Delta Force Tactical*).
-- Chữ **"Kho Mật"** gắn trực tiếp với 3 thứ khiến game thủ Delta Force kích thích nhất: **Đồ Đỏ (Red Items) / Khối MandelBrick**, **Hòm Mật SPC (Secret Protocol Crates)** ở Brakkesh/Space City, và **Hồ sơ tuyệt mật (Lore G.T.I vs HAAVK & Boss Saeed)**.
-- Linh vật nhận diện: **Đặc vụ Mặt Nạ Cú Lửa Đỏ (Crimson Owl Visor)** cầm khối **MandelBrick phát sáng** — nhìn 0,5 giây giữa feed YouTube là nhận ra ngay kênh của bạn!
+## 1. Hệ Sinh Thái 8 Trụ Cột Nội Dung (4 Video/Ngày Xoay Vòng)
+
+| # | Trụ cột nội dung | Góc khai thác "Cợt nhả một cách nghiêm túc" |
+|---|---|---|
+| **01** | **🏕️ Giáo Trình Núp Bụi & Bẫy Extraction** | Phân tích góc camp, timing tiếng bước chân và tâm lý học nạn nhân trước khi về cửa rút lui |
+| **02** | **🔫 Kinh Tế Học Súng Rách (180K vs 3 Triệu)** | Chứng minh bằng toán học tại sao cầm SG552/súng độ 180K đục giáp T5-T6 có tỷ suất ROI cao hơn đội đại gia |
+| **03** | **🔴 Săn Đồ Đỏ & Cướp MandelBrick Văn Minh** | Hướng dẫn "tái phân phối tài sản" từ đội cầm MandelBrick mà không tốn một giọt mồ hôi mở khóa |
+| **04** | **🧪 Phòng Thí Nghiệm Lỏr (Mythbusters)** | Kiểm chứng nghiêm túc những mẹo dị: khói vs kính nhiệt, dao hạ Boss Saeed, đạn xuyên tường |
+| **05** | **🕵️ Hồ Sơ Tuyệt Mật (Lore & Boss Saeed)** | Giải mã cốt truyện Ahsarah / HAAVK / Boss Saeed theo phong cách hồ sơ mật nhưng chốt luận điểm cực gắt |
+| **06** | **💀 Khởi Nghiệp Từ Hai Bàn Tay Trắng (Zero to Hero)** | Báo cáo thực địa hành trình mang 15K vào Zero Dam / Space City và rút về 3 triệu Tekniq Alloy |
+| **07** | **🗺️ Bản Đồ Bí Mật (Space City / Brakkesh)** | Góc parkour lỗi game, kẽ hở bản đồ, vị trí thẻ từ và đường thoát thân khi 3 đội đang rượt sau lưng |
+| **08** | **⚡ Bản Tin Patch & Drama 24h** | Điểm tin Nerf/Buff kiểu thời sự nghiêm túc: "Khẩu súng yêu thích của bạn vừa bị khai tử như thế nào?" |
 
 ---
 
-## 2. Hệ Sinh Thái 8 Trụ Cột Nội Dung Đa Dạng (Xoay vòng không bao giờ trùng lặp)
-
-| # | Trụ cột nội dung | Mục tiêu thuật toán | Góc khai thác mới lạ |
-|---|---|---|---|
-| **01** | **🔴 Săn Đồ Đỏ & MandelBrick** | Kéo CTR & cảm giác hồi hộp | Mở hộp vật phẩm hiếm, định giá đồ đỏ, chiến thuật giữ MandelBrick khi cả map truy sát |
-| **02** | **🕵️ Giải Mã Cốt Truyện (Lore Ahsarah)** | Giữ chân cực lâu (Video dài 8–12p) | Quá khứ bi kịch của Boss Saeed, âm mưu tập đoàn HAAVK, thân phận thật các Đặc vụ |
-| **03** | **🧪 Mythbusters — Kiểm Chứng Tin Đồn** | Tỷ lệ xem lại & bình luận cực cao | Test khói vs kính nhiệt, đạn xuyên tường bê tông, mẹo hạ Boss Saeed bằng dao |
-| **04** | **💀 Tay Trắng Lên Đại Gia (Zero to Hero)** | Kể chuyện cảm xúc cao trào | Cầm đúng súng lục 15K vào Zero Dam / Space City lật kèo ăn cả đội giáp T6 |
-| **05** | **🔫 Meta vs Súng Phế (Gunsmith Dị)** | Lưu video & chia sẻ cho bạn cùng squad | Biến khẩu súng bị chê nhất game thành laser, hoặc build 180K đục giáp T5 |
-| **06** | **🗺️ Bí Mật Map Khó (Space City / Brakkesh)** | Tìm kiếm chủ động (Search SEO) | Góc parkour ẩn, vị trí thẻ từ, giải đố Tháp Babel & đường rút an toàn |
-| **07** | **🎭 Đấu Trí IQ 200 & Bẫy Extraction** | Viral cực mạnh trên Shorts & TikTok | Phân tích tình huống đọc vị tiếng bước chân, lừa đội camp cửa rút lui như phim |
-| **08** | **⚡ Bản Tin Patch, Nerf/Buff & Drama 24h** | Bắt trend tìm kiếm đột biến | Phân tích ngay trong 24h mỗi khi Garena/Team Jade cập nhật Season hoặc đặc vụ mới |
+## 2. Công Thức Thumbnail Độc Quyền (`Tríck lỏr Delta Force`)
+- Dải sọc vàng-đen cảnh báo công trường ở mép trên.
+- Tem vàng nghiêng nhẹ: `GIÁO TRÌNH CHÍNH QUY • ZERO DAM` / `PHÒNG THÍ NGHIỆM LỎR`.
+- 2 dòng tiêu đề cực to (trắng + vàng), viền đen dày: đối lập trực diện (`CẦM SÚNG RÁCH` / `HÚP CẢ ĐỘI T6!`).
+- 1 khung chú thích châm biếm bên dưới (`CHI PHÍ: 180K • ĐỘ CAY CỦA ĐỊCH: VÔ CỰC`).
+- Góc phải: Linh vật Đặc vụ mặt lạnh đeo kính pixel + cà vạt đỏ + con dấu đỏ **`HỢP PHÁP (?)`** hoặc **`100% LỎR`**.
 
 ---
 
-## 3. Công Thức Thumbnail Độc Đáo CTR Cao (Khác Biệt Hoàn Toàn)
-1. **Quy tắc 3 yếu tố**: 1 Chủ thể lớn tương phản mạnh (Mặt nạ Boss Saeed / Khối MandelBrick phát đỏ / Súng độ phát sáng) + 1 Con số/Vật phẩm gây sốc (`15K → 4,2 TRIỆU`, `0,1% TỶ LỆ RƠI`) + Tối đa **2–4 từ chữ cực to nghiêng mạnh** có viền đen dày & ánh sáng đỏ/vàng viền cạnh (*rim lighting*).
-2. **Mỏ neo nhận diện**: Luôn có dấu tem mật nhỏ góc trên kiểu hồ sơ quân sự (`[MẬT]`, `ĐỒ ĐỎ`, `MYTH #01`) để cả trang kênh nhìn đồng bộ như một đài truyền hình gaming chuyên nghiệp!
-
----
-
-## 4. Lịch Xoay Vòng 14 Ngày Đầu Không Lặp Dạng Bài
-- **T2**: 🔴 Săn Đồ Đỏ / MandelBrick — *Nhặt MandelBrick ở Zero Dam: 3 sai lầm khiến 90% game thủ mất trắng!*
-- **T3**: 🕵️ Lore & Boss — *Sự thật gây sốc về Boss Saeed: Tại sao hắn bảo vệ Zero Dam bằng mọi giá?*
-- **T4**: 🧪 Mythbusters — *Khói có chặn được kính nhiệt trong Delta Force? Kiểm chứng 5 mẹo cực dị!*
-- **T5**: 🔫 Gunsmith Dị — *Khẩu SG552 180K hủy diệt cả đội giáp T5 (Đã render xong!)*
-- **T6**: 🗺️ Bản đồ & Góc ẩn — *3 Quy tắc 14 điểm hồi sinh Zero Dam (Đang render Cloud!)*
-- **T7**: 💀 Zero to Hero — *Bí kíp đi tay trắng 15K vào Space City mang về hơn 3 triệu Tekniq Alloy*
-- **CN**: **🎬 Video Dài #1 (10 phút)**: *Toàn Bộ Cốt Truyện Đen Tối Của Delta Force & Bí Mật Tập Đoàn HAAVK*
+## 3. Kênh Song Sinh Vũ Trụ Tríck Lỏr: `Tríck lỏr Công Sở` (Kênh #1 — 3.86K Sub)
+- **Triết lý**: *“Học viện lười có học thức — Nghệ thuật tỏ ra cực bận trong khi AI cày hộ 95% KPI.”*
+- **Cấm tuyệt đối**: Không viết giọng sến, không giảng đạo lý thành công, không dùng khẩu hiệu hội thảo.
+- **Công thức**: 100% mẹo AI / Excel / Slide / Email **làm thật trong 10–15 giây**, dẫn chuyện bằng giọng mặt lạnh dân văn phòng chống tăng ca.
