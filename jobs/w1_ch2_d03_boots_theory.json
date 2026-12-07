@@ -1,0 +1,61 @@
+{
+  "id": "w1_ch2_d03_boots_theory",
+  "engine": "doc_v3",
+  "channel_id": "yt_us_mil_4",
+  "title": "Why Buying Cheap Stuff Actually Keeps You Broke (The Boots Theory)",
+  "niche": "money_psychology",
+  "description": "Why do rich people often spend less over 10 years than people buying budget items? Meet the famous Boots Theory of socioeconomic unfairness and how to beat the cheap-item trap.",
+  "hashtags": ["#moneypsychology", "#bootstheory", "#personalfinance", "#smartspending", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_color": "#FFD93D",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "leather work boots workshop craft",
+      "data": {
+        "tag": "WEALTH PARADOX",
+        "line1": "WHY BUYING CHEAP",
+        "line2": "KEEPS YOU BROKE!",
+        "sub": "The famous Boots Theory explained in 35 seconds"
+      },
+      "narration": "It sounds backwards, but buying the cheapest option is often the most expensive mistake you can make. Economists call it the Boots Theory."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "CHEAP $40 BOOTS (REPLACED YEARLY)",
+        "top_val": "$400 / 10 YRS",
+        "top_sub": "Fall apart every winter — and your feet stay wet",
+        "bot_label": "QUALITY $150 BOOTS (LAST 10 YEARS)",
+        "bot_val": "$150 / 10 YRS",
+        "bot_sub": "Costs 62% LESS over a decade!"
+      },
+      "narration": "Imagine a 150-dollar pair of boots that lasts 10 years, versus a 40-dollar pair that falls apart every year. After a decade, the cheap buyer spent 400 dollars — nearly triple."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "BEHAVIORAL ECONOMICS",
+        "date": "COST-PER-USE LAW",
+        "headline": "The Real Metric Isn't Sticker Price — It's Cost Per Use",
+        "before": "This exact trap repeats across mattresses, work chairs, cookware, laptops, and shoes. ",
+        "highlight": "Rich buyers calculate Cost Per Year, while impulse buyers only look at Today's Price Tag.",
+        "after": " Saving $30 today quietly costs $300 tomorrow."
+      },
+      "narration": "This repeats with mattresses, work chairs, laptops, and shoes. Wealthy buyers calculate cost per use, not today's price tag."
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "THE GOLDEN BUYING RULE",
+        "value_text": "365 DAYS",
+        "note": "Never cheap out on anything you use every single day!"
+      },
+      "narration": "Use one simple rule: buy cheap on things you rarely touch, and buy quality on everything you use 365 days a year. Subscribe for daily wealth psychology."
+    }
+  ]
+}
