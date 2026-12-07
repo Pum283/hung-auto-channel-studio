@@ -5,8 +5,6 @@ import json
 import sys
 from pathlib import Path
 
-import uvicorn
-
 from app.analytics import get_performance_summary, sync_youtube_stats
 from app.db import (
     init_db,
@@ -114,6 +112,8 @@ def main() -> None:
             )
         )
     elif args.command == "serve":
+        import uvicorn
+
         uvicorn.run("app.server:app", host=args.host, port=args.port, reload=False)
 
 
