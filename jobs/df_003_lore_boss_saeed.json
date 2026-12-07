@@ -1,0 +1,61 @@
+{
+  "id": "df_003_lore_boss_saeed",
+  "engine": "doc_v3",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "title": "Sự Thật Đẫm Máu Về Boss Saeed Ở Zero Dam: Hắn Không Phải Kẻ Ác?!",
+  "niche": "delta_force_lore",
+  "description": "Mọi game thủ Delta Force đều ám ảnh tiếng súng máy M249 của Boss Saeed ở khu Hành chính Zero Dam. Nhưng ít ai biết hồ sơ mật phía sau quá khứ bi kịch của Đội trưởng Cú Lửa này!",
+  "hashtags": ["#deltaforce", "#khomatdelta", "#bosssaeed", "#cottruyendeltaforce", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+10%",
+  "accent_color": "#FF2A44",
+  "bgm_volume": 0.24,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "concrete dam architecture moody dramatic dark",
+      "data": {
+        "tag": "HỒ SƠ MẬT AHSARAH #01",
+        "line1": "BOSS SAEED ZERO DAM",
+        "line2": "KHÔNG PHẢI KẺ ÁC?!",
+        "sub": "Quá khứ ít ai biết đằng sau khẩu M249 đẫm máu"
+      },
+      "narration": "Cứ bước vào khu Hành chính Zero Dam là bạn nghe tiếng nhạc rợn người và ăn trọn băng đạn M249 của Boss Saeed. Nhưng liệu hắn có thực sự là phản diện?"
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "HỒ SƠ TÌNH BÁO G.T.I",
+        "date": "PHÂN LOẠI: TUYỆT MẬT",
+        "headline": "Saeed Ziaten — Đội Trưởng Vệ Binh Cú Lửa (Fiery Owl Guard)",
+        "before": "Trước khi tập đoàn HAAVK tràn vào khai thác vùng đất Ahsarah, Saeed vốn chỉ là người dẫn đường bản địa vùng hẻm núi. ",
+        "highlight": "Hắn cầm súng không phải vì tham tiền — mà để chặn đứng cả HAAVK lẫn những kẻ săn đồ xâm phạm quê hương mình.",
+        "after": " Mọi đội đặc vụ bước vào đập Zero Dam đều bị hắn xem là kẻ cướp."
+      },
+      "narration": "Theo hồ sơ ẩn rải rác trên bản đồ, Saeed vốn là người con bản địa của vùng hẻm núi Ahsarah. Hắn dựng lên đội Cú Lửa để giữ mảnh đất quê hương trước sự bóc lột của tập đoàn HAAVK."
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "VŨ KHÍ ÁM ẢNH TÂN THỦ",
+        "value_text": "M249 T4",
+        "note": "Sấy nát giáp tím trong 0.8 giây — Nhưng lại có 1 điểm yếu chết người!"
+      },
+      "narration": "Khẩu M249 đạn xuyên giáp của Saeed sấy nát áo tím trong chưa đầy một giây, nhưng hắn luôn lao thẳng vào các khung cửa hẹp — nơi cao thủ dùng khói và cận chiến hạ gục không tốn một viên đạn."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ ĐẤU SÚNG TRỰC DIỆN NGOÀI SẢNH",
+        "top_val": "BAY MÀU TRONG 1 GIÂY",
+        "top_sub": "M249 bắn rát + lộn né đạn cực nhanh",
+        "bot_label": "✅ KÊ GÓC CỬA + KHÓI + ĐÂM LÉN",
+        "bot_val": "HÚP TRỌN GIÁP & THẺ TỪ",
+        "bot_sub": "Subscribe KHO MẬT DELTA để giải mã Boss tiếp theo ở Space City!"
+      },
+      "narration": "Lần tới gặp Saeed, đừng đấu súng tay đôi ngoài sảnh — hãy dụ hắn vào khung cửa hẹp. Đăng ký KHO MẬT DELTA ngay để tuần này giải mã tiếp bí mật đen tối của tập đoàn HAAVK nhé!"
+    }
+  ]
+}
