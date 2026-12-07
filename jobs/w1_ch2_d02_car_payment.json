@@ -1,0 +1,75 @@
+{
+  "id": "w1_ch2_d02_car_payment",
+  "engine": "doc_v3",
+  "channel_id": "yt_us_mil_4",
+  "title": "Why a $700 Car Payment Quietly Costs You $184,000",
+  "niche": "money_psychology",
+  "description": "The average new car payment in America just crossed $730 a month. Here is the brutal opportunity-cost math showing why that one monthly payment quietly destroys over $184,000 in future wealth.",
+  "hashtags": ["#personalfinance", "#carpayment", "#wealthmath", "#moneytips", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "accent_color": "#FFD93D",
+  "bgm_volume": 0.22,
+  "beats": [
+    {
+      "beat_type": "cinema_hook",
+      "media_query": "luxury car dealership showroom modern",
+      "data": {
+        "tag": "MIDDLE CLASS TRAP",
+        "line1": "A $700 CAR PAYMENT",
+        "line2": "COSTS $184,000!",
+        "sub": "The brutal math dealerships never show you"
+      },
+      "narration": "The average new car payment in America is now over 700 dollars a month — and it's quietly destroying more middle-class wealth than almost anything else."
+    },
+    {
+      "beat_type": "newspaper_highlight",
+      "data": {
+        "publication": "AUTO FINANCE REPORT",
+        "date": "US MARKET DATA",
+        "headline": "Americans Now Sign 72-Month Loans for Assets That Lose Half Their Value",
+        "before": "Dealers focus your eyes strictly on the monthly payment, hiding total interest and depreciation. ",
+        "highlight": "A $45,000 car financed for 6 years costs over $54,000 out of pocket — while dropping to $21,000 in value.",
+        "after": " That is an instant $33,000 net loss."
+      },
+      "narration": "Dealers only ask what monthly payment you can afford. Over 6 years, you pay 54,000 dollars for a car that quickly drops to half its value."
+    },
+    {
+      "beat_type": "stat_circle",
+      "data": {
+        "kicker": "TRUE 15-YEAR OPPORTUNITY COST",
+        "from_value": 0,
+        "to_value": 184000,
+        "prefix": "$",
+        "note": "If you drove a reliable used car & invested $500/mo at 8%!"
+      },
+      "narration": "But the real killer is opportunity cost. Put just 500 dollars a month into an index fund instead of a car note, and in 15 years it grows into 184,000 dollars."
+    },
+    {
+      "beat_type": "editorial_chart",
+      "data": {
+        "title": "AFTER 15 YEARS: NEW CAR CYCLE VS INVESTING $500/MO",
+        "bars": [
+          { "label": "USED CAR VALUE", "value": 12000, "prefix": "$", "style": "red" },
+          { "label": "CASH SAVED", "value": 90000, "prefix": "$", "style": "" },
+          { "label": "INVESTED AT 8%", "value": 184000, "prefix": "$", "style": "green" }
+        ]
+      },
+      "narration": "One leaves you with a depreciating pile of metal. The other buys you nearly two hundred thousand dollars of real financial freedom."
+    },
+    {
+      "beat_type": "comparison_vs",
+      "data": {
+        "top_label": "❌ THE 72-MONTH DEALER TRAP",
+        "top_val": "$730 / MONTH",
+        "top_sub": "Looks rich today, keeps you broke for decades",
+        "bot_label": "✅ THE 20/4/10 CAR RULE",
+        "bot_val": "MAX 10% INCOME",
+        "bot_sub": "Keep total car costs under 10% of monthly income — subscribe for daily wealth math!"
+      },
+      "narration": "Follow the 20-4-10 rule: 20 percent down, 4-year max loan, and under 10 percent of your income. Subscribe for sharper money math tomorrow."
+    }
+  ]
+}
