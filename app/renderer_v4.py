@@ -164,7 +164,7 @@ def render_cinema_v4(job: dict[str, Any]) -> dict[str, Any]:
         if isinstance(sh.get("split_media"), list):
             topics_needed.extend(str(x) for x in sh["split_media"])
     pool = MediaPoolV4()
-    pool.preload_topics(topics_needed, per_topic=4)
+    pool.preload_topics(topics_needed, per_topic=2)
 
     final_video_path = OUTPUT_DIR / f"{video_id}.mp4"
     thumb_path = OUTPUT_DIR / f"{video_id}_thumb.png"
@@ -294,6 +294,8 @@ def render_cinema_v4(job: dict[str, Any]) -> dict[str, Any]:
         )
 
         # Composite transparent RGBA motion-graphics + animated mascot + captions ON TOP of base_video.mp4
+        ff_log_path = tmp_dir / "ffmpeg_v4.log"
+        ff_log_fh = ff_log_path.open("wb")
         ff_proc = subprocess.Popen(
             [
                 ffmpeg_exe, "-y",
@@ -309,8 +311,8 @@ def render_cinema_v4(job: dict[str, Any]) -> dict[str, Any]:
                 str(final_video_path),
             ],
             stdin=subprocess.PIPE,
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
+            stdout=subprocess.DEVNULL,
+            stderr=ff_log_fh,
         )
 
         payload = {
@@ -342,9 +344,11 @@ def render_cinema_v4(job: dict[str, Any]) -> dict[str, Any]:
             ff_proc.stdin.close()
             browser.close()
 
-        _, stderr_bytes = ff_proc.communicate()
-        if ff_proc.returncode != 0:
-            raise RuntimeError(f"FFmpeg V4 composite failed: {stderr_bytes.decode('utf-8', 'ignore')[-1200:]}")
+        ret = ff_proc.wait()
+        ff_log_fh.close()
+        if ret != 0:
+            err_tail = ff_log_path.read_text(encoding="utf-8", errors="ignore")[-1200:]
+            raise RuntimeError(f"FFmpeg V4 composite failed (code {ret}): {err_tail}")
 
     # Extract crisp composite thumbnail from real rendered video at 0.55s
     subprocess.run(
