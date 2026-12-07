@@ -1,0 +1,145 @@
+{
+  "id": "v4_ai_001_nghe_thuat_gia_vo_ban",
+  "engine": "cinema_v4",
+  "channel_id": "yt_truyen_1",
+  "persona": "office",
+  "watermark": "TRÍCK LỎR CÔNG SỞ",
+  "title": "Sếp Giao Báo Cáo 2 Tiếng? Cách Cho AI Cày 12 Giây Còn Lại Ngồi Nhìn Màn Hình!",
+  "niche": "ai_office_sarcasm",
+  "description": "Bài giảng số 01 từ Học Viện Lười Có Học Thức (16 cảnh quay thật): Công thức 3 phần ép AI xử lý sạch bảng Excel + viết sẵn 3 gạch đầu dòng báo cáo chiến lược trong 12 giây — kèm nghệ thuật nộp bài đúng nhịp để không bị thưởng thêm việc.\n\nĐăng ký Tríck lỏr Công Sở (4 video/ngày) để về nhà đúng 5 giờ chiều!",
+  "hashtags": ["#tricklorcongso", "#meoai", "#excelai", "#congso", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+14%",
+  "accent_color": "#38BDF8",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "media": "office",
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "hook_banner",
+      "data": { "tag": "HỌC VIỆN LƯỜI CÓ HỌC THỨC • BÀI 01", "line1": "SẾP GIAO 2 TIẾNG", "line2": "AI CÀY 12 GIÂY!" },
+      "narration": "Định luật sinh tồn số một ở công sở: làm xong việc sớm quá không bao giờ giúp bạn tăng lương."
+    },
+    {
+      "media": "business",
+      "cam_fx": "drift",
+      "overlay": "notif_toast",
+      "data": { "icon": "S", "app": "SẾP NHẮN LÚC 16:00", "msg": "Em rảnh rồi à? Xử lý gấp thêm 3 file Excel này nha!", "color": "#ff204e" },
+      "narration": "Nó chỉ giúp bạn nhận được phần thưởng vô giá: thêm hai cái báo cáo gấp ngay lúc 4 giờ chiều."
+    },
+    {
+      "media": "typing",
+      "cam_fx": "speed_ramp",
+      "overlay": "mascot_react",
+      "data": { "side": "right", "bubble": "Bình tĩnh. Đừng gõ VLOOKUP bằng cơm nữa." },
+      "narration": "Nhưng đừng hoảng. Thay vì ngồi gõ tay hàm VLOOKUP đến tối mịt như người tiền sử..."
+    },
+    {
+      "media": "computer",
+      "cam_fx": "drift",
+      "flash": true,
+      "overlay": "tactical_callout",
+      "data": { "big": "5 DÒNG", "sub": "COPY ĐÚNG 5 DÒNG ĐẦU BẢNG EXCEL", "color": "#38bdf8" },
+      "narration": "Bạn chỉ cần copy đúng 5 dòng đầu tiên của bảng dữ liệu, không cần gửi cả file nặng làm gì."
+    },
+    {
+      "media": "laptop",
+      "cam_fx": "drift",
+      "overlay": "sticker_badge",
+      "data": { "text": "CẤU TRÚC LỆNH AI 3 PHẦN BẤT BẠI", "bg": "#38bdf8", "fg": "#090d16" },
+      "narration": "Sau đó ném thẳng vào AI theo đúng cấu trúc 3 phần giúp công thức chạy chuẩn 98 phần trăm."
+    },
+    {
+      "media": "computer",
+      "cam_fx": "drift",
+      "overlay": "mini_terminal",
+      "data": {
+        "title": "TRÍCK LỎR AI • PHẦN 1 & 2",
+        "prompt": "Cột A=Nhân sự, B=KPI, C=Doanh số. Viết hàm tự động lọc Top 5 và tô đỏ ai dưới 80%.",
+        "result": "⚡ Đã xuất công thức Excel chuẩn từng ô!"
+      },
+      "narration": "Phần một khai báo tên từng cột. Phần hai ghi rõ điều kiện lọc và cảnh báo bạn cần."
+    },
+    {
+      "media": "typing",
+      "cam_fx": "speed_ramp",
+      "flash": true,
+      "overlay": "mini_terminal",
+      "data": {
+        "title": "TRÍCK LỎR AI • PHẦN 3 (QUAN TRỌNG NHẤT)",
+        "prompt": "Soạn luôn 3 gạch đầu dòng nhận xét thật sâu sắc, nghe cực kỳ chiến lược để báo cáo sếp.",
+        "result": "✅ Xong sạch cả hàm lẫn văn mẫu trong 12 giây!"
+      },
+      "narration": "Và phần ba quan trọng nhất: bắt AI viết sẵn 3 dòng nhận xét nghe thật nguy hiểm cho sếp đọc."
+    },
+    {
+      "media": "clock",
+      "cam_fx": "shake_hit",
+      "overlay": "tactical_callout",
+      "data": { "big": "12 GIÂY", "sub": "XONG SẠCH 100% KPI CỦA 2 TIẾNG", "color": "#ffe600" },
+      "narration": "Bấm Enter. Đúng 12 giây sau, toàn bộ công việc 2 tiếng của bạn đã hoàn thành xuất sắc."
+    },
+    {
+      "media": "office",
+      "cam_fx": "slow_mo",
+      "overlay": "mascot_react",
+      "data": { "side": "left", "bubble": "CẢNH BÁO: Tuyệt đối KHÔNG bấm Gửi ngay!" },
+      "narration": "Tuy nhiên, thử thách khó nhất của giáo trình bây giờ mới bắt đầu: kìm chế không bấm nút Gửi."
+    },
+    {
+      "split_media": ["typing", "coffee"],
+      "flash": true,
+      "overlay": "split_labels",
+      "data": { "top_label": "❌ NỘP SAU 5 PHÚT -> TĂNG CA MIỄN PHÍ", "bot_label": "✅ ĐỢI 50 PHÚT -> VỀ ĐÚNG 5 GIỜ" },
+      "narration": "Nộp sau 5 phút là tự nhận thêm việc. Chờ đúng 50 phút rồi mới gửi mới là đỉnh cao nghệ thuật."
+    },
+    {
+      "media": "coffee",
+      "cam_fx": "drift",
+      "overlay": "sticker_badge",
+      "data": { "text": "BƯỚC DIỄN XUẤT: NHÌN MÀN HÌNH THẬT SÂU SẮC", "bg": "#ffe600", "fg": "#111111" },
+      "narration": "Trong 50 phút còn lại, hãy rót ly cà phê, mở bảng Excel lên và cau mày nhìn màn hình thật sâu sắc."
+    },
+    {
+      "media": "office",
+      "cam_fx": "drift",
+      "overlay": "notif_toast",
+      "data": { "icon": "✓", "app": "EMAIL GỬI LÚC 16:55", "msg": "Em đã kiểm tra kỹ từng số liệu gửi sếp ạ (mặt hơi mệt nhẹ)", "color": "#16a34a" },
+      "narration": "Đúng 4 giờ 55 phút, bấm Gửi kèm một tiếng thở dài nhẹ để tăng tối đa độ uy tín chuyên môn."
+    },
+    {
+      "media": "business",
+      "cam_fx": "drift",
+      "overlay": "mascot_react",
+      "data": { "side": "right", "bubble": "Sếp khen chăm chỉ. Bạn vẫn còn sức đi ăn tối." },
+      "narration": "Kết quả: sếp khen bạn làm việc cực kỳ cẩn thận, còn bạn thì rảnh rang không tốn một giọt mồ hôi."
+    },
+    {
+      "media": "money",
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "stamp_verdict",
+      "mascot_corner": "left",
+      "data": { "stamp": "TĂNG CA LÀ GÌ?", "color": "#ffe600", "rot": -9 },
+      "narration": "Công nghệ sinh ra không phải để bạn làm nhiều hơn, mà để bạn về nhà đúng giờ một cách khoa học."
+    },
+    {
+      "media": "city",
+      "cam_fx": "slow_mo",
+      "overlay": "tactical_callout",
+      "data": { "big": "17:00", "sub": "TẮT MÁY ĐÚNG GIỜ — CHUẨN MỰC VĂN MINH", "color": "#22c55e" },
+      "narration": "Đúng 5 giờ chiều, gập máy và bước ra khỏi văn phòng như một vị thần."
+    },
+    {
+      "media": "coffee",
+      "cam_fx": "speed_ramp",
+      "overlay": "hook_banner",
+      "mascot_corner": "right",
+      "data": { "tag": "4 MẸO LỎR MỖI NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "VỀ ĐÚNG 5 GIỜ!" },
+      "narration": "Đăng ký Tríck Lỏr Công Sở ngay hôm nay để nhận giáo trình né tăng ca mỗi ngày!"
+    }
+  ]
+}
