@@ -11,7 +11,7 @@
   "format": "vertical_9x16",
   "language": "vi",
   "voice": "vi-VN-NamMinhNeural",
-  "rate": "+14%",
+  "rate": "+18%",
   "accent_color": "#FFE600",
   "bgm_volume": 0.22,
   "shots": [
@@ -21,14 +21,14 @@
       "flash": true,
       "overlay": "hook_banner",
       "data": { "tag": "VIỆN NGHIÊN CỨU CHIẾN THUẬT LỎR", "line1": "180K NÚP BỤI", "line2": "HÚP ĐỘI 3 TRIỆU!" },
-      "narration": "Tại sao bộ đồ 180 nghìn lại dễ dàng tiếp quản tài sản của đội đại gia 3 triệu?"
+      "narration": "Tại sao 180 nghìn lại húp trọn đội giáp 3 triệu?"
     },
     {
       "media": "delta_force",
       "cam_fx": "drift",
       "overlay": "mascot_react",
       "data": { "side": "right", "bubble": "Hôm nay ta học Kinh Tế Học Lỏr." },
-      "narration": "Chào mừng tới Học viện Tríck Lỏr, nơi mọi pha ăn rùa đều được phân tích cực kỳ khoa học."
+      "narration": "Hôm nay ta học Kinh Tế Học Lỏr tại Zero Dam."
     },
     {
       "media": "delta_force",
@@ -36,21 +36,21 @@
       "flash": true,
       "overlay": "tactical_callout",
       "data": { "big": "3,000K", "sub": "RỦI RO CỦA ĐỘI GIÁP T6", "color": "#ff204e" },
-      "narration": "Nhìn đội full giáp T6 kia: họ bước vào Zero Dam với rủi ro mất trắng 3 triệu Tekniq."
+      "narration": "Đội giáp T6 mang rủi ro mất trắng 3 triệu."
     },
     {
       "media": "money",
       "cam_fx": "shake_hit",
       "overlay": "tactical_callout",
       "data": { "big": "180K", "sub": "VỐN KHỞI NGHIỆP CỦA BẠN", "color": "#22c55e" },
-      "narration": "Còn bạn? Cả gia tài trên người cộng lại chỉ vỏn vẹn đúng 180 nghìn đồng bạc lẻ."
+      "narration": "Còn gia tài của bạn chỉ vỏn vẹn 180 nghìn."
     },
     {
       "media": "delta_force",
       "cam_fx": "drift",
       "overlay": "sticker_badge",
       "data": { "text": "NẾU HỌ THẮNG -> NHẶT RÁC", "bg": "#1e293b", "fg": "#ffe600" },
-      "narration": "Theo toán học xác suất, nếu họ bắn hạ bạn, thứ họ nhặt được chỉ là một mớ phế liệu."
+      "narration": "Họ bắn hạ bạn thì chỉ nhặt được mớ phế liệu."
     },
     {
       "media": "delta_force",
@@ -58,21 +58,21 @@
       "flash": true,
       "overlay": "tactical_callout",
       "data": { "big": "+1,660%", "sub": "VIỆN TRỢ KHÔNG HOÀN LẠI", "color": "#ffe600" },
-      "narration": "Nhưng nếu bạn thắng, bạn thu hoạch trọn gói viện trợ không hoàn lại lãi gấp mười sáu lần."
+      "narration": "Bạn thắng thì lãi gấp mười sáu lần vốn gốc."
     },
     {
       "media": "delta_force",
       "cam_fx": "speed_ramp",
       "overlay": "notif_toast",
-      "data": { "icon": "!", "app": "CẢNH BÁO TÂM LÝ ZERO DAM", "msg": "Đội T6 vừa càn sạch bản đồ -> Bắt đầu chủ quan!", "color": "#ff204e" },
-      "narration": "Bí mật thứ hai nằm ở tâm lý học: sau 15 phút càn quét cả bản đồ và mở đầy két sắt..."
+      "data": { "icon": "!", "app": "CẢNH BÁO TÂM LÝ ZERO DAM", "msg": "Đội T6 vừa càn sạch map -> Bắt đầu chủ quan!", "color": "#ff204e" },
+      "narration": "Sau 15 phút càn map, đội giàu bắt đầu chủ quan."
     },
     {
       "media": "gaming",
       "cam_fx": "drift",
       "overlay": "mascot_react",
-      "data": { "side": "left", "bubble": "92% đội nhiều tiền đều quên kiểm tra bụi cỏ." },
-      "narration": "Chín mươi hai phần trăm đội đại gia bị ảo giác bất tử và chạy thẳng ra cửa rút lui."
+      "data": { "side": "left", "bubble": "92% đội giàu đều quên soi bụi cỏ." },
+      "narration": "Chín hai phần trăm chạy thẳng về cửa rút lui."
     },
     {
       "media": "forest",
@@ -80,42 +80,42 @@
       "flash": true,
       "overlay": "sticker_badge",
       "data": { "text": "BƯỚC 1: HÒA MÌNH VÀO THIÊN NHIÊN", "bg": "#16a34a", "fg": "#ffffff" },
-      "narration": "Bạn không cần đấu súng tay đôi. Chỉ cần chọn đúng góc khuất trước cửa Extraction và thở thật khẽ."
+      "narration": "Đừng đấu súng. Hãy ngồi góc khuất và thở thật khẽ."
     },
     {
       "media": "soldier",
       "cam_fx": "drift",
       "overlay": "tactical_callout",
       "data": { "big": "90 GIÂY", "sub": "THỜI GIAN ĐỢI SHIPPER TỚI CỬA", "color": "#38bdf8" },
-      "narration": "Kiên nhẫn đúng chín mươi giây. Hãy nghe tiếng bước chân nặng trĩu vì vác quá nhiều đồ đỏ."
+      "narration": "Đợi đúng 90 giây nghe tiếng bước chân vác đồ đỏ."
     },
     {
       "media": "delta_force",
       "cam_fx": "speed_ramp",
       "overlay": "sticker_badge",
-      "data": { "text": "BÍ QUYẾT: SÚNG RÁCH + ĐẠN XUYÊN T4", "bg": "#ffe600", "fg": "#111111" },
-      "narration": "Nhớ quy tắc vàng: tiết kiệm tiền độ súng để dồn mua đạn xuyên T4 hoặc bắn thẳng vào chân."
+      "data": { "text": "SÚNG RÁCH + ĐẠN XUYÊN T4", "bg": "#ffe600", "fg": "#111111" },
+      "narration": "Súng rẻ cũng được, nhưng đạn bắt buộc phải xuyên T4."
     },
     {
       "media": "fire",
       "cam_fx": "shake_hit",
       "flash": true,
       "overlay": "stamp_verdict",
-      "data": { "stamp": "GIAO HÀNG THÀNH CÔNG!", "color": "#ff204e", "rot": -7 },
-      "narration": "Chưa đầy hai giây xả đạn, toàn bộ công sức 15 phút cày cuốc của họ chính thức đổi chủ."
+      "data": { "stamp": "GIAO HÀNG XONG!", "color": "#ff204e", "rot": -7 },
+      "narration": "Hai giây xả đạn, toàn bộ đồ đỏ chính thức đổi chủ."
     },
     {
       "split_media": ["delta_force", "forest"],
       "overlay": "split_labels",
       "data": { "top_label": "❌ CÀY 15 PHÚT -> LÀM SHIPPER", "bot_label": "✅ NGỒI BỤI 90 GIÂY -> HÚP ĐỒ ĐỎ" },
-      "narration": "Một bên đổ mồ hôi đánh Boss mở két. Một bên chỉ tốn đúng một băng đạn ngay trước vạch đích."
+      "narration": "Một bên đổ mồ hôi. Một bên chỉ tốn một băng đạn."
     },
     {
       "media": "delta_force",
       "cam_fx": "drift",
       "overlay": "mascot_react",
-      "data": { "side": "right", "bubble": "Không hề chơi bẩn. Đây là tái phân phối tài sản." },
-      "narration": "Đừng gọi đây là chơi bẩn. Trong kinh tế học hiện đại, chúng ta gọi đây là tái phân phối tài sản văn minh."
+      "data": { "side": "right", "bubble": "Đây là tái phân phối tài sản văn minh." },
+      "narration": "Không hề chơi bẩn. Đây là tái phân phối tài sản."
     },
     {
       "media": "money",
@@ -124,7 +124,7 @@
       "overlay": "stamp_verdict",
       "mascot_corner": "left",
       "data": { "stamp": "HỢP PHÁP (?)", "color": "#ffe600", "rot": -10 },
-      "narration": "Sức mạnh thực sự không nằm ở bộ giáp 3 triệu, mà ở sự điềm tĩnh của người ngồi trong bụi cỏ."
+      "narration": "Sức mạnh nằm ở sự điềm tĩnh của người ngồi bụi."
     },
     {
       "media": "delta_force",
@@ -132,7 +132,7 @@
       "overlay": "hook_banner",
       "mascot_corner": "right",
       "data": { "tag": "4 VIDEO LỎR MỖI NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "KẺO LÀM SHIPPER!" },
-      "narration": "Bấm đăng ký Tríck Lỏr Delta Force ngay, kẻo tập sau chính bạn lại trở thành shipper!"
+      "narration": "Đăng ký Tríck Lỏr Delta Force, kẻo tập sau bạn làm shipper!"
     }
   ]
 }
