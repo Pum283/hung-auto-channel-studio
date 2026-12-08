@@ -1,0 +1,231 @@
+{
+  "id": "mil_d2_abrams_nato",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY ARMOR BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool/d2_04.jpg",
+    "kicker": "U.S. ARMY ARMOR • 2026",
+    "line1": "73-TON BEAST",
+    "line2": "IN NATO SNOW!",
+    "cta": "M1A2 SEPv3 ABRAMS LIVE FIRE",
+    "sub": "OPERATION WINTER FALCON 26 • BULGARIA • POLAND",
+    "bang": "!!"
+  },
+  "title": "U.S. Army M1A2 SEPv3 Abrams Surge Across NATO Eastern Flank in 2026!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Armored Update: M1A2 SEPv3 Abrams main battle tanks are executing high-tempo winter live-fire drills alongside Polish and NATO allies across Eastern Europe. Real 2025-2026 DVIDS HD footage.",
+  "hashtags": [
+    "#usarmy",
+    "#abrams",
+    "#m1a2",
+    "#nato",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool/d2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NATO EASTERN FLANK",
+        "title": "73-TON ABRAMS SURGE!",
+        "sub": "M1A2 SEPv3 tanks deployed across Poland & Bulgaria",
+        "color": "#ffe600"
+      },
+      "narration": "U.S. Army M1A2 Abrams tanks are roaring across NATO's Eastern Flank."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WINTER FALCON 26",
+        "title": "SUB-ZERO LIVE FIRE!",
+        "sub": "U.S. and Polish crews training together in deep snow",
+        "color": "#00e5ff"
+      },
+      "narration": "In Operation Winter Falcon twenty six, U.S. and Polish tankers train side by side."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. FIREPOWER",
+        "name": "120mm M256 Smoothbore Gun",
+        "fx": "Fires depleted-uranium sabot & programmable airburst!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "The 120-millimeter cannon fires programmable airburst shells and armor-piercing sabot."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ENGINE",
+        "name": "1,500 HP Gas Turbine",
+        "fx": "Drives 73 tons through mud & snow at 42 mph!",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "A fifteen hundred horsepower jet turbine pushes seventy three tons through heavy mud."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. SHIELD",
+        "name": "Trophy Active Protection",
+        "fx": "Radar shoots down incoming RPGs & ATGMs mid-air!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "Upgraded SEPv3 hulls mount Trophy active protection to intercept incoming missiles."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBINED ARMS",
+        "title": "BRADLEY + ABRAMS!",
+        "sub": "M2A3 Bradleys clear anti-tank teams & drones ahead",
+        "color": "#00e5ff"
+      },
+      "narration": "Abrams never fights alone — M2A3 Bradleys sweep ahead for infantry and drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DRONE ERA ADAPTATION",
+        "title": "ANTI-DRONE SCREEN!",
+        "sub": "30mm Stryker Dragoons guard armored columns 24/7",
+        "color": "#00e676"
+      },
+      "narration": "Thirty-millimeter Stryker Dragoons add a lethal mobile anti-drone umbrella."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. OPTICS",
+        "name": "3rd-Gen FLIR Thermal Sight",
+        "fx": "Spots camouflaged armor through snow & smoke!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Third-generation thermal optics spot hidden targets through smoke, night, and blizzards."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTILLERY BACKUP",
+        "title": "155MM PALADIN COVER!",
+        "sub": "Self-propelled howitzers crush enemy artillery first",
+        "color": "#ff1744"
+      },
+      "narration": "Behind them, Paladin 155-millimeter howitzers silence enemy batteries before tanks roll."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AIR COVER",
+        "title": "APACHE OVERWATCH!",
+        "sub": "AH-64E gunships scout miles ahead of the column",
+        "color": "#00e5ff"
+      },
+      "narration": "Overhead, Apache gunships hunt hostile armor miles before contact."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "IRON DETERRENCE!",
+        "color": "#00e676"
+      },
+      "narration": "Critics said tanks were obsolete — NATO is proving heavy armor still breaks lines."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 REALITY",
+        "title": "UPGRADED TO SURVIVE!",
+        "sub": "Active defense + combined arms keep Abrams lethal",
+        "color": "#ffe600"
+      },
+      "narration": "With Trophy radar and drone screens, the SEPv3 stays America's steel fist."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT?",
+        "title": "ARE TANKS STILL KING?",
+        "sub": "Can Abrams dominate the drone era? Comment below!",
+        "color": "#00e5ff"
+      },
+      "narration": "Are main battle tanks still king in 2026? Drop your verdict below."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified U.S. Army and modern warfare briefings."
+    }
+  ]
+}
