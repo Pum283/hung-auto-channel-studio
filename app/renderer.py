@@ -642,6 +642,10 @@ def render_video_job(job: dict[str, Any]) -> dict[str, Any]:
 
 def render_from_json_file(json_path: str | Path) -> dict[str, Any]:
     data = json.loads(Path(json_path).read_text(encoding="utf-8"))
+    if data.get("engine") == "viral_poster_v9":
+        from app.renderer_v9 import render_viral_poster_v9
+
+        return render_viral_poster_v9(data)
     if data.get("engine") == "gunsmith_100d_v8":
         from app.renderer_v8 import render_gunsmith_100d_v8
 
