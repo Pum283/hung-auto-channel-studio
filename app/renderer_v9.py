@@ -177,7 +177,7 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             if framing == "fit_sharp":
                 vf_complex = (
                     f"[0:v]{sh_pre_crop}split=2[bg0][fg0];"
-                    f"[bg0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=24,eq=brightness=-0.12:saturation=1.15[bg];"
+                    f"[bg0]scale=135:240:force_original_aspect_ratio=increase,crop=135:240,gblur=sigma=4,scale=1080:1920:flags=bilinear,eq=brightness=-0.12:saturation=1.18[bg];"
                     f"[fg0]scale=1080:-2:flags=lanczos,eq=contrast=1.14:saturation=1.24:brightness=0.04,unsharp=5:5:0.8:5:5:0.0[fg];"
                     f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,fps={fps},format=yuv420p[v]"
                 )
