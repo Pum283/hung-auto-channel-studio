@@ -1,0 +1,231 @@
+{
+  "id": "mil_c2_b2_b52_bombers",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "STRATEGIC BOMBER BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool/c2_01.jpg",
+    "kicker": "USAF GLOBAL STRIKE • 2026",
+    "line1": "B-2 SPIRIT & B-52",
+    "line2": "ON GLOBAL ALERT!",
+    "cta": "HOT-PIT REFUELING + NONSTOP STRIKE",
+    "sub": "PEARL HARBOR • RAF FAIRFORD • OPERATION EPIC FURY",
+    "bang": "!!"
+  },
+  "title": "2026 Bomber Task Force: B-2 Spirit Stealth & B-52H Global Strike Surge!",
+  "niche": "us_military_defense_news",
+  "description": "U.S. Air Force Strategic Update: B-2 Spirit stealth bombers conducting hot-pit refueling in the Pacific while B-52H Stratofortresses launch Bomber Task Force missions across Europe and the Middle East. Official 2024-2026 DVIDS HD footage.",
+  "hashtags": [
+    "#usmilitary",
+    "#b2spirit",
+    "#b52",
+    "#usaf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL STRIKE ALERT",
+        "title": "B-2 SPIRIT DEPLOYED!",
+        "sub": "Stealth flying wings running hot-pit refuels in Pacific",
+        "color": "#ff1744"
+      },
+      "narration": "U.S. Air Force B-2 Spirit stealth bombers are executing rapid hot-pit refueling across the Pacific."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BOMBER TASK FORCE",
+        "title": "B-52H IN EUROPE!",
+        "sub": "Eight-engine heavy bombers forward deployed to RAF Fairford",
+        "color": "#ffe600"
+      },
+      "narration": "Meanwhile, eight-engine B-52H Stratofortresses are projecting power from forward bases in Europe."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. STEALTH",
+        "name": "B-2 Spirit Flying Wing",
+        "fx": "Penetrates the densest radar grids undetected!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "The two-billion-dollar B-2 slips past dense air defenses carrying forty thousand pounds of precision weapons."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. REACH",
+        "name": "KC-135 Aerial Refueling",
+        "fx": "Nonstop 30+ hour global strike missions anywhere!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Hooked to KC-135 tankers above the clouds, bombers fly thirty-hour nonstop global missions."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. PAYLOAD",
+        "name": "B-52H 70,000 lb Arsenal",
+        "fx": "Launches standoff JASSM cruise missiles from 500+ mi!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "The B-52H carries seventy thousand pounds of long-range standoff cruise missiles."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIGHTER ESCORT",
+        "title": "F-22 RAPTOR SWEEP!",
+        "sub": "5th-gen stealth fighters clear hostile skies ahead",
+        "color": "#00e5ff"
+      },
+      "narration": "When bombers move into contested zones, F-22 Raptors sweep enemy fighters out of the sky."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DEADLY TEAMWORK",
+        "title": "F-35A SEAD ESCORT!",
+        "sub": "Stealth jets hunt enemy SAM radars before strike",
+        "color": "#ff1744"
+      },
+      "narration": "F-35As suppress hostile radar sites so heavy bombers strike untouched."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. UPGRADE",
+        "name": "New Rolls-Royce F130 Engines",
+        "fx": "Keeping the B-52 flying past the year 2050!",
+        "color": "#00e676",
+        "stat_pct": 95
+      },
+      "narration": "With new engines and AESA radar, the B-52 will keep flying past twenty fifty."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED INTEGRATION",
+        "title": "NATO JOINT ESCORT!",
+        "sub": "Allied Hornets & F-16s link up over Europe",
+        "color": "#ffe600"
+      },
+      "narration": "Over Europe, NATO fighters integrate seamlessly on every Bomber Task Force sortie."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RAPID TURNAROUND",
+        "title": "HOT-PIT REFUELING!",
+        "sub": "Engines stay running — back airborne in minutes",
+        "color": "#00e5ff"
+      },
+      "narration": "Hot-pit refueling keeps engines spinning so stealth bombers relaunch in minutes."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GLOBAL REACH!",
+        "color": "#ff1744"
+      },
+      "narration": "No adversary base on earth sits outside U.S. Bomber Task Force range."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT GEN",
+        "title": "B-21 RAIDER COMING!",
+        "sub": "Next-generation stealth bomber joining the fleet",
+        "color": "#00e676"
+      },
+      "narration": "And next up, the B-21 Raider stealth bomber is gearing up to join the fleet."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK?",
+        "title": "B-2 OR B-52H?",
+        "sub": "Pure stealth or massive 70,000 lb missile truck?",
+        "color": "#ffe600"
+      },
+      "narration": "Which strategic icon dominates 2026: B-2 Spirit or B-52H? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified global air and naval defense briefings."
+    }
+  ]
+}
