@@ -1,0 +1,99 @@
+{
+  "id": "mil_en2_v2_himars_patriot_multi",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY TECH BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/us_army_v2/preview_01.jpg",
+    "kicker": "U.S. ARMY UPGRADE • 2026",
+    "line1": "HIMARS NOW HUNTS",
+    "line2": "ENEMY MISSILES?!",
+    "cta": "HIMARS FLEX + 360° PATRIOT!",
+    "sub": "8 REAL LIVE-FIRE SYSTEMS • SUB-$1M MACH-5 INTERCEPTORS",
+    "bang": "?!"
+  },
+  "title": "U.S. Army Upgrade: HIMARS FLEX Fires Patriot Missiles + 360° Shield!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Multi-System Defense Briefing: How mass drone & missile barrages triggered the biggest U.S. Army air-defense transformation in decades!\n\n- HIMARS FLEX: Dual-role launcher firing 12 GMLRS rockets OR Patriot PAC-3 interceptors via IBCS.\n- 360-Degree Patriot Upgrade & 15 -> 18 Active Battalions.\n- Stryker M-SHORAD, EnforceAir2 C-UAS, M270A2 MLRS & THAAD layered shield.\n\nAll footage: Official U.S. DoD DVIDS Public Domain (8 distinct systems).\n#usarmy #himars #patriotmissile #airdefense #militarytech #Shorts",
+  "hashtags": ["#usarmy", "#himars", "#patriotmissile", "#airdefense", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "flash": true, "overlay": "card",
+      "data": { "kicker": "GAME-CHANGING UPGRADE", "title": "HIMARS FLEX UNVEILED!", "sub": "Artillery truck turned ballistic missile killer!", "color": "#00e676" },
+      "narration": "The U.S. Army is turning HIMARS into a mobile air defense killer."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_07.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "LESSONS FROM REAL WAR", "title": "DRONE & MISSILE SWARMS!", "sub": "Mass barrages rewrote modern air-defense math", "color": "#ff1744" },
+      "narration": "Mass drone and missile barrages forced the Pentagon to rewrite air defense."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_03.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "overlay": "attachment",
+      "data": { "slot": "1. DUAL ROLE", "name": "HIMARS FLEX (2-Pod Launcher)", "fx": "12 GMLRS rockets OR Patriot PAC-3 interceptors!", "color": "#ffe600", "stat_pct": 97 },
+      "narration": "Meet HIMARS FLEX: swap rocket pods to fire Patriot PAC-3 interceptors."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_04.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "overlay": "attachment",
+      "data": { "slot": "2. RADAR LINK", "name": "IBCS + AN/MPQ-65 Radar Net", "fx": "Fires using remote radars — zero local blind spots!", "color": "#00e5ff", "stat_pct": 95 },
+      "narration": "Linked via IBCS, it locks targets from remote radars miles away."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "flash": true, "overlay": "attachment",
+      "data": { "slot": "3. 360° SHIELD", "name": "Patriot Over-The-Shoulder Launch", "fx": "Intercepts threats coming from behind or overhead!", "color": "#00e676", "stat_pct": 98 },
+      "narration": "Upgraded Patriot batteries now engage threats across a full 360 degrees."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_08.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "THE COST DILEMMA", "title": "$4M VS $20K DRONE!", "sub": "Firing top-tier interceptors drains stockpiles fast", "color": "#ff1744" },
+      "narration": "The biggest crisis: burning four-million-dollar missiles on cheap drones."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4", "clip_offset": 4.2, "framing": "fit_sharp", "overlay": "attachment",
+      "data": { "slot": "4. NEW KILLER", "name": "Sub-$1M Mach-5 Interceptor", "fx": "Patriot-compatible blast-frag killer for swarms!", "color": "#ffe600", "stat_pct": 96 },
+      "narration": "So the Army is rushing sub-one-million-dollar Mach five Patriot interceptors."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_04.mp4", "clip_offset": 4.0, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "FORCE EXPANSION", "title": "15 → 18 BATTALIONS!", "sub": "Massive U.S. Army Patriot buildup through 2031", "color": "#00e5ff" },
+      "narration": "Active Patriot forces are expanding from fifteen to eighteen battalions."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_05.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "COUNTER-DRONE LAYER", "title": "STRYKER M-SHORAD!", "sub": "30mm cannon, Stingers & RADA radar hunting drones", "color": "#00e676" },
+      "narration": "For frontline drones, Stryker M-SHORAD units are getting rapid software upgrades."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_06.mp4", "clip_offset": 0.5, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "ELECTRONIC WARFARE", "title": "ENFORCEAIR2 C-UAS!", "sub": "Soldiers hijacking & grounding enemy small drones", "color": "#ffe600" },
+      "narration": "Infantry teams now field portable counter-UAS systems to jam drone swarms."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_07.mp4", "clip_offset": 4.5, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "NATO EASTERN FLANK", "title": "M270A2 LIVE-FIRE!", "sub": "Rotational rocket artillery drills across Europe", "color": "#ff1744" },
+      "narration": "Across Europe, shoot-and-scoot rocket brigades keep deterrence sharp."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_08.mp4", "clip_offset": 4.0, "framing": "fit_sharp", "overlay": "stamp",
+      "data": { "text": "360° MISSILE SHIELD!", "color": "#00e676" },
+      "narration": "From THAAD to HIMARS, it is one connected layered shield."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4", "clip_offset": 4.5, "framing": "fit_sharp", "overlay": "card",
+      "data": { "kicker": "SOUND OFF!", "title": "CAN IT STOP SWARMS?", "sub": "Will sub-$1M interceptors solve the drone math?", "color": "#ffe600" },
+      "narration": "Can cheaper Mach-five interceptors beat drone swarms? Comment below."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_05.mp4", "clip_offset": 4.2, "framing": "fit_sharp", "overlay": "stamp",
+      "data": { "text": "SUBSCRIBE U.S. ARMY!", "color": "#ffe600" },
+      "narration": "Subscribe for daily U.S. Army and modern battlefield tech updates."
+    }
+  ]
+}
