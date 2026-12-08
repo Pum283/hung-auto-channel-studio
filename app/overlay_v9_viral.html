@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1080px; height: 1920px; overflow: hidden;
+  background: transparent !important; color: #ffffff;
+  font-family: 'Noto Sans', 'Impact', 'Arial Black', system-ui, sans-serif;
+}
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+
+/* ====== 0.00s - 0.45s EXPLOSIVE VIRAL POSTER COVER (YOUTUBE SHORTS THUMBNAIL) ====== */
+#poster-layer {
+  position: absolute; inset: 0; z-index: 90;
+  display: none; overflow: hidden;
+  background: #070910;
+}
+#poster-bg {
+  position: absolute; inset: 0; width: 1080px; height: 1920px;
+  object-fit: cover; filter: contrast(1.14) saturate(1.25);
+}
+.poster-vignette {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.68) 0%, rgba(0,0,0,0.08) 32%, rgba(0,0,0,0.05) 62%, rgba(0,0,0,0.86) 100%);
+}
+.poster-speedlines {
+  position: absolute; inset: 0;
+  background: repeating-conic-gradient(from 0deg at 50% 52%, rgba(255,255,255,0.07) 0deg 2deg, transparent 2deg 11deg);
+  mix-blend-mode: overlay;
+}
+.poster-top {
+  position: absolute; top: 96px; left: 36px; right: 36px;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  text-align: center;
+}
+.poster-kicker {
+  display: inline-block; padding: 12px 34px; border-radius: 14px;
+  background: linear-gradient(135deg, #ff1744, #ff6d00);
+  color: #ffffff; border: 6px solid #000;
+  font-size: 42px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;
+  transform: rotate(-3deg);
+  box-shadow: 10px 10px 0 #000, 0 0 36px rgba(255,23,68,0.7);
+}
+.poster-line1 {
+  font-size: 112px; font-weight: 900; line-height: 0.98; text-transform: uppercase;
+  color: #ffffff;
+  -webkit-text-stroke: 16px #000000; paint-order: stroke fill;
+  text-shadow: 0 12px 0 #000, 0 22px 40px rgba(0,0,0,0.95);
+  transform: rotate(-3.5deg);
+}
+.poster-line2 {
+  font-size: 126px; font-weight: 900; line-height: 0.96; text-transform: uppercase;
+  color: #ffe600;
+  -webkit-text-stroke: 18px #000000; paint-order: stroke fill;
+  text-shadow: 0 14px 0 #000, 0 0 42px rgba(255,230,0,0.75);
+  transform: rotate(-3.5deg);
+}
+.poster-bottom {
+  position: absolute; bottom: 135px; left: 40px; right: 40px;
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  text-align: center;
+}
+.poster-cta {
+  display: inline-block; padding: 16px 42px; border-radius: 18px;
+  background: linear-gradient(90deg, #00e676, #00b0ff);
+  color: #050810; border: 6px solid #000;
+  font-size: 48px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px;
+  transform: rotate(2deg);
+  box-shadow: 10px 10px 0 #000, 0 0 35px rgba(0,230,118,0.65);
+}
+.poster-sub {
+  font-size: 40px; font-weight: 900; color: #ffffff; text-transform: uppercase;
+  -webkit-text-stroke: 9px #000; paint-order: stroke fill;
+  text-shadow: 0 6px 0 #000;
+}
+.poster-bang {
+  position: absolute; right: 54px; top: 520px;
+  font-size: 150px; font-weight: 900; color: #ff1744;
+  -webkit-text-stroke: 16px #000; paint-order: stroke fill;
+  transform: rotate(14deg);
+  text-shadow: 0 12px 0 #000, 0 0 32px rgba(255,23,68,0.8);
+}
+
+/* ====== LIVE GAMEPLAY VIRAL HUD (STRICT YOUTUBE SHORTS SAFE ZONES) ====== */
+.prog-track { position: absolute; top: 0; left: 0; right: 0; height: 10px; background: rgba(0,0,0,0.45); z-index: 60; }
+.prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #ffe600, #ff1744, #00e5ff); }
+#flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 80; }
+
+/* STRICT SHORTS SAFE ZONE: Top >= 235px | Bottom >= 455px | Right >= 155px */
+.top-zone {
+  position: absolute; top: 235px; left: 40px; right: 155px; z-index: 40;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 14px;
+}
+.day-ribbon {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 24px; border-radius: 12px;
+  background: linear-gradient(90deg, #ffe600, #ff9100);
+  color: #07090f; border: 5px solid #000;
+  font-size: 28px; font-weight: 900; letter-spacing: 0.8px; text-transform: uppercase;
+  transform: rotate(-2deg);
+  box-shadow: 7px 7px 0 #000;
+}
+
+/* Explosive Gaming Headline Banner (NO dull gray boxes!) */
+.viral-banner {
+  width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+}
+.vb-kicker {
+  display: inline-block; padding: 6px 18px; border-radius: 8px;
+  background: #ff1744; color: #fff; border: 4px solid #000;
+  font-size: 24px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px;
+  box-shadow: 5px 5px 0 #000;
+}
+.vb-title {
+  font-size: 62px; font-weight: 900; line-height: 1.02; text-transform: uppercase;
+  color: #ffffff;
+  -webkit-text-stroke: 11px #000000; paint-order: stroke fill;
+  text-shadow: 0 9px 0 #000, 0 16px 28px rgba(0,0,0,0.85);
+  transform: rotate(-1.5deg);
+}
+.vb-sub {
+  display: inline-block; padding: 8px 18px; border-radius: 10px;
+  background: rgba(8, 12, 22, 0.86); border: 3px solid rgba(255,255,255,0.28);
+  font-size: 26px; font-weight: 900; color: #ffe600;
+  box-shadow: 5px 5px 0 #000;
+}
+
+/* Vibrant Attachment Pop-Up with Stat Bar */
+.att-pop {
+  width: 100%; padding: 16px 20px; border-radius: 18px;
+  background: linear-gradient(135deg, rgba(11,16,30,0.92), rgba(20,30,52,0.88));
+  border: 5px solid #00e5ff;
+  box-shadow: 9px 9px 0 #000, 0 0 28px rgba(0,229,255,0.4);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.att-top { display: flex; align-items: center; gap: 14px; }
+.att-slot {
+  padding: 8px 16px; border-radius: 10px; background: #00e5ff; color: #050810;
+  border: 3px solid #000; font-size: 24px; font-weight: 900; white-space: nowrap;
+}
+.att-name {
+  font-size: 34px; font-weight: 900; color: #ffffff; line-height: 1.1;
+  text-shadow: 0 3px 0 #000;
+}
+.att-fx { font-size: 24px; font-weight: 900; color: #4ade80; }
+.stat-bar-bg {
+  width: 100%; height: 14px; border-radius: 8px; background: rgba(255,255,255,0.16);
+  border: 2px solid #000; overflow: hidden;
+}
+.stat-bar-fill {
+  height: 100%; border-radius: 6px;
+  background: linear-gradient(90deg, #00e676, #ffe600);
+}
+
+/* Glowing Copyable Share Code Banner */
+.code-pop {
+  width: 100%; padding: 18px 22px; border-radius: 20px;
+  background: linear-gradient(135deg, rgba(5,18,12,0.95), rgba(8,28,18,0.92));
+  border: 5px solid #00e676;
+  box-shadow: 10px 10px 0 #000, 0 0 36px rgba(0,230,118,0.55);
+}
+.code-lbl { font-size: 26px; font-weight: 900; color: #00e676; letter-spacing: 1px; text-transform: uppercase; }
+.code-str {
+  margin-top: 10px; padding: 14px 16px; border-radius: 12px;
+  background: #020617; border: 3px solid #ffe600;
+  font-family: ui-monospace, 'Consolas', monospace; font-size: 27px; font-weight: 900;
+  color: #ffe600; word-break: break-all; line-height: 1.2;
+}
+.code-hint { margin-top: 8px; font-size: 22px; font-weight: 900; color: #ffffff; }
+
+.stamp-pop {
+  align-self: flex-start; padding: 14px 32px; border-radius: 16px;
+  border: 7px solid #000; background: #ff1744; color: #ffffff;
+  font-size: 48px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase;
+  transform: rotate(-4deg);
+  box-shadow: 10px 10px 0 #000, 0 0 34px rgba(255,23,68,0.65);
+}
+
+/* 72px Hormozi Impact Captions strictly inside Safe Zone */
+.cap-zone {
+  position: absolute; bottom: 455px; left: 40px; right: 155px; z-index: 45;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 10px 20px; min-height: 135px;
+}
+.cap-word {
+  font-size: 70px; font-weight: 900; text-transform: uppercase; color: #ffffff;
+  -webkit-text-stroke: 9px #000000; paint-order: stroke fill;
+  text-shadow: 0 8px 0 #000000, 0 16px 26px rgba(0,0,0,0.92);
+}
+.cap-word.active {
+  color: var(--accent, #ffe600); transform: scale(1.16) rotate(-2deg);
+  text-shadow: 0 9px 0 #000000, 0 0 30px rgba(255,230,0,0.85);
+}
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="poster-layer">
+    <img id="poster-bg" src="" alt="" />
+    <div class="poster-vignette"></div>
+    <div class="poster-speedlines"></div>
+    <div class="poster-top">
+      <div class="poster-kicker" id="p-kicker"></div>
+      <div class="poster-line1" id="p-line1"></div>
+      <div class="poster-line2" id="p-line2"></div>
+    </div>
+    <div class="poster-bang" id="p-bang">!!</div>
+    <div class="poster-bottom">
+      <div class="poster-cta" id="p-cta"></div>
+      <div class="poster-sub" id="p-sub"></div>
+    </div>
+  </div>
+
+  <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+  <div class="top-zone" id="top-zone"></div>
+  <div class="cap-zone" id="captions"></div>
+  <div id="flash"></div>
+</div>
+
+<script>
+let DATA = null;
+function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function clamp01(x){ return Math.max(0, Math.min(1, x)); }
+function easeOutBack(x){ const c1=1.70158, c3=c1+1; return 1 + c3*Math.pow(x-1,3) + c1*Math.pow(x-1,2); }
+
+window.initVideo = function(d){
+  DATA = d;
+  document.documentElement.style.setProperty('--accent', d.accent_color || '#ffe600');
+  const p = d.poster || {};
+  if (p.bg_data_uri) {
+    document.getElementById('poster-bg').src = p.bg_data_uri;
+  }
+  document.getElementById('p-kicker').textContent = p.kicker || d.series_badge || 'DELTA FORCE';
+  document.getElementById('p-line1').textContent = p.line1 || '';
+  document.getElementById('p-line2').textContent = p.line2 || '';
+  document.getElementById('p-cta').textContent = p.cta || 'CÓ CODE THẬT 100%!';
+  document.getElementById('p-sub').textContent = p.sub || '';
+  document.getElementById('p-bang').textContent = p.bang || '!!';
+};
+
+window.renderAtTime = function(t){
+  if (!DATA) return;
+  const posterDur = Number(DATA.poster_duration || 0.45);
+  const posterEl = document.getElementById('poster-layer');
+  const topZone = document.getElementById('top-zone');
+  const capEl = document.getElementById('captions');
+  const flashEl = document.getElementById('flash');
+
+  if (t < posterDur) {
+    posterEl.style.display = 'block';
+    const pScale = 1.0 + 0.04 * (t / Math.max(0.01, posterDur));
+    document.getElementById('poster-bg').style.transform = `scale(${pScale.toFixed(4)})`;
+    topZone.innerHTML = '';
+    capEl.innerHTML = '';
+    flashEl.style.opacity = (t > posterDur - 0.07) ? '0.75' : '0';
+    return;
+  }
+  posterEl.style.display = 'none';
+
+  const gt = t - posterDur;
+  const pct = clamp01(gt / Math.max(0.01, DATA.gameplay_duration)) * 100;
+  document.getElementById('prog').style.width = pct.toFixed(2) + '%';
+
+  const shots = DATA.shots || [];
+  let sh = shots[shots.length - 1];
+  for (let i = 0; i < shots.length; i++) {
+    if (gt >= shots[i].start && gt < shots[i].end) { sh = shots[i]; break; }
+  }
+  if (!sh) return;
+  const localT = Math.max(0, gt - sh.start);
+  const pop = easeOutBack(clamp01(localT / 0.24));
+
+  flashEl.style.opacity = (sh.flash && localT < 0.14) ? (0.68 * (1 - localT / 0.14)).toFixed(3) : '0';
+
+  const badgeHtml = `<div class="day-ribbon">🔥 ${esc(DATA.series_badge || 'DELTA FORCE')}</div>`;
+  const ov = sh.overlay || 'card';
+  const d = sh.data || {};
+  let bodyHtml = '';
+  if (ov === 'code_box') {
+    bodyHtml = `
+      <div class="code-pop" style="transform:scale(${(0.86 + 0.14*pop).toFixed(3)})">
+        <div class="code-lbl">📋 ${esc(d.label || 'MÃ CODE SÚNG THẬT')}</div>
+        <div class="code-str">${esc(d.code || '')}</div>
+        <div class="code-hint">${esc(d.hint || 'Modify → Loadouts → Import → Dán mã!')}</div>
+      </div>`;
+  } else if (ov === 'attachment') {
+    const col = d.color || '#00e5ff';
+    const pctBar = Number(d.stat_pct || 92);
+    bodyHtml = `
+      <div class="att-pop" style="border-color:${col};transform:scale(${(0.86 + 0.14*pop).toFixed(3)})">
+        <div class="att-top">
+          <div class="att-slot" style="background:${col}">${esc(d.slot || 'PHỤ KIỆN')}</div>
+          <div class="att-name">${esc(d.name || '')}</div>
+        </div>
+        <div class="att-fx">⚡ ${esc(d.fx || '')}</div>
+        <div class="stat-bar-bg"><div class="stat-bar-fill" style="width:${pctBar}%"></div></div>
+      </div>`;
+  } else if (ov === 'stamp') {
+    const col = d.color || '#ff1744';
+    const txtCol = (col.toLowerCase() === '#ffe600' || col.toLowerCase() === '#4ade80') ? '#050810' : '#ffffff';
+    bodyHtml = `<div class="stamp-pop" style="background:${col};color:${txtCol};transform:rotate(-4deg) scale(${(0.75 + 0.25*pop).toFixed(3)})">${esc(d.text || '')}</div>`;
+  } else {
+    const col = d.color || '#ffe600';
+    bodyHtml = `
+      <div class="viral-banner" style="transform:scale(${(0.88 + 0.12*pop).toFixed(3)})">
+        <div class="vb-kicker">${esc(d.kicker || '')}</div>
+        <div class="vb-title" style="color:${col}">${esc(d.title || '')}</div>
+        ${d.sub ? `<div class="vb-sub">${esc(d.sub)}</div>` : ''}
+      </div>`;
+  }
+  topZone.innerHTML = badgeHtml + bodyHtml;
+
+  // Hormozi captions
+  const chunks = sh.chunks || [];
+  let activeChunk = null;
+  for (let i = 0; i < chunks.length; i++) {
+    if (localT >= chunks[i].start && localT <= chunks[i].end + 0.08) { activeChunk = chunks[i]; break; }
+  }
+  if (activeChunk && activeChunk.words) {
+    capEl.innerHTML = activeChunk.words.map(w => {
+      const isAct = (localT >= w.start && localT <= w.end + 0.05);
+      return `<span class="cap-word${isAct ? ' active' : ''}">${esc(w.text)}</span>`;
+    }).join('');
+  } else {
+    capEl.innerHTML = '';
+  }
+};
+</script>
+</body>
+</html>
