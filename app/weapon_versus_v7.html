@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1080px; height: 1920px; overflow: hidden;
+  background: #141b24; color: #ffffff;
+  font-family: 'Noto Sans', 'Segoe UI', system-ui, sans-serif;
+}
+#root {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 42%, #29384a 0%, #17202b 58%, #10161e 100%);
+}
+/* Animated moving tactical blueprint grid for vivid motion & zero black void */
+#bg-grid {
+  position: absolute; inset: -120px; opacity: 0.24;
+  background-image:
+    linear-gradient(rgba(255,230,0,0.45) 1.5px, transparent 1.5px),
+    linear-gradient(90deg, rgba(56,189,248,0.45) 1.5px, transparent 1.5px);
+  background-size: 72px 72px;
+}
+#bg-glow {
+  position: absolute; width: 920px; height: 920px; border-radius: 50%;
+  left: 80px; top: 340px; pointer-events: none;
+  background: radial-gradient(circle, rgba(255,230,0,0.22) 0%, rgba(56,189,248,0.12) 45%, transparent 72%);
+}
+.prog-track { position: absolute; top: 0; left: 0; right: 0; height: 8px; background: rgba(255,255,255,0.2); z-index: 60; }
+.prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #ffe600, #ff204e); }
+
+/* STRICT YOUTUBE SHORTS SAFE ZONE:
+   Top 0..235px EMPTY | Bottom 0..455px EMPTY | Right 0..155px EMPTY */
+#stage {
+  position: absolute; top: 235px; bottom: 585px; left: 46px; right: 155px;
+  display: flex; flex-direction: column; justify-content: center; gap: 22px; z-index: 25;
+}
+
+.series-pill {
+  align-self: flex-start;
+  padding: 8px 20px; border-radius: 8px;
+  background: #ffe600; color: #0f172a; border: 3px solid #000;
+  font-size: 23px; font-weight: 900; letter-spacing: 1px;
+  box-shadow: 6px 6px 0 #000;
+}
+.big-title {
+  font-size: 76px; font-weight: 900; line-height: 1.02; color: #ffffff;
+  text-transform: uppercase; -webkit-text-stroke: 5px #000; paint-order: stroke fill;
+  text-shadow: 0 8px 0 #000;
+}
+.big-title span { color: #ffe600; }
+
+/* Real Weapon / Item Studio Card */
+.gun-stage {
+  position: relative; width: 100%; padding: 26px 22px; border-radius: 22px;
+  background: linear-gradient(145deg, rgba(30,41,59,0.92), rgba(15,23,42,0.94));
+  border: 4px solid rgba(255,230,0,0.75);
+  box-shadow: 0 22px 50px rgba(0,0,0,0.65);
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+}
+.gun-pair {
+  width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: center;
+}
+.gun-box {
+  background: rgba(51,65,85,0.55); border: 3px solid rgba(255,255,255,0.2);
+  border-radius: 18px; padding: 18px 14px;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+}
+.gun-box img {
+  width: 100%; height: 210px; object-fit: contain;
+  filter: drop-shadow(0 14px 18px rgba(0,0,0,0.85));
+}
+.gun-single img {
+  width: 92%; height: 340px; object-fit: contain;
+  filter: drop-shadow(0 18px 24px rgba(0,0,0,0.85));
+}
+.price-tag {
+  padding: 8px 20px; border-radius: 10px; font-size: 32px; font-weight: 900;
+  color: #fff; border: 3px solid #000; box-shadow: 5px 5px 0 #000;
+}
+.gun-name { font-size: 28px; font-weight: 900; color: #f8fafc; letter-spacing: 1px; }
+
+/* Stat Duel Table (Góc Delta Force VN Style!) */
+.stat-card {
+  width: 100%; padding: 22px 24px; border-radius: 20px;
+  background: rgba(15, 23, 42, 0.92); border: 4px solid #38bdf8;
+  box-shadow: 0 18px 42px rgba(0,0,0,0.65);
+}
+.stat-head {
+  text-align: center; font-size: 30px; font-weight: 900; color: #ffe600;
+  letter-spacing: 1.5px; margin-bottom: 16px; text-transform: uppercase;
+}
+.stat-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px; text-align: center;
+}
+.stat-col {
+  padding: 16px; border-radius: 14px; background: rgba(30,41,59,0.85);
+  border: 3px solid rgba(255,255,255,0.18);
+}
+.stat-lbl { font-size: 24px; font-weight: 900; color: #94a3b8; }
+.stat-val { font-size: 62px; font-weight: 900; line-height: 1.05; margin-top: 6px; }
+.bar-bg { height: 16px; border-radius: 99px; background: rgba(255,255,255,0.16); margin-top: 12px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 99px; }
+
+/* Backpack Value/Slot Grid */
+.bag-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; width: 100%;
+}
+.bag-slot {
+  padding: 16px 12px; border-radius: 16px; text-align: center;
+  background: rgba(30,41,59,0.9); border: 3px solid #4ade80;
+}
+.bag-slot.bad { border-color: #ff204e; background: rgba(69,10,10,0.65); }
+.bag-slot .st { font-size: 22px; font-weight: 900; color: #f8fafc; }
+.bag-slot .sv { font-size: 34px; font-weight: 900; margin-top: 6px; }
+.bag-slot .ss { font-size: 19px; font-weight: 800; color: #cbd5e1; margin-top: 4px; }
+
+.stamp-box {
+  align-self: center; padding: 14px 34px; border-radius: 14px;
+  border: 7px solid #ff204e; color: #ff204e; background: rgba(10,14,20,0.92);
+  font-size: 46px; font-weight: 900; letter-spacing: 2px; transform: rotate(-5deg);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+/* Captions strictly inside YouTube Shorts Safe Zone */
+.cap-zone {
+  position: absolute; bottom: 455px; left: 46px; right: 155px; z-index: 45;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 12px 22px; min-height: 115px;
+}
+.cap-word {
+  font-size: 58px; font-weight: 900; text-transform: uppercase; color: #ffffff;
+  -webkit-text-stroke: 6px #000000; paint-order: stroke fill;
+  text-shadow: 0 6px 0 #000000, 0 12px 22px rgba(0,0,0,0.9);
+}
+.cap-word.active {
+  color: #ffe600; transform: scale(1.12) rotate(-1.5deg);
+  text-shadow: 0 7px 0 #000000, 0 0 24px rgba(255,230,0,0.75);
+}
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="bg-grid"></div>
+  <div id="bg-glow"></div>
+  <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+  <div id="stage"></div>
+  <div class="cap-zone" id="captions"></div>
+</div>
+
+<script>
+let DATA = null;
+function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function clamp01(x){ return Math.max(0, Math.min(1, x)); }
+function easeOutBack(x){ const c1=1.70158, c3=c1+1; return 1 + c3*Math.pow(x-1,3) + c1*Math.pow(x-1,2); }
+
+window.initWeaponV7 = function(payload) { DATA = payload; };
+
+window.renderWeaponFrameV7 = function(t) {
+  if (!DATA) return;
+  const total = Math.max(0.1, DATA.total_duration);
+  document.getElementById('prog').style.width = (clamp01(t / total) * 100).toFixed(2) + '%';
+
+  // Continuous smooth tactical grid drift & spotlight pulse (high real motion!)
+  const gx = ((t * 48) % 72).toFixed(1);
+  const gy = ((t * 32) % 72).toFixed(1);
+  document.getElementById('bg-grid').style.transform = `translate(${gx}px, ${gy}px)`;
+  const gSc = (1 + 0.08 * Math.sin(t * 4.5)).toFixed(3);
+  document.getElementById('bg-glow').style.transform = `scale(${gSc})`;
+
+  let idx = DATA.shots.length - 1;
+  for (let i = 0; i < DATA.shots.length; i++) {
+    if (t >= DATA.shots[i].start && t < DATA.shots[i].end) { idx = i; break; }
+  }
+  const sh = DATA.shots[idx];
+  const localT = Math.max(0, t - sh.start);
+  const dur = Math.max(0.1, sh.end - sh.start);
+  const p = clamp01(localT / dur);
+  const pop = easeOutBack(clamp01(localT / 0.28));
+  const floatY = (Math.sin(t * 5.5) * 9).toFixed(1);
+  const d = sh.data || {};
+  const assets = DATA.assets || {};
+  const mode = sh.mode || 'cover_hook';
+  let html = '';
+
+  if (mode === 'cover_hook') {
+    const sc = (0.86 + 0.14 * pop).toFixed(3);
+    html = `
+      <div class="series-pill">${esc(d.tag || 'PI THÍCH LÀM CHUỘT • ĐÀM ĐẠO VŨ TRANG')}</div>
+      <div class="big-title" style="transform:scale(${sc});">${esc(d.line1 || '')}<br/><span>${esc(d.line2 || '')}</span></div>
+      <div class="gun-stage">
+        <div class="gun-pair">
+          <div class="gun-box" style="border-color:#ff204e;">
+            <img src="${assets[d.img1] || ''}" style="transform:translateY(${floatY}px) rotate(-4deg);"/>
+            <div class="gun-name">${esc(d.name1 || '')}</div>
+            <div class="price-tag" style="background:#dc2626;">${esc(d.price1 || '')}</div>
+          </div>
+          <div class="gun-box" style="border-color:#22c55e;">
+            <img src="${assets[d.img2] || ''}" style="transform:translateY(${-floatY}px) rotate(4deg);"/>
+            <div class="gun-name">${esc(d.name2 || '')}</div>
+            <div class="price-tag" style="background:#16a34a;">${esc(d.price2 || '')}</div>
+          </div>
+        </div>
+      </div>`;
+  } else if (mode === 'versus_stat') {
+    const bp = clamp01(localT / 0.65);
+    const w1 = Math.round(bp * (d.pct1 || 80));
+    const w2 = Math.round(bp * (d.pct2 || 60));
+    html = `
+      <div class="series-pill">${esc(d.tag || 'SO SÁNH CHỈ SỐ THẬT')}</div>
+      <div class="stat-card" style="transform:scale(${(0.9+0.1*pop).toFixed(3)});">
+        <div class="stat-head">${esc(d.metric || 'TỐC ĐỘ BẮN')}</div>
+        <div class="stat-grid">
+          <div class="stat-col" style="border-color:${d.col1 || '#ff204e'};">
+            <div class="stat-lbl">${esc(d.name1 || '')}</div>
+            <div class="stat-val" style="color:${d.col1 || '#ff6b81'};">${esc(d.val1 || '')}</div>
+            <div class="bar-bg"><div class="bar-fill" style="width:${w1}%;background:${d.col1 || '#ff204e'};"></div></div>
+          </div>
+          <div class="stat-col" style="border-color:${d.col2 || '#4ade80'};">
+            <div class="stat-lbl">${esc(d.name2 || '')}</div>
+            <div class="stat-val" style="color:${d.col2 || '#4ade80'};">${esc(d.val2 || '')}</div>
+            <div class="bar-bg"><div class="bar-fill" style="width:${w2}%;background:${d.col2 || '#4ade80'};"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="gun-stage" style="padding:18px;">
+        <div class="gun-pair">
+          <div class="gun-box"><img src="${assets[d.img1] || ''}" style="height:175px;transform:translateY(${floatY}px);"/></div>
+          <div class="gun-box"><img src="${assets[d.img2] || ''}" style="height:175px;transform:translateY(${-floatY}px);"/></div>
+        </div>
+      </div>`;
+  } else if (mode === 'single_spotlight') {
+    const zoom = (1.0 + 0.16 * p).toFixed(3);
+    html = `
+      <div class="series-pill" style="background:${d.accent || '#ffe600'};">${esc(d.tag || 'PHÂN TÍCH THỰC CHIẾN')}</div>
+      <div class="big-title" style="font-size:64px;">${esc(d.headline || '')}</div>
+      <div class="gun-stage gun-single" style="border-color:${d.accent || '#ffe600'};">
+        <img src="${assets[d.img] || ''}" style="transform:scale(${zoom}) translateY(${floatY}px);"/>
+        <div class="price-tag" style="background:${d.badge_bg || '#16a34a'};font-size:30px;">${esc(d.note || '')}</div>
+      </div>`;
+  } else if (mode === 'slot_value') {
+    const slots = (d.slots || []).map(sl => `
+      <div class="bag-slot ${sl.bad ? 'bad' : ''}">
+        <div class="st">${esc(sl.name)}</div>
+        <div class="sv" style="color:${sl.bad ? '#ff6b81' : '#4ade80'};">${esc(sl.val)}</div>
+        <div class="ss">${esc(sl.sub)}</div>
+      </div>`).join('');
+    html = `
+      <div class="series-pill">${esc(d.tag || 'TOÁN HỌC Ô BALO DÂN CHUỘT')}</div>
+      <div class="big-title" style="font-size:62px;">${esc(d.headline || '')}</div>
+      ${d.img ? `<div class="gun-stage" style="padding:14px;"><img src="${assets[d.img] || ''}" style="width:86%;height:230px;object-fit:cover;border-radius:14px;"/></div>` : ''}
+      <div class="bag-grid">${slots}</div>`;
+  } else if (mode === 'rat_verdict') {
+    const sc = (1.5 - 0.5 * pop).toFixed(3);
+    html = `
+      <div class="series-pill">${esc(d.tag || 'CHỐT HẠ • PI THÍCH LÀM CHUỘT')}</div>
+      <div class="big-title" style="font-size:68px;">${esc(d.line1 || '')}<br/><span>${esc(d.line2 || '')}</span></div>
+      ${d.img ? `<div class="gun-stage gun-single" style="padding:18px;"><img src="${assets[d.img] || ''}" style="height:260px;transform:translateY(${floatY}px);"/></div>` : ''}
+      <div class="stamp-box" style="border-color:${d.col || '#4ade80'};color:${d.col || '#4ade80'};transform:rotate(-5deg) scale(${sc});">${esc(d.stamp || 'CHUẨN DÂN CHUỘT!')}</div>`;
+  }
+
+  document.getElementById('stage').innerHTML = html;
+
+  const capEl = document.getElementById('captions');
+  const chunks = sh.chunks || [];
+  let active = null;
+  for (const ch of chunks) {
+    if (localT >= ch.start && localT <= ch.end) { active = ch; break; }
+  }
+  if (!active && chunks.length) active = localT < chunks[0].start ? chunks[0] : chunks[chunks.length - 1];
+  capEl.innerHTML = active ? active.words.map(w => {
+    const isAct = localT >= w.start && localT <= w.end;
+    return `<span class="cap-word ${isAct ? 'active' : ''}">${esc(w.text)}</span>`;
+  }).join('') : '';
+};
+</script>
+</body>
+</html>
