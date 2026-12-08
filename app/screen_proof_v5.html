@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1080px; height: 1920px; overflow: hidden;
+  font-family: 'Noto Sans', 'Segoe UI', system-ui, sans-serif;
+  background: #0f172a; color: #0f172a;
+}
+
+/* Vibrant macOS/Screen-Studio gradient desktop wallpaper — ZERO black void! */
+#desktop {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background:
+    radial-gradient(circle at 18% 15%, #38bdf8 0%, transparent 45%),
+    radial-gradient(circle at 85% 22%, #818cf8 0%, transparent 48%),
+    radial-gradient(circle at 50% 82%, #0ea5e9 0%, transparent 55%),
+    linear-gradient(155deg, #1e293b 0%, #0f172a 100%);
+}
+
+/* Camera wrapper that smoothly zooms & pans to track the mouse cursor (Screen Studio effect!) */
+#camera {
+  position: absolute; inset: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+/* Top macOS menu bar */
+.menubar {
+  position: absolute; top: 0; left: 0; right: 0; height: 52px;
+  background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(14px);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 28px; color: #f8fafc; font-size: 20px; font-weight: 700;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+}
+.mb-left { display: flex; gap: 22px; align-items: center; }
+.mb-right { display: flex; gap: 18px; align-items: center; font-family: ui-monospace, monospace; }
+.mb-clock {
+  padding: 4px 14px; border-radius: 8px;
+  background: rgba(255,230,0,0.2); color: #ffe600; font-weight: 900;
+}
+
+/* Main App Window Card */
+.app-win {
+  position: absolute; top: 130px; left: 46px; right: 46px; height: 1260px;
+  border-radius: 26px; overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 36px 90px rgba(0,0,0,0.55), 0 0 0 3px rgba(255,255,255,0.25);
+  display: flex; flex-direction: column;
+}
+.win-bar {
+  height: 62px; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: #f1f5f9; border-bottom: 2px solid #e2e8f0;
+}
+.win-dots { display: flex; gap: 12px; }
+.wdot { width: 18px; height: 18px; border-radius: 50%; }
+.win-title { font-size: 23px; font-weight: 800; color: #334155; }
+.win-badge {
+  padding: 5px 14px; border-radius: 999px; font-size: 18px; font-weight: 900;
+  background: #dcfce7; color: #166534;
+}
+
+/* === 1. REAL EXCEL SPREADSHEET UI === */
+.excel-ribbon {
+  height: 58px; background: #166534; color: #fff;
+  display: flex; align-items: center; gap: 24px; padding: 0 24px;
+  font-size: 20px; font-weight: 800;
+}
+.excel-fx {
+  height: 68px; background: #f8fafc; border-bottom: 2px solid #cbd5e1;
+  display: flex; align-items: center; padding: 0 20px; gap: 16px;
+}
+.fx-tag {
+  font-family: Georgia, serif; font-style: italic; font-weight: 900;
+  font-size: 26px; color: #16a34a; padding: 4px 14px;
+  background: #dcfce7; border-radius: 8px;
+}
+.fx-input {
+  flex: 1; font-family: ui-monospace, 'Consolas', monospace;
+  font-size: 23px; font-weight: 700; color: #0f172a;
+  background: #fff; border: 2px solid #cbd5e1; border-radius: 10px;
+  padding: 10px 16px; white-space: nowrap; overflow: hidden;
+}
+.fx-input.active { border-color: #16a34a; box-shadow: 0 0 0 4px rgba(22,163,74,0.22); }
+.excel-grid { width: 100%; border-collapse: collapse; font-size: 23px; }
+.excel-grid th {
+  background: #e2e8f0; color: #334155; font-weight: 900;
+  padding: 15px 14px; border: 1px solid #cbd5e1; text-align: left;
+}
+.excel-grid td {
+  padding: 16px 14px; border: 1px solid #e2e8f0; font-weight: 700; color: #1e293b;
+}
+.excel-grid tr.selected td {
+  background: rgba(34, 197, 94, 0.16);
+  border-color: #16a34a;
+}
+.excel-grid tr.row-bad td { background: #fee2e2; color: #991b1b; font-weight: 900; }
+.excel-grid tr.row-top td { background: #dcfce7; color: #14532d; font-weight: 900; }
+.cell-pill {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 19px; font-weight: 900;
+}
+.pill-red { background: #ef4444; color: #fff; }
+.pill-green { background: #16a34a; color: #fff; }
+.pill-gray { background: #e2e8f0; color: #475569; }
+
+/* === 2. REAL AI CHAT UI (ChatGPT / Gemini Style) === */
+.ai-shell { flex: 1; display: flex; flex-direction: column; background: #0f172a; color: #f8fafc; }
+.ai-header {
+  padding: 18px 26px; background: #1e293b; border-bottom: 1px solid #334155;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 24px; font-weight: 900; color: #38bdf8;
+}
+.ai-feed { flex: 1; padding: 26px; display: flex; flex-direction: column; gap: 22px; overflow: hidden; }
+.msg-user {
+  align-self: flex-end; max-width: 88%; padding: 20px 24px; border-radius: 22px 22px 6px 22px;
+  background: #2563eb; color: #fff; font-size: 24px; font-weight: 700; line-height: 1.4;
+  box-shadow: 0 10px 26px rgba(37,99,235,0.35);
+}
+.msg-ai {
+  align-self: flex-start; max-width: 94%; padding: 22px 26px; border-radius: 22px 22px 22px 6px;
+  background: #1e293b; border: 2px solid #38bdf8; color: #f1f5f9;
+  font-size: 23px; font-weight: 600; line-height: 1.45;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+.ai-code {
+  margin: 14px 0; padding: 14px 18px; border-radius: 12px;
+  background: #020617; border: 2px solid #22c55e;
+  font-family: ui-monospace, 'Consolas', monospace; font-size: 21px; font-weight: 800; color: #4ade80;
+}
+.ai-copy-btn {
+  display: inline-block; margin-top: 10px; padding: 8px 18px; border-radius: 10px;
+  background: #22c55e; color: #052e16; font-size: 20px; font-weight: 900;
+}
+.ai-inputbar {
+  margin: 18px 24px 24px; padding: 18px 22px; border-radius: 18px;
+  background: #1e293b; border: 2px solid #475569; color: #e2e8f0;
+  font-size: 22px; font-weight: 700; display: flex; justify-content: space-between; align-items: center;
+}
+.ai-send {
+  padding: 10px 22px; border-radius: 12px; background: #38bdf8; color: #0f172a; font-weight: 900;
+}
+
+/* === 3. REAL ZALO / TEAMS WORK CHAT === */
+.zalo-shell { flex: 1; display: flex; flex-direction: column; background: #e2e8f0; }
+.zalo-top {
+  padding: 20px 26px; background: #0068ff; color: #fff;
+  display: flex; align-items: center; gap: 18px;
+}
+.zalo-av {
+  width: 60px; height: 60px; border-radius: 50%; background: #ef4444;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 900; border: 3px solid #fff;
+}
+.zalo-body { flex: 1; padding: 28px; display: flex; flex-direction: column; gap: 22px; }
+.z-boss {
+  align-self: flex-start; max-width: 85%; padding: 22px 26px; border-radius: 22px;
+  background: #ffffff; color: #0f172a; font-size: 27px; font-weight: 700; line-height: 1.38;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.1); border-left: 8px solid #ef4444;
+}
+.z-me {
+  align-self: flex-end; max-width: 82%; padding: 20px 26px; border-radius: 22px;
+  background: #dbeafe; color: #1e3a8a; font-size: 26px; font-weight: 800; line-height: 1.38;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+.z-time { font-size: 18px; color: #64748b; margin-top: 8px; font-weight: 700; }
+
+/* === 4. REAL GMAIL COMPOSE + SCHEDULE SEND === */
+.mail-shell { flex: 1; display: flex; flex-direction: column; background: #fff; }
+.mail-row {
+  padding: 18px 28px; border-bottom: 2px solid #f1f5f9;
+  font-size: 23px; font-weight: 700; color: #334155;
+}
+.mail-row b { color: #64748b; margin-right: 12px; }
+.mail-body {
+  flex: 1; padding: 28px; font-size: 25px; line-height: 1.55; color: #0f172a; font-weight: 600;
+  white-space: pre-line;
+}
+.mail-foot {
+  padding: 20px 28px; background: #f8fafc; border-top: 2px solid #e2e8f0;
+  display: flex; align-items: center; gap: 18px;
+}
+.btn-send {
+  padding: 14px 32px; border-radius: 999px; background: #1a73e8; color: #fff;
+  font-size: 24px; font-weight: 900;
+}
+.btn-sched {
+  padding: 14px 28px; border-radius: 999px; background: #16a34a; color: #fff;
+  font-size: 23px; font-weight: 900; box-shadow: 0 0 0 6px rgba(22,163,74,0.28);
+}
+.sched-toast {
+  position: absolute; bottom: 260px; left: 90px; right: 90px;
+  padding: 20px 28px; border-radius: 18px; background: #0f172a; color: #4ade80;
+  border: 4px solid #22c55e; font-size: 26px; font-weight: 900; text-align: center;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.6);
+}
+
+/* === ANIMATED MOUSE CURSOR + CLICK RIPPLE + SHORTCUT HUD === */
+#cursor {
+  position: absolute; left: 540px; top: 960px; z-index: 80;
+  pointer-events: none; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.55));
+}
+#ripple {
+  position: absolute; width: 90px; height: 90px; border-radius: 50%;
+  border: 8px solid #ffe600; transform: translate(-50%, -50%) scale(0);
+  opacity: 0; z-index: 75; pointer-events: none;
+}
+#key-hud {
+  position: absolute; top: 1410px; left: 50%; transform: translateX(-50%); z-index: 85;
+  padding: 12px 30px; border-radius: 16px;
+  background: rgba(15, 23, 42, 0.92); border: 4px solid #ffe600;
+  color: #ffe600; font-size: 34px; font-weight: 900; letter-spacing: 2px;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.65); display: none;
+}
+
+/* Top Progress + Watermark + Captions (ALWAYS FIXED OVER CAMERA!) */
+.prog-track { position: absolute; top: 0; left: 0; right: 0; height: 10px; background: rgba(255,255,255,0.2); z-index: 95; }
+.prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #38bdf8, #ffe600); }
+.wm-pill {
+  position: absolute; top: 64px; left: 46px; z-index: 90;
+  padding: 8px 18px; border-radius: 999px;
+  background: rgba(15,23,42,0.85); border: 2px solid #38bdf8;
+  color: #38bdf8; font-size: 21px; font-weight: 900;
+}
+.timer-pill {
+  position: absolute; top: 64px; right: 46px; z-index: 90;
+  padding: 8px 18px; border-radius: 12px;
+  background: rgba(15,23,42,0.88); border: 2px solid #ffe600;
+  color: #ffe600; font-size: 22px; font-weight: 900; font-family: ui-monospace, monospace;
+}
+.cap-zone {
+  position: absolute; bottom: 175px; left: 40px; right: 40px; z-index: 95;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 14px 26px; min-height: 130px;
+}
+.cap-word {
+  font-size: 64px; font-weight: 900; text-transform: uppercase; color: #ffffff;
+  -webkit-text-stroke: 6px #000; paint-order: stroke fill;
+  text-shadow: 0 7px 0 #000, 0 12px 24px rgba(0,0,0,0.85);
+}
+.cap-word.active {
+  color: #ffe600; transform: scale(1.13) rotate(-1.5deg);
+  text-shadow: 0 8px 0 #000, 0 0 26px rgba(255,230,0,0.7);
+}
+</style>
+</head>
+<body>
+<div id="desktop">
+  <div id="camera">
+    <div class="menubar">
+      <div class="mb-left"><span></span><span>Excel</span><span>AI Assistant</span><span>Gmail</span></div>
+      <div class="mb-right"><span>Wi-Fi 100%</span><span class="mb-clock" id="sys-clock">16:00</span></div>
+    </div>
+    <div class="app-win" id="app-win"></div>
+    <div id="ripple"></div>
+    <svg id="cursor" width="54" height="54" viewBox="0 0 48 48">
+      <path d="M8 4 L8 38 L17 29 L24 43 L30 40 L23 26 L36 26 Z" fill="#ffffff" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+  <div class="wm-pill" id="wm">● TRÍCK LỎR CÔNG SỞ • MINH CHỨNG THẬT</div>
+  <div class="timer-pill" id="timer-pill">STEP 01/14</div>
+  <div id="key-hud">CTRL + C</div>
+  <div class="cap-zone" id="captions"></div>
+</div>
+
+<script>
+let DATA = null;
+const RAW_ROWS = [
+  { name: "Nguyễn Văn An", kpi: 72, rev: "145 Tr", st: "Cảnh báo" },
+  { name: "Trần Minh Đức", kpi: 118, rev: "320 Tr", st: "Vượt KPI" },
+  { name: "Lê Thị Mai", kpi: 65, rev: "110 Tr", st: "Cảnh báo" },
+  { name: "Phạm Hoàng Nam", kpi: 104, rev: "285 Tr", st: "Vượt KPI" },
+  { name: "Vũ Thị Hương", kpi: 96, rev: "240 Tr", st: "Đạt" },
+  { name: "Đỗ Quang Huy", kpi: 125, rev: "390 Tr", st: "Vượt KPI" },
+  { name: "Bùi Thanh Tùng", kpi: 58, rev: "92 Tr", st: "Cảnh báo" },
+  { name: "Hoàng Ngọc Anh", kpi: 112, rev: "305 Tr", st: "Vượt KPI" },
+];
+const SORTED_ROWS = [...RAW_ROWS].sort((a, b) => b.kpi - a.kpi);
+
+function esc(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function clamp01(x) { return Math.max(0, Math.min(1, x)); }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function easeInOut(t) { return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2; }
+
+window.initScreenProofV5 = function(payload) {
+  DATA = payload;
+  if (payload.watermark) document.getElementById('wm').textContent = '● ' + payload.watermark;
+};
+
+function renderExcel(d, p) {
+  const mode = d.state || 'raw';
+  const rows = mode === 'result_boom' ? SORTED_ROWS : RAW_ROWS;
+  const formulaFull = d.formula || '=SORT(FILTER(A2:D9, B2:B9>=80), 2, -1)';
+  let fxText = '';
+  if (mode === 'formula_typing') {
+    const n = Math.floor(clamp01(p / 0.8) * formulaFull.length);
+    fxText = formulaFull.slice(0, n) + (n < formulaFull.length ? '▌' : '');
+  } else if (mode === 'result_boom') {
+    fxText = formulaFull;
+  } else {
+    fxText = 'A1:D6 — Dữ liệu thô chưa xử lý (320 dòng)';
+  }
+  const selRows = mode === 'select_5' ? Math.ceil(clamp01(p / 0.75) * 5) : (mode === 'raw' ? 0 : 0);
+
+  const trs = rows.map((r, i) => {
+    let cls = '';
+    if (mode === 'select_5' && i < selRows) cls = 'selected';
+    if (mode === 'result_boom') {
+      if (r.kpi < 80) cls = 'row-bad';
+      else if (i < 5) cls = 'row-top';
+    }
+    const pillCls = mode === 'result_boom'
+      ? (r.kpi < 80 ? 'pill-red' : 'pill-green')
+      : 'pill-gray';
+    const badgeTxt = mode === 'result_boom'
+      ? (r.kpi < 80 ? '⚠ DƯỚI 80%' : '★ TOP ' + (i + 1))
+      : 'Chờ lọc';
+    return `<tr class="${cls}">
+      <td>${i+1}</td><td>${esc(r.name)}</td><td><b>${r.kpi}%</b></td><td>${esc(r.rev)}</td>
+      <td><span class="cell-pill ${pillCls}">${badgeTxt}</span></td>
+    </tr>`;
+  }).join('');
+
+  return `
+    <div class="win-bar">
+      <div class="win-dots"><span class="wdot" style="background:#ef4444"></span><span class="wdot" style="background:#f59e0b"></span><span class="wdot" style="background:#22c55e"></span></div>
+      <div class="win-title">📊 ${esc(d.filename || 'Bao_Cao_KPI_Thang12.xlsx')}</div>
+      <div class="win-badge">${mode === 'result_boom' ? '✅ ĐÃ XỬ LÝ 12 GIÂY' : 'ĐANG MỞ'}</div>
+    </div>
+    <div class="excel-ribbon"><span>Trang chủ</span><span>Chèn</span><span>Công thức</span><span>Dữ liệu</span><span style="margin-left:auto;color:#bbf7d0;">AutoSave: ON</span></div>
+    <div class="excel-fx">
+      <div class="fx-tag">fx</div>
+      <div class="fx-input ${mode==='formula_typing'?'active':''}">${esc(fxText)}</div>
+    </div>
+    <div style="flex:1;overflow:hidden;padding:12px 16px;">
+      <table class="excel-grid">
+        <thead><tr><th>#</th><th>A: Nhân sự</th><th>B: KPI</th><th>C: Doanh số</th><th>D: Xếp loại</th></tr></thead>
+        <tbody>${trs}</tbody>
+      </table>
+      ${mode === 'result_boom' ? `<div style="margin-top:20px;padding:18px 22px;border-radius:14px;background:#dcfce7;border:3px solid #16a34a;font-size:24px;font-weight:900;color:#14532d;">✅ TỰ ĐỘNG XẾP TOP 5 & TÔ ĐỎ 3 NHÂN SỰ DƯỚI 80% TRONG 12 GIÂY!</div>` : ''}
+    </div>
+  `;
+}
+
+function renderAIChat(d, p) {
+  const promptFull = d.prompt || '';
+  const replyFull = d.reply || '';
+  const codeBlock = d.code || '';
+  const mode = d.state || 'typing_prompt';
+  let userText = promptFull;
+  let showAI = false;
+  let aiText = '';
+  if (mode === 'typing_prompt') {
+    const n = Math.floor(clamp01(p / 0.85) * promptFull.length);
+    userText = promptFull.slice(0, n) + '▌';
+  } else {
+    showAI = true;
+    const n = Math.floor(clamp01(p / 0.72) * replyFull.length);
+    aiText = replyFull.slice(0, n) + (n < replyFull.length ? '▌' : '');
+  }
+  return `
+    <div class="win-bar" style="background:#0f172a;border-color:#1e293b;">
+      <div class="win-dots"><span class="wdot" style="background:#ef4444"></span><span class="wdot" style="background:#f59e0b"></span><span class="wdot" style="background:#22c55e"></span></div>
+      <div class="win-title" style="color:#f8fafc;">🤖 ${esc(d.app_title || 'Tríck Lỏr AI Workspace')}</div>
+      <div class="win-badge" style="background:#0284c7;color:#fff;">LIVE DEMO</div>
+    </div>
+    <div class="ai-shell">
+      <div class="ai-header"><span>⚡ AI Trợ Lý Công Sở (0đ)</span><span style="color:#4ade80;font-size:20px;">● Phản hồi: 1.8 giây</span></div>
+      <div class="ai-feed">
+        <div class="msg-user">${esc(userText)}</div>
+        ${showAI ? `<div class="msg-ai">
+          <div style="white-space:pre-line;">${esc(aiText)}</div>
+          ${codeBlock && p > 0.35 ? `<div class="ai-code">${esc(codeBlock)}</div><div class="ai-copy-btn">📋 Đã Copy công thức!</div>` : ''}
+        </div>` : ''}
+      </div>
+      <div class="ai-inputbar"><span>${mode === 'typing_prompt' ? 'Đang nhập câu lệnh 3 phần...' : 'Sẵn sàng dán vào Excel / Gmail'}</span><span class="ai-send">Gửi ↵</span></div>
+    </div>
+  `;
+}
+
+function renderZalo(d, p) {
+  const showReply = d.show_reply && p > 0.45;
+  return `
+    <div class="win-bar">
+      <div class="win-dots"><span class="wdot" style="background:#ef4444"></span><span class="wdot" style="background:#f59e0b"></span><span class="wdot" style="background:#22c55e"></span></div>
+      <div class="win-title">💬 Zalo Work — Phòng Kinh Doanh</div>
+      <div class="win-badge" style="background:#fee2e2;color:#b91c1c;">TIN NHẮN GẤP</div>
+    </div>
+    <div class="zalo-shell">
+      <div class="zalo-top">
+        <div class="zalo-av">S</div>
+        <div><div style="font-size:28px;font-weight:900;">${esc(d.boss_name || 'Sếp Tổng')}</div><div style="font-size:20px;opacity:0.9;">Vừa truy cập • Đang nhập...</div></div>
+      </div>
+      <div class="zalo-body">
+        <div class="z-boss">
+          ${esc(d.boss_msg || 'Em ơi 16h55 rồi nhưng ở lại làm gấp báo cáo này nha!')}
+          <div class="z-time">${esc(d.time || '16:55')} • Đã nhận</div>
+        </div>
+        ${d.boss_msg2 && p > 0.35 ? `<div class="z-boss">${esc(d.boss_msg2)}<div class="z-time">${esc(d.time || '16:55')}</div></div>` : ''}
+        ${showReply ? `<div class="z-me">${esc(d.my_reply || 'Dạ em đã xử lý xong và hẹn gửi báo cáo chi tiết cho sếp ạ!')}<div class="z-time">16:58 ✓✓</div></div>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderGmail(d, p) {
+  const bodyFull = d.body || '';
+  const n = d.typing ? Math.floor(clamp01(p / 0.65) * bodyFull.length) : bodyFull.length;
+  const shown = bodyFull.slice(0, n);
+  const scheduled = d.schedule_done && p > 0.55;
+  return `
+    <div class="win-bar">
+      <div class="win-dots"><span class="wdot" style="background:#ef4444"></span><span class="wdot" style="background:#f59e0b"></span><span class="wdot" style="background:#22c55e"></span></div>
+      <div class="win-title">✉️ Gmail — Soạn Thư Mới</div>
+      <div class="win-badge">${scheduled ? '⏰ ĐÃ HẸN GIỜ' : 'BẢN NHÁP'}</div>
+    </div>
+    <div class="mail-shell">
+      <div class="mail-row"><b>Đến:</b> ${esc(d.to || 'sep.tong@congty.vn')}</div>
+      <div class="mail-row"><b>Tiêu đề:</b> ${esc(d.subject || '[Báo cáo] Đã kiểm tra kỹ số liệu gửi sếp')}</div>
+      <div class="mail-body">${esc(shown)}</div>
+      <div class="mail-foot">
+        <div class="btn-send">Gửi</div>
+        <div class="btn-sched">⏰ Hẹn giờ gửi: ${esc(d.sched_time || '16:58')}</div>
+      </div>
+      ${scheduled ? `<div class="sched-toast">✅ ĐÃ HẸN GIỜ GỬI LÚC ${esc(d.sched_time || '16:58')} — GẬP MÁY VỀ ĐÚNG 17:00!</div>` : ''}
+    </div>
+  `;
+}
+
+window.renderScreenFrameV5 = function(t) {
+  if (!DATA) return;
+  const total = Math.max(0.1, DATA.total_duration);
+  document.getElementById('prog').style.width = (clamp01(t / total) * 100).toFixed(2) + '%';
+
+  let idx = DATA.shots.length - 1;
+  for (let i = 0; i < DATA.shots.length; i++) {
+    if (t >= DATA.shots[i].start && t < DATA.shots[i].end) { idx = i; break; }
+  }
+  const sh = DATA.shots[idx];
+  const localT = Math.max(0, t - sh.start);
+  const dur = Math.max(0.1, sh.end - sh.start);
+  const p = clamp01(localT / dur);
+  const ep = easeInOut(p);
+
+  document.getElementById('timer-pill').textContent = `BƯỚC ${String(idx+1).padStart(2,'0')}/${String(DATA.shots.length).padStart(2,'0')}`;
+  document.getElementById('sys-clock').textContent = sh.clock || '16:00';
+
+  const d = sh.data || {};
+  const win = document.getElementById('app-win');
+  const app = sh.app || 'excel';
+  if (app === 'excel') win.innerHTML = renderExcel(d, p);
+  else if (app === 'ai_chat') win.innerHTML = renderAIChat(d, p);
+  else if (app === 'zalo') win.innerHTML = renderZalo(d, p);
+  else if (app === 'gmail') win.innerHTML = renderGmail(d, p);
+
+  // Smooth animated mouse cursor movement
+  const cFrom = sh.cursor_from || [240, 520];
+  const cTo = sh.cursor_to || [680, 620];
+  const cx = lerp(cFrom[0], cTo[0], ep);
+  const cy = lerp(cFrom[1], cTo[1], ep);
+  const curEl = document.getElementById('cursor');
+  curEl.style.left = cx.toFixed(1) + 'px';
+  curEl.style.top = cy.toFixed(1) + 'px';
+
+  // Click ripple animation near end of cursor move
+  const rip = document.getElementById('ripple');
+  if (sh.click_at && p >= sh.click_at && p <= sh.click_at + 0.25) {
+    const rp = (p - sh.click_at) / 0.25;
+    rip.style.left = cx.toFixed(1) + 'px';
+    rip.style.top = cy.toFixed(1) + 'px';
+    rip.style.opacity = (1 - rp).toFixed(2);
+    rip.style.transform = `translate(-50%,-50%) scale(${(0.3 + rp * 1.1).toFixed(2)})`;
+  } else {
+    rip.style.opacity = '0';
+  }
+
+  // Screen-Studio smooth camera zoom tracking cursor!
+  const zFrom = sh.zoom_from || 1.0;
+  const zTo = sh.zoom_to || 1.28;
+  const zoom = lerp(zFrom, zTo, ep);
+  const focusX = lerp(540, cx, 0.55);
+  const focusY = lerp(760, cy, 0.55);
+  const tx = Math.min(0, Math.max(1080 - 1080 * zoom, 540 - focusX * zoom));
+  const ty = Math.min(0, Math.max(1920 - 1920 * zoom, 780 - focusY * zoom));
+  document.getElementById('camera').style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${zoom.toFixed(3)})`;
+
+  // Keyboard shortcut HUD popup (Ctrl+C, Ctrl+V, Enter)
+  const kh = document.getElementById('key-hud');
+  if (sh.key_badge && p > 0.25 && p < 0.88) {
+    kh.style.display = 'block';
+    kh.textContent = sh.key_badge;
+  } else {
+    kh.style.display = 'none';
+  }
+
+  // Synced Hormozi captions
+  const capEl = document.getElementById('captions');
+  const chunks = sh.chunks || [];
+  let active = null;
+  for (const ch of chunks) {
+    if (localT >= ch.start && localT <= ch.end) { active = ch; break; }
+  }
+  if (!active && chunks.length) active = localT < chunks[0].start ? chunks[0] : chunks[chunks.length - 1];
+  capEl.innerHTML = active ? active.words.map(w => {
+    const isAct = localT >= w.start && localT <= w.end;
+    return `<span class="cap-word ${isAct ? 'active' : ''}">${esc(w.text)}</span>`;
+  }).join('') : '';
+};
+</script>
+</body>
+</html>
