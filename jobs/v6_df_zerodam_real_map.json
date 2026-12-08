@@ -1,0 +1,173 @@
+{
+  "id": "v6_df_zerodam_real_map",
+  "engine": "tactical_map_v6",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "map_image": "assets/delta_force_real/zerodam_pure_map.jpg",
+  "title": "Giải Mã Bản Đồ Zero Dam Thật: 3 Tuyến Húp Két Admin Trong 45 Giây Đầu!",
+  "niche": "delta_force_real_map",
+  "description": "Phân tích trực tiếp trên bản đồ vệ tinh Zero Dam thật 100%: Từ Barracks & Cement Plant cắt sang Major Substation, vào Administrative Area húp két đỏ trước đội địch và thoát an toàn qua cửa Visitor Center / Eastern Tunnel.\n\nBạn hay spawn ở góc nào dễ bay màu nhất Zero Dam? Comment bên dưới nhé!\n\n#tricklordeltaforce #deltaforce #zerodam #bandodeltaforce #Shorts",
+  "hashtags": ["#tricklordeltaforce", "#deltaforce", "#zerodam", "#deltaforcevn", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+22%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "tag": "BẢN ĐỒ VỆ TINH THẬT • ZERO DAM",
+      "headline": "3 TUYẾN HÚP KÉT ĐỎ",
+      "sub": "Đọc vị toàn bộ Zero Dam trong 45 giây đầu",
+      "accent": "#ffe600",
+      "cam_from": [660, 680, 0.92], "cam_to": [640, 580, 1.18],
+      "zones": [
+        { "x": 620, "y": 400, "r": 120, "color": "#ff204e" },
+        { "x": 760, "y": 760, "r": 95, "color": "#ffe600" }
+      ],
+      "pins": [
+        { "x": 145, "y": 360, "dy": -44, "color": "#38bdf8", "label": "BARRACKS" },
+        { "x": 620, "y": 400, "dy": -48, "color": "#ff204e", "label": "KHU ADMIN" },
+        { "x": 1140, "y": 1080, "dy": -44, "color": "#4ade80", "label": "VISITOR" }
+      ],
+      "narration": "Tại sao vào Zero Dam chưa đầy một phút bạn đã bị bắn sau lưng?"
+    },
+    {
+      "tag": "PHÂN TÍCH ĐỊA HÌNH THẬT",
+      "headline": "MỌI ĐỘI ĐỀU CHẠY 3 TRỤC",
+      "sub": "Barracks • Cement Plant • Major Substation",
+      "accent": "#4ade80",
+      "cam_from": [640, 580, 1.18], "cam_to": [480, 540, 1.35],
+      "routes": [
+        { "path": "M 145 360 Q 360 340 580 390", "color": "#4ade80" },
+        { "path": "M 125 625 Q 420 760 740 760", "color": "#38bdf8" }
+      ],
+      "pins": [
+        { "x": 145, "y": 360, "dy": -42, "color": "#4ade80", "label": "SPAWN TÂY BẮC" },
+        { "x": 125, "y": 625, "dy": 46, "color": "#38bdf8", "label": "CEMENT PLANT" }
+      ],
+      "narration": "Vì địa hình Zero Dam ép toàn bộ đội chơi vào đúng ba trục đường."
+    },
+    {
+      "tag": "TUYẾN 1 • GÓC TÂY BẮC (BARRACKS)",
+      "headline": "XUẤT PHÁT BARRACKS",
+      "sub": "Cảnh giác đội Cement Plant cắt ngang sau 20 giây",
+      "accent": "#38bdf8",
+      "cam_from": [240, 440, 1.85], "cam_to": [210, 480, 2.15],
+      "routes": [
+        { "path": "M 145 360 L 260 390 L 380 410", "color": "#4ade80" },
+        { "path": "M 125 625 L 220 520 L 290 420", "color": "#ff204e", "dashed": true }
+      ],
+      "pins": [
+        { "x": 145, "y": 360, "dy": -42, "color": "#4ade80", "label": "BẠN (BARRACKS)" },
+        { "x": 125, "y": 625, "dy": 44, "color": "#ff204e", "label": "ĐỊCH CEMENT" }
+      ],
+      "narration": "Spawn ở Barracks thì đừng đứng loot chậm, đội Cement đang chạy lên."
+    },
+    {
+      "tag": "CỔ CHAI CHIẾN THUẬT • CẦU SÔNG",
+      "headline": "CHẶN CẦU TRẠM BIẾN ÁP",
+      "sub": "Góc kê tâm ăn chắc trong 25 giây đầu trận",
+      "accent": "#ffe600",
+      "cam_from": [210, 480, 2.0], "cam_to": [340, 740, 2.25],
+      "zones": [{ "x": 310, "y": 760, "r": 65, "color": "#ffe600" }],
+      "routes": [{ "path": "M 125 625 Q 230 740 310 760 L 520 750", "color": "#ffe600" }],
+      "pins": [{ "x": 310, "y": 760, "dy": -46, "color": "#ffe600", "label": "CỔ CHAI CẦU" }],
+      "narration": "Chạy thẳng ra cầu sông kê sẵn, đội từ Cement chắc chắn qua đây."
+    },
+    {
+      "tag": "TÂM ĐIỂM ĐỒ ĐỎ • ADMINISTRATIVE AREA",
+      "headline": "ĐỘT KÍCH KHU ADMIN",
+      "sub": "Nơi tập trung két sắt đồ đỏ & Boss Saeed",
+      "accent": "#ff204e",
+      "cam_from": [380, 620, 1.65], "cam_to": [640, 395, 2.15],
+      "zones": [{ "x": 640, "y": 395, "r": 115, "color": "#ff204e" }],
+      "pins": [
+        { "x": 540, "y": 360, "dy": -46, "color": "#ffe600", "label": "CÁNH TÂY" },
+        { "x": 770, "y": 430, "dy": 48, "color": "#ff204e", "label": "BOSS SAEED" }
+      ],
+      "narration": "Nhưng mỏ vàng thật sự nằm ở Khu Hành Chính với loạt két đồ đỏ."
+    },
+    {
+      "tag": "TUYẾN 2 • ĐƯỜNG HẦM ĐÔNG ADMIN",
+      "headline": "PHI THẲNG CỬA HẦM ĐÔNG",
+      "sub": "Tới két đỏ sớm hơn đội Tây tới 15 giây",
+      "accent": "#4ade80",
+      "cam_from": [640, 395, 2.05], "cam_to": [860, 450, 2.2],
+      "routes": [{ "path": "M 1080 480 L 920 460 L 760 415", "color": "#4ade80" }],
+      "pins": [
+        { "x": 1080, "y": 480, "dy": -44, "color": "#4ade80", "label": "SPAWN ĐÔNG" },
+        { "x": 760, "y": 415, "dy": -46, "color": "#ffe600", "label": "KÉT ĐỎ 15S" }
+      ],
+      "narration": "Nếu spawn góc Đông, lao thẳng hầm vào cánh Đông sẽ ăn két sớm."
+    },
+    {
+      "tag": "CẢNH BÁO TỬ THẦN • BOSS SAEED",
+      "headline": "NGHE TIẾNG CÒI BÁO ĐỘNG",
+      "sub": "Đừng lao bừa nếu Boss đang tuần tra sảnh chính",
+      "accent": "#ff204e",
+      "cam_from": [860, 450, 2.2], "cam_to": [660, 405, 2.45],
+      "zones": [{ "x": 660, "y": 405, "r": 80, "color": "#ff204e" }],
+      "pins": [{ "x": 660, "y": 405, "dy": -46, "color": "#ff204e", "label": "VÙNG BOSS SAEED" }],
+      "narration": "Nghe còi báo động là Boss Saeed đang ở sảnh, nhớ quét góc kỹ."
+    },
+    {
+      "tag": "TRẠM TRUNG CHUYỂN • MAJOR SUBSTATION",
+      "headline": "ĐIỂM NÓNG TRẠM BIẾN ÁP",
+      "sub": "90% đội loot xong Admin đều cắt xuống khu này",
+      "accent": "#ffe600",
+      "cam_from": [660, 405, 2.0], "cam_to": [765, 760, 2.2],
+      "zones": [{ "x": 765, "y": 760, "r": 95, "color": "#ffe600" }],
+      "routes": [{ "path": "M 660 440 Q 730 590 765 730", "color": "#ffe600", "dashed": true }],
+      "pins": [{ "x": 765, "y": 760, "dy": 50, "color": "#ffe600", "label": "MAJOR SUBSTATION" }],
+      "narration": "Sau phút thứ tám, hầu hết đội giàu đều di chuyển xuống Trạm Biến Áp."
+    },
+    {
+      "tag": "TUYẾN 3 • TRUNG TÂM VISITOR CENTER",
+      "headline": "ĐƯỜNG VÒNG AN TOÀN",
+      "sub": "Né giao tranh trực diện khi balo đã nặng đồ đỏ",
+      "accent": "#38bdf8",
+      "cam_from": [765, 760, 2.0], "cam_to": [1090, 1040, 2.1],
+      "routes": [{ "path": "M 790 800 Q 940 940 1120 1070", "color": "#38bdf8" }],
+      "pins": [{ "x": 1120, "y": 1070, "dy": -46, "color": "#38bdf8", "label": "VISITOR CENTER" }],
+      "narration": "Balo đã nặng đồ đỏ thì vòng xuống Visitor Center né đội giáp T6."
+    },
+    {
+      "tag": "CỬA RÚT LUI • EXTRACTION ZONE",
+      "headline": "QUÉT BỤI TRƯỚC 90 MÉT",
+      "sub": "Ném khói che tầm nhìn trước khi kích hoạt rút lui",
+      "accent": "#4ade80",
+      "cam_from": [1090, 1040, 2.1], "cam_to": [1210, 820, 2.15],
+      "zones": [{ "x": 1220, "y": 780, "r": 85, "color": "#4ade80" }],
+      "routes": [{ "path": "M 1140 1050 Q 1200 920 1220 780", "color": "#4ade80" }],
+      "pins": [{ "x": 1220, "y": 780, "dy": -46, "color": "#4ade80", "label": "CỬA RÚT ĐÔNG" }],
+      "narration": "Tới cửa rút lui phía Đông, luôn ném khói và quét sạch góc khuất."
+    },
+    {
+      "tag": "TỔNG KẾT CHIẾN THUẬT ZERO DAM",
+      "headline": "ĐỌC BẢN ĐỒ = LÀM CHỦ TRẬN",
+      "sub": "Lưu video để mở xem lại trước khi vào Zero Dam!",
+      "accent": "#ffe600",
+      "cam_from": [1100, 820, 1.5], "cam_to": [690, 680, 0.96],
+      "routes": [
+        { "path": "M 145 360 Q 380 350 640 395", "color": "#ff204e" },
+        { "path": "M 125 625 Q 420 760 765 760", "color": "#ffe600" },
+        { "path": "M 765 760 Q 1020 960 1220 780", "color": "#4ade80" }
+      ],
+      "pins": [
+        { "x": 640, "y": 395, "dy": -46, "color": "#ff204e", "label": "1. KÉT ADMIN" },
+        { "x": 765, "y": 760, "dy": 46, "color": "#ffe600", "label": "2. TRẠM BIẾN ÁP" },
+        { "x": 1220, "y": 780, "dy": -46, "color": "#4ade80", "label": "3. RÚT AN TOÀN" }
+      ],
+      "narration": "Thuộc đúng ba trục trên bản đồ thật này, bạn luôn làm chủ Zero Dam."
+    },
+    {
+      "tag": "TRÍCK LỎR DELTA FORCE",
+      "headline": "COMMENT MAP TIẾP THEO!",
+      "sub": "Space City hay Brakkesh? Đăng ký ngay!",
+      "accent": "#4ade80",
+      "cam_from": [690, 680, 0.96], "cam_to": [690, 650, 1.05],
+      "zones": [{ "x": 640, "y": 395, "r": 120, "color": "#ffe600" }],
+      "pins": [{ "x": 640, "y": 395, "dy": -46, "color": "#ffe600", "label": "ĐĂNG KÝ NGAY!" }],
+      "narration": "Bạn muốn giải mã Space City hay Brakkesh tiếp theo? Comment ngay!"
+    }
+  ]
+}
