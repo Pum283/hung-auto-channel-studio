@@ -1,0 +1,113 @@
+{
+  "id": "v5_df_01_sg552_180k_vs_t6",
+  "engine": "cinema_v4",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "persona": "delta_force",
+  "watermark": "TRÍCK LỎR DELTA FORCE",
+  "title": "Súng 180K Đục Giáp 3 Triệu? Phân Tích Chỉ Số Thật SG552 Tại Zero Dam!",
+  "niche": "delta_force_gaming",
+  "description": "100% tư liệu gameplay & bảng chỉ số thực chiến Delta Force: Tại sao cấu hình SG552 giá 180K kết hợp đạn xuyên T4 lại có tỷ suất lời 1600% khi đấu trực diện đội giáp T5–T6 ở Zero Dam?\n\nBạn đang cầm khẩu gì đi cày Zero Dam? Comment mã súng bên dưới để Viện Nghiên Cứu Lỏr kiểm định!\n\n#tricklordeltaforce #deltaforce #deltaforcevn #sg552 #zerodam #Shorts",
+  "hashtags": ["#tricklordeltaforce", "#deltaforce", "#deltaforcevn", "#sg552", "#zerodam", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+20%",
+  "accent_color": "#FFE600",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "media": "delta_force", "cam_fx": "shake_hit", "flash": true,
+      "overlay": "hook_banner",
+      "data": { "tag": "KIỂM ĐỊNH CHỈ SỐ THẬT • ZERO DAM", "line1": "SG552 180K", "line2": "ĐỤC GIÁP 3 TRIỆU!" },
+      "narration": "Khẩu SG552 giá 180 nghìn có thật sự đục nổi giáp 3 triệu?"
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "mascot_react",
+      "data": { "side": "right", "bubble": "Đừng đoán mò. Xem bảng chỉ số thật!" },
+      "narration": "Đừng cãi nhau bằng cảm tính, nhìn thẳng bảng chỉ số này."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp", "flash": true,
+      "overlay": "gunsmith_card",
+      "data": {
+        "weapon": "SG552 • CẤU HÌNH 180K", "price": "180K",
+        "stats": [
+          { "label": "TỐC ĐỘ XẢ ĐẠN (RPM)", "val": "906 RPM", "pct": 92, "color": "#4ade80" },
+          { "label": "KIỂM SOÁT GIẬT DỌC", "val": "74 / 100", "pct": 74, "color": "#ffe600" },
+          { "label": "CHI PHÍ SO VỚI M4A1 FULL", "val": "RẺ HƠN 65%", "pct": 88, "color": "#38bdf8" }
+        ]
+      },
+      "narration": "Tốc độ xả đạn lên tới 906 viên mỗi phút cực rát tầm gần."
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "tactical_callout",
+      "data": { "big": "620K", "sub": "GIÁ KHẨU META CI-19 / MCX FULL", "color": "#ff204e" },
+      "narration": "Trong khi đội đại gia đốt hơn sáu trăm nghìn cho một khẩu súng."
+    },
+    {
+      "media": "delta_force", "cam_fx": "shake_hit",
+      "overlay": "tactical_callout",
+      "data": { "big": "180K", "sub": "SG552 TỐI ƯU + DỒN TIỀN MUA ĐẠN T4", "color": "#4ade80" },
+      "narration": "Bạn chỉ cần 180 nghìn độ súng, tiền dư dồn mua đạn T4."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp", "flash": true,
+      "overlay": "gunsmith_card",
+      "data": {
+        "weapon": "3 MÓN PHỤ KIỆN BẮT BUỘC", "price": "TỐI ƯU",
+        "stats": [
+          { "label": "1. ĐẦU NÒNG GIẢM GIẬT DỌC", "val": "+18% CONTROL", "pct": 85, "color": "#4ade80" },
+          { "label": "2. TAY CẦM MỞ TÂM NHANH", "val": "+22% ADS", "pct": 80, "color": "#38bdf8" },
+          { "label": "3. BĂNG ĐẠN 45 VIÊN + ĐẠN T4", "val": "XUYÊN GIÁP T5", "pct": 95, "color": "#ffe600" }
+        ]
+      },
+      "narration": "Gắn đúng ba món: giảm giật dọc, tăng tốc mở tâm và băng 45."
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "notif_toast",
+      "data": { "icon": "!", "app": "SAI LẦM CHẾT NGƯỜI", "msg": "Cầm súng 600K nhưng tiếc tiền bắn đạn xanh -> Gãi ngứa T5!", "color": "#ff204e" },
+      "narration": "Súng đắt mà bắn đạn xanh thì chỉ gãi ngứa cho giáp tím."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp",
+      "overlay": "sticker_badge",
+      "data": { "text": "CỰ LY HỦY DIỆT: DƯỚI 35 MÉT", "bg": "#ffe600", "fg": "#111111" },
+      "narration": "Trong phạm vi 35 mét khu nhà Admin, SG552 xả bay giáp T5."
+    },
+    {
+      "media": "delta_force", "cam_fx": "slow_mo", "flash": true,
+      "overlay": "zerodam_map",
+      "data": { "title": "VỊ TRÍ PHỤC KÍCH ĐẸP NHẤT ZERO DAM", "p1": "GÓC KHUẤT ADMIN" },
+      "narration": "Chọn sẵn góc hẹp trong khu Admin, ép địch đấu súng tầm gần."
+    },
+    {
+      "split_media": ["delta_force", "delta_force"],
+      "overlay": "split_labels",
+      "data": { "top_label": "❌ ĐỘI FULL 3 TRIỆU -> SỢ MẤT ĐỒ", "bot_label": "✅ SG552 180K -> TÂM LÝ BẤT TỬ" },
+      "narration": "Họ thua là mất ba triệu. Bạn thua chỉ mất bữa ăn sáng."
+    },
+    {
+      "media": "delta_force", "cam_fx": "shake_hit",
+      "overlay": "mascot_react",
+      "data": { "side": "left", "bubble": "Thắng 1 trận đủ mua 16 khẩu SG552 mới!" },
+      "narration": "Chỉ cần thắng đúng một kèo là bạn lời gấp mười sáu lần."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp", "flash": true,
+      "overlay": "stamp_verdict",
+      "mascot_corner": "right",
+      "data": { "stamp": "PHÊ DUYỆT: 100% LỎR", "color": "#ff204e", "rot": -8 },
+      "narration": "Kiểm định xong: SG552 180K là chân ái cày tiền Zero Dam."
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "hook_banner",
+      "mascot_corner": "left",
+      "data": { "tag": "4 VIDEO CHIẾN THUẬT / NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "COMMENT MÃ SÚNG!" },
+      "narration": "Đăng ký Tríck Lỏr Delta Force và comment khẩu bạn muốn test!"
+    }
+  ]
+}
