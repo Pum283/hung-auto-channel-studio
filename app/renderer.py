@@ -642,6 +642,10 @@ def render_video_job(job: dict[str, Any]) -> dict[str, Any]:
 
 def render_from_json_file(json_path: str | Path) -> dict[str, Any]:
     data = json.loads(Path(json_path).read_text(encoding="utf-8"))
+    if data.get("engine") == "weapon_versus_v7":
+        from app.renderer_v7 import render_weapon_versus_v7
+
+        return render_weapon_versus_v7(data)
     if data.get("engine") == "tactical_map_v6":
         from app.renderer_v6 import render_tactical_map_v6
 
