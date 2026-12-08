@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1080px; height: 1920px; overflow: hidden;
+  background: #0b1116; color: #ffffff;
+  font-family: 'Noto Sans', 'Segoe UI', system-ui, sans-serif;
+}
+#viewport {
+  position: relative; width: 1080px; height: 1920px; overflow: hidden;
+  background: #0d141a;
+}
+
+/* Full-bleed real Zero Dam satellite map canvas (1482x1440) driven by smooth 2.5D camera */
+#map-world {
+  position: absolute; left: 0; top: 0;
+  width: 1482px; height: 1440px;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+#map-img {
+  position: absolute; inset: 0; width: 1482px; height: 1440px;
+  object-fit: cover;
+  filter: contrast(1.16) brightness(1.14) saturate(1.12);
+}
+#map-svg {
+  position: absolute; inset: 0; width: 1482px; height: 1440px;
+  overflow: visible;
+}
+
+/* Subtle tactical scanline + vignette keeping center 100% vivid */
+.vignette {
+  position: absolute; inset: 0; pointer-events: none; z-index: 15;
+  background:
+    linear-gradient(180deg, rgba(6,10,14,0.68) 0%, rgba(6,10,14,0) 18%, rgba(6,10,14,0) 68%, rgba(6,10,14,0.82) 100%);
+}
+
+/* STRICT YOUTUBE SHORTS SAFE ZONE UI:
+   - Top 0..230px: EMPTY (YouTube Play/Volume/CC/Menu)
+   - Bottom 0..440px: EMPTY (YouTube @handle, Title, Quảng bá)
+   - Right 0..150px: EMPTY (YouTube Like/Comment/Share) */
+.prog-track { position: absolute; top: 0; left: 0; right: 0; height: 8px; background: rgba(255,255,255,0.18); z-index: 50; }
+.prog-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #4ade80, #ffe600); }
+
+.top-hud {
+  position: absolute; top: 235px; left: 46px; right: 155px; z-index: 40;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+}
+.zone-pill {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 22px; border-radius: 10px;
+  background: rgba(10, 15, 22, 0.88); border: 3px solid #ffe600;
+  color: #ffe600; font-size: 24px; font-weight: 900; letter-spacing: 1px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.65);
+}
+.zone-dot { width: 14px; height: 14px; border-radius: 50%; background: #ff204e; box-shadow: 0 0 12px #ff204e; }
+.headline-card {
+  padding: 14px 24px; border-radius: 14px;
+  background: rgba(10, 15, 22, 0.86); border-left: 8px solid #4ade80;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.7);
+}
+.hl-title {
+  font-size: 46px; font-weight: 900; line-height: 1.08; color: #ffffff;
+  text-transform: uppercase; text-shadow: 0 4px 0 #000;
+}
+.hl-sub {
+  margin-top: 6px; font-size: 24px; font-weight: 800; color: #cbd5e1;
+}
+
+/* Captions strictly inside YouTube Shorts Safe Zone (bottom: 455px, right: 155px) */
+.cap-zone {
+  position: absolute; bottom: 455px; left: 46px; right: 155px; z-index: 45;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 12px 22px; min-height: 115px;
+}
+.cap-word {
+  font-size: 58px; font-weight: 900; text-transform: uppercase; color: #ffffff;
+  -webkit-text-stroke: 6px #000000; paint-order: stroke fill;
+  text-shadow: 0 6px 0 #000000, 0 12px 22px rgba(0,0,0,0.9);
+}
+.cap-word.active {
+  color: #ffe600; transform: scale(1.12) rotate(-1.5deg);
+  text-shadow: 0 7px 0 #000000, 0 0 24px rgba(255,230,0,0.75);
+}
+</style>
+</head>
+<body>
+<div id="viewport">
+  <div id="map-world">
+    <img id="map-img" src="" />
+    <svg id="map-svg" viewBox="0 0 1482 1440"></svg>
+  </div>
+  <div class="vignette"></div>
+  <div class="prog-track"><div class="prog-fill" id="prog"></div></div>
+  <div class="top-hud" id="top-hud"></div>
+  <div class="cap-zone" id="captions"></div>
+</div>
+
+<script>
+let DATA = null;
+function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function clamp01(x){ return Math.max(0, Math.min(1, x)); }
+function lerp(a,b,t){ return a + (b - a) * t; }
+function easeInOut(t){ return t < 0.5 ? 2*t*t : 1 - Math.pow(-2*t+2, 2)/2; }
+
+window.initTacticalMapV6 = function(payload) {
+  DATA = payload;
+  document.getElementById('map-img').src = payload.map_data_uri;
+};
+
+window.renderMapFrameV6 = function(t) {
+  if (!DATA) return;
+  const total = Math.max(0.1, DATA.total_duration);
+  document.getElementById('prog').style.width = (clamp01(t / total) * 100).toFixed(2) + '%';
+
+  let idx = DATA.shots.length - 1;
+  for (let i = 0; i < DATA.shots.length; i++) {
+    if (t >= DATA.shots[i].start && t < DATA.shots[i].end) { idx = i; break; }
+  }
+  const sh = DATA.shots[idx];
+  const localT = Math.max(0, t - sh.start);
+  const dur = Math.max(0.1, sh.end - sh.start);
+  const p = clamp01(localT / dur);
+  const ep = easeInOut(p);
+
+  // Smooth 2.5D camera pan & zoom directly on the REAL 1482x1440 Zero Dam satellite map!
+  // Target point on map (fx, fy) is centered at screen (500, 960) — right in the Shorts visual sweet spot!
+  const camFrom = sh.cam_from || [740, 720, 1.35];
+  const camTo   = sh.cam_to   || [740, 720, 1.55];
+  const fx = lerp(camFrom[0], camTo[0], ep);
+  const fy = lerp(camFrom[1], camTo[1], ep);
+  const sc = lerp(camFrom[2], camTo[2], ep);
+  const tx = 500 - fx * sc;
+  const ty = 980 - fy * sc;
+  document.getElementById('map-world').style.transform =
+    `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${sc.toFixed(3)})`;
+
+  // Draw crisp animated tactical routes, radar rings, and non-overlapping map pins ON REAL MAP COORDINATES!
+  const svg = document.getElementById('map-svg');
+  let svgHtml = '';
+  const pulse = 1 + 0.25 * Math.sin(t * 7.0);
+
+  // 1. Animated glowing tactical routes along real roads
+  for (const rt of (sh.routes || [])) {
+    const col = rt.color || '#4ade80';
+    const dash = rt.dashed ? 'stroke-dasharray="18 10"' : 'stroke-dasharray="1200"';
+    const offset = rt.dashed ? Math.round(-t * 60) : Math.round(1200 * (1 - clamp01(p / 0.72)));
+    svgHtml += `<path d="${rt.path}" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>`;
+    svgHtml += `<path d="${rt.path}" fill="none" stroke="${col}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" ${dash} stroke-dashoffset="${offset}"/>`;
+  }
+
+  // 2. Danger/Loot tactical zone circles on real buildings (e.g., Administrative Area, Major Substation)
+  for (const zn of (sh.zones || [])) {
+    const col = zn.color || '#ff204e';
+    const r = (zn.r || 95) * (0.94 + 0.06 * Math.sin(t * 6));
+    svgHtml += `<circle cx="${zn.x}" cy="${zn.y}" r="${r.toFixed(1)}" fill="${col}" fill-opacity="0.18" stroke="${col}" stroke-width="5" stroke-dasharray="16 8"/>`;
+  }
+
+  // 3. Crisp pins with offset label pills (NEVER overlapping the dot!)
+  for (const pin of (sh.pins || [])) {
+    const col = pin.color || '#ffe600';
+    const lx = pin.x + (pin.dx || 0);
+    const ly = pin.y + (pin.dy || -42);
+    svgHtml += `<circle cx="${pin.x}" cy="${pin.y}" r="${(26 * pulse).toFixed(1)}" fill="${col}" opacity="0.28"/>`;
+    svgHtml += `<circle cx="${pin.x}" cy="${pin.y}" r="14" fill="${col}" stroke="#000" stroke-width="5"/>`;
+    if (pin.label) {
+      const bw = Math.max(130, pin.label.length * 16 + 28);
+      svgHtml += `<rect x="${(lx - bw/2).toFixed(1)}" y="${(ly - 22).toFixed(1)}" width="${bw}" height="42" rx="10" fill="rgba(10,15,22,0.92)" stroke="${col}" stroke-width="3.5"/>`;
+      svgHtml += `<text x="${lx}" y="${ly + 7}" text-anchor="middle" fill="#fff" font-size="22" font-weight="900">${esc(pin.label)}</text>`;
+    }
+  }
+  svg.innerHTML = svgHtml;
+
+  // Top safe-zone tactical header
+  const hud = document.getElementById('top-hud');
+  const colAccent = sh.accent || '#4ade80';
+  hud.innerHTML = `
+    <div class="zone-pill" style="border-color:${colAccent};color:${colAccent};">
+      <span class="zone-dot" style="background:${colAccent};box-shadow:0 0 12px ${colAccent};"></span>
+      <span>${esc(sh.tag || 'BẢN ĐỒ THẬT • ZERO DAM')}</span>
+    </div>
+    ${sh.headline ? `<div class="headline-card" style="border-left-color:${colAccent};">
+      <div class="hl-title">${esc(sh.headline)}</div>
+      ${sh.sub ? `<div class="hl-sub">${esc(sh.sub)}</div>` : ''}
+    </div>` : ''}
+  `;
+
+  // Synced Hormozi captions in strict YouTube Shorts Safe Zone
+  const capEl = document.getElementById('captions');
+  const chunks = sh.chunks || [];
+  let active = null;
+  for (const ch of chunks) {
+    if (localT >= ch.start && localT <= ch.end) { active = ch; break; }
+  }
+  if (!active && chunks.length) active = localT < chunks[0].start ? chunks[0] : chunks[chunks.length - 1];
+  capEl.innerHTML = active ? active.words.map(w => {
+    const isAct = localT >= w.start && localT <= w.end;
+    return `<span class="cap-word ${isAct ? 'active' : ''}">${esc(w.text)}</span>`;
+  }).join('') : '';
+};
+</script>
+</body>
+</html>
