@@ -396,6 +396,41 @@ window.renderFrameV4 = function(t) {
     html = `<div class="hook-wrap" style="top:180px;transform:scale(${sc});">
       <div class="hook-tag" style="background:${d.bg || '#ff204e'};color:${d.fg || '#fff'};font-size:34px;">${esc(d.text || '')}</div>
     </div>`;
+  } else if (ov === 'gunsmith_card') {
+    const bars = (d.stats || []).map(st => {
+      const w = Math.round(clamp01(localT / 0.55) * (st.pct || 80));
+      return `<div style="margin-top:12px;">
+        <div style="display:flex;justify-content:space-between;font-size:24px;font-weight:900;"><span>${esc(st.label)}</span><span style="color:${st.color || '#4ade80'}">${esc(st.val)}</span></div>
+        <div style="height:14px;background:rgba(255,255,255,0.16);border-radius:99px;margin-top:6px;overflow:hidden;"><div style="height:100%;width:${w}%;background:${st.color || '#4ade80'};"></div></div>
+      </div>`;
+    }).join('');
+    html = `<div style="position:absolute;top:175px;left:46px;right:46px;padding:24px 28px;border-radius:20px;background:rgba(10,14,20,0.84);border:4px solid #ffe600;box-shadow:0 18px 46px rgba(0,0,0,0.75);transform:scale(${(0.88+0.12*pop).toFixed(3)});">
+      <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid rgba(255,230,0,0.35);padding-bottom:12px;">
+        <span style="font-size:28px;font-weight:900;color:#ffe600;">🔫 ${esc(d.weapon || 'SG552 • GUNSMITH THẬT')}</span>
+        <span style="padding:5px 14px;border-radius:8px;background:#16a34a;color:#fff;font-size:22px;font-weight:900;">${esc(d.price || '180K')}</span>
+      </div>
+      ${bars}
+    </div>`;
+  } else if (ov === 'zerodam_map') {
+    const dashOff = Math.round(140 - clamp01(localT / 1.0) * 140);
+    html = `<div style="position:absolute;top:170px;left:54px;right:54px;padding:22px;border-radius:22px;background:rgba(10,16,22,0.84);border:4px solid #4ade80;box-shadow:0 20px 50px rgba(0,0,0,0.8);transform:scale(${(0.88+0.12*pop).toFixed(3)});">
+      <div style="font-size:24px;font-weight:900;color:#4ade80;letter-spacing:1.5px;margin-bottom:10px;">🗺️ ${esc(d.title || 'BẢN ĐỒ CHIẾN THUẬT ZERO DAM')}</div>
+      <svg width="920" height="390" viewBox="0 0 920 390" style="width:100%;height:auto;border-radius:14px;background:linear-gradient(135deg,#13201b,#0d151a);">
+        <g stroke="rgba(74,222,128,0.18)" stroke-width="1.5">
+          <line x1="0" y1="95" x2="920" y2="95"/><line x1="0" y1="195" x2="920" y2="195"/><line x1="0" y1="295" x2="920" y2="295"/>
+          <line x1="230" y1="0" x2="230" y2="390"/><line x1="460" y1="0" x2="460" y2="390"/><line x1="690" y1="0" x2="690" y2="390"/>
+        </g>
+        <rect x="330" y="105" width="230" height="115" rx="12" fill="rgba(255,32,78,0.22)" stroke="#ff204e" stroke-width="3"/>
+        <text x="355" y="168" fill="#ff6b81" font-size="24" font-weight="900">ADMIN (KÉT ĐỒ ĐỎ)</text>
+        <rect x="640" y="245" width="220" height="82" rx="12" fill="rgba(255,230,0,0.2)" stroke="#ffe600" stroke-width="3"/>
+        <text x="665" y="294" fill="#ffe600" font-size="24" font-weight="900">CỬA RÚT LUI</text>
+        <path d="M 95 310 Q 210 190 330 165 T 640 285" fill="none" stroke="#4ade80" stroke-width="9" stroke-dasharray="18 10" stroke-dashoffset="${dashOff}"/>
+        <circle cx="95" cy="310" r="16" fill="#38bdf8" stroke="#fff" stroke-width="4"/>
+        <text x="42" y="358" fill="#7dd3fc" font-size="22" font-weight="900">${esc(d.p1 || 'SPAWN TÂY')}</text>
+        <circle cx="445" cy="165" r="16" fill="#ff204e" stroke="#ffe600" stroke-width="4"/>
+        <circle cx="750" cy="285" r="16" fill="#ffe600" stroke="#000" stroke-width="4"/>
+      </svg>
+    </div>`;
   }
 
   // Optional corner mascot reaction even on stamp_verdict or hook
