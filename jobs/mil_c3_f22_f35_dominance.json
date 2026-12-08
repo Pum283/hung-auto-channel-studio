@@ -1,0 +1,230 @@
+{
+  "id": "mil_c3_f22_f35_dominance",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "AIR DOMINANCE BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool/c3_02.jpg",
+    "kicker": "RED FLAG-ALASKA • 2026",
+    "line1": "F-22 RAPTOR + F-35",
+    "line2": "OWN THE SKY!",
+    "cta": "5TH-GEN STEALTH QUARTERBACK TEAM",
+    "sub": "RED FLAG 26-3 • RAINY F-22 LAUNCH • F-35A/B LIVE OPS",
+    "bang": "!!"
+  },
+  "title": "Red Flag-Alaska 2026: F-22 Raptor & F-35 Lightning II 5th-Gen Air Dominance!",
+  "niche": "us_military_defense_news",
+  "description": "U.S. Air Dominance Briefing: F-22 Raptors flying Red Flag-Alaska 26-3 alongside F-35A and USMC F-35B Lightning II jets — how America's 5th-generation stealth team dominates contested skies in 2026. Official DVIDS HD footage.",
+  "hashtags": [
+    "#usmilitary",
+    "#f22raptor",
+    "#f35",
+    "#airforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool/c3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "RED FLAG-ALASKA 26-3",
+        "title": "F-22 RAPTORS LAUNCH!",
+        "sub": "5th-gen apex predators surging in 2026 Pacific drills",
+        "color": "#00e5ff"
+      },
+      "narration": "F-22 Raptors are tearing off rain-soaked Alaskan runways for Red Flag twenty six."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "APEX DOGFIGHTER",
+        "title": "UNDEFEATED STEALTH!",
+        "sub": "Thrust-vectoring supercruise still rules air-to-air",
+        "color": "#ffe600"
+      },
+      "narration": "Nearly two decades on, the F-22 remains the deadliest air-superiority fighter ever built."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. F-22 RAPTOR",
+        "name": "Mach 1.8 Supercruise + TVC",
+        "fx": "Outclimbs & outturns any fighter without afterburner!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Twin thrust-vectoring engines let the Raptor supercruise past Mach one point eight."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. F-35A",
+        "name": "Flying Sensor Quarterback",
+        "fx": "360° DAS & EOTS feeds live targets to the whole fleet!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Meanwhile, the F-35A acts as a stealth quarterback, feeding targeting data to every jet."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. USMC F-35B",
+        "name": "STOVL Vertical Landing",
+        "fx": "Launches from short island strips & amphibious ships!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Marine Corps F-35Bs launch straight off tiny Pacific islands and assault ships."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 UPGRADE",
+        "title": "STEALTH DROP TANKS!",
+        "sub": "New low-observable pods extend F-22 Pacific range",
+        "color": "#ff1744"
+      },
+      "narration": "New stealth fuel tanks and infrared sensors are pushing the Raptor's Pacific range further."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LONG-RANGE BRIDGE",
+        "title": "TANKER LIFELINE!",
+        "sub": "Aerial refueling bridges vast Indo-Pacific distances",
+        "color": "#00e5ff"
+      },
+      "narration": "Backed by aerial tankers, 5th-gen jets sustain high-tempo combat across vast oceans."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALL-STEALTH STRIKE",
+        "title": "F-22 + F-35 + B-2!",
+        "sub": "A 100% invisible strike package radar cannot track",
+        "color": "#ffe600"
+      },
+      "narration": "Combine F-22, F-35, and B-2 — you get a completely invisible strike package."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED FORCE",
+        "title": "4TH + 5TH GEN LINK!",
+        "sub": "F-35 guides allied F-16s to fire beyond visual range",
+        "color": "#00e676"
+      },
+      "narration": "Even 4th-gen allied F-16s become deadlier when fed live radar tracks by F-35s."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARCTIC & BALTIC",
+        "title": "ALL-WEATHER READY!",
+        "sub": "Launching in snow, rain, and freezing frontline bases",
+        "color": "#00e5ff"
+      },
+      "narration": "From freezing Baltic ramps to Alaskan rain, NATO air wings launch in any weather."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "FIRST LOOK, FIRST KILL!",
+        "color": "#ff1744"
+      },
+      "narration": "In modern air war, whoever sees first fires first — and stealth owns the first shot."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FUTURE WINGMEN",
+        "title": "CCA DRONE JETS!",
+        "sub": "AI loyal wingmen flying alongside F-22 & F-35 soon",
+        "color": "#ffe600"
+      },
+      "narration": "Next up, autonomous loyal-wingman drones will fly ahead of F-22 and F-35 pilots."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHOOSE ONE!",
+        "title": "F-22 OR F-35?!",
+        "sub": "Pure dogfight king or ultimate sensor hub? Comment!",
+        "color": "#00e5ff"
+      },
+      "narration": "If you had to fly one in 2026: F-22 Raptor or F-35? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified global airpower and defense briefings."
+    }
+  ]
+}
