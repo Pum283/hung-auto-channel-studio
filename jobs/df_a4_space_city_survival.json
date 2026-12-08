@@ -1,0 +1,230 @@
+{
+  "id": "df_a4_space_city_survival",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "CHIẾN THUẬT MAP • DF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_05.jpg",
+    "kicker": "CẨM NANG SPACE CITY",
+    "line1": "3 SAI LẦM CHẾT",
+    "line2": "NGAY KHU LY TÂM!",
+    "cta": "SỐNG SÓT MANG ĐỒ ĐỎ VỀ!",
+    "sub": "90% GAME THỦ MẤT SẠCH ĐỒ TẠI SPACE CITY VÌ ĐIỀU NÀY!",
+    "bang": "?!"
+  },
+  "title": "Space City Delta Force: 3 Sai Lầm Khiến 90% Game Thủ Bay Màu Ngay Ở Khu Ly Tâm!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "3 sai lầm chết người khi đi map Space City trong Delta Force Operations và cách đọc góc, giữ đường rút lui mang đồ đỏ về an toàn!\n\n#tricklordeltaforce #deltaforce #spacecity #operations #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#spacecity",
+    "#operations",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ TỬ THẦN",
+        "title": "SPACE CITY QUÁ KHÓ!",
+        "sub": "90% người mới mất sạch bộ giáp chỉ trong 5 phút đầu",
+        "color": "#ff1744"
+      },
+      "narration": "Tại sao chín mươi phần trăm người mới vào Space City đều về tay trắng?"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAI LẦM SỐ 1",
+        "title": "LAO THẲNG VÀO GIỮA!",
+        "sub": "Khu Ly Tâm có tới 4 góc bắn chéo từ tầng trên!",
+        "color": "#ffe600"
+      },
+      "narration": "Sai lầm một: vừa vào đã lao thẳng vào giữa khu Ly Tâm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CÁCH FIX #1",
+        "name": "Đi Vòng Mép Ngoài 90 Giây",
+        "fx": "Để 2 team đầu bắn nhau sứt đầu trước rồi mới vào húp!",
+        "color": "#00e676",
+        "stat_pct": 95
+      },
+      "narration": "Hãy đi vòng mép ngoài chín mươi giây, để các đội khác bắn nhau trước."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAI LẦM SỐ 2",
+        "title": "KHÔNG NGHE CÒI RÚT!",
+        "sub": "Cửa rút Space City cực ít — đội phục kích đứng sẵn!",
+        "color": "#ff1744"
+      },
+      "narration": "Sai lầm hai: húp đầy balo rồi mới chạy ra cửa rút lui."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CÁCH FIX #2",
+        "name": "Bật Cần Gạt Rút Sớm!",
+        "fx": "Luôn chuẩn bị khói & kiểm tra 2 góc mái trước khi rút!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "Luôn ném lựu đạn khói và soi kỹ mái nhà trước khi kích hoạt rút."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAI LẦM SỐ 3",
+        "title": "THAM MỞ KÉT KHÔNG CHE!",
+        "sub": "Tiếng hack két vang khắp hành lang gọi cả map tới!",
+        "color": "#ffe600"
+      },
+      "narration": "Sai lầm ba: đứng hack két giữa hành lang không đóng cửa."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CÁCH FIX #3",
+        "name": "Đóng Cửa + Đặt Bẫy Cạnh Két",
+        "fx": "Nghe tiếng mở cửa là quay súng bắn trước 1 giây!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Đóng kín cửa phòng trước khi hack két để nghe rõ tiếng địch đẩy vào."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN SÚNG CHUẨN",
+        "title": "ƯU TIÊN SÚNG GỌN!",
+        "sub": "K416, Vector hoặc MP5 cực bá trong hành lang hẹp",
+        "color": "#00e5ff"
+      },
+      "narration": "Trong hành lang hẹp Space City, súng bắn nhanh cận chiến luôn có lợi thế."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CẢNH GIÁC CẦU NỐI",
+        "title": "SNIPER CANH CẦU!",
+        "sub": "Tuyệt đối không chạy đường thẳng qua cầu không khói!",
+        "color": "#ff1744"
+      },
+      "narration": "Tuyệt đối đừng bao giờ chạy thẳng qua cầu nối mà không ném khói."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO HÚP ĐỒ ĐỎ",
+        "title": "CẤT NGAY VÀO HÒM BẢO VỆ!",
+        "sub": "Húp được đồ đỏ nhét ngay Safe Box — chết vẫn lời!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhặt được đồ đỏ nhét ngay vào hòm bảo vệ là chắc kèo có lãi."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "THOÁT SPACE CITY!",
+        "color": "#00e676"
+      },
+      "narration": "Tránh đúng ba lỗi này, tỷ lệ rút lui thành công sẽ tăng gấp đôi."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỜI KHUYÊN VÀNG",
+        "title": "ĐỦ LÃI LÀ RÚT NGAY!",
+        "sub": "Tham thêm 1 két thường mất cả bộ đồ 2 triệu!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ kỹ: đủ một triệu là rút ngay, đừng tham thêm một két cuối."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MAP TIẾP THEO?",
+        "title": "ZERO DAM HAY BRAKKESH?",
+        "sub": "Comment map bạn hay chết nhất để mình làm giáo trình!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn hay bay màu ở map nào nhất? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo sống sót mỗi ngày!"
+    }
+  ]
+}
