@@ -110,16 +110,18 @@ def render_gunsmith_100d_v8(job: dict[str, Any]) -> dict[str, Any]:
                 off = round((idx * (usable / max(1, len(shots_in)))) % usable, 2)
 
             cam_fx = sh.get("cam_fx", "drift")
+            crop_bot = float(job.get("source_crop_bottom", 0.0))
+            pre_crop = f"crop=iw:ih*{1.0 - crop_bot:.3f}:0:0," if 0.01 <= crop_bot <= 0.40 else ""
             if cam_fx == "shake_hit":
                 sc_crop = (
-                    "scale=1160:2062:force_original_aspect_ratio=increase,"
+                    f"{pre_crop}scale=1160:2062:force_original_aspect_ratio=increase,"
                     "crop=1080:1920:"
                     "x='(iw-1080)/2 + if(lt(t,0.25), 24*sin(90*t)*(1-t/0.25), 0)':"
                     "y='(ih-1920)/2 + if(lt(t,0.25), 18*cos(85*t)*(1-t/0.25), 0)'"
                 )
             else:
                 sc_crop = (
-                    "scale=1140:2026:force_original_aspect_ratio=increase,"
+                    f"{pre_crop}scale=1140:2026:force_original_aspect_ratio=increase,"
                     "crop=1080:1920:"
                     "x='(iw-1080)/2 + 18*sin(2*PI*t/3.0)':"
                     "y='(ih-1920)/2 + 10*cos(2*PI*t/3.2)'"
@@ -130,7 +132,7 @@ def render_gunsmith_100d_v8(job: dict[str, Any]) -> dict[str, Any]:
                 [
                     ffmpeg_exe, "-y",
                     "-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", str(clip_path),
-                    "-vf", f"{sc_crop},eq=contrast=1.08:saturation=1.18:brightness=0.03,setsar=1,fps={fps},format=yuv420p",
+                    "-vf", f"{sc_crop},eq=contrast=1.06:saturation=1.22:brightness=0.14:gamma=1.42,setsar=1,fps={fps},format=yuv420p",
                     "-t", f"{seg_dur:.3f}", "-an",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
                     str(c_out),
