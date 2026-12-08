@@ -1,0 +1,230 @@
+{
+  "id": "df_b5_zero_dam_solo_route",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "GIÁO TRÌNH CHUỘT • DF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_01.jpg",
+    "kicker": "GIÁO TRÌNH CHUỘT SOLO",
+    "line1": "ĐƯỜNG RÚT BẤT TỬ",
+    "line2": "ZERO DAM 100%!",
+    "cta": "NÉ SẠCH ĐỘI GIÁP T6 3 TRIỆU!",
+    "sub": "ĐI SOLO KHÔNG SỢ CHẾT • MANG ĐẦY BALO VỀ AN TOÀN!",
+    "bang": "!!"
+  },
+  "title": "Giáo Trình Chuột Solo Zero Dam: Đường Rút Lui Bất Tử Né 100% Đội Giáp T6!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Lộ trình đi solo Zero Dam an toàn nhất cho dân làm chuột: chọn góc di chuyển ven bản đồ, đọc thời điểm giao tranh Admin và rút lui an toàn 100% không đụng độ đội giáp T6!\n\n#pithichlamchuot #deltaforce #zerodam #solo #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#zerodam",
+    "#solo",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SOLO ZERO DAM",
+        "title": "ĐƯỜNG RÚT BẤT TỬ!",
+        "sub": "Đi một mình vẫn mang đầy balo đồ xịn về nhà!",
+        "color": "#00e676"
+      },
+      "narration": "Đi solo Zero Dam sợ nhất đụng team ba giáp đỏ? Đi đúng đường này là né sạch!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGUYÊN TẮC 3 PHÚT ĐẦU",
+        "title": "TRÁNH XA TÒA ADMIN!",
+        "sub": "3 phút đầu là lúc 3 đội mạnh nhất lao vào chém nhau!",
+        "color": "#ff1744"
+      },
+      "narration": "Ba phút đầu tuyệt đối đừng bén mảng vào tòa Admin, để họ bắn nhau trước."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TUYẾN 1: VEN BỜ",
+        "name": "Bám Sát Rìa Tường Bản Đồ",
+        "fx": "Giảm 50% góc bị bắn lén từ phía sau lưng!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "Luôn đi sát mép tường bản đồ để sau lưng bạn không bao giờ có địch."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TUYẾN 2: HÚP RÌA",
+        "name": "Quét Thùng & Áo Khoác Rìa Map",
+        "fx": "Áo khoác thường rơi thẻ chìa khóa hàng triệu Tekniq!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Chăm lục áo khoác và balo ở khu rìa vì rất hay ra thẻ khóa triệu đô."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGHE TIẾNG SÚNG ĐỌC MAP",
+        "title": "ADMIN IM = CẨN THẬN!",
+        "sub": "Khi tiếng súng tòa Admin tắt là lúc đội thắng bắt đầu rút!",
+        "color": "#ff1744"
+      },
+      "narration": "Khi tiếng súng ở Admin vừa tắt, đó là lúc đội mạnh nhất bắt đầu chạy ra rút."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TUYẾN 3: ĐỔI GIỜ RÚT",
+        "name": "Rút Ở Phút Thứ 12-15!",
+        "fx": "Tránh hoàn toàn khung giờ kẹt xe ở cửa rút lui!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Hãy đợi qua phút mười hai hãy tiến về cửa rút để tránh đụng độ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VŨ KHÍ PHÒNG THÂN",
+        "title": "SÚNG GIẢM THANH!",
+        "sub": "Lỡ phải bắn bot cũng không gọi cả bản đồ tới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cố gắng gắn thêm cái giảm thanh rẻ tiền để giữ bí mật tuyệt đối."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CỬA RÚT CÓ ĐIỀU KIỆN",
+        "title": "CỬA KHÔNG BALO / TRẢ PHÍ!",
+        "sub": "Nếu nhặt được đồ đỏ nhét hòm, rút cửa không balo siêu lẹ!",
+        "color": "#ffe600"
+      },
+      "narration": "Nếu đồ quý đã nằm gọn trong hòm bảo vệ, cứ bỏ balo rút cửa phụ cực nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHẢN XẠ SỐNG CÒN",
+        "title": "THẤY ĐỊCH TRƯỚC -> ĐỨNG IM!",
+        "sub": "Đừng bắn nếu không chắc hạ gọn cả team 3 người!",
+        "color": "#ff1744"
+      },
+      "narration": "Thấy cả đội ba người đi qua, cứ nằm im trong bụi đừng dại nổ súng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MANG THEO 2 QUẢ KHÓI",
+        "title": "KHÓI LÀ BẢO HIỂM!",
+        "sub": "Bị bắn bất ngờ ném khói chân rồi chạy zích zắc!",
+        "color": "#00e676"
+      },
+      "narration": "Luôn mang ít nhất hai quả khói, bị bắn là ném ngay dưới chân rồi tẩu thoát."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SOLO BẤT TỬ!",
+        "color": "#00e676"
+      },
+      "narration": "Đi chuột thông minh không cần bắn giỏi vẫn giàu nhất phòng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KẾT QUẢ THỰC TẾ",
+        "title": "TỶ LỆ SỐNG TRÊN 80%!",
+        "sub": "Ổn định tích lũy vốn trước khi lên đồ T5-T6!",
+        "color": "#ffe600"
+      },
+      "narration": "Chỉ cần giữ tỷ lệ sống tám mươi phần trăm là kho đồ tăng vù vù."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ANH EM ĐI SOLO SAO?",
+        "title": "COMMENT TỶ LỆ SỐNG!",
+        "sub": "Tỷ lệ rút lui thành công ở Zero Dam của bạn là bao nhiêu?",
+        "color": "#00e5ff"
+      },
+      "narration": "Tỷ lệ sống sót ở Zero Dam của anh em bao nhiêu phần trăm? Comment nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học giáo trình chuột mỗi ngày!"
+    }
+  ]
+}
