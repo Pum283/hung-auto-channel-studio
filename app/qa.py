@@ -222,7 +222,7 @@ def run_qa_check(video_id: str) -> dict[str, Any]:
 
         # 2B. ANTI-SLIDESHOW: Visual Cut Density (>= 12 cuts & <= 3.5s/cut)
         items = script.get("shots") or script.get("beats") or script.get("scenes") or []
-        n_cuts = len(items)
+        n_cuts = len(items) + (1 if script.get("poster") else 0)
         avg_cut_sec = (dur / max(1, n_cuts)) if n_cuts else 99.0
         cuts_ok = n_cuts >= 12 and avg_cut_sec <= 3.5
         add_check(
@@ -232,6 +232,62 @@ def run_qa_check(video_id: str) -> dict[str, Any]:
             penalty=28,
             critical=True,
         )
+
+        # 2D. STRICT SOURCE DIVERSITY & ANTI-REUSE (Owner Law: <= 2 cuts/source/video, <= 5 uses/source/channel)
+        if items and isinstance(items[0], dict):
+            from collections import Counter
+            from app.db import get_conn
+
+            default_src = str(script.get("gameplay_clip") or "").strip()
+            shot_sources = [str(s.get("source_clip") or s.get("clip") or default_src).strip() for s in items]
+            shot_sources = [s for s in shot_sources if s]
+            if shot_sources:
+                counts = Counter(shot_sources)
+                max_in_video = max(counts.values())
+                distinct_cnt = len(counts)
+                max_vid_lim = int(policy.get("max_uses_per_source_in_video", 2))
+                max_ch_lim = int(policy.get("max_uses_per_source_in_channel", 5))
+                ch_id = str(rec.get("channel_id") or "")
+
+                # Track & check channel-wide source usage in SQLite
+                ch_over: list[str] = []
+                with get_conn() as conn:
+                    conn.execute(
+                        """CREATE TABLE IF NOT EXISTS source_usage_log (
+                            source_id TEXT NOT NULL,
+                            channel_id TEXT NOT NULL,
+                            video_id TEXT NOT NULL,
+                            uses_in_video INTEGER NOT NULL,
+                            PRIMARY KEY (source_id, channel_id, video_id)
+                        )"""
+                    )
+                    for src, cnt in counts.items():
+                        conn.execute(
+                            """INSERT INTO source_usage_log (source_id, channel_id, video_id, uses_in_video)
+                               VALUES (?, ?, ?, ?)
+                               ON CONFLICT(source_id, channel_id, video_id) DO UPDATE SET uses_in_video=excluded.uses_in_video""",
+                            (src, ch_id, video_id, cnt),
+                        )
+                        row = conn.execute(
+                            "SELECT COUNT(*) FROM source_usage_log WHERE source_id = ? AND channel_id = ?",
+                            (src, ch_id),
+                        ).fetchone()
+                        ch_uses = int(row[0] if row else 0)
+                        if ch_uses > max_ch_lim:
+                            ch_over.append(f"{Path(src).name} ({ch_uses}/{max_ch_lim})")
+
+                src_ok = (max_in_video <= max_vid_lim) and (len(ch_over) == 0)
+                detail = (
+                    f"{distinct_cnt} nguồn khác nhau | tối đa {max_in_video} lần/nguồn trong video (chuẩn <= {max_vid_lim})"
+                    + (f" | Vượt giới hạn kênh: {', '.join(ch_over)}" if ch_over else f" | Mọi nguồn <= {max_ch_lim} video/kênh")
+                )
+                add_check(
+                    "Đa dạng nguồn hình ảnh (Chống trùng Source)",
+                    src_ok,
+                    detail,
+                    penalty=30,
+                    critical=True,
+                )
 
         # 2C. ANTI-BLACK-VOID & REAL MOTION ENERGY
         sheet_path = vpath.with_name(f"{video_id}_qa_sheet.jpg")
