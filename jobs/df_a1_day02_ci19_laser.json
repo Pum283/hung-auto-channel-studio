@@ -1,0 +1,229 @@
+{
+  "id": "df_a1_day02_ci19_laser",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 02/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_df_laser.jpg",
+    "kicker": "NGÀY 02/100 • SÚNG ĐỘC LẠ",
+    "line1": "CI-19 60 VIÊN",
+    "line2": "KHÔNG GIẬT?!",
+    "cta": "CÓ MÃ CODE THẬT 100%!",
+    "sub": "VUA META TẦM TRUNG • SẤY NGUYÊN BĂNG KHÔNG RUNG!",
+    "bang": "!!"
+  },
+  "title": "Ngày 02/100 Súng Độc Lạ DF: CI-19 60 Viên Không Giật Như Tia Laser (Code Thật!)",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày build 100 cây súng độc lạ — Ngày 02/100: Khẩu CI-19 60 viên không giật cực êm!\n\nMÃ CODE WARFARE: 6HLOANO09MFFCME3G7LT2\nMÃ CODE OPERATIONS: 6HB69MS03VM284VA714K1\n\nCách nhập: Modify -> Loadouts -> Import -> Dán mã!\n#tricklordeltaforce #deltaforce #100ngaybuildsung #ci19 #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#100ngaybuildsung",
+    "#ci19",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 02/100 SÚNG ĐỘC LẠ",
+        "title": "CI-19 KHÔNG GIẬT!",
+        "sub": "Khẩu AR vua meta bắn xa như tia laser",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày hai trăm ngày súng độc lạ: CI-19 sáu mươi viên không giật!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO NÓ LÀ VUA META?",
+        "title": "ỔN ĐỊNH TUYỆT ĐỐI!",
+        "sub": "Sấy 50m không lệch tâm nhờ hệ thống trích khí mới",
+        "color": "#00e5ff"
+      },
+      "narration": "Chỉ cần lắp đúng bốn món này, CI-19 biến thành tia laser."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. TRÍCH KHÍ",
+        "name": "Newtype Stable Gas Block",
+        "fx": "Khóa cứng độ giật ngang khi sấy liên thanh!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Đầu tiên lắp trích khí Newtype Stable khóa chặt giật ngang."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NÒNG SÚNG",
+        "name": "Leviathan Long Barrel",
+        "fx": "Tăng tầm hiệu quả & vận tốc đạn cực khủng!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Tiếp theo gắn nòng dài Leviathan tăng tầm bắn xa tối đa."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TAY CẦM",
+        "name": "Bevel Foregrip + Compensator",
+        "fx": "Triệt tiêu hoàn toàn độ nảy tâm dọc!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "Thêm tay cầm Bevel và đầu nòng chống giật dọc cực êm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BĂNG ĐẠN",
+        "name": "Băng Trống 60 Viên!",
+        "fx": "Sấy gục nguyên đội 3 người không cần thay đạn!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Chốt hạ bằng băng trống sáu mươi viên xả sạch cả đội địch."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "TEST THỰC CHIẾN",
+        "title": "84 KILLS DỄ NHƯ CHƠI!",
+        "sub": "Đạn găm thẳng một điểm ở cự ly 50 mét!",
+        "color": "#00e676"
+      },
+      "narration": "Vào trận sấy thử năm mươi mét, đạn đi thẳng tắp một đường."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OPERATIONS CỰC NGON",
+        "title": "ĐỤC TAN GIÁP T5-T6!",
+        "sub": "Nạp đạn xuyên giáp là cân mọi giao tranh Zero Dam",
+        "color": "#ffe600"
+      },
+      "narration": "Cầm đi Operations nạp đạn vàng là đục tan mọi đội giáp khủng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE WARFARE (DỪNG COPY)",
+        "code": "6HLOANO09MFFCME3G7LT2",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Đây là mã code Warfare thật, bạn bấm dừng để lưu ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE OPERATIONS THẬT",
+        "code": "6HB69MS03VM284VA714K1",
+        "hint": "Cả 2 mã đã ghim đầy đủ ở phần Mô tả!"
+      },
+      "narration": "Còn đây là mã bản Operations, mình để sẵn dưới mô tả."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐIỂM ĐỘC LẠ",
+        "title": "9.8 / 10 VUA AR!",
+        "sub": "Độ giật thấp nhất nhóm súng trường tầm trung",
+        "color": "#ffe600"
+      },
+      "narration": "Chấm điểm chín phẩy tám trên mười, xứng danh vua súng trường."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA META CI-19!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm test thử một trận rồi về báo cảm giác nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 03/100 CHƠI GÌ?",
+        "title": "COMMENT TÊN SÚNG!",
+        "sub": "Khẩu độc lạ nào bạn muốn lên sóng ngày mai?",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày ba bạn muốn độ khẩu nào, comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ 100 NGÀY!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force theo dõi đủ trăm ngày!"
+    }
+  ]
+}
