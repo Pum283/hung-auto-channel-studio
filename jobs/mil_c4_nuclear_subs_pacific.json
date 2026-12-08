@@ -1,0 +1,231 @@
+{
+  "id": "mil_c4_nuclear_subs_pacific",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "UNDERSEA WARFARE BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool/c4_04.jpg",
+    "kicker": "UNDERSEA DOMINANCE • 2026",
+    "line1": "NUCLEAR SUBS",
+    "line2": "SMASH ARCTIC ICE!",
+    "cta": "VIRGINIA-CLASS AUKUS PACIFIC SURGE",
+    "sub": "GUAM • AUSTRALIA • PEARL HARBOR • BEAUFORT SEA",
+    "bang": "!!"
+  },
+  "title": "Silent Predators: U.S. Virginia-Class Nuclear Submarines Surge Across Pacific & Arctic!",
+  "niche": "us_military_defense_news",
+  "description": "U.S. Navy Undersea Warfare Briefing: Virginia-class nuclear fast-attack submarines USS Minnesota and USS Montana operating from Guam, Pearl Harbor, and Australia (AUKUS), plus U.S. nuclear subs surfacing straight through Arctic sea ice. Official DVIDS HD footage.",
+  "hashtags": [
+    "#usmilitary",
+    "#submarine",
+    "#usnavy",
+    "#aukus",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool/c4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SILENT SERVICE",
+        "title": "SUBS SMASH ARCTIC ICE!",
+        "sub": "U.S. nuclear subs patrol from the North Pole to Guam",
+        "color": "#00e5ff"
+      },
+      "narration": "Beneath the Arctic ice and Pacific waves, U.S. nuclear submarines are America's ultimate hidden edge."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AUKUS DEPLOYMENT",
+        "title": "USS MINNESOTA IN AUSTRALIA!",
+        "sub": "Virginia-class fast-attack sub strengthening Indo-Pacific",
+        "color": "#ffe600"
+      },
+      "narration": "Virginia-class attack submarine USS Minnesota just operated straight out of Australia under AUKUS."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. FORWARD BASE",
+        "name": "Guam & Pearl Harbor Hub",
+        "fx": "Forward-deployed SSNs cut Pacific transit time in half!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Forward-basing Virginia-class subs in Guam puts silent predators right at the Indo-Pacific edge."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ENDURANCE",
+        "name": "33-Year Nuclear Reactor",
+        "fx": "Never needs refueling — limited only by crew food!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Powered by a nuclear reactor built to last thirty three years, she never surfaces for fuel."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. FIREPOWER",
+        "name": "Tomahawks + Mk 48 Torpedoes",
+        "fx": "Strikes ships underwater & inland targets 1,000 mi away!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "She carries Mark forty eight heavyweight torpedoes and Tomahawk land-attack cruise missiles."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARCTIC CORRIDOR",
+        "title": "ICE-BREAKING HULL!",
+        "sub": "Reinforced sails punch straight through thick sea ice",
+        "color": "#ffe600"
+      },
+      "narration": "Reinforced sails punch straight through thick polar ice to control northern sea routes."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. STEALTH",
+        "name": "Pump-Jet Propulsor",
+        "fx": "Quieter than background ocean noise itself!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Her pump-jet propulsor runs quieter than the background noise of the ocean itself."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SURFACE FLEET FEAR",
+        "title": "CARRIER KILLER!",
+        "sub": "One undetected SSN can halt an entire enemy armada",
+        "color": "#ff1744"
+      },
+      "narration": "In war games, a single undetected nuclear submarine can paralyze an entire surface fleet."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED NETWORK",
+        "title": "AUKUS + NATO SUBS!",
+        "sub": "U.S., UK & Australia sharing undersea dominance",
+        "color": "#00e5ff"
+      },
+      "narration": "Through AUKUS and NATO, allied undersea forces are locking down vital chokepoints."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SPECIAL OPS",
+        "title": "SEAL LOCK-OUT CHAMBER!",
+        "sub": "Deploys Navy SEALs & undersea drones silently",
+        "color": "#ffe600"
+      },
+      "narration": "Virginia-class subs even feature lock-out trunks to deploy Navy SEALs and unmanned drones."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MULTI-DOMAIN",
+        "title": "SEA + SKY STRIKE!",
+        "sub": "Submarine Tomahawks clear radars for F-35s",
+        "color": "#00e676"
+      },
+      "narration": "On day one of any conflict, submarine Tomahawks blind enemy radars before jets arrive."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SILENT DOMINANCE!",
+        "color": "#00e5ff"
+      },
+      "narration": "Satellites track ships and jets, but nobody sees what moves silently below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "SUBS > CARRIERS?",
+        "sub": "Are nuclear submarines the true kings of sea war?",
+        "color": "#ffe600"
+      },
+      "narration": "Are nuclear attack submarines more decisive than aircraft carriers? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified global naval and undersea warfare briefs."
+    }
+  ]
+}
