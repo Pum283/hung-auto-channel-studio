@@ -237,6 +237,33 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             capture_output=True,
         )
         sfx_wav = build_sfx_track(sfx_events, total_duration, tmp_dir / "sfx_track.wav")
+        master_audio = tmp_dir / "master_audio.aac"
+        fade_out_st = max(0.0, total_duration - 0.8)
+        subprocess.run(
+            [
+                ffmpeg_exe, "-y",
+                "-i", str(voice_wav),
+                "-i", str(sfx_wav),
+                "-stream_loop", "-1", "-i", str(audio_assets["bgm"]),
+                "-filter_complex",
+                (
+                    "[0:a]highpass=f=85,equalizer=f=240:t=q:w=1:g=2.2,equalizer=f=3600:t=q:w=1.2:g=3.6,"
+                    "acompressor=threshold=-18dB:ratio=3:attack=5:release=60,volume=1.24,"
+                    "aformat=sample_rates=44100:channel_layouts=stereo[vox];"
+                    "[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.88[sfx];"
+                    f"[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={bgm_volume:.3f},"
+                    f"afade=t=in:st=0:d=0.35,afade=t=out:st={fade_out_st:.3f}:d=0.8[bgm];"
+                    "[vox][sfx][bgm]amix=inputs=3:duration=first:dropout_transition=2:normalize=0,"
+                    "alimiter=limit=0.95[aout]"
+                ),
+                "-map", "[aout]",
+                "-t", f"{total_duration:.3f}",
+                "-c:a", "aac", "-b:a", "192k",
+                str(master_audio),
+            ],
+            check=True,
+            capture_output=True,
+        )
 
         payload = {
             "poster_duration": poster_dur,
@@ -249,13 +276,15 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
 
         ff_err_log = tmp_dir / "ffmpeg_v9_err.log"
         with sync_playwright() as p:
-            browser = p.chromium.launch(
-                executable_path=browser_exe,
-                headless=True,
-                args=["--disable-gpu-sandbox", "--no-sandbox", "--disable-dev-shm-usage"],
-            )
+            launch_kwargs: dict[str, Any] = {
+                "headless": True,
+                "args": ["--no-sandbox", "--disable-dev-shm-usage"],
+            }
+            if browser_exe:
+                launch_kwargs["executable_path"] = browser_exe
+            browser = p.chromium.launch(**launch_kwargs)
             page = browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=1)
-            page.goto(OVERLAY_V9_PATH.as_uri(), wait_until="load")
+            page.goto(OVERLAY_V9_PATH.resolve().as_uri(), wait_until="load")
             page.evaluate("d => window.initVideo(d)", payload)
 
             # Save high-CTR 9:16 viral poster thumbnail from t=0.15s!
@@ -266,22 +295,11 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
                 ffmpeg_exe, "-y",
                 "-i", str(base_video),
                 "-f", "image2pipe", "-vcodec", "png", "-r", str(fps), "-i", "-",
-                "-i", str(voice_wav),
-                "-stream_loop", "-1", "-i", str(audio_assets["bgm"]),
-                "-i", str(sfx_wav),
-                "-filter_complex",
-                (
-                    f"[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[vout];"
-                    f"[2:a]volume=1.18,dynaudnorm=f=150:g=15[vo];"
-                    f"[3:a]volume={bgm_volume:.2f},afade=t=in:st=0:d=0.4,afade=t=out:st={max(0.5, total_duration-1.2):.2f}:d=1.2[bg];"
-                    f"[4:a]volume=0.88[sx];"
-                    f"[vo][bg][sx]amix=inputs=3:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.95[aout]"
-                ),
-                "-map", "[vout]", "-map", "[aout]",
-                "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", str(fps), "-pix_fmt", "yuv420p",
-                "-c:a", "aac", "-b:a", "192k",
-                "-t", f"{total_duration:.3f}",
-                "-movflags", "+faststart",
+                "-i", str(master_audio),
+                "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[vout]",
+                "-map", "[vout]", "-map", "2:a",
+                "-c:v", "libx264", "-preset", "fast", "-crf", "19",
+                "-c:a", "copy", "-shortest", "-movflags", "+faststart",
                 str(final_video_path),
             ]
             with ff_err_log.open("wb") as err_fp:
@@ -292,9 +310,15 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
                         t = frame_idx / fps
                         page.evaluate("t => window.renderAtTime(t)", t)
                         png_bytes = page.screenshot(type="png", omit_background=True)
-                        ff_proc.stdin.write(png_bytes)
+                        try:
+                            ff_proc.stdin.write(png_bytes)
+                        except BrokenPipeError:
+                            break
                 finally:
-                    ff_proc.stdin.close()
+                    try:
+                        ff_proc.stdin.close()
+                    except Exception:
+                        pass
                 rc = ff_proc.wait()
             browser.close()
 
