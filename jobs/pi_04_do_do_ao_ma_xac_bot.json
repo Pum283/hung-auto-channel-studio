@@ -1,0 +1,119 @@
+{
+  "id": "pi_04_do_do_ao_ma_xac_bot",
+  "engine": "weapon_versus_v7",
+  "channel_id": "yt_truyen_1",
+  "title": "Đừng Bao Giờ Bỏ Qua Xác Bot & Đồ Đỏ Ngáo Giá Trong Delta Force!",
+  "niche": "delta_force_loot_guide",
+  "description": "Mẹo Loot Của Dân Chuột #04 từ Pi Thích làm Chuột: Tại sao không bao giờ được bỏ qua xác Bot & cách tính giá trị theo từng ô balo (Value/Slot) để tránh ôm nhầm đồ đỏ cồng kềnh ngáo giá!\n\nMón đồ đỏ giá trị nhất bạn từng nhặt trong xác Bot là gì? Comment khoe ngay!\n\n#pithichlamchuot #deltaforce #dodo #xacbot #meodeltaforce #Shorts",
+  "hashtags": ["#pithichlamchuot", "#deltaforce", "#dodo", "#xacbot", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+24%",
+  "bgm_volume": 0.22,
+  "assets": {
+    "crate": "assets/delta_force_real/weapons/loot_crate.jpg",
+    "gold": "assets/delta_force_real/weapons/red_loot_gold.jpg"
+  },
+  "shots": [
+    {
+      "mode": "cover_hook",
+      "data": { "tag": "PI THÍCH LÀM CHUỘT • MẸO LOOT", "line1": "ĐỪNG BỎ QUA", "line2": "XÁC BOT & Ô BALO!", "img1": "crate", "name1": "XÁC BOT", "price1": "HAY RƠI THẺ TỪ", "img2": "gold", "name2": "ĐỒ 1 Ô", "price2": "LÃI CỰC CAO" },
+      "narration": "Đừng bao giờ chạy lướt qua xác Bot trong Delta Force!"
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "SỰ THẬT ÍT NGƯỜI BIẾT", "headline": "XÁC BOT RƠI THẺ ĐỎ!", "img": "crate", "note": "TÚI ÁO BOT CÓ THỂ CHỨA THẺ 2 TRIỆU", "accent": "#4ade80", "badge_bg": "#16a34a" },
+      "narration": "Túi áo của Bot vẫn có tỷ lệ rơi thẻ từ mở phòng trị giá hai triệu."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "QUY TẮC 3 GIÂY CỦA CHUỘT", "headline": "SOI NHANH TÚI ÁO", "img": "crate", "note": "CHỈ TỐN 2 GIÂY -> KHÔNG BỎ SÓT", "accent": "#ffe600", "badge_bg": "#d97706" },
+      "narration": "Chỉ tốn đúng hai giây bấm kiểm tra túi áo và balo của Bot."
+    },
+    {
+      "mode": "slot_value",
+      "data": {
+        "tag": "BẪY ĐỒ ĐỎ NGÁO GIÁ", "headline": "ĐỪNG CHỈ NHÌN MÀU ĐỎ!",
+        "img": "gold",
+        "slots": [
+          { "name": "ĐỒ TÍM 1 Ô", "val": "25K / Ô", "sub": "Gọn • Rất lời" },
+          { "name": "ĐỒ VÀNG 1 Ô", "val": "85K / Ô", "sub": "Cực kỳ ngon" },
+          { "name": "ĐỒ LỚN 9 Ô", "val": "18K / Ô", "sub": "Nặng • Bị hớ!", "bad": true }
+        ]
+      },
+      "narration": "Sai lầm thứ hai: thấy đồ màu cam hay đỏ to đùng là vơ vội."
+    },
+    {
+      "mode": "slot_value",
+      "data": {
+        "tag": "TOÁN HỌC Ô BALO (VALUE / SLOT)", "headline": "CHIA GIÁ CHO SỐ Ô!",
+        "slots": [
+          { "name": "VẬT PHẨM 1x1", "val": "90K / Ô", "sub": "Ưu tiên số 1" },
+          { "name": "VẬT PHẨM 1x2", "val": "45K / Ô", "sub": "Đáng nhặt" },
+          { "name": "VẬT PHẨM 3x3", "val": "16K / Ô", "sub": "Nên vứt bỏ!", "bad": true }
+        ]
+      },
+      "narration": "Dân chuột chuyên nghiệp luôn lấy giá bán chia cho số ô balo."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "BẪY CỒNG KỀNH", "headline": "CHIẾM 9 Ô NHƯNG RẺ!", "img": "crate", "note": "ĐỒ TO CHIẾM CHỖ -> MẤT TIỀN TRIỆU", "accent": "#ff204e", "badge_bg": "#dc2626" },
+      "narration": "Một món chín ô giá trăm rưỡi còn thua sáu món nhỏ một ô."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "KÉT AN TOÀN (SAFE BOX)", "headline": "NHÉT GÌ VÀO KÉT?", "img": "gold", "note": "CHỈ NHÉT ĐỒ 1-2 Ô GIÁ TRÊN 100K", "accent": "#ffe600", "badge_bg": "#ca8a04" },
+      "narration": "Két an toàn chống rơi chỉ dành cho thẻ từ và đồ nhỏ siêu đắt."
+    },
+    {
+      "mode": "slot_value",
+      "data": {
+        "tag": "ƯU TIÊN NHẶT KHI ĐẦY BALO", "headline": "THỨ TỰ XẾP ĐỒ CHUẨN",
+        "slots": [
+          { "name": "1. THẺ TỪ", "val": "500K+", "sub": "Nhét két ngay" },
+          { "name": "2. ĐẠN T4-T5", "val": "4K/VIÊN", "sub": "Bán cực nhanh" },
+          { "name": "3. SÚNG RÁC", "val": "6K / Ô", "sub": "Vứt ngay!", "bad": true }
+        ]
+      },
+      "narration": "Đạn tím và phụ kiện ngắm đôi khi còn đắt hơn cả khẩu súng."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "MẸO THÁO PHỤ KIỆN ĐẮT", "headline": "CHỈ LẤY ỐNG NGẮM!", "img": "crate", "note": "1 Ô NGẮM = 40K • KHỎI VÁC CẢ SÚNG", "accent": "#38bdf8", "badge_bg": "#0284c7" },
+      "narration": "Gặp súng địch quá nặng, tháo riêng ống ngắm và nòng giảm thanh."
+    },
+    {
+      "mode": "slot_value",
+      "data": {
+        "tag": "SO SÁNH 1 TRẬN LÀM CHUỘT", "headline": "BIẾT TÍNH Ô = LÃI GẤP ĐÔI",
+        "slots": [
+          { "name": "NHẶT BỪA", "val": "220K", "sub": "Đầy balo sớm", "bad": true },
+          { "name": "TÍNH Ô CHUẨN", "val": "680K", "sub": "Toàn đồ gọn đắt" },
+          { "name": "TRÚNG THẺ BOT", "val": "2.5 TRIỆU", "sub": "Đổi đời luôn!" }
+        ]
+      },
+      "narration": "Cùng một cái balo, biết tính giá mỗi ô giúp bạn lãi gấp ba."
+    },
+    {
+      "mode": "rat_verdict",
+      "data": { "tag": "QUY TẮC VÀNG DÂN CHUỘT", "line1": "SOI XÁC BOT", "line2": "CHỌN ĐỒ GỌN ĐẮT!", "img": "gold", "stamp": "LÃI GẤP 3 LẦN!", "col": "#4ade80" },
+      "narration": "Nhớ hai việc: luôn soi xác Bot và ưu tiên đồ nhỏ giá cao."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "CHIA SẺ CHIẾN TÍCH", "headline": "NHẶT ĐƯỢC GÌ NGON NHẤT?", "img": "gold", "note": "COMMENT MÓN ĐỒ ĐẮT NHẤT BẠN TỪNG NHẶT!", "accent": "#ffe600", "badge_bg": "#d97706" },
+      "narration": "Món đồ đắt nhất bạn từng nhặt trong xác Bot là gì? Comment khoe ngay!"
+    },
+    {
+      "mode": "cover_hook",
+      "data": { "tag": "PI THÍCH LÀM CHUỘT", "line1": "XÁC BOT", "line2": "MỎ VÀNG ẨN!", "img1": "crate", "name1": "SOI 2 GIÂY", "price1": "KHÔNG TỐN ĐẠN", "img2": "gold", "name2": "NHÉT KÉT", "price2": "LÃI CHẮC 100%" },
+      "narration": "Hai giây kiểm tra có thể đổi cả một trận cày cuốc vất vả."
+    },
+    {
+      "mode": "rat_verdict",
+      "data": { "tag": "4 VIDEO LÀM CHUỘT MỖI NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "PI THÍCH LÀM CHUỘT!", "img": "crate", "stamp": "CHUẨN DÂN CHUỘT!", "col": "#ffe600" },
+      "narration": "Đăng ký Pi Thích làm Chuột để nhận thêm mẹo làm giàu mỗi ngày!"
+    }
+  ]
+}
