@@ -1,0 +1,90 @@
+{
+  "id": "pi_02_k416_vs_aks74_sat_thuong",
+  "engine": "weapon_versus_v7",
+  "channel_id": "yt_truyen_1",
+  "title": "Súng Đắt Hơn Bắn Đau Hơn? SAI! Bảng Sát Thương Thật K416 vs AKS-74!",
+  "niche": "delta_force_weapon_duel",
+  "description": "Đàm Đạo Vũ Trang #02 từ Pi Thích làm Chuột: Nhiều người nghĩ cầm K416 đắt đỏ sẽ bắn đau hơn AKS-74 rẻ bèo — nhưng bảng chỉ số sát thương và tốc độ bắn thực tế trong Delta Force sẽ khiến bạn bất ngờ!\n\nBạn thích xả nhanh như K416 hay đầm tay giá rẻ như AKS-74? Comment bên dưới!\n\n#pithichlamchuot #deltaforce #k416 #aks74 #damdaovutrang #Shorts",
+  "hashtags": ["#pithichlamchuot", "#deltaforce", "#k416", "#aks74", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+24%",
+  "bgm_volume": 0.22,
+  "assets": {
+    "k416": "assets/delta_force_real/weapons/k416.png",
+    "aks74": "assets/delta_force_real/weapons/aks74_cutout.png"
+  },
+  "shots": [
+    {
+      "mode": "cover_hook",
+      "data": { "tag": "ĐÀM ĐẠO VŨ TRANG #02", "line1": "ĐẮT = ĐAU HƠN?", "line2": "SAI HOÀN TOÀN!", "img1": "k416", "name1": "K416 META", "price1": "ĐẮT GẤP 4", "img2": "aks74", "name2": "AKS-74", "price2": "GIÁ RẺ BÈO" },
+      "narration": "Bạn nghĩ khẩu K416 đắt gấp bốn lần sẽ bắn đau hơn AKS-74? Sai!"
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "CHỈ SỐ TỐC ĐỘ BẮN (RPM)", "metric": "TỐC ĐỘ BẮN (PHÁT / PHÚT)", "name1": "K416", "val1": "880", "pct1": 94, "col1": "#ffe600", "name2": "AKS-74", "val2": "533", "pct2": 58, "col2": "#38bdf8", "img1": "k416", "img2": "aks74" },
+      "narration": "K416 thắng tuyệt đối tốc độ bắn với tám trăm tám mươi phát mỗi phút."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "SỰ THẬT GÂY SỐC • SÁT THƯƠNG", "metric": "SÁT THƯƠNG MỖI VIÊN ĐẠN", "name1": "K416", "val1": "31", "pct1": 74, "col1": "#ff204e", "name2": "AKS-74", "val2": "39", "pct2": 94, "col2": "#4ade80", "img1": "k416", "img2": "aks74" },
+      "narration": "Nhưng tính riêng từng viên, AKS-74 lại bắn đau hơn K416 rõ rệt!"
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "PHÂN TÍCH AKS-74 • SÚNG QUỐC DÂN", "headline": "VIÊN NÀO THẤM VIÊN ĐÓ", "img": "aks74", "note": "SÁT THƯƠNG 39 • RẺ NHƯ CHO", "accent": "#4ade80", "badge_bg": "#16a34a" },
+      "narration": "AKS-74 bắn chậm nhưng đầm, cực dễ kiểm soát cho người mới."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "PHÂN TÍCH K416 • MÁY CÀY TẦM GẦN", "headline": "VUA ĐẤU TRONG NHÀ", "img": "k416", "note": "880 RPM -> XẢ TAN GIÁP TRONG 0.4S", "accent": "#ffe600", "badge_bg": "#d97706" },
+      "narration": "Còn K416 sinh ra để đấu tầm gần nhờ tốc độ xả đạn kinh hoàng."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "CHI PHÍ ĐỘ SÚNG HOÀN CHỈNH", "metric": "TIỀN ĐỘ FULL PHỤ KIỆN", "name1": "K416 FULL", "val1": "550K", "pct1": 96, "col1": "#ff204e", "name2": "AKS-74", "val2": "130K", "pct2": 26, "col2": "#4ade80", "img1": "k416", "img2": "aks74" },
+      "narration": "Độ full K416 ngốn nửa triệu, còn AKS-74 chỉ hơn trăm nghìn."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "YẾU TỐ QUYẾT ĐỊNH THẮNG THUA", "metric": "ĐẠN XUYÊN GIÁP T4 QUAN TRỌNG HƠN!", "name1": "SÚNG ĐẮT+ĐẠN RẺ", "val1": "THUA", "pct1": 30, "col1": "#ff204e", "name2": "AKS-74 + ĐẠN T4", "val2": "THẮNG", "pct2": 95, "col2": "#4ade80", "img1": "k416", "img2": "aks74" },
+      "narration": "Cầm K416 mà bắn đạn xanh vẫn thua đứt AKS-74 nạp đạn T4."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "LỜI KHUYÊN CỦA DÂN CHUỘT", "headline": "TIẾT KIỆM TIỀN SÚNG!", "img": "aks74", "note": "DỒN TIỀN MUA ĐẠN TÍM / VÀNG", "accent": "#38bdf8", "badge_bg": "#0284c7" },
+      "narration": "Bí kíp làm chuột: súng rẻ nhưng đạn bắt buộc phải xịn."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "TẦM BẮN HIỆU QUẢ", "metric": "CỰ LY GIAO TRANH TỐI ƯU", "name1": "K416", "val1": "< 30M", "pct1": 62, "col1": "#ffe600", "name2": "AKS-74", "val2": "30-60M", "pct2": 86, "col2": "#4ade80", "img1": "k416", "img2": "aks74" },
+      "narration": "Vào tòa Admin chọn K416, còn bắn tầm trung ngoài trời AKS-74 cực ổn."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "TỶ SUẤT RỦI RO KHI CHẾT", "headline": "THUA KHÔNG XÓT VÍ!", "img": "aks74", "note": "1 KHẨU K416 = MUA ĐƯỢC 4 KHẨU AKS", "accent": "#4ade80", "badge_bg": "#16a34a" },
+      "narration": "Mất một khẩu K416 đủ tiền mua bốn khẩu AKS-74 đi cày lại."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "CHẤM ĐIỂM HIỆU NĂNG / GIÁ", "metric": "HIỆU QUẢ CÀY TIỀN ZERO DAM", "name1": "K416", "val1": "8.0", "pct1": 80, "col1": "#ffe600", "name2": "AKS-74", "val2": "9.5", "pct2": 95, "col2": "#4ade80", "img1": "k416", "img2": "aks74" },
+      "narration": "Về hiệu quả cày tiền, AKS-74 xứng đáng chín rưỡi trên mười."
+    },
+    {
+      "mode": "rat_verdict",
+      "data": { "tag": "CHỐT HẠ ĐÀM ĐẠO VŨ TRANG", "line1": "ĐẠN XỊN THẮNG", "line2": "KHÔNG PHẢI SÚNG ĐẮT!", "img": "aks74", "stamp": "SÚNG RẺ VẪN GÁNH!", "col": "#4ade80" },
+      "narration": "Nhớ kỹ: trong Delta Force, đạn quyết định sát thương chứ không phải giá súng."
+    },
+    {
+      "mode": "cover_hook",
+      "data": { "tag": "BÌNH CHỌN NGAY", "line1": "K416 HAY", "line2": "AKS-74?!", "img1": "k416", "name1": "K416", "price1": "880 RPM", "img2": "aks74", "name2": "AKS-74", "price2": "39 DMG" },
+      "narration": "Bạn chọn xả nhanh K416 hay bắn thấm giá rẻ AKS-74?"
+    },
+    {
+      "mode": "rat_verdict",
+      "data": { "tag": "PI THÍCH LÀM CHUỘT", "line1": "ĐĂNG KÝ NGAY", "line2": "ĐỂ KHÔNG BỊ HỚ TIỀN!", "img": "k416", "stamp": "ĐĂNG KÝ NGAY!", "col": "#ffe600" },
+      "narration": "Đăng ký Pi Thích làm Chuột để xem tập giải mã vũ khí tiếp theo!"
+    }
+  ]
+}
