@@ -1,0 +1,229 @@
+{
+  "id": "df_b4_zero_dam_morse_safe",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "MẸO HÚP ĐỒ ĐỎ • CHUỘT DF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_03.jpg",
+    "kicker": "BÍ KÍP LÀM CHUỘT ZERO DAM",
+    "line1": "HACK KÉT MORSE",
+    "line2": "HÚP ĐỒ ĐỎ 20 GIÂY!",
+    "cta": "KHÔNG CẦN BẮN NHAU VẪN GIÀU!",
+    "sub": "TRẠM BIẾN ÁP ZERO DAM • HÚP ĐỒ NHÉT HÒM RỒI CHUỒN!",
+    "bang": "!!"
+  },
+  "title": "Mẹo Làm Chuột Zero Dam: Hack Két Mã Morse Trạm Biến Áp Húp Đồ Đỏ Trong 20 Giây!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Giáo trình làm chuột Zero Dam: Cách chạy nhanh vào Trạm Biến Áp (Major Substation), nghe và nhập mã Morse mở két lấy đồ đỏ/vàng nhét Safe Box trong đúng 20 giây!\n\n#pithichlamchuot #deltaforce #zerodam #lamchuot #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#zerodam",
+    "#lamchuot",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÍ KÍP HÚP KÉT NHANH",
+        "title": "KÉT MORSE ZERO DAM!",
+        "sub": "Trạm Biến Áp có két đồ đỏ ít người để ý đầu trận!",
+        "color": "#ffe600"
+      },
+      "narration": "Dân làm chuột Zero Dam muốn giàu nhanh thì phải thuộc lòng két Trạm Biến Áp!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BƯỚC 1: SPRINT THẲNG",
+        "title": "SPAWN NAM CHẠY NGAY!",
+        "sub": "Cất súng chạy tay không để đến trước địch 10 giây!",
+        "color": "#00e676"
+      },
+      "narration": "Vừa vào trận ở góc nam, cất súng chạy tay không thẳng tới Trạm Biến Áp."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 2: HACK KÉT",
+        "name": "Bấm Hack Két Tại Tầng 1",
+        "fx": "Mất đúng 15-20 giây — luôn đóng kín cửa trước khi hack!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "Vào phòng đóng kín cửa rồi bấm hack két ngay, chỉ mất hai mươi giây."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BƯỚC 3: CANH BƯỚC CHÂN",
+        "title": "NGHE TIẾNG ĐẨY LÀ NÉ!",
+        "sub": "Đừng cố đọ súng với đội T6 — húp xong là té ngay!",
+        "color": "#ff1744"
+      },
+      "narration": "Tai luôn căng nghe tiếng bước chân, thấy đội giáp to tới là đổi góc."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 4: CẤT ĐỒ ĐỎ",
+        "name": "Nhét Ngay Vào Hòm Bảo Vệ!",
+        "fx": "Vào hòm là chắc kèo lời to kể cả có bị bắn gục!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Mở két thấy đồ vàng đồ đỏ nhét thẳng vào hòm bảo vệ ngay lập tức."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TRANG BỊ TỐI THIỂU",
+        "title": "CHỈ CẦN BALO + G18!",
+        "sub": "Chi phí đi trận dưới 50K — lãi gấp 20 lần vốn!",
+        "color": "#00e676"
+      },
+      "narration": "Đi bài này chỉ cần balo và khẩu súng phụ rẻ tiền dưới năm mươi nghìn."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHỐNG BỊ ÚP SỌT",
+        "title": "NHẢY CỬA SỔ RA SAU!",
+        "sub": "Đừng bao giờ chạy ngược ra cửa chính vừa vào!",
+        "color": "#00e5ff"
+      },
+      "narration": "Húp xong nhảy ngay cửa sổ phía sau, đừng chạy ngược ra cửa chính."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỘ TRÌNH THỨ HAI",
+        "title": "GHÉ THÊM NHÀ KHO!",
+        "sub": "Húp thêm 3 thùng linh kiện rồi đi thẳng ra cửa rút",
+        "color": "#ffe600"
+      },
+      "narration": "Tiện đường ghé qua nhà kho nhặt thêm vài món linh kiện đắt tiền."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC VÀNG",
+        "title": "KHÔNG BẮN BOT LỘ VỊ TRÍ!",
+        "sub": "Dùng dao xử bot để giữ im lặng 100%!",
+        "color": "#ff1744"
+      },
+      "narration": "Gặp bot dọc đường rút dao xử gọn để không lộ tiếng súng cho địch."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TỔNG THU NHẬP",
+        "title": "500K - 2 TRIỆU / TRẬN!",
+        "sub": "Mỗi trận chỉ tốn 6 phút — cày tiền cực nhàn!",
+        "color": "#00e676"
+      },
+      "narration": "Một vòng chuột chuẩn chỉ tốn sáu phút mà thu về cả triệu Tekniq."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHUỘT GIÀU ZERO DAM!",
+        "color": "#00e676"
+      },
+      "narration": "Áp dụng đúng bài này là kho đồ của bạn lúc nào cũng rủng rỉnh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÍ QUYẾT CUỐI",
+        "title": "KIÊN NHẪN LÀ VUA!",
+        "sub": "Chờ 30 giây ở bụi cửa rút còn hơn mất cả balo!",
+        "color": "#ffe600"
+      },
+      "narration": "Gần cửa rút nhớ núp bụi quan sát ba mươi giây rồi hãy chạy ra."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN HÚP ĐƯỢC GÌ?",
+        "title": "COMMENT MÓN ĐỎ XỊN NHẤT!",
+        "sub": "Món đồ đỏ đắt nhất bạn từng nhặt ở Zero Dam là gì?",
+        "color": "#00e5ff"
+      },
+      "narration": "Món đồ đỏ đắt nhất bạn từng húp ở Zero Dam là gì? Comment khoe ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học mẹo cày tiền mỗi ngày!"
+    }
+  ]
+}
