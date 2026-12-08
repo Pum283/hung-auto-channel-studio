@@ -253,7 +253,7 @@ def run_qa_check(video_id: str) -> dict[str, Any]:
                 ch_over: list[str] = []
                 with get_conn() as conn:
                     conn.execute(
-                        """CREATE TABLE IF NOT EXISTS source_usage_log (
+                        """CREATE TABLE IF NOT EXISTS qa_source_usage (
                             source_id TEXT NOT NULL,
                             channel_id TEXT NOT NULL,
                             video_id TEXT NOT NULL,
@@ -263,13 +263,13 @@ def run_qa_check(video_id: str) -> dict[str, Any]:
                     )
                     for src, cnt in counts.items():
                         conn.execute(
-                            """INSERT INTO source_usage_log (source_id, channel_id, video_id, uses_in_video)
+                            """INSERT INTO qa_source_usage (source_id, channel_id, video_id, uses_in_video)
                                VALUES (?, ?, ?, ?)
                                ON CONFLICT(source_id, channel_id, video_id) DO UPDATE SET uses_in_video=excluded.uses_in_video""",
                             (src, ch_id, video_id, cnt),
                         )
                         row = conn.execute(
-                            "SELECT COUNT(*) FROM source_usage_log WHERE source_id = ? AND channel_id = ?",
+                            "SELECT COUNT(*) FROM qa_source_usage WHERE source_id = ? AND channel_id = ?",
                             (src, ch_id),
                         ).fetchone()
                         ch_uses = int(row[0] if row else 0)
