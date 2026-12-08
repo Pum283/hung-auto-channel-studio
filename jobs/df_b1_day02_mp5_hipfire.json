@@ -1,0 +1,229 @@
+{
+  "id": "df_b1_day02_mp5_hipfire",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 02/100 • SÚNG \"MẤT DẠY\"",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_pi_rat.jpg",
+    "kicker": "NGÀY 02/100 • SÚNG \"MẤT DẠY\"",
+    "line1": "MP5 50 VIÊN",
+    "line2": "SẤY KHÔNG NGẮM!",
+    "cta": "RẺ BÈO ĐỤC ĐỘI GIÁP T6!",
+    "sub": "BĂNG TRỐNG 50 VIÊN + ĐẠN RIP BẮN CHÂN • CÓ CODE THẬT!",
+    "bang": "?!"
+  },
+  "title": "Ngày 02/100 Súng \"Mất Dạy\" DF: MP5 50 Viên Sấy Không Cần Ngắm Bay Giáp T6!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF — Ngày 02/100: MP5 50 viên Hip-Fire không cần ngắm + đạn RIP bắn chân siêu cay cú!\n\nMÃ CODE OPERATIONS: MP5 Submachine Gun-Operations-6HOHFOC06CIU2VUUHS0T8\nMÃ CODE WARFARE: MP5 Submachine Gun-Warfare-6HLOBU009MFFCME3G7LT2\n\n#pithichlamchuot #deltaforce #100ngaysungmatday #mp5 #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#100ngaysungmatday",
+    "#mp5",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 02/100 SÚNG \"MẤT DẠY\"",
+        "title": "MP5 KHÔNG CẦN NGẮM!",
+        "sub": "Vừa chạy vừa sấy 50 viên thẳng vào chân địch!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày hai trăm ngày súng mất dạy: MP5 năm mươi viên sấy không cần ngắm!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VÌ SAO CỰC KHÓ CHỊU?",
+        "title": "TÂM HIP-FIRE BÉ TÍ!",
+        "sub": "Địch chưa kịp bật ngắm đã ăn trọn nửa băng đạn!",
+        "color": "#ffe600"
+      },
+      "narration": "Địch còn đang giơ tâm ngắm lên thì bạn đã sấy gục từ đời nào."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG & LASER",
+        "name": "Tactical Barrel + Laser Đỏ",
+        "fx": "Thu nhỏ tâm bắn không ngắm xuống mức tối đa!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Lắp nòng chiến thuật kèm laser đỏ để thu nhỏ tâm bắn hông tối đa."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. BĂNG ĐẠN",
+        "name": "Băng Trống 50 Viên!",
+        "fx": "Xả liên thanh không ngưng giữa hành lang Admin!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Linh hồn của sự mất dạy: băng trống năm mươi viên xả không cần dừng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TAY CẦM",
+        "name": "Resonant Ergonomic Grip",
+        "fx": "Vừa lạng lách nhảy cửa vừa giữ đạn gom cực chặt!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "Thêm tay cầm Resonant để vừa nhảy qua cửa vừa sấy vẫn gom."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. ĐẠN CHUỘT",
+        "name": "Đạn 9x19mm RIP (Bắn Chân!)",
+        "fx": "Giáp 3 triệu cũng vô dụng khi ăn đạn vào ống đồng!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Nạp đạn RIP nhắm thẳng vào chân, bỏ qua hoàn toàn giáp T6 ba triệu."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHI PHÍ DÂN CHUỘT",
+        "title": "SIÊU RẺ DỄ NUÔI!",
+        "sub": "Chết không tiếc • Thắng húp nguyên bộ đồ đỏ!",
+        "color": "#00e676"
+      },
+      "narration": "Bộ súng giá siêu mềm, thua chẳng xót mà thắng là giàu to."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GÓC NÚP TỦ",
+        "title": "CẦU THANG & CỬA HẸP!",
+        "sub": "Đợi địch mở cửa là nhảy ra sấy hông không cho thở!",
+        "color": "#ffe600"
+      },
+      "narration": "Cứ núp cầu thang hẹp, nghe bước chân là lao ra sấy hông."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE MP5 OPERATIONS",
+        "code": "MP5 Submachine Gun-Operations-6HOHFOC06CIU2VUUHS0T8",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Bấm dừng lưu ngay mã MP5 Operations thật này nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE MP5 WARFARE",
+        "code": "MP5 Submachine Gun-Warfare-6HLOBU009MFFCME3G7LT2",
+        "hint": "Cả 2 mã đã ghim đủ dưới Mô tả video!"
+      },
+      "narration": "Mã Warfare mình cũng để sẵn dưới mô tả để copy."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ CAY CÚ",
+        "title": "9.7 / 10 ĐẬP PHÍM!",
+        "sub": "Cực hợp cho anh em thích lối chơi chuột tốc độ cao",
+        "color": "#ff1744"
+      },
+      "narration": "Chấm độ cay cú chín phẩy bảy trên mười cho dân chuột."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHUẨN CHUỘT MP5!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm test ngay một trận Zero Dam là nghiện liền."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 03/100 LÀM KHẨU NÀO?",
+        "title": "S12K HAY VECTOR?!",
+        "sub": "Comment khẩu mất dạy tiếp theo bạn muốn xem!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày ba làm shotgun S12K hay Vector? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột theo dõi đủ trăm ngày!"
+    }
+  ]
+}
