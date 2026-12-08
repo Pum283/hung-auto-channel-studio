@@ -1,0 +1,100 @@
+{
+  "id": "v5_df_02_14_diem_spawn_zero_dam",
+  "engine": "cinema_v4",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "persona": "delta_force",
+  "watermark": "TRÍCK LỎR DELTA FORCE",
+  "title": "14 Điểm Hồi Sinh Zero Dam: 3 Tuyến Đường Húp Đồ Đỏ Trước Đội Giáp T6!",
+  "niche": "delta_force_gaming",
+  "description": "Bản đồ chiến thuật Zero Dam thực tế từ Viện Nghiên Cứu Tríck Lỏr: Hiểu rõ 14 điểm hồi sinh trong 45 giây đầu để đoán chính xác hướng di chuyển của đội địch, tới két Admin sớm hơn 15 giây và rút lui an toàn!\n\nĐiểm hồi sinh nào ở Zero Dam khiến bạn dễ 'bay màu' sớm nhất? Comment bên dưới nhé!\n\n#tricklordeltaforce #deltaforce #zerodam #meodeltaforce #Shorts",
+  "hashtags": ["#tricklordeltaforce", "#deltaforce", "#zerodam", "#deltaforcevn", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+20%",
+  "accent_color": "#FFE600",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "media": "delta_force", "cam_fx": "shake_hit", "flash": true,
+      "overlay": "hook_banner",
+      "data": { "tag": "BẢN ĐỒ CHIẾN THUẬT ZERO DAM", "line1": "14 ĐIỂM SPAWN", "line2": "30 GIÂY ĐẦU SỐNG CÒN!" },
+      "narration": "Tại sao vào Zero Dam chưa đầy một phút bạn đã bị phục kích?"
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "zerodam_map",
+      "data": { "title": "14 ĐIỂM HỒI SINH CỐ ĐỊNH ZERO DAM", "p1": "ĐỌC VỊ ĐỊCH 30S ĐẦU" },
+      "narration": "Vì Zero Dam chỉ có đúng 14 điểm hồi sinh cố định theo quy luật."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp",
+      "overlay": "mascot_react",
+      "data": { "side": "right", "bubble": "Thuộc 3 tuyến này, khỏi sợ bị bắn sau lưng." },
+      "narration": "Thuộc lòng ba quy tắc này, bạn luôn đón đầu được mọi đội địch."
+    },
+    {
+      "media": "delta_force", "cam_fx": "shake_hit", "flash": true,
+      "overlay": "tactical_callout",
+      "data": { "big": "QUY TẮC 1", "sub": "SPAWN TÂY -> CHẶN CẦU TRẠM BIẾN ÁP", "color": "#4ade80" },
+      "narration": "Quy tắc một: xuất phát phía Tây thì chạy thẳng chặn cầu Trạm Biến Áp."
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "zerodam_map",
+      "data": { "title": "TUYẾN 1: SPAWN TÂY -> KÉT ADMIN", "p1": "SPAWN TÂY (22s)" },
+      "narration": "Đội kế bên chắc chắn phải đi qua cổ chai này trong 25 giây đầu."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp",
+      "overlay": "tactical_callout",
+      "data": { "big": "QUY TẮC 2", "sub": "SPAWN ĐÔNG -> LAO THẲNG HẦM ADMIN", "color": "#ffe600" },
+      "narration": "Quy tắc hai: xuất phát góc Đông thì phi thẳng cửa hầm khu Admin."
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift", "flash": true,
+      "overlay": "notif_toast",
+      "data": { "icon": "!", "app": "CẢNH BÁO BOSS SAEED", "msg": "Nghe tiếng còi báo động -> Boss đang ở tòa Đông, cẩn thận!", "color": "#ff204e" },
+      "narration": "Bạn tới két đồ đỏ sớm hơn 15 giây nhưng nhớ nghe tiếng Boss Saeed."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp",
+      "overlay": "tactical_callout",
+      "data": { "big": "QUY TẮC 3", "sub": "PHÚT THỨ 10 -> ĐỌC VỊ CỬA RÚT LUI", "color": "#38bdf8" },
+      "narration": "Quy tắc ba: đúng phút thứ mười, mọi đội đều dồn về cửa rút lui."
+    },
+    {
+      "media": "delta_force", "cam_fx": "slow_mo",
+      "overlay": "zerodam_map",
+      "data": { "title": "TUYẾN RÚT AN TOÀN TRÁNH ĐỘI CAMP", "p1": "QUÉT GÓC TRƯỚC 90M" },
+      "narration": "Trước khi bấm kích hoạt rút lui, luôn ném khói và quét góc 90 mét."
+    },
+    {
+      "split_media": ["delta_force", "delta_force"],
+      "flash": true,
+      "overlay": "split_labels",
+      "data": { "top_label": "❌ CHẠY THẲNG CỬA CHÍNH -> BAY MÀU", "bot_label": "✅ ĐỌC SPAWN + QUÉT GÓC -> MANG ĐỒ ĐỎ VỀ" },
+      "narration": "Chạy thẳng thì làm bia tập bắn. Đọc đúng bản đồ là mang đồ đỏ về."
+    },
+    {
+      "media": "delta_force", "cam_fx": "drift",
+      "overlay": "mascot_react",
+      "data": { "side": "left", "bubble": "Lưu video kẻo vào trận lại quên mất góc spawn!" },
+      "narration": "Lưu ngay video này để trước khi vào Zero Dam mở ra xem lại."
+    },
+    {
+      "media": "delta_force", "cam_fx": "shake_hit", "flash": true,
+      "overlay": "stamp_verdict",
+      "mascot_corner": "right",
+      "data": { "stamp": "HÚP TRƯỚC ĐỘI T6!", "color": "#4ade80", "rot": -7 },
+      "narration": "Hẹn gặp bạn ở cửa rút lui với ba lô chật cứng đồ đỏ."
+    },
+    {
+      "media": "delta_force", "cam_fx": "speed_ramp",
+      "overlay": "hook_banner",
+      "mascot_corner": "left",
+      "data": { "tag": "4 VIDEO CHIẾN THUẬT / NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "TRÍCK LỎR DELTA FORCE!" },
+      "narration": "Đăng ký Tríck Lỏr Delta Force để làm chủ mọi bản đồ!"
+    }
+  ]
+}
