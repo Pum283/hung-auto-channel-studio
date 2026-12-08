@@ -57,11 +57,13 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
     if len(shots_in) < 12:
         raise ValueError(f"viral_poster_v9 requires >= 12 rapid cuts (got {len(shots_in)})")
 
-    clip_rel = job.get("gameplay_clip") or ""
-    clip_path = PROJECT_ROOT / clip_rel
-    if not clip_path.exists():
-        raise FileNotFoundError(f"Exact gun gameplay clip missing: {clip_path}")
-    clip_dur = max(10.0, probe_video_duration(clip_path, ffmpeg_exe))
+    default_clip_rel = job.get("gameplay_clip") or ""
+    default_clip_path = (PROJECT_ROOT / default_clip_rel) if default_clip_rel else None
+    if default_clip_path and not default_clip_path.exists():
+        raise FileNotFoundError(f"Default gameplay clip missing: {default_clip_path}")
+    clip_dur_cache: dict[str, float] = {}
+    if default_clip_path:
+        clip_dur_cache[str(default_clip_path)] = max(8.0, probe_video_duration(default_clip_path, ffmpeg_exe))
 
     poster_cfg = dict(job.get("poster") or {})
     cover_rel = poster_cfg.get("image") or ""
@@ -150,42 +152,75 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             )
             voice_segments.append(seg_wav)
 
+            # Support per-shot distinct real source_clip (anti-reuse rule: max 1-2 cuts per source!)
+            sh_clip_rel = sh.get("source_clip") or default_clip_rel
+            sh_clip_path = PROJECT_ROOT / sh_clip_rel
+            if not sh_clip_path.exists():
+                raise FileNotFoundError(f"Shot {idx} source_clip missing: {sh_clip_path}")
+            if str(sh_clip_path) not in clip_dur_cache:
+                clip_dur_cache[str(sh_clip_path)] = max(4.0, probe_video_duration(sh_clip_path, ffmpeg_exe))
+            sh_clip_dur = clip_dur_cache[str(sh_clip_path)]
+
             if "clip_offset" in sh:
-                off = float(sh["clip_offset"]) % max(1.0, clip_dur - seg_dur - 0.5)
+                off = float(sh["clip_offset"]) % max(0.5, sh_clip_dur - seg_dur - 0.3)
             else:
-                usable = max(1.0, clip_dur - seg_dur - 1.5)
+                usable = max(0.5, sh_clip_dur - seg_dur - 1.0)
                 off = round((idx * (usable / max(1, len(shots_in)))) % usable, 2)
 
-            cam_fx = sh.get("cam_fx", "drift")
-            if cam_fx == "shake_hit":
-                sc_crop = (
-                    f"{pre_crop}scale=1160:2062:force_original_aspect_ratio=increase,"
-                    "crop=1080:1920:"
-                    "x='(iw-1080)/2 + if(lt(t,0.25), 24*sin(90*t)*(1-t/0.25), 0)':"
-                    "y='(ih-1920)/2 + if(lt(t,0.25), 18*cos(85*t)*(1-t/0.25), 0)'"
+            # Sharp framing mode: avoid destructive heavy zoom!
+            # 'fit_sharp' keeps 100% of a wide 16:9 military/weapon frame razor-sharp over a tasteful blurred backdrop.
+            # 'clean_fill' uses minimal <= 1.03x zoom so details stay crisp.
+            framing = sh.get("framing") or job.get("framing") or "clean_fill"
+            sh_crop_bot = float(sh.get("source_crop_bottom", crop_bot))
+            sh_pre_crop = f"crop=iw:ih*{1.0 - sh_crop_bot:.3f}:0:0," if 0.01 <= sh_crop_bot <= 0.40 else ""
+            c_out = tmp_dir / f"clip_{idx:02d}.mp4"
+            if framing == "fit_sharp":
+                vf_complex = (
+                    f"[0:v]{sh_pre_crop}split=2[bg0][fg0];"
+                    f"[bg0]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=24,eq=brightness=-0.12:saturation=1.15[bg];"
+                    f"[fg0]scale=1080:-2:flags=lanczos,eq=contrast=1.14:saturation=1.24:brightness=0.04,unsharp=5:5:0.8:5:5:0.0[fg];"
+                    f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,fps={fps},format=yuv420p[v]"
+                )
+                subprocess.run(
+                    [
+                        ffmpeg_exe, "-y",
+                        "-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", str(sh_clip_path),
+                        "-filter_complex", vf_complex, "-map", "[v]",
+                        "-t", f"{seg_dur:.3f}", "-an",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                        str(c_out),
+                    ],
+                    check=True,
+                    capture_output=True,
                 )
             else:
-                sc_crop = (
-                    f"{pre_crop}scale=1140:2026:force_original_aspect_ratio=increase,"
-                    "crop=1080:1920:"
-                    "x='(iw-1080)/2 + 18*sin(2*PI*t/3.0)':"
-                    "y='(ih-1920)/2 + 10*cos(2*PI*t/3.2)'"
+                cam_fx = sh.get("cam_fx", "drift")
+                if cam_fx == "shake_hit":
+                    sc_crop = (
+                        f"{sh_pre_crop}scale=1112:1978:force_original_aspect_ratio=increase:flags=lanczos,"
+                        "crop=1080:1920:"
+                        "x='(iw-1080)/2 + if(lt(t,0.22), 14*sin(85*t)*(1-t/0.22), 0)':"
+                        "y='(ih-1920)/2 + if(lt(t,0.22), 10*cos(80*t)*(1-t/0.22), 0)'"
+                    )
+                else:
+                    sc_crop = (
+                        f"{sh_pre_crop}scale=1104:1964:force_original_aspect_ratio=increase:flags=lanczos,"
+                        "crop=1080:1920:"
+                        "x='(iw-1080)/2 + 10*sin(2*PI*t/3.2)':"
+                        "y='(ih-1920)/2 + 6*cos(2*PI*t/3.4)'"
+                    )
+                subprocess.run(
+                    [
+                        ffmpeg_exe, "-y",
+                        "-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", str(sh_clip_path),
+                        "-vf", f"{sc_crop},eq=contrast=1.15:saturation=1.26:brightness=0.05:gamma=1.12,unsharp=5:5:0.7:5:5:0.0,setsar=1,fps={fps},format=yuv420p",
+                        "-t", f"{seg_dur:.3f}", "-an",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                        str(c_out),
+                    ],
+                    check=True,
+                    capture_output=True,
                 )
-
-            c_out = tmp_dir / f"clip_{idx:02d}.mp4"
-            # Punchy vibrant eSports grading: crisp contrast & color without washed-out gray haze!
-            subprocess.run(
-                [
-                    ffmpeg_exe, "-y",
-                    "-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", str(clip_path),
-                    "-vf", f"{sc_crop},eq=contrast=1.18:saturation=1.32:brightness=0.06:gamma=1.18,setsar=1,fps={fps},format=yuv420p",
-                    "-t", f"{seg_dur:.3f}", "-an",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-                    str(c_out),
-                ],
-                check=True,
-                capture_output=True,
-            )
             shot_clips.append(c_out)
 
             ov = sh.get("overlay", "card")
