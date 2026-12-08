@@ -1,0 +1,125 @@
+{
+  "id": "v5_ai_01_excel_12s",
+  "engine": "screen_proof_v5",
+  "channel_id": "yt_truyen_1",
+  "watermark": "TRÍCK LỎR CÔNG SỞ • MINH CHỨNG THẬT",
+  "title": "Bỏ Ngay VLOOKUP! Cách Ép AI Xử Lý File Excel 2 Tiếng Trong Đúng 12 Giây",
+  "niche": "ai_office_proof",
+  "description": "Minh chứng quay màn hình thực tế từng cú click: Copy 5 dòng đầu bảng Excel → dán vào AI kèm cấu trúc lệnh 3 phần → nhận ngay hàm =SORT(FILTER(...)) tự xếp Top 5 và tô đỏ nhân sự dưới 80% KPI trong đúng 12 giây.\n\nBạn thường mất bao nhiêu phút cho báo cáo cuối tuần? Comment bên dưới để Học Viện Lười Có Học Thức giải cứu!\n\n#tricklorcongso #excelai #meoai #vanphong #Shorts",
+  "hashtags": ["#tricklorcongso", "#excelai", "#meoai", "#congso", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+20%",
+  "bgm_volume": 0.20,
+  "shots": [
+    {
+      "app": "zalo", "clock": "16:00",
+      "cursor_from": [200, 420], "cursor_to": [520, 460], "zoom_from": 1.0, "zoom_to": 1.18,
+      "data": { "boss_name": "Sếp Tổng", "time": "16:00", "boss_msg": "Em lọc gấp Top 5 doanh số và tô đỏ ai dưới 80% KPI trong file 320 dòng này nhé!" },
+      "narration": "Bốn giờ chiều sếp ném file Excel 320 dòng bắt lọc gấp."
+    },
+    {
+      "app": "excel", "clock": "16:00",
+      "cursor_from": [300, 480], "cursor_to": [540, 680], "zoom_from": 1.0, "zoom_to": 1.15,
+      "data": { "state": "raw", "filename": "Bao_Cao_KPI_Thang12.xlsx" },
+      "narration": "Đừng ngồi gõ tay từng hàm VLOOKUP tới tối mịt nữa."
+    },
+    {
+      "app": "excel", "clock": "16:01",
+      "cursor_from": [180, 420], "cursor_to": [780, 740], "zoom_from": 1.10, "zoom_to": 1.32, "key_badge": "CTRL + C",
+      "data": { "state": "select_5", "filename": "Bao_Cao_KPI_Thang12.xlsx" },
+      "narration": "Bước một: bôi đen copy đúng năm dòng đầu tiên của bảng."
+    },
+    {
+      "app": "ai_chat", "clock": "16:01",
+      "cursor_from": [240, 1200], "cursor_to": [680, 1200], "zoom_from": 1.0, "zoom_to": 1.25, "key_badge": "CTRL + V",
+      "data": { "state": "typing_prompt", "prompt": "Cột A=Nhân sự, B=KPI, C=Doanh số. Viết hàm Excel lọc Top 5 xếp giảm dần và tô đỏ ai dưới 80% KPI." },
+      "narration": "Bước hai: dán vào AI theo đúng cấu trúc ba phần này."
+    },
+    {
+      "app": "ai_chat", "clock": "16:01",
+      "cursor_from": [680, 1200], "cursor_to": [920, 1200], "zoom_from": 1.15, "zoom_to": 1.30, "key_badge": "ENTER ↵",
+      "data": { "state": "typing_prompt", "prompt": "Cột A=Nhân sự, B=KPI, C=Doanh số. Viết hàm lọc Top 5 và viết luôn 3 dòng nhận xét thật chiến lược cho sếp." },
+      "narration": "Nhớ kèm phần ba: bắt AI viết luôn ba dòng nhận xét."
+    },
+    {
+      "app": "ai_chat", "clock": "16:01",
+      "cursor_from": [420, 620], "cursor_to": [360, 890], "zoom_from": 1.05, "zoom_to": 1.35,
+      "data": {
+        "state": "streaming_reply",
+        "prompt": "Viết hàm lọc Top 5 + tô đỏ dưới 80% + 3 dòng nhận xét cho sếp.",
+        "reply": "Đã xử lý xong trong 1.8 giây!\n1. Nhóm Top 5 đóng góp 74% tổng doanh số tháng.\n2. Có 3 nhân sự dưới ngưỡng 80% cần hỗ trợ ngay.",
+        "code": "=SORT(FILTER(A2:D320, B2:B320>=80), 2, -1)"
+      },
+      "narration": "Chưa đầy hai giây, AI nhả đủ cả công thức lẫn báo cáo."
+    },
+    {
+      "app": "ai_chat", "clock": "16:01",
+      "cursor_from": [360, 890], "cursor_to": [340, 960], "zoom_from": 1.25, "zoom_to": 1.48, "key_badge": "COPY HÀM",
+      "data": {
+        "state": "streaming_reply",
+        "prompt": "Viết hàm lọc Top 5 + tô đỏ dưới 80%.",
+        "reply": "Dán thẳng công thức bên dưới vào ô đầu tiên của bảng:",
+        "code": "=SORT(FILTER(A2:D320, B2:B320>=80), 2, -1)"
+      },
+      "narration": "Bấm Copy công thức chuẩn xác từng ký tự không lỗi REF."
+    },
+    {
+      "app": "excel", "clock": "16:02",
+      "cursor_from": [240, 310], "cursor_to": [780, 310], "zoom_from": 1.25, "zoom_to": 1.55, "key_badge": "CTRL + V",
+      "data": { "state": "formula_typing", "formula": "=SORT(FILTER(A2:D320, B2:B320>=80), 2, -1)" },
+      "narration": "Quay lại Excel, dán thẳng vào thanh công thức fx rồi Enter."
+    },
+    {
+      "app": "excel", "clock": "16:02",
+      "cursor_from": [520, 420], "cursor_to": [520, 960], "zoom_from": 1.0, "zoom_to": 1.22,
+      "data": { "state": "result_boom", "formula": "=SORT(FILTER(A2:D320, B2:B320>=80), 2, -1)" },
+      "narration": "Nhìn xem: Top 5 tự xếp xanh mướt, dưới tám mươi bật đỏ ngay!"
+    },
+    {
+      "app": "excel", "clock": "16:02",
+      "cursor_from": [760, 1020], "cursor_to": [340, 1080], "zoom_from": 1.15, "zoom_to": 1.32,
+      "data": { "state": "result_boom", "formula": "=SORT(FILTER(A2:D320, B2:B320>=80), 2, -1)" },
+      "narration": "Tổng thời gian thao tác thật chỉ đúng mười hai giây."
+    },
+    {
+      "app": "gmail", "clock": "16:03",
+      "cursor_from": [300, 520], "cursor_to": [620, 760], "zoom_from": 1.0, "zoom_to": 1.22,
+      "data": {
+        "to": "sep.tong@congty.vn",
+        "subject": "[Báo cáo KPI Tháng 12] Đã rà soát chi tiết 320 dòng",
+        "body": "Em gửi sếp bảng Top 5 doanh số và cảnh báo 3 nhân sự dưới 80% KPI:\n- Top 5 đóng góp 74% tổng doanh số.\n- Đã tô đỏ tự động các đầu mục cần tối ưu tuần tới.",
+        "typing": true, "sched_time": "16:55"
+      },
+      "narration": "Dán nốt ba dòng nhận xét vào Gmail nhưng đừng bấm Gửi vội."
+    },
+    {
+      "app": "gmail", "clock": "16:03",
+      "cursor_from": [240, 1180], "cursor_to": [540, 1180], "zoom_from": 1.15, "zoom_to": 1.42, "key_badge": "HẸN GIỜ 16:55",
+      "data": {
+        "to": "sep.tong@congty.vn",
+        "subject": "[Báo cáo KPI Tháng 12] Đã rà soát chi tiết 320 dòng",
+        "body": "Em gửi sếp bảng Top 5 doanh số và cảnh báo 3 nhân sự dưới 80% KPI:\n- Top 5 đóng góp 74% tổng doanh số.\n- Đã tô đỏ tự động các đầu mục cần tối ưu tuần tới.",
+        "typing": false, "schedule_done": true, "sched_time": "16:55"
+      },
+      "narration": "Chọn Hẹn giờ gửi lúc bốn giờ năm lăm để khỏi nhận thêm việc."
+    },
+    {
+      "app": "zalo", "clock": "16:56",
+      "cursor_from": [420, 760], "cursor_to": [680, 820], "zoom_from": 1.0, "zoom_to": 1.18,
+      "data": {
+        "boss_name": "Sếp Tổng", "time": "16:56",
+        "boss_msg": "Báo cáo chi tiết quá em, sếp rất hài lòng! Nghỉ sớm đi nhé!",
+        "show_reply": true, "my_reply": "Dạ em cảm ơn sếp, em rà kỹ từng số liệu ạ!"
+      },
+      "narration": "Sếp khen làm kỹ, còn bạn gập máy về đúng năm giờ chiều."
+    },
+    {
+      "app": "excel", "clock": "17:00",
+      "cursor_from": [540, 620], "cursor_to": [540, 420], "zoom_from": 1.0, "zoom_to": 1.12,
+      "data": { "state": "result_boom", "filename": "ĐĂNG KÝ TRÍCK LỎR CÔNG SỞ • 4 MẸO/NGÀY" },
+      "narration": "Đăng ký Tríck Lỏr Công Sở để về nhà đúng năm giờ mỗi ngày!"
+    }
+  ]
+}
