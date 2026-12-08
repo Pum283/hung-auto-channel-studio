@@ -1,0 +1,230 @@
+{
+  "id": "mil_d3_apache_tank_killer",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY AVIATION BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool/d3_02.jpg",
+    "kicker": "U.S. ARMY AVIATION • 2026",
+    "line1": "AH-64E APACHE",
+    "line2": "DRONE HUNTER!",
+    "cta": "CONTROLS UAVS FROM THE COCKPIT",
+    "sub": "HAWAII • SOUTH KOREA • BALIKATAN 2026 LIVE FIRE",
+    "bang": "!!"
+  },
+  "title": "AH-64E Apache Guardian: Why U.S. Army Gunships Control Drones & Destroy Armor!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Aviation Briefing: From Hawaii and South Korea to Balikatan 2026, AH-64E Apache Guardians now team directly with combat drones to hunt armor beyond enemy radar range. Real DVIDS HD footage.",
+  "hashtags": [
+    "#usarmy",
+    "#apache",
+    "#ah64",
+    "#helicopter",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool/d3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "APEX TANK KILLER",
+        "title": "AH-64E APACHE GUARDIAN!",
+        "sub": "Live-fire surge from South Korea to the Pacific",
+        "color": "#ffe600"
+      },
+      "narration": "The AH-64E Apache Guardian is no longer just a gunship — it is a flying command post."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC LIVE FIRE",
+        "title": "2026 GUNNERY SURGE!",
+        "sub": "Multi-ship Apache live-fire in Hawaii & Philippines",
+        "color": "#00e5ff"
+      },
+      "narration": "Across Hawaii, Korea, and Balikatan twenty six, Apache squadrons are sharpening fangs."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. DRONE LINK",
+        "name": "MUM-T Drone Teaming",
+        "fx": "Pilots control armed UAVs & share live video!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Using manned-unmanned teaming, Apache pilots fly scout drones right from the cockpit."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. MISSILES",
+        "name": "16x AGM-114 Hellfire / JAGM",
+        "fx": "Lock & destroy armored columns from 7+ miles!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "One Apache hauls sixteen Hellfire or JAGM missiles to shred armored columns."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. CANNON",
+        "name": "30mm M230 Chain Gun",
+        "fx": "Slaved directly to the gunner's helmet eyes!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Its thirty-millimeter chain gun tracks wherever the gunner turns their helmet."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEW TACTICS",
+        "title": "DRONES SCOUT FIRST!",
+        "sub": "Unmanned systems trigger traps before pilots enter",
+        "color": "#00e5ff"
+      },
+      "narration": "Instead of flying blind into missiles, drones scout ahead and paint targets first."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MARITIME STRIKE",
+        "title": "COASTAL SHIP HUNTER!",
+        "sub": "Balikatan 2026 over-water gunship formations",
+        "color": "#00e676"
+      },
+      "narration": "Over coastal waters, Apaches even hunt fast attack craft and landing boats."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THERMAL LOCK",
+        "title": "NO HIDING AT NIGHT!",
+        "sub": "Longbow radar tracks 128 targets in seconds",
+        "color": "#ff1744"
+      },
+      "narration": "Longbow radar scans one hundred twenty eight targets and prioritizes the deadliest."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GROUND SHIELD",
+        "title": "COUNTER-UAS COVER!",
+        "sub": "Forward air-defense clears hostile drones nearby",
+        "color": "#ffe600"
+      },
+      "narration": "Ground counter-UAS teams protect forward arming points from enemy loitering drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEEL + SKY",
+        "title": "ARMOR OVERWATCH!",
+        "sub": "Protecting Abrams & Bradley advances from ambush",
+        "color": "#00e5ff"
+      },
+      "narration": "When Abrams brigades push forward, Apaches wipe out anti-tank nests first."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRE SUPPORT",
+        "title": "SEAD ARTILLERY!",
+        "sub": "155mm howitzers suppress enemy SAM radars first",
+        "color": "#00e676"
+      },
+      "narration": "Paired with 155-millimeter artillery, enemy air defenses get crushed before gunships strike."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "APEX GUNSHIP!",
+        "color": "#00e676"
+      },
+      "narration": "Upgraded with drone links and JAGM missiles, the Apache remains pure terror."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DEBATE TIME!",
+        "title": "APACHE VS DRONES?",
+        "sub": "Will attack helicopters survive 2030? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Can the AH-64E survive the age of cheap drones? Tell us below."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified U.S. Army combat aviation updates."
+    }
+  ]
+}
