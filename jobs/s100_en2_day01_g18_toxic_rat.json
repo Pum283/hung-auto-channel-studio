@@ -1,0 +1,89 @@
+{
+  "id": "s100_en2_day01_g18_toxic_rat",
+  "engine": "gunsmith_100d_v8",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "DAY 01/100 • TOXIC RAT GUNS",
+  "gameplay_clip": "assets/series_100d/day01_g18_clip.mp4",
+  "accent_color": "#4ADE80",
+  "title": "Day 01/100 Toxic Rat Guns in Delta Force: 33-Round RIP G18 (Real Code!)",
+  "niche": "delta_force_gunsmith_100d_en",
+  "description": "100 Days of the Most Toxic 'Rat' Guns in Delta Force — Day 01/100: The 40K Tekniq G18 full-auto pistol with 33-round mag + RIP leg-meta ammo that deletes 3-million T6 chads in 1.5 seconds!\n\nREAL OPERATIONS SHARE CODE (Copy & Paste in-game):\nG18-Operations-6HOH13C06CIU2VUUHS0T8\n\nHow to import: Modify → Loadouts → Import → Paste Code!\nWhich toxic rat gun should we build on Day 02/100? Comment below!\n\n#deltaforce #deltaforceoperations #g18 #ratlife #gunsmith #Shorts",
+  "hashtags": ["#deltaforce", "#deltaforceoperations", "#g18", "#toxicbuilds", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+22%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "100 DAYS OF TOXIC RAT GUNS", "title": "33-ROUND LEG-META G18!", "sub": "Day 01/100 — Every T6 Chad's worst nightmare", "color": "#ff204e" },
+      "narration": "Day one of the most toxic rat guns in Delta Force: leg meta G18!"
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "WHY IT'S SO TOXIC", "title": "1,170 RPM PISTOL!", "sub": "Pocket sidearm that shoots faster than an SMG", "color": "#ffe600" },
+      "narration": "It is a pocket pistol that fires faster than most SMGs."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "1. BARREL", "name": "G18 Impact Long Barrel", "fx": "Boosts range & tames vertical recoil", "color": "#4ade80" },
+      "narration": "First, throw on the G18 Impact Long Barrel for tight control."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "attachment",
+      "data": { "slot": "2. LASER", "name": "OLIGHT Baldr Pro R", "fx": "Insane close-range hip-fire accuracy", "color": "#38bdf8" },
+      "narration": "Add the OLIGHT laser so you never even have to aim down sights."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "3. MAGAZINE", "name": "G-Series 33-Round Mag", "fx": "Dumps 33 rounds in 1.5 seconds flat", "color": "#ffe600" },
+      "narration": "Slap in the thirty three round extended mag for pure chaos."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "4. SECRET AMMO", "name": "9x19mm RIP Rounds (Legs!)", "fx": "Ignores T5 & T6 armor completely", "color": "#ff204e" },
+      "narration": "Load nine millimeter RIP ammo and aim straight for their legs."
+    },
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "CERTIFIED RAT SCIENCE", "title": "3M ARMOR = USELESS!", "sub": "Heavy armor covers the chest, never the legs", "color": "#4ade80" },
+      "narration": "Three million dollar armor protects their chest, not their knees."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "ZERO RISK BUDGET", "title": "ONLY ~40K TEKNIQ!", "sub": "Zero pain if you die • Full red loot if you win", "color": "#ffe600" },
+      "narration": "This whole gun costs forty K — lose nothing, steal everything."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "REAL OPERATIONS CODE (PAUSE TO COPY)", "code": "G18-Operations-6HOH13C06CIU2VUUHS0T8", "hint": "Modify → Loadouts → Import → Paste Code!" },
+      "narration": "Here is the real Operations code — pause right now to copy it."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "FAST IMPORT", "code": "G18-Operations-6HOH13C06CIU2VUUHS0T8", "hint": "Full copyable code is pinned in the description!" },
+      "narration": "The full code is also pinned in the description below."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "card",
+      "data": { "kicker": "TOXICITY RATING", "title": "10 / 10 RAGE QUIT!", "sub": "Camp Admin stairs and watch T6 squads uninstall", "color": "#ff204e" },
+      "narration": "Toxicity score: ten out of ten instant desk slam."
+    },
+    {
+      "cam_fx": "drift", "overlay": "stamp",
+      "data": { "text": "CERTIFIED RAT GUN!", "color": "#4ade80" },
+      "narration": "Run one Zero Dam raid with this and thank me later."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "DAY 02/100 VOTE", "title": "COMMENT NEXT RAT GUN!", "sub": "Which toxic Delta Force build should we drop tomorrow?", "color": "#ffe600" },
+      "narration": "Comment which toxic rat gun you want on day two."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "stamp",
+      "data": { "text": "SUBSCRIBE FOR 100 DAYS!", "color": "#ffe600" },
+      "narration": "Subscribe now so you never miss a rat build!"
+    }
+  ]
+}
