@@ -1,0 +1,229 @@
+{
+  "id": "df_b3_vector_1091rpm",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SÚNG CỰC DỊ • CHUỘT DF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_18.jpg",
+    "kicker": "TỐC ĐỘ XẢ ĐẠN ĐIÊN RỒ",
+    "line1": "VECTOR 1.091 RPM",
+    "line2": "XÓA SỔ TRONG 1S!",
+    "cta": "CÓ CODE THẬT 100%!",
+    "sub": "KHẨU SMG NHANH NHẤT GAME • BẮN CHÂN BAY GIÁP T6!",
+    "bang": "!!"
+  },
+  "title": "Vector 1.091 Phát/Phút: Khẩu SMG \"Mất Dạy\" Xả Hết Băng Trong Đúng 1 Giây!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Vector 1.091 RPM — Khẩu SMG xả đạn nhanh điên rồ nhất Delta Force, kết hợp băng mở rộng + đạn RIP khiến đội giáp T6 không kịp phản xạ!\n\nMÃ CODE WARFARE: Vector Submachine Gun-Warfare-6HLOBQC09MFFCME3G7LT2\nMÃ CODE CONTROL: Vector Submachine Gun-Warfare-6EP04J4011H58KOC0KN7T\n\n#pithichlamchuot #deltaforce #vector #smg #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#vector",
+    "#smg",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "MÁY CẮT CỎ CẬN CHIẾN",
+        "title": "VECTOR 1.091 RPM!",
+        "sub": "Tốc độ bắn điên rồ nhất dòng SMG Delta Force!",
+        "color": "#ff1744"
+      },
+      "narration": "Một nghìn không trăm chín mươi mốt phát mỗi phút — Vector đúng nghĩa máy cắt cỏ!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHÔNG KỊP PHẢN XẠ",
+        "title": "0.3 GIÂY BAY 1 MẠNG!",
+        "sub": "Chạm mặt góc tường là địch chưa kịp nhấn chuột!",
+        "color": "#ffe600"
+      },
+      "narration": "Gặp nhau ở góc tường, địch chưa kịp nhấn chuột đã nằm đất."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. BĂNG ĐẠN",
+        "name": "Băng Trống Mở Rộng",
+        "fx": "Bắt buộc lắp vì băng mặc định hết trong 0.9 giây!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Món sống còn phải lắp là băng mở rộng vì băng thường hết cực nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NÒNG & ĐẦU NÒNG",
+        "name": "Long Barrel + Compensator",
+        "fx": "Giữ tâm đứng yên dù xả hơn 1.000 phát/phút!",
+        "color": "#00e676",
+        "stat_pct": 96
+      },
+      "narration": "Thêm nòng dài và đầu nòng chống giật để đạn đi thẳng như laser."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. LASER CHIẾN THUẬT",
+        "name": "Tactical Hip-Fire Laser",
+        "fx": "Xả đạn hông cực khít ở mọi góc cầu thang!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Gắn laser bắn hông để cứ nhảy ra góc là xả thẳng không cần ngắm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. ĐẠN BẮN CHÂN",
+        "name": "Đạn 9mm RIP / Xuyên Giáp",
+        "fx": "Bào nát ống đồng đội giáp T6 trong chớp mắt!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Nạp đạn RIP nhắm chân hoặc đạn T4 nhắm đầu là tan chảy mọi giáp."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẤU ĐÔI CỰC BÁ",
+        "title": "CÂN 2 ĐỊCH GÓC HẸP!",
+        "sub": "Vừa lùi vào góc thay đạn nhanh vừa gài địch đẩy!",
+        "color": "#00e676"
+      },
+      "narration": "Thay đạn cực nhanh giúp bạn lùi góc rồi quay ra thịt nốt tên thứ hai."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM CẦN NHỚ",
+        "title": "MANG DƯ 300 VIÊN ĐẠN!",
+        "sub": "Vector ăn đạn như uống nước — đừng mang ít!",
+        "color": "#ff1744"
+      },
+      "narration": "Nhớ nhét thêm nhiều đạn dự phòng vì Vector đốt đạn cực kỳ nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE VECTOR MỞ RỘNG",
+        "code": "Vector Submachine Gun-Warfare-6HLOBQC09MFFCME3G7LT2",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Lưu ngay mã Vector băng lớn chuẩn thực chiến này nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE VECTOR SIÊU ÊM",
+        "code": "Vector Submachine Gun-Warfare-6EP04J4011H58KOC0KN7T",
+        "hint": "Cả 2 mã đã ghim đủ ở phần Mô tả video!"
+      },
+      "narration": "Còn đây là mã ưu tiên độ êm, có sẵn dưới mô tả."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO VỚI MP5?",
+        "title": "VECTOR NHANH • MP5 RẺ!",
+        "sub": "Vector sốc sát thương nhanh hơn — MP5 dễ kiểm soát hơn",
+        "color": "#ffe600"
+      },
+      "narration": "Vector sốc sát thương nhanh hơn, còn MP5 rẻ và dễ làm quen hơn."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "MÁY CẮT CỎ 1091 RPM!",
+        "color": "#ff1744"
+      },
+      "narration": "Thích cảm giác xả đạn sướng tay nhất game thì chọn Vector."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN SMG TỦ!",
+        "title": "VECTOR HAY MP5?!",
+        "sub": "Comment khẩu SMG bạn mê nhất ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn chọn Vector hay MP5 để đi càn? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem bài build dị mỗi ngày!"
+    }
+  ]
+}
