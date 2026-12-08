@@ -1,0 +1,90 @@
+{
+  "id": "s100_en1_day01_sg552_laser",
+  "engine": "gunsmith_100d_v8",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "DAY 01/100 • WEIRD DF BUILDS",
+  "gameplay_clip": "assets/series_100d/day01_sg552_clip.mp4",
+  "source_crop_bottom": 0.17,
+  "accent_color": "#FFE600",
+  "title": "Day 01/100 Weird Delta Force Guns: Zero Recoil SG552 Laser (Real Code!)",
+  "niche": "delta_force_gunsmith_100d_en",
+  "description": "100 Days Building 100 Weird Guns in Delta Force — Day 01/100: Turning the underrated SG552 into a zero-recoil 906 RPM mid-range laser beam!\n\nREAL GUNSMITH SHARE CODE (Copy & Paste in-game):\nSG552 Assault Rifle-Warfare-6LLFIA00FDJD1GJFBH6T3\n\nHow to import: Modify → Loadouts → Import → Paste Code!\nWhich weird gun should we build on Day 02/100? Drop it in the comments!\n\n#deltaforce #deltaforcegame #deltaforcebuilds #sg552 #gunsmith #Shorts",
+  "hashtags": ["#deltaforce", "#deltaforcebuilds", "#sg552", "#100daysdeltaforce", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+22%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "100 DAYS OF WEIRD DF GUNS", "title": "ZERO RECOIL SG552!", "sub": "Day 01/100 — Turning an underrated AR into a mid-range laser", "color": "#ffe600" },
+      "narration": "Day one of building one hundred weird Delta Force guns: zero recoil SG552!"
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "WHY THIS GUN IS WEIRD", "title": "906 RPM FIRE RATE", "sub": "Insane fire rate but shaky stock recoil", "color": "#38bdf8" },
+      "narration": "Stock, it fires crazy fast, but the recoil jumps everywhere."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "1. BARREL", "name": "SG552 Knight Heavy Barrel", "fx": "+Recoil Control & Effective Range", "color": "#4ade80" },
+      "narration": "First, slap on the Knight Heavy Barrel to lock down range."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "attachment",
+      "data": { "slot": "2. MUZZLE", "name": "Sandstorm Vertical Compensator", "fx": "Kills vertical kick almost completely", "color": "#ffe600" },
+      "narration": "Next, Sandstorm Vertical Compensator deletes vertical kick."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "3. FOREGRIP", "name": "Secret Order Bevel Foregrip", "fx": "Locks horizontal stability on full auto", "color": "#38bdf8" },
+      "narration": "Add the Secret Order Bevel Foregrip to stop side bounce."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "4. MAG & STOCK", "name": "Stable Stock + 45-Round Mag", "fx": "Wipe two full squads in one mag", "color": "#4ade80" },
+      "narration": "Finish with a forty five round mag for nonstop sprays."
+    },
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "RANGE TEST VERIFIED", "title": "40M LASER BEAM!", "sub": "Zero shake on continuous full-auto spray", "color": "#4ade80" },
+      "narration": "Test it at forty meters: the bullets stack like a laser."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "OPERATIONS VALUE", "title": "PAIR WITH T4 AMMO", "sub": "Melts Zero Dam squads without breaking your bank", "color": "#ffe600" },
+      "narration": "Load tier four ammo and it shreds Zero Dam lobbies."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "REAL SHARE CODE (PAUSE TO COPY)", "code": "SG552 Assault Rifle-Warfare-6LLFIA00FDJD1GJFBH6T3", "hint": "Modify → Loadouts → Import → Paste Code!" },
+      "narration": "Here is the real share code — pause right now to copy it."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "3-SECOND IMPORT", "code": "SG552 Assault Rifle-Warfare-6LLFIA00FDJD1GJFBH6T3", "hint": "Full copyable code is also pinned in the description!" },
+      "narration": "I also pasted the full code in the description below."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "card",
+      "data": { "kicker": "WEIRD BUILD RATING", "title": "9.2 / 10 LASER!", "sub": "Cheaper than CI-19 • Super beginner friendly", "color": "#ffe600" },
+      "narration": "Final rating: nine point two out of ten for recoil control."
+    },
+    {
+      "cam_fx": "drift", "overlay": "stamp",
+      "data": { "text": "CERTIFIED LASER!", "color": "#4ade80" },
+      "narration": "Try it in one match and tell me how fast it melts."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "DAY 02/100 VOTE", "title": "COMMENT NEXT GUN!", "sub": "Which weird Delta Force build do you want tomorrow?", "color": "#38bdf8" },
+      "narration": "Comment which weird gun you want built on day two."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "stamp",
+      "data": { "text": "SUBSCRIBE FOR 100 DAYS!", "color": "#ffe600" },
+      "narration": "Subscribe now so you do not miss day two!"
+    }
+  ]
+}
