@@ -1,0 +1,90 @@
+{
+  "id": "pi_01_g18_vs_g17_gia_gap_3",
+  "engine": "weapon_versus_v7",
+  "channel_id": "yt_truyen_1",
+  "title": "Y Hệt Mà Giá Gấp 3?! G18 (13.365) vs G17 (4.000) Cho Dân Làm Chuột!",
+  "niche": "delta_force_weapon_duel",
+  "description": "Đàm Đạo Vũ Trang #01 từ Pi Thích làm Chuột: Ngoại hình G18 và G17 nhìn gần như y hệt nhau nhưng giá chênh nhau hơn 3 lần (13.365 vs 4.000 Tekniq Alloy). Dân đi làm chuột tay trắng nên chọn khẩu nào để tối ưu lợi nhuận?\n\nBạn đi làm chuột hay mang G18 hay G17? Comment bên dưới nhé!\n\n#pithichlamchuot #deltaforce #g18vsg17 #damdaovutrang #Shorts",
+  "hashtags": ["#pithichlamchuot", "#deltaforce", "#g18vsg17", "#deltaforcevn", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+24%",
+  "bgm_volume": 0.22,
+  "assets": {
+    "g18": "assets/delta_force_real/weapons/g18_cutout.png",
+    "g17": "assets/delta_force_real/weapons/g17_cutout.png"
+  },
+  "shots": [
+    {
+      "mode": "cover_hook",
+      "data": { "tag": "PI THÍCH LÀM CHUỘT • ĐÀM ĐẠO VŨ TRANG", "line1": "Y HỆT NHAU", "line2": "GIÁ GẤP 3?!", "img1": "g18", "name1": "G18", "price1": "13.365", "img2": "g17", "name2": "G17", "price2": "4.000" },
+      "narration": "Nhìn hai khẩu súng lục này xem: y hệt nhau mà giá gấp ba!"
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "SO SÁNH GIÁ GỐC TRONG SHOP", "metric": "GIÁ MUA GỐC (TEKNIQ ALLOY)", "name1": "G18", "val1": "13.3K", "pct1": 95, "col1": "#ff204e", "name2": "G17", "val2": "4.0K", "pct2": 30, "col2": "#4ade80", "img1": "g18", "img2": "g17" },
+      "narration": "G18 giá hơn mười ba nghìn, trong khi G17 chỉ đúng bốn nghìn."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "PHÂN TÍCH G17 • VUA TIẾT KIỆM", "headline": "G17 — RẺ NHƯ CHO", "img": "g17", "note": "CHỈ 4.000 TEKNIQ • BÁN TỰ ĐỘNG", "accent": "#4ade80", "badge_bg": "#16a34a" },
+      "narration": "Cả hai đều dùng chung cỡ đạn chín ly và băng đạn tiêu chuẩn."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "BÍ MẬT CỦA G18 • CHẾ ĐỘ XẢ ĐẠN", "headline": "G18 CÓ FULL AUTO!", "img": "g18", "note": "XẢ SẠCH BĂNG TRONG 0.8 GIÂY", "accent": "#ff204e", "badge_bg": "#dc2626" },
+      "narration": "Điểm ăn tiền duy nhất của G18 là nút gạt bắn tự động."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "CHỈ SỐ TỐC ĐỘ BẮN THỰC TẾ", "metric": "TỐC ĐỘ XẢ ĐẠN (PHÁT / PHÚT)", "name1": "G18 AUTO", "val1": "1.170", "pct1": 98, "col1": "#ffe600", "name2": "G17 SEMI", "val2": "420", "pct2": 38, "col2": "#38bdf8", "img1": "g18", "img2": "g17" },
+      "narration": "Tốc độ bắn G18 lên tới hơn một nghìn phát mỗi phút cực gắt."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "NHƯỢC ĐIỂM CHÍ MẠNG CỦA G18", "metric": "ĐỘ GIẬT KHI SẤY TẦM 15M", "name1": "G18", "val1": "BAY TRỜI", "pct1": 92, "col1": "#ff204e", "name2": "G17", "val2": "ÊM RU", "pct2": 28, "col2": "#4ade80", "img1": "g18", "img2": "g17" },
+      "narration": "Nhưng quá mười lăm mét, G18 giật thẳng lên trời cực khó ghìm."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "GÓC NHÌN DÂN LÀM CHUỘT", "headline": "BẮN CHÂN GIÁP T6!", "img": "g18", "note": "G18 + ĐẠN RIP BẮN CHÂN = BAY MÀU", "accent": "#ffe600", "badge_bg": "#d97706" },
+      "narration": "Nếu núp góc hẹp xả thẳng vào chân địch, G18 là ác mộng."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "KHI NÀO NÊN CẦM G17?", "headline": "ĐI TAY TRẮNG ĂN BOT", "img": "g17", "note": "4.000 TEKNIQ -> BẮN BOT CƯỚP SÚNG", "accent": "#38bdf8", "badge_bg": "#0284c7" },
+      "narration": "Còn nếu chỉ vào bắn Bot nhặt súng đi loot, G17 lời hơn nhiều."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "BÀI TOÁN KINH TẾ DÂN CHUỘT", "metric": "CHI PHÍ ĐẠN MỖI TRẬN", "name1": "G18", "val1": "NGỐN ĐẠN", "pct1": 88, "col1": "#ff204e", "name2": "G17", "val2": "SIÊU RẺ", "pct2": 24, "col2": "#4ade80", "img1": "g18", "img2": "g17" },
+      "narration": "G18 sấy hai giây bay cả băng đạn tím, cực kỳ tốn tiền."
+    },
+    {
+      "mode": "single_spotlight",
+      "data": { "tag": "MẸO GẮN PHỤ KIỆN CHUẨN", "headline": "BĂNG ĐẠN 33 VIÊN!", "img": "g18", "note": "BẮT BUỘC GẮN KHI CẦM G18", "accent": "#ffe600", "badge_bg": "#ca8a04" },
+      "narration": "Đã cầm G18 thì bắt buộc gắn băng 33 viên kẻo hết đạn giữa chừng."
+    },
+    {
+      "mode": "versus_stat",
+      "data": { "tag": "TỔNG KẾT ĐỐI ĐẦU", "metric": "ĐIỂM ĐÁNG MUA CHO CHUỘT", "name1": "G18 (CẬN CHIẾN)", "val1": "9 / 10", "pct1": 90, "col1": "#ffe600", "name2": "G17 (FARM RẺ)", "val2": "8.5 / 10", "pct2": 85, "col2": "#4ade80", "img1": "g18", "img2": "g17" },
+      "narration": "Cận chiến ăn thịt người chọn G18, farm đồ siêu rẻ chọn G17."
+    },
+    {
+      "mode": "rat_verdict",
+      "data": { "tag": "KẾT LUẬN TỪ PI THÍCH LÀM CHUỘT", "line1": "ĐỪNG CHÊ SÚNG LỤC", "line2": "ĂN ĐƯỢC CẢ T6!", "img": "g18", "stamp": "13K HÚP 3 TRIỆU!", "col": "#4ade80" },
+      "narration": "Mười ba nghìn mà húp được đội ba triệu vẫn là món hời nhất game."
+    },
+    {
+      "mode": "cover_hook",
+      "data": { "tag": "TẬP SAU SO SÁNH KHẨU NÀO?", "line1": "BẠN CHỌN G18", "line2": "HAY G17?!", "img1": "g18", "name1": "TEAM G18", "price1": "XẢ CỰC RÁT", "img2": "g17", "name2": "TEAM G17", "price2": "SIÊU TIẾT KIỆM" },
+      "narration": "Bạn thuộc phe G18 hay G17? Comment ngay bên dưới nhé!"
+    },
+    {
+      "mode": "rat_verdict",
+      "data": { "tag": "4 VIDEO LÀM CHUỘT MỖI NGÀY", "line1": "ĐĂNG KÝ NGAY", "line2": "PI THÍCH LÀM CHUỘT!", "img": "g17", "stamp": "CHUẨN DÂN CHUỘT!", "col": "#ffe600" },
+      "narration": "Bấm đăng ký Pi Thích làm Chuột để xem tập so sánh tiếp theo!"
+    }
+  ]
+}
