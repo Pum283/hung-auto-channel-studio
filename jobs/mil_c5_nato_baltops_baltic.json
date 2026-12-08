@@ -1,0 +1,231 @@
+{
+  "id": "mil_c5_nato_baltops_baltic",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NATO DETERRENCE BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool/c5_04.jpg",
+    "kicker": "NATO FRONTLINE • 2026",
+    "line1": "NATO ARMADA LOCKS",
+    "line2": "DOWN BALTIC SEA!",
+    "cta": "BALTOPS 26 + 24/7 AIR POLICING",
+    "sub": "BALTIC SEA • LITHUANIA • MULTINATIONAL FLEET",
+    "bang": "!!"
+  },
+  "title": "BALTOPS 26: Massive NATO Fleet & Fighter Jets Lock Down the Baltic Sea!",
+  "niche": "us_military_defense_news",
+  "description": "NATO Frontline Update: Multinational warships steam across the Baltic Sea during BALTOPS 26 while Polish, Romanian, and allied fighters run 24/7 Baltic Air Policing patrols out of Lithuania. Official 2024-2026 DVIDS HD footage.",
+  "hashtags": [
+    "#usmilitary",
+    "#nato",
+    "#baltops",
+    "#balticsea",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool/c5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BALTOPS 26 LIVE",
+        "title": "NATO BALTIC ARMADA!",
+        "sub": "Allied destroyers, frigates & assault ships in force",
+        "color": "#00e5ff"
+      },
+      "narration": "A massive multinational NATO naval armada is flexing power across the Baltic Sea."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STRATEGIC SEA",
+        "title": "A NATO LAKE IN 2026!",
+        "sub": "With Sweden & Finland in NATO, the Baltic map flipped",
+        "color": "#ffe600"
+      },
+      "narration": "With Sweden and Finland inside the alliance, NATO now surrounds nearly the entire Baltic."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. AIR SHIELD",
+        "name": "Baltic Air Policing 24/7",
+        "fx": "Allied Hornets & F-16s scramble in under 15 minutes!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "On icy Baltic ramps, NATO quick-reaction jets stay armed to scramble in minutes."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. FRONTLINE",
+        "name": "Šiauliai Air Base, Lithuania",
+        "fx": "Polish & Romanian F-16s guarding NATO's eastern sky!",
+        "color": "#00e676",
+        "stat_pct": 96
+      },
+      "narration": "From Lithuania, Polish and Romanian F-16 pilots patrol NATO's eastern frontier daily."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. SEA CONTROL",
+        "name": "Anti-Sub & Mine Warfare",
+        "fx": "Hunting silent subs & protecting undersea cables!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "BALTOPS twenty six drills focus on hunting submarines and guarding vital undersea cables."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. AMPHIBIOUS",
+        "name": "Joint Marine Landings",
+        "fx": "Rapid reinforcement of Baltic islands & coastlines!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Amphibious assault ships practice rushing troops to strategic islands within hours."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HEAVY BACKUP",
+        "title": "U.S. B-52H OVERFLIGHTS!",
+        "sub": "Strategic bombers flying directly from RAF Fairford",
+        "color": "#ff1744"
+      },
+      "narration": "Backing the fleet, U.S. B-52 bombers fly regular deterrence patrols over the Baltic."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "5TH-GEN EDGE",
+        "title": "STEALTH REINFORCEMENT!",
+        "sub": "F-22 & F-35 squadrons ready for rapid surge",
+        "color": "#00e5ff"
+      },
+      "narration": "If tensions spike, U.S. 5th-gen stealth squadrons can reinforce Europe in hours."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNDERSEA WATCH",
+        "title": "SUBMARINE PATROLS!",
+        "sub": "Allied subs tracking every hull entering the North Sea",
+        "color": "#00e676"
+      },
+      "narration": "Beneath the waves, allied submarines track every move through northern chokepoints."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALL-WEATHER OPS",
+        "title": "ZERO DOWNTIME!",
+        "sub": "De-icing crews keep jets flying through Arctic winters",
+        "color": "#ffe600"
+      },
+      "narration": "Even in freezing Baltic winters, NATO air bases run nonstop deterrence patrols."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "BALTIC LOCKDOWN!",
+        "color": "#00e5ff"
+      },
+      "narration": "Thirty two allied nations training as one integrated sea and air fist."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DETERRENCE MATH",
+        "title": "STRENGTH PREVENTS WAR!",
+        "sub": "Visible 24/7 readiness across sea, sky & undersea",
+        "color": "#00e676"
+      },
+      "narration": "The goal of BALTOPS is simple: overwhelming readiness so no one tests Article Five."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VIEW?",
+        "title": "IS THE BALTIC SAFE?",
+        "sub": "How strong is NATO's northern flank in 2026? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "How secure is NATO's Baltic flank in 2026? Share your analysis below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified NATO and global defense updates."
+    }
+  ]
+}
