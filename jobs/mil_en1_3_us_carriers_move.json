@@ -1,0 +1,99 @@
+{
+  "id": "mil_en1_3_us_carriers_move",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "BREAKING DEFENSE BRIEF",
+  "gameplay_clip": "assets/military/us_carrier_clip.mp4",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/v9_cover_us_carrier.jpg",
+    "kicker": "BREAKING • GLOBAL ALERT",
+    "line1": "3 U.S. NUCLEAR",
+    "line2": "CARRIERS MOVING!",
+    "cta": "MIDDLE EAST + SOUTH CHINA SEA",
+    "sub": "USS BUSH • ROOSEVELT • GEORGE WASHINGTON LIVE UPDATE",
+    "bang": "!!"
+  },
+  "title": "BREAKING: 3 U.S. Nuclear Aircraft Carriers On The Move Across 2 Flashpoints!",
+  "niche": "us_military_defense_news",
+  "description": "Global Military Update: The U.S. Navy is maintaining a massive dual-theater posture with three nuclear-powered aircraft carriers actively operating across two major strategic flashpoints!\n\n- U.S. 5th Fleet (Arabian Sea / CENTCOM): USS George H.W. Bush (CSG-10) & USS Theodore Roosevelt (CSG-9) deployed on high-tempo operations.\n- U.S. 7th Fleet (Indo-Pacific): USS George Washington (CVN-73) transited the Singapore Strait into the South China Sea returning toward Japan.\n\nSubscribe for daily verified U.S. Military & Global Defense briefings!\n#usmilitary #usnavy #aircraftcarrier #defensenews #geopolitics #Shorts",
+  "hashtags": ["#usmilitary", "#usnavy", "#aircraftcarrier", "#defensenews", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+22%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "GLOBAL NAVAL ALERT", "title": "3 CARRIERS AT ONCE!", "sub": "Dual-theater U.S. Navy surge across two oceans", "color": "#ff1744" },
+      "narration": "Three U.S. nuclear aircraft carriers are actively deployed across two global flashpoints."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "OUT OF 11 SUPERCARRIERS", "title": "TWO FLEETS ON EDGE!", "sub": "U.S. 5th Fleet (Middle East) + 7th Fleet (Indo-Pacific)", "color": "#ffe600" },
+      "narration": "Out of eleven supercarriers, Washington is flexing power in two seas simultaneously."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "attachment",
+      "data": { "slot": "5TH FLEET", "name": "USS George H.W. Bush (CSG-10)", "fx": "Operating on high alert in the Arabian Sea", "color": "#00e5ff", "stat_pct": 95 },
+      "narration": "First, the USS George H.W. Bush strike group is patrolling the Arabian Sea."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "5TH FLEET", "name": "USS Theodore Roosevelt (CSG-9)", "fx": "Reinforcing CENTCOM air & missile deterrence", "color": "#ffe600", "stat_pct": 96 },
+      "narration": "Right alongside it, the USS Theodore Roosevelt reinforces Central Command deterrence."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "DUAL CARRIER POWER", "title": "140+ WARPLANES!", "sub": "F/A-18 Super Hornets, F-35Cs & E-2D Hawkeyes ready 24/7", "color": "#00e676" },
+      "narration": "Together, two carrier air wings project over one hundred forty combat aircraft."
+    },
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "attachment",
+      "data": { "slot": "7TH FLEET", "name": "USS George Washington (CVN-73)", "fx": "Transited Singapore Strait into South China Sea!", "color": "#ff1744", "stat_pct": 98 },
+      "narration": "Meanwhile in Asia, USS George Washington just transited the Singapore Strait."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "INDO-PACIFIC PATROL", "title": "BACK TO 7TH FLEET!", "sub": "After months in the Middle East, returning to Yokosuka, Japan", "color": "#00e5ff" },
+      "narration": "After months in the Middle East, she is steaming across the South China Sea."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "ESCORT SHIELD", "name": "Aegis Guided-Missile Destroyers", "fx": "SM-3 & SM-6 ballistic missile interception screen", "color": "#00e676", "stat_pct": 94 },
+      "narration": "Each carrier sails inside a lethal ring of Aegis missile defense destroyers."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "card",
+      "data": { "kicker": "OPERATIONAL STRAIN", "title": "RECORD SEA TEMPO!", "sub": "Extended deployments stretching crews & logistics to the limit", "color": "#ffe600" },
+      "narration": "These back-to-back rotations are pushing U.S. Navy crews to historic tempo."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "STRATEGIC MESSAGE", "title": "NO POWER VACUUM!", "sub": "Keeping sea lanes open from the Red Sea to the Pacific", "color": "#00e5ff" },
+      "narration": "The Pentagon's message is blunt: no sea lane will be left unguarded."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "stamp",
+      "data": { "text": "DUAL-THEATER SURGE!", "color": "#ff1744" },
+      "narration": "Few navies on earth can sustain three nuclear flattops at sea at once."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "WHAT HAPPENS NEXT?", "title": "ROTATIONS UNDERWAY!", "sub": "Watch 5th & 7th Fleet movements closely this month", "color": "#ffe600" },
+      "narration": "With new carrier rotations spinning up, both theaters remain on hair-trigger watch."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "YOUR TAKE?", "title": "WHICH THEATER FIRST?", "sub": "Middle East or Indo-Pacific — comment your analysis!", "color": "#00e676" },
+      "narration": "Which flashpoint worries you more right now? Drop your take below."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "stamp",
+      "data": { "text": "SUBSCRIBE FOR DAILY INTEL!", "color": "#ffe600" },
+      "narration": "Subscribe to U.S. Military for daily verified global defense updates."
+    }
+  ]
+}
