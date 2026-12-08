@@ -1,0 +1,169 @@
+{
+  "id": "pi_03_chuot_zero_dam_3_goc_nup",
+  "engine": "tactical_map_v6",
+  "channel_id": "yt_truyen_1",
+  "map_image": "assets/delta_force_real/zerodam_pure_map.jpg",
+  "title": "Giáo Trình Làm Chuột Zero Dam: 3 Góc Núp Húp Két Đỏ Trước Đội Giáp T6!",
+  "niche": "delta_force_real_map",
+  "description": "Giáo Trình Làm Chuột #03 trên bản đồ vệ tinh Zero Dam thật 100%: 3 góc núp thông minh dọc trục Barracks → Cầu Trạm Biến Áp → Cánh Đông Admin → Cửa Rút Đông giúp bạn né đấu súng trực diện mà vẫn húp gọn đồ đỏ!\n\nBạn có góc núp chuột tủ nào ở Zero Dam không? Comment chia sẻ cho anh em nhé!\n\n#pithichlamchuot #deltaforce #zerodam #lamchuot #Shorts",
+  "hashtags": ["#pithichlamchuot", "#deltaforce", "#zerodam", "#lamchuot", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+24%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "tag": "PI THÍCH LÀM CHUỘT • ZERO DAM THẬT",
+      "headline": "3 GÓC NÚP CHUỘT",
+      "sub": "Húp đồ đỏ Zero Dam mà không cần đấu súng T6",
+      "accent": "#ffe600",
+      "cam_from": [660, 680, 0.92], "cam_to": [640, 580, 1.18],
+      "zones": [{ "x": 620, "y": 400, "r": 120, "color": "#ff204e" }],
+      "pins": [
+        { "x": 310, "y": 760, "dy": -44, "color": "#ffe600", "label": "GÓC 1: CẦU SÔNG" },
+        { "x": 760, "y": 415, "dy": -46, "color": "#ff204e", "label": "GÓC 2: ĐÔNG ADMIN" },
+        { "x": 1220, "y": 780, "dy": -44, "color": "#4ade80", "label": "GÓC 3: CỬA ĐÔNG" }
+      ],
+      "narration": "Muốn làm chuột văn minh ở Zero Dam? Nhớ ngay ba góc này."
+    },
+    {
+      "tag": "NGUYÊN TẮC SỐ 1 CỦA CHUỘT",
+      "headline": "KHÔNG BẮN TRƯỚC PHÚT 5",
+      "sub": "Để đội giáp T6 tự xử nhau trước trong Admin",
+      "accent": "#4ade80",
+      "cam_from": [640, 580, 1.18], "cam_to": [500, 520, 1.38],
+      "routes": [{ "path": "M 145 360 Q 380 340 620 400", "color": "#ff204e", "dashed": true }],
+      "pins": [{ "x": 620, "y": 400, "dy": -46, "color": "#ff204e", "label": "ĐỘI T6 ĐÁNH NHAU" }],
+      "narration": "Năm phút đầu cứ để các đội giáp T6 tự dọn nhau trong Admin."
+    },
+    {
+      "tag": "GÓC NÚP #1 • CẦU TRẠM BIẾN ÁP",
+      "headline": "CỔ CHAI CẦU SÔNG",
+      "sub": "Đội từ Cement Plant bắt buộc đi qua đây",
+      "accent": "#ffe600",
+      "cam_from": [240, 640, 1.85], "cam_to": [310, 760, 2.25],
+      "zones": [{ "x": 310, "y": 760, "r": 65, "color": "#ffe600" }],
+      "routes": [{ "path": "M 125 625 Q 230 740 310 760", "color": "#ffe600" }],
+      "pins": [{ "x": 310, "y": 760, "dy": -46, "color": "#ffe600", "label": "GÓC KÊ CẦU" }],
+      "narration": "Góc một: bụi cây đầu cầu sông, đón đội Cement chạy sang."
+    },
+    {
+      "tag": "LỢI THẾ CỦA GÓC CẦU SÔNG",
+      "headline": "ĐỊCH KHÔNG CÓ CHỖ NÉ",
+      "sub": "Chỉ cần nghe tiếng bước chân trên cầu gỗ",
+      "accent": "#38bdf8",
+      "cam_from": [310, 760, 2.25], "cam_to": [360, 760, 2.4],
+      "routes": [{ "path": "M 310 760 L 520 755", "color": "#38bdf8" }],
+      "pins": [{ "x": 310, "y": 760, "dy": 46, "color": "#38bdf8", "label": "TẦM NGẮM 25M" }],
+      "narration": "Khi họ đang chạy qua cầu trống trải, bạn nổ súng trước cực dễ."
+    },
+    {
+      "tag": "GÓC NÚP #2 • CÁNH ĐÔNG ADMIN",
+      "headline": "VÉT KÉT ĐỎ CÒN SÓT",
+      "sub": "Đợi tiếng súng im hẳn rồi mới lẻn vào hầm Đông",
+      "accent": "#ff204e",
+      "cam_from": [520, 560, 1.65], "cam_to": [760, 415, 2.2],
+      "zones": [{ "x": 760, "y": 415, "r": 90, "color": "#ff204e" }],
+      "routes": [{ "path": "M 1080 480 L 900 455 L 760 415", "color": "#4ade80" }],
+      "pins": [{ "x": 760, "y": 415, "dy": -46, "color": "#ff204e", "label": "CÁNH ĐÔNG ADMIN" }],
+      "narration": "Góc hai: cửa hầm cánh Đông Admin, nơi hay sót xác và két đỏ."
+    },
+    {
+      "tag": "MẸO NGHE TIẾNG CHÂN CHUỘT",
+      "headline": "TẮT CHẠY — ĐI BỘ KHẼ",
+      "sub": "Giữ phím đi chậm để không lộ tiếng trên tai nghe địch",
+      "accent": "#ffe600",
+      "cam_from": [760, 415, 2.2], "cam_to": [660, 405, 2.35],
+      "pins": [{ "x": 660, "y": 405, "dy": -46, "color": "#ffe600", "label": "SẢNH CHÍNH" }],
+      "narration": "Vào tòa nhà nhớ đi chậm, giữ im lặng là vũ khí mạnh nhất."
+    },
+    {
+      "tag": "CẢNH BÁO BOSS SAEED",
+      "headline": "NÉ KHI NGHE CÒI HÚ",
+      "sub": "Chuột thông minh không bao giờ solo Boss bằng súng lục",
+      "accent": "#ff204e",
+      "cam_from": [660, 405, 2.35], "cam_to": [620, 395, 2.2],
+      "zones": [{ "x": 620, "y": 395, "r": 75, "color": "#ff204e" }],
+      "pins": [{ "x": 620, "y": 395, "dy": 48, "color": "#ff204e", "label": "BOSS SAEED" }],
+      "narration": "Nghe còi Boss Saeed thì vòng tránh, đừng đánh liều mất đồ."
+    },
+    {
+      "tag": "TRỤC RÚT LUI • MAJOR SUBSTATION",
+      "headline": "CẮT QUA TRẠM BIẾN ÁP",
+      "sub": "Kiểm tra hòm dụng cụ và máy tính dọc đường về",
+      "accent": "#38bdf8",
+      "cam_from": [660, 460, 1.85], "cam_to": [765, 760, 2.15],
+      "routes": [{ "path": "M 660 440 Q 730 590 765 760", "color": "#38bdf8" }],
+      "pins": [{ "x": 765, "y": 760, "dy": 48, "color": "#38bdf8", "label": "TRẠM BIẾN ÁP" }],
+      "narration": "Loot xong cắt nhanh xuống Trạm Biến Áp vét thêm mấy hộp máy tính."
+    },
+    {
+      "tag": "VÒNG TRÁNH GIAO TRANH • VISITOR",
+      "headline": "ĐƯỜNG VÒNG VISITOR",
+      "sub": "Hạn chế đụng độ đội đang chạy từ hướng Tây",
+      "accent": "#4ade80",
+      "cam_from": [765, 760, 2.0], "cam_to": [1100, 1050, 2.1],
+      "routes": [{ "path": "M 790 800 Q 950 950 1120 1070", "color": "#4ade80" }],
+      "pins": [{ "x": 1120, "y": 1070, "dy": -46, "color": "#4ade80", "label": "VISITOR CENTER" }],
+      "narration": "Vòng nhẹ qua Visitor Center nếu nghe tiếng súng nổ phía Tây."
+    },
+    {
+      "tag": "GÓC NÚP #3 • CỬA RÚT ĐÔNG",
+      "headline": "ĐỢI SHIPPER TỚI CỬA",
+      "sub": "Hoặc quét sạch góc khuất trước khi bạn rút lui",
+      "accent": "#ffe600",
+      "cam_from": [1100, 1050, 2.0], "cam_to": [1220, 780, 2.25],
+      "zones": [{ "x": 1220, "y": 780, "r": 85, "color": "#ffe600" }],
+      "routes": [{ "path": "M 1140 1050 Q 1200 920 1220 780", "color": "#ffe600" }],
+      "pins": [{ "x": 1220, "y": 780, "dy": -46, "color": "#ffe600", "label": "CỬA RÚT ĐÔNG" }],
+      "narration": "Góc ba: cửa rút phía Đông — nơi shipper đồ đỏ hay mất cảnh giác."
+    },
+    {
+      "tag": "KỸ NĂNG SINH TỒN BẮT BUỘC",
+      "headline": "NÉM KHÓI TRƯỚC KHI RÚT",
+      "sub": "Che tầm ngắm bắn tỉa trong 10 giây đếm ngược",
+      "accent": "#4ade80",
+      "cam_from": [1220, 780, 2.25], "cam_to": [1220, 780, 2.05],
+      "zones": [{ "x": 1220, "y": 780, "r": 100, "color": "#4ade80" }],
+      "pins": [{ "x": 1220, "y": 780, "dy": 48, "color": "#4ade80", "label": "NÉM KHÓI 10S" }],
+      "narration": "Luôn ném một quả khói ngay cửa rút để tránh bị bắn tỉa."
+    },
+    {
+      "tag": "TOÀN CẢNH LỘ TRÌNH CHUỘT",
+      "headline": "3 ĐIỂM VÀNG ZERO DAM",
+      "sub": "An toàn • Ít tốn đạn • Lãi đều mọi trận",
+      "accent": "#ffe600",
+      "cam_from": [1100, 820, 1.5], "cam_to": [690, 680, 0.96],
+      "routes": [
+        { "path": "M 125 625 Q 250 750 310 760", "color": "#ffe600" },
+        { "path": "M 760 415 Q 765 600 765 760", "color": "#ff204e" },
+        { "path": "M 765 760 Q 1020 960 1220 780", "color": "#4ade80" }
+      ],
+      "pins": [
+        { "x": 310, "y": 760, "dy": -44, "color": "#ffe600", "label": "1. CẦU SÔNG" },
+        { "x": 760, "y": 415, "dy": -44, "color": "#ff204e", "label": "2. ĐÔNG ADMIN" },
+        { "x": 1220, "y": 780, "dy": -44, "color": "#4ade80", "label": "3. CỬA ĐÔNG" }
+      ],
+      "narration": "Nắm chắc ba điểm vàng trên bản đồ thật này, trận nào cũng có lãi."
+    },
+    {
+      "tag": "LƯU NGAY KẺO QUÊN",
+      "headline": "LÀM CHUỘT CÓ HỌC THỨC",
+      "sub": "Thắng không cần tốn 3 triệu tiền giáp!",
+      "accent": "#4ade80",
+      "cam_from": [690, 680, 0.96], "cam_to": [690, 640, 1.06],
+      "pins": [{ "x": 640, "y": 400, "dy": -46, "color": "#4ade80", "label": "HÚP ĐỒ ĐỎ!" }],
+      "narration": "Làm chuột có học thức mới là đỉnh cao kinh tế Delta Force."
+    },
+    {
+      "tag": "PI THÍCH LÀM CHUỘT",
+      "headline": "ĐĂNG KÝ NGAY!",
+      "sub": "Tập sau: Giáo trình làm chuột Space City!",
+      "accent": "#ffe600",
+      "cam_from": [690, 640, 1.06], "cam_to": [690, 600, 1.12],
+      "pins": [{ "x": 640, "y": 400, "dy": -46, "color": "#ffe600", "label": "ĐĂNG KÝ NGAY!" }],
+      "narration": "Đăng ký Pi Thích làm Chuột để xem tiếp tập bản đồ Space City!"
+    }
+  ]
+}
