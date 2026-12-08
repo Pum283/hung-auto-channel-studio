@@ -642,6 +642,10 @@ def render_video_job(job: dict[str, Any]) -> dict[str, Any]:
 
 def render_from_json_file(json_path: str | Path) -> dict[str, Any]:
     data = json.loads(Path(json_path).read_text(encoding="utf-8"))
+    if data.get("engine") == "screen_proof_v5":
+        from app.renderer_v5 import render_screen_proof_v5
+
+        return render_screen_proof_v5(data)
     if data.get("engine") == "cinema_v4" or "shots" in data:
         from app.renderer_v4 import render_cinema_v4
 
