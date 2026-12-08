@@ -1,0 +1,229 @@
+{
+  "id": "df_b2_day03_s12k_admin",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 03/100 • SÚNG \"MẤT DẠY\"",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_06.jpg",
+    "kicker": "NGÀY 03/100 • SÚNG \"MẤT DẠY\"",
+    "line1": "SHOTGUN S12K",
+    "line2": "24 VIÊN CHẶN CỬA!",
+    "cta": "XẢ 1 BĂNG BAY CẢ SQUAD!",
+    "sub": "NỖI KINH HOÀNG HÀNH LANG ADMIN • CÓ CODE THẬT 100%!",
+    "bang": "!!"
+  },
+  "title": "Ngày 03/100 Súng \"Mất Dạy\" DF: Shotgun S12K 24 Viên Chặn Cầu Thang Admin!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF — Ngày 03/100: Shotgun liên thanh S12K băng trống 24 viên chặn hành lang Admin!\n\nMÃ CODE OPERATIONS: S12K Shotgun-Operations-6LAJJTS0FDH54579O7R16\nMÃ CODE WARFARE: S12K Shotgun-Warfare-6HLOC2G09MFFCME3G7LT2\n\n#pithichlamchuot #deltaforce #100ngaysungmatday #s12k #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#100ngaysungmatday",
+    "#s12k",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 03/100 SÚNG \"MẤT DẠY\"",
+        "title": "S12K BĂNG 24 VIÊN!",
+        "sub": "Shotgun xả liên thanh như súng máy trong nhà!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày ba trăm ngày súng mất dạy: shotgun S12K băng hai bốn viên!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ÁM ẢNH PHÒNG HẸP",
+        "title": "2 PHÁT BAY 1 MẠNG!",
+        "sub": "Trong cự ly dưới 10m không khẩu nào bắn lại S12K!",
+        "color": "#ffe600"
+      },
+      "narration": "Dưới mười mét chỉ cần nhấp hai phát là đối thủ lên bảng đếm số."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. BĂNG TRỐNG",
+        "name": "24-Round Drum Magazine",
+        "fx": "Xả liên tục 24 viên đạn hoa cải không cần nạp!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Món bắt buộc phải lắp: băng trống hai mươi bốn viên xả không ngừng nghỉ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ĐẦU NÒNG",
+        "name": "Shotgun Choke Gom Đạn",
+        "fx": "Thu hẹp độ tỏa đạn — bắn 15m vẫn cực rát!",
+        "color": "#00e676",
+        "stat_pct": 96
+      },
+      "narration": "Lắp đầu nòng gom đạn để bắn xa mười lăm mét vẫn cực kỳ đau."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. LASER & TAY CẦM",
+        "name": "Laser + Hip-Fire Grip",
+        "fx": "Không bao giờ cần bật ngắm trong hành lang hẹp!",
+        "color": "#00e5ff",
+        "stat_pct": 97
+      },
+      "narration": "Gắn thêm laser và tay cầm bắn hông, cứ dí chuột trái là xong."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. ĐẠN MẤT DẠY",
+        "name": "Đạn Lửa / Đạn Flechette",
+        "fx": "Đục rách giáp hoặc làm mù màn hình địch cực cay!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Nạp đạn xuyên giáp hoặc đạn lửa là địch mù luôn màn hình."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KỊCH BẢN CHUẨN CHUỘT",
+        "title": "CHẶN CẦU THANG ADMIN!",
+        "sub": "Cả đội 3 người chạy lên cầu thang = 3 cái hòm!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm S12K đứng góc cầu thang Admin, cả team ba người cũng thành hòm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHÚ Ý CỰ LY",
+        "title": "CẤM RA ĐỒNG TRỐNG!",
+        "sub": "Chỉ đánh trong nhà, hành lang, góc khuất & cửa rút!",
+        "color": "#ff1744"
+      },
+      "narration": "Nhớ luật sắt: tuyệt đối không ra đồng trống, chỉ đánh trong nhà."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE S12K OPERATIONS",
+        "code": "S12K Shotgun-Operations-6LAJJTS0FDH54579O7R16",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Lưu ngay mã S12K Operations siêu mất dạy này nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE S12K WARFARE",
+        "code": "S12K Shotgun-Warfare-6HLOC2G09MFFCME3G7LT2",
+        "hint": "Đầy đủ cả 2 mã đã ghim ở phần Mô tả!"
+      },
+      "narration": "Mã Warfare mình cũng để sẵn dưới mô tả video."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ MẤT DẠY",
+        "title": "10 / 10 CỰC GẮT!",
+        "sub": "Tiếng nổ S12K trong nhà làm đội địch lạnh sống lưng",
+        "color": "#ff1744"
+      },
+      "narration": "Độ mất dạy mười trên mười, nghe tiếng nổ là địch muốn quay xe."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA HÀNH LANG S12K!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm đi dọn phòng Admin một trận là hiểu ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 04/100 CHƠI GÌ?",
+        "title": "COMMENT KHẨU TIẾP!",
+        "sub": "Khẩu mất dạy nào bạn muốn lên sóng ngày mai?",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày bốn bạn muốn xem khẩu mất dạy nào? Comment ngay nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột theo dõi đủ trăm ngày!"
+    }
+  ]
+}
