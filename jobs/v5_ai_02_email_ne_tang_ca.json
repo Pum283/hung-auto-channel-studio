@@ -1,0 +1,122 @@
+{
+  "id": "v5_ai_02_email_ne_tang_ca",
+  "engine": "screen_proof_v5",
+  "channel_id": "yt_truyen_1",
+  "watermark": "TRÍCK LỎR CÔNG SỞ • MINH CHỨNG THẬT",
+  "title": "Sếp Nhắn Tăng Ca Lúc 16h55? Cách Ép AI Viết Mail Từ Chối Mà Sếp Vẫn Khen",
+  "niche": "ai_office_proof",
+  "description": "Minh chứng màn hình thật: 16h55 sếp nhắn ở lại tăng ca gấp? Đừng im lặng chịu trận hay trả lời cộc lốc — dùng đúng 1 câu lệnh AI tạo email từ chối cực kỳ chuyên nghiệp, đề xuất giải pháp sáng mai và hẹn gửi tự động lúc 16h58!\n\nBạn từng bị giao việc phút 89 bao giờ chưa? Comment chia sẻ bên dưới nhé!\n\n#tricklorcongso #meoai #congso #netangca #Shorts",
+  "hashtags": ["#tricklorcongso", "#meoai", "#congso", "#netangca", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+20%",
+  "bgm_volume": 0.20,
+  "shots": [
+    {
+      "app": "zalo", "clock": "16:55",
+      "cursor_from": [200, 420], "cursor_to": [560, 480], "zoom_from": 1.0, "zoom_to": 1.24,
+      "data": { "boss_name": "Sếp Tổng", "time": "16:55", "boss_msg": "Em ơi ở lại làm nốt bản kế hoạch quý 1 tối nay nhé, gấp lắm!" },
+      "narration": "Bốn giờ năm lăm sếp nhắn ở lại tăng ca gấp tối nay."
+    },
+    {
+      "app": "zalo", "clock": "16:55",
+      "cursor_from": [560, 480], "cursor_to": [460, 700], "zoom_from": 1.18, "zoom_to": 1.32,
+      "data": { "boss_name": "Sếp Tổng", "time": "16:55", "boss_msg": "Em ơi ở lại làm nốt bản kế hoạch quý 1 tối nay nhé!", "boss_msg2": "Cố gắng hoàn thành trước 8 giờ tối giúp sếp nha!" },
+      "narration": "Trả lời thẳng không được thì mất điểm, mà ở lại thì mất tối."
+    },
+    {
+      "app": "ai_chat", "clock": "16:56",
+      "cursor_from": [220, 1200], "cursor_to": [720, 1200], "zoom_from": 1.0, "zoom_to": 1.26, "key_badge": "MỞ AI NGAY",
+      "data": { "state": "typing_prompt", "prompt": "Đóng vai chuyên gia giao tiếp công sở. Viết email từ chối tăng ca lúc 16h55 thật khéo léo, chuyên nghiệp." },
+      "narration": "Mở AI lên, nhập đúng câu lệnh từ chối ba lớp này."
+    },
+    {
+      "app": "ai_chat", "clock": "16:56",
+      "cursor_from": [720, 1200], "cursor_to": [920, 1200], "zoom_from": 1.18, "zoom_to": 1.34, "key_badge": "ENTER ↵",
+      "data": { "state": "typing_prompt", "prompt": "Cấu trúc: 1.Xác nhận đã nắm yêu cầu 2.Báo lịch cá nhân cố định tối nay 3.Cam kết gửi bản nháp đầu tiên lúc 9h sáng mai." },
+      "narration": "Bắt AI giữ đủ ba ý: xác nhận, báo bận khéo, chốt giờ sáng mai."
+    },
+    {
+      "app": "ai_chat", "clock": "16:56",
+      "cursor_from": [360, 560], "cursor_to": [420, 860], "zoom_from": 1.05, "zoom_to": 1.32,
+      "data": {
+        "state": "streaming_reply",
+        "prompt": "Viết email từ chối tăng ca 16h55 theo cấu trúc 3 lớp chuyên nghiệp.",
+        "reply": "Dạ em đã nắm yêu cầu bản kế hoạch Quý 1 của sếp.\nTối nay em có lịch hẹn gia đình cố định từ trước nên xin phép không ở lại muộn.\nEm đã lên sẵn khung sườn và cam kết gửi sếp bản hoàn chỉnh lúc 9h00 sáng mai để kịp duyệt ạ!",
+        "code": "Giọng điệu: Tôn trọng 10/10 • Tỷ lệ sếp đồng ý: 95%"
+      },
+      "narration": "Hai giây sau AI viết sẵn bức thư vừa cứng rắn vừa cực lễ phép."
+    },
+    {
+      "app": "ai_chat", "clock": "16:56",
+      "cursor_from": [420, 860], "cursor_to": [340, 960], "zoom_from": 1.22, "zoom_to": 1.46, "key_badge": "CTRL + C",
+      "data": {
+        "state": "streaming_reply",
+        "prompt": "Viết khung sườn 3 ý đầu kế hoạch Quý 1 gửi kèm cho uy tín.",
+        "reply": "Mẹo thêm độ uy tín: gửi kèm luôn 3 gạch đầu dòng khung sườn ngay bây giờ để sếp thấy bạn rất chủ động!",
+        "code": "1. Mục tiêu doanh số | 2. Kênh kéo khách | 3. Ngân sách dự kiến"
+      },
+      "narration": "Thêm mẹo chí mạng: đính kèm luôn ba gạch đầu dòng khung sườn."
+    },
+    {
+      "app": "gmail", "clock": "16:57",
+      "cursor_from": [260, 480], "cursor_to": [680, 760], "zoom_from": 1.0, "zoom_to": 1.26, "key_badge": "CTRL + V",
+      "data": {
+        "to": "sep.tong@congty.vn",
+        "subject": "[Kế hoạch Quý 1] Đã lên khung sườn & lịch gửi bản đầy đủ 9h sáng mai",
+        "body": "Dạ em đã nắm rõ yêu cầu kế hoạch Quý 1.\nEm đã phác sẵn 3 mục cốt lõi bên dưới.\nDo tối nay có lịch cá nhân cố định, em xin phép hoàn thiện chi tiết và gửi sếp đúng 9h00 sáng mai ạ!",
+        "typing": true, "sched_time": "16:58"
+      },
+      "narration": "Dán toàn bộ vào Gmail, đọc lại đúng năm giây không sai chính tả."
+    },
+    {
+      "app": "gmail", "clock": "16:57",
+      "cursor_from": [680, 760], "cursor_to": [540, 1180], "zoom_from": 1.15, "zoom_to": 1.40, "key_badge": "GỬI LÚC 16:58",
+      "data": {
+        "to": "sep.tong@congty.vn",
+        "subject": "[Kế hoạch Quý 1] Đã lên khung sườn & lịch gửi bản đầy đủ 9h sáng mai",
+        "body": "Dạ em đã nắm rõ yêu cầu kế hoạch Quý 1.\nEm đã phác sẵn 3 mục cốt lõi bên dưới.\nDo tối nay có lịch cá nhân cố định, em xin phép hoàn thiện chi tiết và gửi sếp đúng 9h00 sáng mai ạ!",
+        "typing": false, "schedule_done": true, "sched_time": "16:58"
+      },
+      "narration": "Bấm gửi lúc bốn giờ năm tám, cực kỳ chuyên nghiệp và chủ động."
+    },
+    {
+      "app": "zalo", "clock": "16:59",
+      "cursor_from": [300, 520], "cursor_to": [640, 680], "zoom_from": 1.0, "zoom_to": 1.24,
+      "data": {
+        "boss_name": "Sếp Tổng", "time": "16:59",
+        "boss_msg": "Ok em, thấy khung sườn rõ rồi. Mai 9h gửi sếp nhé, về nghỉ sớm đi!",
+        "show_reply": true, "my_reply": "Dạ em cảm ơn sếp, mai 9h em gửi đúng giờ ạ!"
+      },
+      "narration": "Sếp thấy có khung sườn rõ ràng lập tức duyệt cho về sớm."
+    },
+    {
+      "app": "excel", "clock": "17:00",
+      "cursor_from": [400, 500], "cursor_to": [640, 600], "zoom_from": 1.0, "zoom_to": 1.15,
+      "data": { "state": "result_boom", "filename": "Ke_Hoach_Quy_1_Khung_Suon.xlsx" },
+      "narration": "Sáng mai mở AI điền chi tiết nốt trong mười lăm phút là xong."
+    },
+    {
+      "app": "gmail", "clock": "17:00",
+      "cursor_from": [540, 700], "cursor_to": [540, 960], "zoom_from": 1.0, "zoom_to": 1.18,
+      "data": {
+        "to": "sep.tong@congty.vn",
+        "subject": "ĐÚNG 17:00 — GẬP MÁY VỀ ĐÚNG GIỜ!",
+        "body": "Quy tắc vàng Học Viện Lười Có Học Thức:\nTừ chối có giải pháp = Chuyên nghiệp.\nIm lặng gật đầu = Tăng ca cả năm.",
+        "typing": false, "schedule_done": true, "sched_time": "17:00"
+      },
+      "narration": "Từ chối kèm giải pháp là chuyên nghiệp, không phải lười biếng."
+    },
+    {
+      "app": "zalo", "clock": "17:00",
+      "cursor_from": [500, 600], "cursor_to": [500, 420], "zoom_from": 1.0, "zoom_to": 1.14,
+      "data": {
+        "boss_name": "TRÍCK LỎR CÔNG SỞ", "time": "17:00",
+        "boss_msg": "Đăng ký kênh ngay để nhận 4 giáo trình né tăng ca thật mỗi ngày!",
+        "show_reply": true, "my_reply": "Đã bấm Đăng ký để về đúng 5 giờ chiều!"
+      },
+      "narration": "Đăng ký Tríck Lỏr Công Sở để về nhà đúng năm giờ chiều!"
+    }
+  ]
+}
