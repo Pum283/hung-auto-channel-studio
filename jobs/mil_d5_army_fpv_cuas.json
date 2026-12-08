@@ -1,0 +1,231 @@
+{
+  "id": "mil_d5_army_fpv_cuas",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY DRONE BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool/d5_03.jpg",
+    "kicker": "2026 DRONE WARFARE",
+    "line1": "U.S. ARMY LAUNCHES",
+    "line2": "ARMED FPV DRONES!",
+    "cta": "SLING BLADE C-UAS + 30MM STRYKER",
+    "sub": "DEVCOM GERMANY • FORT DRUM 2026 LIVE FIRE",
+    "bang": "?!"
+  },
+  "title": "U.S. Army 2026 Drone Revolution: Armed FPV Drones & Sling Blade Anti-Drone Guns!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Unmanned Warfare Update: From DEVCOM explosive FPV drone live-fire in Germany to 10th Mountain Division Sling Blade Counter-UAS and 30mm Stryker Dragoons — how U.S. infantry is adapting to drone warfare in 2026. Real DVIDS HD footage.",
+  "hashtags": [
+    "#usarmy",
+    "#drones",
+    "#fpv",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool/d5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEW INFANTRY WEAPON",
+        "title": "U.S. ARMY FPV DRONES!",
+        "sub": "Soldiers launching explosive-armed drones in Germany",
+        "color": "#ff1744"
+      },
+      "narration": "U.S. Army infantry is now launching armed FPV combat drones on live ranges."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SLING BLADE 2026",
+        "title": "COUNTER-UAS LIVE FIRE!",
+        "sub": "10th Mountain Division shredding hostile drone swarms",
+        "color": "#00e676"
+      },
+      "narration": "At Fort Drum, the 10th Mountain Division is testing Sling Blade counter-drone turrets."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. OFFENSE",
+        "name": "DEVCOM Armed FPV Drone",
+        "fx": "Costs ~$1,000 — hunts armor & trenches with precision!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "A thousand-dollar FPV drone gives every rifle squad precision strike power."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. DEFENSE",
+        "name": "JLTV Counter-UAS Turret",
+        "fx": "Radar-guided gunfire downs small drones cheaply!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "Mounted on armored JLTVs, automated turrets knock down cheap drones without costly missiles."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. AIRBURST",
+        "name": "30mm Stryker Dragoon",
+        "fx": "Programmable airburst shells clear entire skies!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Thirty-millimeter Stryker Dragoons fire airburst clouds that shred hovering quadcopters."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. RECON",
+        "name": "Bradley + Aerial Drone Pair",
+        "fx": "Live overhead feed guides armored assaults in NATO!",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "In Poland, aerial drones guide M2A3 Bradleys around ambushes in real time."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BATTLEFIELD LESSON",
+        "title": "NO MORE BLIND TANKS!",
+        "sub": "Every armored platoon now brings its own sky eyes",
+        "color": "#00e5ff"
+      },
+      "narration": "Every armored platoon now carries its own drones to see over the next hill."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LAYERED SKY",
+        "title": "DRONES + GUNSHIPS!",
+        "sub": "Unmanned scouts pair with AH-64E Apaches",
+        "color": "#00e676"
+      },
+      "narration": "Small drones work alongside Apache gunships to overwhelm enemy air defenses."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SENSOR TO SHOOTER",
+        "title": "INSTANT ARTILLERY!",
+        "sub": "Drone spots target -> 155mm fires in seconds",
+        "color": "#ff1744"
+      },
+      "narration": "When a drone spots enemy armor, M777 artillery locks the grid in seconds."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SPEED MATTERS",
+        "title": "SOFTWARE UPDATES!",
+        "sub": "New anti-drone code pushed in days, not years",
+        "color": "#ffe600"
+      },
+      "narration": "Instead of waiting five years for hardware, the Army pushes counter-drone software weekly."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "DRONE-PROOF SQUAD!",
+        "color": "#00e676"
+      },
+      "narration": "From riflemen to Strykers, every unit is now a drone hunter."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 SHIFT",
+        "title": "CHEAP MASS WINS!",
+        "sub": "Thousands of smart drones backing heavy armor",
+        "color": "#00e5ff"
+      },
+      "narration": "The future U.S. Army pairs heavy steel with thousands of expendable smart drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "WHO WINS THE SKY?",
+        "sub": "FPV swarms or 30mm airburst turrets? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Who wins: cheap FPV swarms or automated counter-drone turrets? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified U.S. Army and drone warfare briefings."
+    }
+  ]
+}
