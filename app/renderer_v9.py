@@ -236,8 +236,7 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             check=True,
             capture_output=True,
         )
-        sfx_wav = tmp_dir / "sfx_track.wav"
-        build_sfx_track(sfx_events, total_duration, sfx_wav, ffmpeg_exe, audio_assets)
+        sfx_wav = build_sfx_track(sfx_events, total_duration, tmp_dir / "sfx_track.wav")
 
         payload = {
             "poster_duration": poster_dur,
