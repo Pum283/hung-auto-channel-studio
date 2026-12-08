@@ -1,0 +1,100 @@
+{
+  "id": "s100_df_v9_sg552_laser",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 01/100 • SÚNG ĐỘC LẠ",
+  "gameplay_clip": "assets/series_100d/day01_sg552_clip.mp4",
+  "source_crop_bottom": 0.17,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_df_laser.jpg",
+    "kicker": "NGÀY 01/100 • SÚNG ĐỘC LẠ",
+    "line1": "SG552 BẮN NHƯ",
+    "line2": "TIA LASER?!",
+    "cta": "CÓ MÃ CODE THẬT 100%!",
+    "sub": "906 PHÁT/PHÚT • SẤY 40M KHÔNG RUNG!",
+    "bang": "!!"
+  },
+  "title": "Ngày 01/100 Súng Độc Lạ DF: SG552 Bắn Như Tia Laser 906 RPM (Có Code Thật!)",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày build 100 cây súng độc lạ — Ngày 01/100: Biến SG552 thành tia laser 906 RPM sấy 40m không rung trong Delta Force!\n\nMÃ CODE SÚNG THẬT (Copy dán thẳng vào game):\nSG552 Assault Rifle-Warfare-6LLFIA00FDJD1GJFBH6T3\n\nCách nhập: Modify → Loadouts → Import → Dán mã!\n#tricklordeltaforce #deltaforce #100ngaybuildsung #sg552 #Shorts",
+  "hashtags": ["#tricklordeltaforce", "#deltaforce", "#100ngaybuildsung", "#sg552", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+25%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "SERI 100 NGÀY SÚNG ĐỘC LẠ", "title": "SG552 KHÔNG GIẬT!", "sub": "Biến súng ghẻ thành tia laser tầm trung", "color": "#ffe600" },
+      "narration": "Ngày một trăm ngày súng độc lạ: SG552 không giật!"
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "TỐC ĐỘ XẢ ĐẠN KHỦNG", "title": "906 PHÁT / PHÚT!", "sub": "Mặc định hơi giật — lắp 4 món này hết rung ngay!", "color": "#00e5ff" },
+      "narration": "Mặc định khẩu này bắn rất nhanh nhưng tâm hay rung."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "1. NÒNG", "name": "SG552 Knight Heavy Barrel", "fx": "Khóa chặt tầm bắn & kiểm soát giật", "color": "#00e676", "stat_pct": 94 },
+      "narration": "Món đầu tiên lắp nòng Knight Heavy tăng kiểm soát tối đa."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "attachment",
+      "data": { "slot": "2. ĐẦU NÒNG", "name": "Sandstorm Compensator", "fx": "Triệt tiêu hoàn toàn độ giật dọc!", "color": "#ffe600", "stat_pct": 97 },
+      "narration": "Đầu nòng Sandstorm Vertical triệt tiêu giật dọc cực gắt."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "3. TAY CẦM", "name": "Secret Order Bevel Grip", "fx": "Giữ tâm cứng đơ khi sấy liên thanh", "color": "#00e5ff", "stat_pct": 91 },
+      "narration": "Tay cầm Bevel Foregrip giữ tâm không lệch khi sấy."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "4. BĂNG ĐẠN", "name": "Băng 45 Viên + Báng Ổn Định", "fx": "Sấy sạch 2 mục tiêu trong 1 băng!", "color": "#00e676", "stat_pct": 95 },
+      "narration": "Chốt băng bốn lăm viên cho dư đạn sấy đôi."
+    },
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "TEST THỰC CHIẾN 40M", "title": "ĐẠN ĐI THẲNG TẮP!", "sub": "Sấy nguyên băng không cần ghì chuột!", "color": "#00e676" },
+      "narration": "Sấy thử bốn mươi mét: đường đạn đi thẳng tắp như laser."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "KÈO NGON OPERATIONS", "title": "NẠP ĐẠN T4 XUYÊN GIÁP!", "sub": "Cày Zero Dam cực mượt không sợ cháy túi", "color": "#ffe600" },
+      "narration": "Nạp thêm đạn T4 đi Zero Dam là đục tan mọi giáp."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "MÃ CODE SÚNG THẬT (DỪNG ĐỂ COPY)", "code": "SG552 Assault Rifle-Warfare-6LLFIA00FDJD1GJFBH6T3", "hint": "Modify → Loadouts → Import → Dán mã!" },
+      "narration": "Đây là mã code súng thật, bạn bấm dừng để lưu ngay."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "NHẬP CODE TRONG 3 GIÂY", "code": "SG552 Assault Rifle-Warfare-6LLFIA00FDJD1GJFBH6T3", "hint": "Mã đầy đủ đã ghim sẵn dưới phần Mô tả!" },
+      "narration": "Mình để sẵn mã đầy đủ ở phần mô tả bên dưới."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "card",
+      "data": { "kicker": "CHẤM ĐIỂM ĐỘC LẠ", "title": "9.2 / 10 ĐIỂM!", "sub": "Rẻ hơn CI-19 • Cực dễ làm quen cho newbie", "color": "#ffe600" },
+      "narration": "Chốt điểm chín phẩy hai trên mười, cực dễ làm quen."
+    },
+    {
+      "cam_fx": "drift", "overlay": "stamp",
+      "data": { "text": "ĐÃ KIỂM ĐỊNH LASER!", "color": "#00e676" },
+      "narration": "Cầm test thử một trận rồi về báo kết quả nhé."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "NGÀY 02/100 CHƠI KHẨU NÀO?", "title": "COMMENT TÊN SÚNG!", "sub": "Khẩu độc lạ nào bạn muốn lên sóng ngày mai?", "color": "#00e5ff" },
+      "narration": "Ngày hai bạn muốn xây khẩu nào, comment ngay bên dưới."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "stamp",
+      "data": { "text": "ĐĂNG KÝ 100 NGÀY!", "color": "#ffe600" },
+      "narration": "Đăng ký Tríck lỏr Delta Force theo dõi đủ trăm ngày!"
+    }
+  ]
+}
