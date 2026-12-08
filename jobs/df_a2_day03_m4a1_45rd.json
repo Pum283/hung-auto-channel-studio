@@ -1,0 +1,229 @@
+{
+  "id": "df_a2_day03_m4a1_45rd",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 03/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_16.jpg",
+    "kicker": "NGÀY 03/100 • SÚNG ĐỘC LẠ",
+    "line1": "M4A1 800 RPM",
+    "line2": "BẮN NHƯ SNIPER!",
+    "cta": "CÓ MÃ CODE THẬT 100%!",
+    "sub": "BĂNG 45 VIÊN • ĐẠN THẲNG TẮP TẦM XA • RẺ MÀ MẠNH!",
+    "bang": "!!"
+  },
+  "title": "Ngày 03/100 Súng Độc Lạ DF: M4A1 800 RPM Băng 45 Viên Bắn Xa Như Sniper!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày build 100 cây súng độc lạ — Ngày 03/100: Khẩu M4A1 800 RPM siêu êm tầm xa!\n\nMÃ CODE WARFARE: M4A1 Assault Rifle-Warfare-6HLOBES09MFFCME3G7LT2\nMÃ CODE OPERATIONS: M4A1 Assault Rifle-Operations-6EQI7UK04IRCV4UQ6PCEV\n\n#tricklordeltaforce #deltaforce #100ngaybuildsung #m4a1 #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#100ngaybuildsung",
+    "#m4a1",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 03/100 SÚNG ĐỘC LẠ",
+        "title": "M4A1 BẮN TẦM XA!",
+        "sub": "800 phát/phút nhưng êm như súng bắn tỉa",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày ba trăm ngày súng độc lạ: M4A1 bắn xa như sniper!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VÌ SAO M4A1 QUÁ NGON?",
+        "title": "800 PHÁT / PHÚT!",
+        "sub": "Súng quốc dân dễ mở khóa, nâng cấp cực rẻ",
+        "color": "#00e5ff"
+      },
+      "narration": "Khẩu quốc dân ai cũng có, nhưng biết độ sẽ bắn cực gắt."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. ỐP LÓT TAY",
+        "name": "DD Python Handguard",
+        "fx": "Tăng mạnh kiểm soát tâm & giảm rung lắc!",
+        "color": "#00e676",
+        "stat_pct": 95
+      },
+      "narration": "Lắp ngay ốp lót tay DD Python cho độ ổn định cực cao."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NÒNG & ĐẦU NÒNG",
+        "name": "Long Barrel + Compensator",
+        "fx": "Tăng tầm bắn 60m không rơi sát thương!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Kèm nòng dài và đầu nòng bù giật bắn sáu mươi mét vẫn đau."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. BÁNG SÚNG",
+        "name": "Elite Light Stock",
+        "fx": "Vừa ngắm nhanh ADS vừa giữ tâm cực chắc!",
+        "color": "#00e5ff",
+        "stat_pct": 94
+      },
+      "narration": "Báng Elite Light giúp giơ súng cực nhanh khi gặp địch bất ngờ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BĂNG ĐẠN",
+        "name": "Băng Mở Rộng 45 Viên",
+        "fx": "Đủ đạn sấy gục 2-3 địch liên tiếp!",
+        "color": "#ff1744",
+        "stat_pct": 95
+      },
+      "narration": "Gắn băng bốn lăm viên là thoải mái sấy đôi không sợ hết đạn."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THỰC CHIẾN WARFARE",
+        "title": "SẤY XUYÊN ĐỒI 60M!",
+        "sub": "Đường đạn siêu thẳng, cực dễ kéo tâm headshot",
+        "color": "#00e676"
+      },
+      "narration": "Vào giao tranh đồi rộng, bắn xa vẫn dính như nam châm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GIÁ CỰC MỀM",
+        "title": "HỢP CẢ TÂN THỦ!",
+        "sub": "Chi phí độ thấp hơn CI-19 & K416 rất nhiều",
+        "color": "#ffe600"
+      },
+      "narration": "Đặc biệt bản Operations giá siêu mềm, tân thủ dùng là mê."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE M4A1 WARFARE",
+        "code": "M4A1 Assault Rifle-Warfare-6HLOBES09MFFCME3G7LT2",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Bấm dừng lưu ngay mã code M4A1 Warfare này nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE OPERATIONS NGON",
+        "code": "M4A1 Assault Rifle-Operations-6EQI7UK04IRCV4UQ6PCEV",
+        "hint": "Cả 2 mã có sẵn dưới Mô tả để copy 1 chạm!"
+      },
+      "narration": "Mã Operations mình cũng ghim đủ dưới mô tả video."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐIỂM TỔNG",
+        "title": "9.4 / 10 QUỐC DÂN!",
+        "sub": "Cân bằng hoàn hảo giữa tốc độ, độ êm và giá tiền",
+        "color": "#ffe600"
+      },
+      "narration": "Chốt chín phẩy bốn trên mười cho khẩu M4A1 quốc dân."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "M4A1 CHUẨN LASER!",
+        "color": "#00e676"
+      },
+      "narration": "Lắp thử ngay hôm nay để leo rank mượt như bơ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 04/100 CHƠI GÌ?",
+        "title": "COMMENT TÊN SÚNG!",
+        "sub": "Bạn muốn mình độ khẩu súng nào tiếp theo?",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày bốn bạn muốn xem khẩu nào, comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ 100 NGÀY!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force theo dõi đủ trăm ngày!"
+    }
+  ]
+}
