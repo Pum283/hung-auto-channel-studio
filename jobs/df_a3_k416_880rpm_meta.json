@@ -1,0 +1,229 @@
+{
+  "id": "df_a3_k416_880rpm_meta",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "PHÂN TÍCH VŨ KHÍ • DF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_15.jpg",
+    "kicker": "VUA ĐẤU CẬN CHIẾN • DF",
+    "line1": "K416 880 RPM",
+    "line2": "XẢ BAY GIÁP T6!",
+    "cta": "CÓ CODE OPERATIONS + WARFARE!",
+    "sub": "TỐC ĐỘ XẢ ĐẠN KHỦNG NHẤT NHÓM AR • XÓA SỔ TRONG 0.4S!",
+    "bang": "!!"
+  },
+  "title": "K416 880 RPM Trong Delta Force: 4 Phụ Kiện Biến Khẩu AR Đắt Đỏ Thành Tia Laser!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Phân tích K416 880 RPM — Vua đấu trong nhà của Delta Force!\n\nMÃ CODE OPERATIONS: K416 Assault Rifle-Operations-6IGISI0073PLD67R4E7P1\nMÃ CODE WARFARE: K416 Assault Rifle-Warfare-6HLOB8G09MFFCME3G7LT2\n\n#tricklordeltaforce #deltaforce #k416 #codesungdeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#k416",
+    "#codesungdeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "VUA ĐẤU TRONG NHÀ",
+        "title": "K416 880 PHÁT/PHÚT!",
+        "sub": "Xả tan giáp T6 trong đúng 0.4 giây cận chiến!",
+        "color": "#ff1744"
+      },
+      "narration": "Tại sao các đội giáp đỏ giàu nhất luôn ôm khư khư khẩu K416?"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SỨC MẠNH THẬT SỰ",
+        "title": "TỐC ĐỘ XẢ ĐẠN KHỦNG!",
+        "sub": "880 RPM đè bẹp mọi khẩu AR ở cự ly dưới 30m",
+        "color": "#ffe600"
+      },
+      "narration": "Tám trăm tám mươi phát mỗi phút giúp bạn thắng mọi pha đấu súng gần."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. ĐIỂM YẾU",
+        "name": "Độ Giật Cao Khi Mặc Định",
+        "fx": "Không độ chuẩn là bắn trời — lắp 4 món này khóa cứng!",
+        "color": "#ff1744",
+        "stat_pct": 85
+      },
+      "narration": "Nhưng mặc định K416 rất giật, phải lắp đúng bốn món khóa tâm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NÒNG & ĐẦU NÒNG",
+        "name": "Heavy Barrel + Sandstorm",
+        "fx": "Gom chùm đạn cực khít khi sấy nguyên băng!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Gắn nòng nặng cùng đầu nòng Sandstorm để gom chùm đạn cực khít."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TAY CẦM & BÁNG",
+        "name": "Bevel Grip + Tactical Stock",
+        "fx": "Vừa di chuyển nghiêng người vừa bắn cực chuẩn!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "Tay cầm Bevel kết hợp báng chiến thuật giúp nghiêng người sấy siêu dính."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BĂNG & ĐẠN",
+        "name": "Băng 45 Viên + Đạn T4/T5",
+        "fx": "Đục thủng mũ T5 trong nháy mắt!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Nạp băng bốn lăm viên đạn T4 hoặc T5 là đục bay mọi mũ giáp."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÂN KHẤU CỦA K416",
+        "title": "ADMIN & SPACE CITY!",
+        "sub": "Hành lang hẹp là nơi K416 không có đối thủ!",
+        "color": "#00e676"
+      },
+      "narration": "Đem vào tòa Admin hay Space City thì hầu như không có đối thủ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NHƯỢC ĐIỂM DUY NHẤT",
+        "title": "HƠI ĐAU VÍ!",
+        "sub": "Full bài khoảng 450K-550K — chỉ mang khi đi team cứng",
+        "color": "#ff1744"
+      },
+      "narration": "Nhược điểm duy nhất là giá hơi chát, hợp đi team hoặc săn boss."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE K416 OPERATIONS",
+        "code": "K416 Assault Rifle-Operations-6IGISI0073PLD67R4E7P1",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Lưu ngay mã K416 bản Operations chuẩn laser này nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE K416 WARFARE",
+        "code": "K416 Assault Rifle-Warfare-6HLOB8G09MFFCME3G7LT2",
+        "hint": "Cả 2 mã đã để sẵn dưới Mô tả video!"
+      },
+      "narration": "Bản Warfare mình cũng ghim đủ dưới phần mô tả."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO VỚI CI-19?",
+        "title": "GẦN K416 • XA CI-19!",
+        "sub": "Dưới 30m K416 ăn đứt — trên 45m CI-19 êm hơn",
+        "color": "#ffe600"
+      },
+      "narration": "Tóm gọn: dưới ba mươi mét chọn K416, bắn xa chọn CI-19."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "QUÁI VẬT CẬN CHIẾN!",
+        "color": "#ff1744"
+      },
+      "narration": "Một khi đã quen tay K416, bạn sẽ cực khó đổi súng khác."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN CHỌN KHẨU NÀO?",
+        "title": "K416 HAY CI-19?!",
+        "sub": "Comment khẩu AR tủ của bạn ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn theo phe K416 hay phe CI-19? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem phân tích súng mỗi ngày!"
+    }
+  ]
+}
