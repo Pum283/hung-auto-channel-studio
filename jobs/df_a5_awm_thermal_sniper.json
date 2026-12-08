@@ -1,0 +1,230 @@
+{
+  "id": "df_a5_awm_thermal_sniper",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "PHÒNG THÍ NGHIỆM • DF",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_13.jpg",
+    "kicker": "CƠN ÁC MỘNG 300M • DF",
+    "line1": "AWM KÍNH NHIỆT",
+    "line2": "XUYÊN MỌI LÀN KHÓI!",
+    "cta": "1 VIÊN BAY MŨ GIÁP T6!",
+    "sub": "NÉM KHÓI CŨNG VÔ DỤNG TRƯỚC KHẨU SNIPER NÀY!",
+    "bang": "!!"
+  },
+  "title": "AWM Kính Nhiệt Trong Delta Force: Bắn Xuyên Khói Cách 300 Mét — 1 Viên Bay Giáp!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Giải mã sức mạnh AWM gắn kính nhiệt (Thermal Scope) trong Delta Force: nhìn xuyên mọi màn khói cứu đồng đội và hạ mục tiêu từ 300 mét chỉ với 1 phát bắn!\n\n#tricklordeltaforce #deltaforce #awm #sniper #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#awm",
+    "#sniper",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CƠN ÁC MỘNG 300M",
+        "title": "AWM KÍNH NHIỆT!",
+        "sub": "Địch ném 5 quả khói vẫn sáng rực như bóng đèn!",
+        "color": "#ff1744"
+      },
+      "narration": "Ném khói cứu đồng đội tưởng an toàn, nhưng gặp AWM kính nhiệt là hết nước chấm!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÁT THƯƠNG HỦY DIỆT",
+        "title": "1 VIÊN XUYÊN MŨ T6!",
+        "sub": "Đạn .338 Lapua của AWM hạ gục ngay trong 1 phát!",
+        "color": "#ffe600"
+      },
+      "narration": "Khẩu súng tỉa duy nhất khiến đội giáp cao nhất cũng phải nằm sau một viên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. ỐNG NGẮM",
+        "name": "Thermal Imaging Scope",
+        "fx": "Nhìn xuyên 100% khói & bụi mù chiến trường!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Linh hồn bài chơi: ống ngắm nhiệt nhìn xuyên sạch mọi màn khói."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NÒNG SÚNG",
+        "name": "Long Heavy Barrel",
+        "fx": "Tăng vận tốc đạn — bắn 300m hầu như không cần đón!",
+        "color": "#00e5ff",
+        "stat_pct": 97
+      },
+      "narration": "Gắn thêm nòng dài để đường đạn căng đét, bắn xa khỏi cần kê nhiều."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. GIẢM THANH",
+        "name": "Tactical Suppressor",
+        "fx": "Bắn xong địch không biết đạn bay từ hướng nào!",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "Thêm giảm thanh chiến thuật để địch hoàn toàn mù phương hướng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO KHÓ CHỊU",
+        "title": "TỰ NÉM KHÓI RỒI BẮN!",
+        "sub": "Địch mù hoàn toàn — mình nhìn rõ từng cái đầu!",
+        "color": "#ff1744"
+      },
+      "narration": "Combo bẩn nhất: tự ném khói che mặt mình rồi bật kính nhiệt tỉa địch."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÁCH KHẮC CHẾ",
+        "title": "ĐỪNG ĐỨNG YÊN CỨU!",
+        "sub": "Luôn kéo xác vào sau tường cứng, đừng tin mỗi khói!",
+        "color": "#00e676"
+      },
+      "narration": "Gặp sniper kính nhiệt, đừng bao giờ đứng giữa đường cứu người trong khói."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VỊ TRÍ VÀNG",
+        "title": "ĐỈNH ĐỒI & MÁI NHÀ!",
+        "sub": "Giữ khoảng cách trên 150m là bất khả xâm phạm",
+        "color": "#00e5ff"
+      },
+      "narration": "Chỉ cần chọn điểm cao trên một trăm năm mươi mét là kiểm soát cả bản đồ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG PHỤ BẮT BUỘC",
+        "title": "MANG KÈM G18 / SMG!",
+        "sub": "Phòng trường hợp địch áp sát tầm gần",
+        "color": "#ffe600"
+      },
+      "narration": "Luôn thủ sẵn G18 hoặc SMG bên hông phòng lúc địch áp sát."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LƯU Ý CHI PHÍ",
+        "title": "GIỮ GÌN KÍNH NHIỆT!",
+        "sub": "Ống ngắm nhiệt cực đắt — chết là mất cả gia tài",
+        "color": "#ff1744"
+      },
+      "narration": "Đi Operations nhớ giữ kỹ mạng, vì kính nhiệt đắt bằng cả bộ giáp."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "THẦN CHẾT 300M!",
+        "color": "#ff1744"
+      },
+      "narration": "Một phát chuẩn xác là đủ xoay chuyển cả ván đấu."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ BÁ",
+        "title": "9.5 / 10 KHI CẦM ĐÚNG!",
+        "sub": "Vua kiểm soát bản đồ rộng ở cả 2 chế độ",
+        "color": "#ffe600"
+      },
+      "narration": "Chấm chín phẩy năm trên mười cho combo AWM kính nhiệt."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN TỪNG BỊ TỈA CHƯA?",
+        "title": "COMMENT KHOẢNG CÁCH!",
+        "sub": "Phát headshot xa nhất của bạn là bao nhiêu mét?",
+        "color": "#00e5ff"
+      },
+      "narration": "Phát bắn tỉa xa nhất của bạn là bao nhiêu mét? Comment khoe ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem mẹo cực độc mỗi ngày!"
+    }
+  ]
+}
