@@ -1,0 +1,231 @@
+{
+  "id": "mil_d4_paladin_m777_155mm",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY ARTILLERY BRIEF",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool/d4_01.jpg",
+    "kicker": "KING OF BATTLE • 2026",
+    "line1": "155MM STEEL",
+    "line2": "RAIN FROM 40KM!",
+    "cta": "M109A7 PALADIN + M777 LIVE FIRE",
+    "sub": "LATVIA • POLAND • TALISMAN SABRE LIVE FIRE",
+    "bang": "!!"
+  },
+  "title": "King of Battle 2026: M109A7 Paladin & M777 155mm Precision Fire Across NATO!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Artillery Briefing: Why 155mm precision artillery remains the #1 killer on modern battlefields — from M777 air-mobile howitzers to M109A7 Paladin self-propelled batteries in Latvia and Poland. Real DVIDS HD footage.",
+  "hashtags": [
+    "#usarmy",
+    "#artillery",
+    "#m777",
+    "#paladin",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KING OF BATTLE",
+        "title": "155MM STEEL RAIN!",
+        "sub": "Artillery still causes 70%+ of modern battlefield losses",
+        "color": "#ff1744"
+      },
+      "narration": "In modern war, 155-millimeter artillery still dominates the battlefield."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NATO FRONTLINE",
+        "title": "PALADINS IN LATVIA!",
+        "sub": "M109A7 tracked howitzers on live-fire alert",
+        "color": "#ffe600"
+      },
+      "narration": "In Latvia and Poland, U.S. Army M109A7 Paladins run constant live-fire drills."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. LIGHTWEIGHT",
+        "name": "M777 Titanium Howitzer",
+        "fx": "Under 9,300 lbs — sling-loaded by helicopter!",
+        "color": "#00e5ff",
+        "stat_pct": 94
+      },
+      "narration": "The titanium M777 weighs half as much as old guns, ready for airlift anywhere."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. SELF-PROPELLED",
+        "name": "M109A7 Paladin",
+        "fx": "Bradley chassis + digital fire control: shoot & scoot!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "The M109A7 Paladin packs digital fire control on a tough armored Bradley drivetrain."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. PRECISION",
+        "name": "M982 Excalibur GPS Shell",
+        "fx": "Strikes within 2 meters from 40+ kilometers away!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "With Excalibur GPS shells, one round hits within two meters from forty kilometers."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SURVIVAL RULE #1",
+        "title": "SHOOT & SCOOT IN 60S!",
+        "sub": "Counter-battery radars & drones hunt static guns",
+        "color": "#ff1744"
+      },
+      "narration": "Rule one in 2026: fire fast and relocate before enemy counter-battery locks on."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RAPID RELOAD",
+        "title": "4 ROUNDS PER MINUTE!",
+        "sub": "Armored ammo carriers feed continuous fire missions",
+        "color": "#00e5ff"
+      },
+      "narration": "Trained crews sustain four rounds a minute while staying protected under armor."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. NETWORK",
+        "name": "AFATDS Digital Targeting",
+        "fx": "Drone spots target -> shells land in under 90s!",
+        "color": "#00e676",
+        "stat_pct": 96
+      },
+      "narration": "Linked by digital networks, a drone spots a target and shells land in seconds."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DIRECT HIT",
+        "title": "PINPOINT IMPACT!",
+        "sub": "Fewer shells wasted — maximum bunker destruction",
+        "color": "#ffe600"
+      },
+      "narration": "Precision fuzes turn ordinary 155-millimeter shells into bunker-busting snipers."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARMOR SYNERGY",
+        "title": "CLEARS THE PATH!",
+        "sub": "Softens trenches before Abrams tanks breach",
+        "color": "#00e5ff"
+      },
+      "narration": "Artillery shatters enemy lines minutes before Abrams and Bradleys breach through."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DRONE SPOTTERS",
+        "title": "EYES IN THE SKY!",
+        "sub": "Small UAVs adjust fire in real time",
+        "color": "#00e676"
+      },
+      "narration": "Forward drones stream live impact corrections straight back to gun crews."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "KING OF BATTLE!",
+        "color": "#ff1744"
+      },
+      "narration": "Missiles grab headlines, but 155-millimeter tubes still win grinding wars."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK?",
+        "title": "M777 OR PALADIN?",
+        "sub": "Tracked armor or air-mobile titanium? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Which 155-millimeter beast would you pick: M777 or Paladin? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified U.S. Army artillery and combat tech briefs."
+    }
+  ]
+}
