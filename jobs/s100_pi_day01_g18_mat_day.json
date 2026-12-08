@@ -1,0 +1,89 @@
+{
+  "id": "s100_pi_day01_g18_mat_day",
+  "engine": "gunsmith_100d_v8",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 01/100 • SÚNG \"MẤT DẠY\"",
+  "gameplay_clip": "assets/series_100d/day01_g18_clip.mp4",
+  "accent_color": "#4ADE80",
+  "title": "Ngày 01/100 Súng \"Mất Dạy\" DF: G18 33 Viên Bắn Chân Bay Giáp T6 (Có Code!)",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF — Ngày 01/100: Khẩu lục liên thanh G18 băng 33 viên + đạn RIP bắn thẳng vào chân khiến đội giáp T6 3 triệu phải đập bàn phím!\n\nMÃ CODE SÚNG THẬT (Operations):\nG18-Operations-6HOH13C06CIU2VUUHS0T8\n\nCách nhập: Vào Modify → Loadouts → Import → Dán mã!\nNgày 02/100 bạn muốn khẩu \"mất dạy\" nào tiếp theo? Comment ngay!\n\n#pithichlamchuot #deltaforce #100ngaysungmatday #g18 #codesungdeltaforce #Shorts",
+  "hashtags": ["#pithichlamchuot", "#deltaforce", "#100ngaysungmatday", "#g18", "#Shorts"],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+25%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
+      "data": { "kicker": "SERI 100 NGÀY SÚNG \"MẤT DẠY\" DF", "title": "G18 33 VIÊN BẮN CHÂN!", "sub": "Ngày 01/100 — Nỗi ác mộng của đội giáp T6 3 triệu", "color": "#ff204e" },
+      "narration": "Ngày một trăm ngày súng mất dạy: G18 bắn chân!"
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "TẠI SAO NÓ CỰC \"MẤT DẠY\"?", "title": "1.170 PHÁT / PHÚT", "sub": "Súng lục bỏ túi nhưng xả đạn nhanh hơn cả SMG!", "color": "#ffe600" },
+      "narration": "Nhỏ gọn như súng phụ nhưng tốc độ xả đạn ngang SMG."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "1. NÒNG SÚNG", "name": "G18 Impact Long Barrel", "fx": "Tăng tầm hiệu quả & Giảm giật cực mạnh", "color": "#4ade80" },
+      "narration": "Món đầu tiên: lắp nòng dài Impact cho đường đạn gọn."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "2. LASER", "name": "OLIGHT Baldr Pro R", "fx": "Sấy không cần ngắm (Hip-fire) cực dính!", "color": "#38bdf8" },
+      "narration": "Thứ hai: gắn đèn laser OLIGHT sấy hông không cần ngắm."
+    },
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "attachment",
+      "data": { "slot": "3. BĂNG ĐẠN", "name": "G-Series 33-Round Mag", "fx": "Xả sạch 33 viên trong đúng 1.5 giây!", "color": "#ffe600" },
+      "narration": "Thứ ba bắt buộc: băng ba mươi ba viên xả không ngưng."
+    },
+    {
+      "cam_fx": "drift", "overlay": "attachment",
+      "data": { "slot": "4. BÍ KÍP ĐẠN", "name": "Đạn 9x19mm RIP (Bắn Chân!)", "fx": "Bỏ qua hoàn toàn giáp T5 & T6 của địch!", "color": "#ff204e" },
+      "narration": "Linh hồn bài build: nạp đạn RIP bắn thẳng vào chân."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "PHONG CÁCH DÂN LÀM CHUỘT", "title": "GIÁP 3 TRIỆU VÔ DỤNG!", "sub": "Địch mặc giáp kín ngực nhưng chân vẫn không có giáp", "color": "#4ade80" },
+      "narration": "Họ mặc giáp ba triệu nhưng chân thì không có giáp."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "CHI PHÍ SIÊU HỜI", "title": "CHỈ ~40K TEKNIQ!", "sub": "Thua không xót ví • Thắng húp trọn bộ đồ đỏ", "color": "#ffe600" },
+      "narration": "Tổng chi phí chỉ bốn mươi nghìn, thua cũng chẳng xót."
+    },
+    {
+      "cam_fx": "shake_hit", "flash": true, "overlay": "code_box",
+      "data": { "label": "MÃ CODE G18 OPERATIONS (DỪNG ĐỂ COPY)", "code": "G18-Operations-6HOH13C06CIU2VUUHS0T8", "hint": "Vào Modify → Loadouts → Import → Dán mã!" },
+      "narration": "Đây là mã code G18 thật, bấm dừng để copy ngay."
+    },
+    {
+      "cam_fx": "drift", "overlay": "code_box",
+      "data": { "label": "DÁN MÃ CỰC NHANH", "code": "G18-Operations-6HOH13C06CIU2VUUHS0T8", "hint": "Mã đầy đủ đã ghim sẵn dưới phần Mô tả!" },
+      "narration": "Mình để sẵn mã đầy đủ dưới mô tả cho bạn copy."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "CHẤM ĐỘ \"MẤT DẠY\"", "title": "10 / 10 ĐỘ CAY CÚ!", "sub": "Núp góc cầu thang Admin là hết nước chấm", "color": "#ff204e" },
+      "narration": "Độ cay cú mười trên mười nếu bạn núp góc cầu thang."
+    },
+    {
+      "cam_fx": "shake_hit", "overlay": "stamp",
+      "data": { "text": "CHUẨN CHUỘT MẤT DẠY!", "color": "#4ade80" },
+      "narration": "Cầm thử một trận Zero Dam đảm bảo cười cả tối."
+    },
+    {
+      "cam_fx": "drift", "overlay": "card",
+      "data": { "kicker": "NGÀY 02/100 BUILD KHẨU NÀO?", "title": "MP5 HAY S12K?!", "sub": "Comment khẩu \"mất dạy\" bạn muốn xem tiếp!", "color": "#ffe600" },
+      "narration": "Ngày hai làm MP5 hay Shotgun S12K? Comment ngay!"
+    },
+    {
+      "cam_fx": "drift", "overlay": "stamp",
+      "data": { "text": "ĐĂNG KÝ PI THÍCH LÀM CHUỘT!", "color": "#ffe600" },
+      "narration": "Đăng ký Pi Thích làm Chuột theo dõi đủ trăm ngày nhé!"
+    }
+  ]
+}
