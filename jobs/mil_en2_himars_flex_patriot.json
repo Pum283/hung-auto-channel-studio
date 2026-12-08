@@ -18,82 +18,188 @@
   "title": "U.S. Army Upgrade: New HIMARS FLEX Fires Patriot Missiles & 360° Air Defense!",
   "niche": "us_army_defense_tech",
   "description": "U.S. Army Battlefield Update: Lessons from drone and missile saturation attacks in Ukraine and the Middle East are triggering a massive U.S. Army air-defense overhaul!\n\n- HIMARS FLEX: Dual-role launcher carrying 12 GMLRS rockets OR switching to Patriot PAC-3 air-defense interceptors via the IBCS network.\n- 360-Degree Patriot Upgrade: New 'over-the-shoulder' vertical launch defense eliminates blind spots.\n- Force Expansion: Growing from 15 to 18 active Patriot battalions + rushing sub-$1M Mach-5 interceptors.\n\nSubscribe for daily verified U.S. Army & Ground Warfare briefings!\n#usarmy #himars #patriotmissile #airdefense #militarytech #Shorts",
-  "hashtags": ["#usarmy", "#himars", "#patriotmissile", "#airdefense", "#Shorts"],
+  "hashtags": [
+    "#usarmy",
+    "#himars",
+    "#patriotmissile",
+    "#airdefense",
+    "#Shorts"
+  ],
   "format": "vertical_9x16",
   "language": "en",
   "voice": "en-US-BrianNeural",
-  "rate": "+22%",
+  "rate": "+36%",
   "bgm_volume": 0.24,
   "shots": [
     {
-      "cam_fx": "shake_hit", "flash": true, "overlay": "card",
-      "data": { "kicker": "GAME-CHANGING UPGRADE", "title": "HIMARS FLEX UNVEILED!", "sub": "Artillery truck turned ballistic missile killer!", "color": "#00e676" },
-      "narration": "The U.S. Army is turning HIMARS into a mobile air defense killer."
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "GAME-CHANGING UPGRADE",
+        "title": "HIMARS FLEX UNVEILED!",
+        "sub": "Artillery truck turned ballistic missile killer!",
+        "color": "#00e676"
+      },
+      "narration": "The U.S. Army is turning HIMARS into a mobile air defense killer.",
+      "clip_offset": 6.5
     },
     {
-      "cam_fx": "drift", "overlay": "card",
-      "data": { "kicker": "LESSONS FROM REAL WAR", "title": "DRONE & MISSILE SWARMS!", "sub": "Ukraine & Middle East battles rewrote air-defense math", "color": "#ff1744" },
-      "narration": "Mass drone and missile barrages forced the Pentagon to rewrite air defense."
+      "cam_fx": "drift",
+      "overlay": "card",
+      "data": {
+        "kicker": "LESSONS FROM REAL WAR",
+        "title": "DRONE & MISSILE SWARMS!",
+        "sub": "Ukraine & Middle East battles rewrote air-defense math",
+        "color": "#ff1744"
+      },
+      "narration": "Mass drone and missile barrages forced the Pentagon to rewrite air defense.",
+      "clip_offset": 8.0
     },
     {
-      "cam_fx": "shake_hit", "overlay": "attachment",
-      "data": { "slot": "1. DUAL ROLE", "name": "HIMARS FLEX (2-Pod Launcher)", "fx": "12 GMLRS rockets OR Patriot PAC-3 interceptors!", "color": "#ffe600", "stat_pct": 97 },
-      "narration": "Meet HIMARS FLEX: swap rocket pods to fire Patriot PAC-3 interceptors."
+      "cam_fx": "shake_hit",
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. DUAL ROLE",
+        "name": "HIMARS FLEX (2-Pod Launcher)",
+        "fx": "12 GMLRS rockets OR Patriot PAC-3 interceptors!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Meet HIMARS FLEX: swap rocket pods to fire Patriot PAC-3 interceptors.",
+      "clip_offset": 9.5
     },
     {
-      "cam_fx": "drift", "overlay": "attachment",
-      "data": { "slot": "2. NETWORK", "name": "IBCS Battle Command Link", "fx": "Fires using remote radars — zero local blind spots!", "color": "#00e5ff", "stat_pct": 95 },
-      "narration": "Linked via IBCS, it locks targets from remote radars miles away."
+      "cam_fx": "drift",
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NETWORK",
+        "name": "IBCS Battle Command Link",
+        "fx": "Fires using remote radars — zero local blind spots!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "Linked via IBCS, it locks targets from remote radars miles away.",
+      "clip_offset": 11.0
     },
     {
-      "cam_fx": "shake_hit", "flash": true, "overlay": "attachment",
-      "data": { "slot": "3. 360° SHIELD", "name": "Patriot Over-The-Shoulder Launch", "fx": "Intercepts threats coming from behind or overhead!", "color": "#00e676", "stat_pct": 98 },
-      "narration": "Meanwhile, upgraded Patriot batteries now engage threats across a full 360 degrees."
+      "cam_fx": "shake_hit",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. 360° SHIELD",
+        "name": "Patriot Over-The-Shoulder Launch",
+        "fx": "Intercepts threats coming from behind or overhead!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Meanwhile, upgraded Patriot batteries now engage threats across a full 360 degrees.",
+      "clip_offset": 12.5
     },
     {
-      "cam_fx": "drift", "overlay": "card",
-      "data": { "kicker": "THE COST DILEMMA", "title": "$4M VS $20K DRONE!", "sub": "Firing top-tier PAC-3 missiles drains stockpiles fast", "color": "#ff1744" },
-      "narration": "The biggest crisis: burning four-million-dollar missiles on cheap drones."
+      "cam_fx": "drift",
+      "overlay": "card",
+      "data": {
+        "kicker": "THE COST DILEMMA",
+        "title": "$4M VS $20K DRONE!",
+        "sub": "Firing top-tier PAC-3 missiles drains stockpiles fast",
+        "color": "#ff1744"
+      },
+      "narration": "The biggest crisis: burning four-million-dollar missiles on cheap drones.",
+      "clip_offset": 14.0
     },
     {
-      "cam_fx": "shake_hit", "overlay": "attachment",
-      "data": { "slot": "4. NEW KILLER", "name": "Sub-$1M Mach-5 Interceptor", "fx": "Patriot-compatible blast-frag killer for swarms!", "color": "#ffe600", "stat_pct": 96 },
-      "narration": "So the Army is rushing sub-one-million-dollar Mach five Patriot interceptors."
+      "cam_fx": "shake_hit",
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. NEW KILLER",
+        "name": "Sub-$1M Mach-5 Interceptor",
+        "fx": "Patriot-compatible blast-frag killer for swarms!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "So the Army is rushing sub-one-million-dollar Mach five Patriot interceptors.",
+      "clip_offset": 15.5
     },
     {
-      "cam_fx": "drift", "overlay": "card",
-      "data": { "kicker": "FORCE EXPANSION", "title": "15 → 18 BATTALIONS!", "sub": "Massive U.S. Army Patriot buildup through 2031", "color": "#00e5ff" },
-      "narration": "On top of that, active Patriot forces are expanding from fifteen to eighteen battalions."
+      "cam_fx": "drift",
+      "overlay": "card",
+      "data": {
+        "kicker": "FORCE EXPANSION",
+        "title": "15 → 18 BATTALIONS!",
+        "sub": "Massive U.S. Army Patriot buildup through 2031",
+        "color": "#00e5ff"
+      },
+      "narration": "On top of that, active Patriot forces are expanding from fifteen to eighteen battalions.",
+      "clip_offset": 17.0
     },
     {
-      "cam_fx": "drift", "overlay": "card",
-      "data": { "kicker": "COUNTER-DRONE LAYER", "title": "M-SHORAD + SOFTWARE!", "sub": "Stryker turrets & autonomous kill-webs hunting small drones", "color": "#00e676" },
-      "narration": "For tiny frontline drones, Stryker M-SHORAD units are getting rapid software upgrades."
+      "cam_fx": "drift",
+      "overlay": "card",
+      "data": {
+        "kicker": "COUNTER-DRONE LAYER",
+        "title": "M-SHORAD + SOFTWARE!",
+        "sub": "Stryker turrets & autonomous kill-webs hunting small drones",
+        "color": "#00e676"
+      },
+      "narration": "For tiny frontline drones, Stryker M-SHORAD units are getting rapid software upgrades.",
+      "clip_offset": 18.5
     },
     {
-      "cam_fx": "shake_hit", "overlay": "card",
-      "data": { "kicker": "NATO EASTERN FLANK", "title": "LIVE-FIRE DETERRENCE!", "sub": "Rotational HIMARS drills across Poland & Lithuania", "color": "#ffe600" },
-      "narration": "From Eastern Europe to the Pacific, mobile shoot-and-scoot launchers are everywhere."
+      "cam_fx": "shake_hit",
+      "overlay": "card",
+      "data": {
+        "kicker": "NATO EASTERN FLANK",
+        "title": "LIVE-FIRE DETERRENCE!",
+        "sub": "Rotational HIMARS drills across Poland & Lithuania",
+        "color": "#ffe600"
+      },
+      "narration": "From Eastern Europe to the Pacific, mobile shoot-and-scoot launchers are everywhere.",
+      "clip_offset": 7.2
     },
     {
-      "cam_fx": "drift", "overlay": "stamp",
-      "data": { "text": "360° MISSILE SHIELD!", "color": "#00e676" },
-      "narration": "One truck that can strike targets AND shoot down ballistic missiles."
+      "cam_fx": "drift",
+      "overlay": "stamp",
+      "data": {
+        "text": "360° MISSILE SHIELD!",
+        "color": "#00e676"
+      },
+      "narration": "One truck that can strike targets AND shoot down ballistic missiles.",
+      "clip_offset": 10.2
     },
     {
-      "cam_fx": "drift", "overlay": "card",
-      "data": { "kicker": "FUTURE OF WARFARE", "title": "LAYERED OR OVERRUN!", "sub": "Lasers, cheap Mach-5 missiles & networked HIMARS", "color": "#00e5ff" },
-      "narration": "Modern war belongs to whoever builds the deepest, cheapest layered shield."
+      "cam_fx": "drift",
+      "overlay": "card",
+      "data": {
+        "kicker": "FUTURE OF WARFARE",
+        "title": "LAYERED OR OVERRUN!",
+        "sub": "Lasers, cheap Mach-5 missiles & networked HIMARS",
+        "color": "#00e5ff"
+      },
+      "narration": "Modern war belongs to whoever builds the deepest, cheapest layered shield.",
+      "clip_offset": 13.2
     },
     {
-      "cam_fx": "drift", "overlay": "card",
-      "data": { "kicker": "SOUND OFF!", "title": "CAN IT STOP SWARMS?", "sub": "Will sub-$1M interceptors solve the drone math?", "color": "#ffe600" },
-      "narration": "Do you think cheaper Mach-five interceptors can beat drone swarms? Comment below."
+      "cam_fx": "drift",
+      "overlay": "card",
+      "data": {
+        "kicker": "SOUND OFF!",
+        "title": "CAN IT STOP SWARMS?",
+        "sub": "Will sub-$1M interceptors solve the drone math?",
+        "color": "#ffe600"
+      },
+      "narration": "Do you think cheaper Mach-five interceptors can beat drone swarms? Comment below.",
+      "clip_offset": 16.2
     },
     {
-      "cam_fx": "shake_hit", "overlay": "stamp",
-      "data": { "text": "SUBSCRIBE U.S. ARMY!", "color": "#ffe600" },
-      "narration": "Subscribe for daily U.S. Army and modern battlefield tech updates."
+      "cam_fx": "shake_hit",
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily U.S. Army and modern battlefield tech updates.",
+      "clip_offset": 19.0
     }
   ]
 }
