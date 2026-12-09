@@ -29,7 +29,7 @@
   "format": "vertical_9x16",
   "language": "en",
   "voice": "en-US-ChristopherNeural",
-  "rate": "+42%",
+  "rate": "+44%",
   "bgm_volume": 0.24,
   "shots": [
     {
@@ -120,7 +120,7 @@
       "narration": "It empties twelve precision rockets and vanishes before enemy counter-battery radar even locks on."
     },
     {
-      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4",
       "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
@@ -134,7 +134,7 @@
       "narration": "In 2026 live-fire drills across Germany, M270A2 crews proved lethal accuracy under full jamming."
     },
     {
-      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4",
       "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
