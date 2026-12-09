@@ -8,7 +8,7 @@
   "accent_color": "#FFE600",
   "poster_duration": 0.45,
   "poster": {
-    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "image": "assets/military/c_pool_v4/cv4_03.jpg",
     "kicker": "U.S. NAVY AEGIS • 2026",
     "line1": "KILLING MISSILES",
     "line2": "OUTSIDE EARTH'S SKY!",
@@ -33,8 +33,8 @@
   "bgm_volume": 0.24,
   "shots": [
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/c_pool_v4/cv4_02.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": true,
       "overlay": "card",
@@ -47,8 +47,8 @@
       "narration": "Did you know U.S. Navy destroyers regularly shoot down enemy ballistic missiles in outer space?"
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/c_pool_v4/cv4_03.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "attachment",
@@ -62,8 +62,8 @@
       "narration": "Meet the SM-3 Block Two-A: blasting out of ship decks at over Mach thirteen straight into orbit."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/c_pool_v4/cv4_04.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": true,
       "overlay": "attachment",
@@ -77,8 +77,8 @@
       "narration": "It carries zero explosives — the sheer impact equals a ten-ton truck slamming at six hundred miles per hour."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/c_pool_v4/cv4_05.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "attachment",
@@ -92,8 +92,8 @@
       "narration": "Guided by the new SPY-6 radar, ships track targets the size of a baseball hundreds of miles high."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/us_mil_v2/clip_03.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
@@ -106,8 +106,8 @@
       "narration": "This is no lab test: Navy destroyers have already scored real ballistic intercepts in live combat."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/us_mil_v2/clip_04.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
@@ -120,8 +120,8 @@
       "narration": "Over fifty American and allied Aegis warships form a moving missile shield across every major ocean."
     },
     {
-      "source_clip": "assets/military/us_mil_v2/clip_01.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/us_mil_v2/clip_05.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
@@ -134,8 +134,8 @@
       "narration": "On land, Aegis Ashore bases in Poland and Romania extend that same space shield across NATO."
     },
     {
-      "source_clip": "assets/military/us_mil_v2/clip_02.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/military/us_mil_v2/clip_06.mp4",
+      "clip_offset": 0.5,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
@@ -148,8 +148,8 @@
       "narration": "Next up is the Glide Phase Interceptor, built with Japan to smash maneuvering hypersonic weapons."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
-      "clip_offset": 6.2,
+      "source_clip": "assets/military/c_pool_v4/cv4_02.mp4",
+      "clip_offset": 5.0,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "stamp",
@@ -160,8 +160,8 @@
       "narration": "From ocean waves to the edge of space, Aegis keeps entire fleets and cities safe."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
-      "clip_offset": 6.2,
+      "source_clip": "assets/military/c_pool_v4/cv4_03.mp4",
+      "clip_offset": 5.0,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
@@ -174,8 +174,8 @@
       "narration": "Which missile shield impresses you more: Navy Aegis SM-3 or Army THAAD?"
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
-      "clip_offset": 6.2,
+      "source_clip": "assets/military/c_pool_v4/cv4_04.mp4",
+      "clip_offset": 5.0,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
@@ -188,8 +188,8 @@
       "narration": "Comment ZUMWALT if you want the stealth destroyer hypersonic upgrade next."
     },
     {
-      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
-      "clip_offset": 6.2,
+      "source_clip": "assets/military/c_pool_v4/cv4_05.mp4",
+      "clip_offset": 5.0,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "stamp",
