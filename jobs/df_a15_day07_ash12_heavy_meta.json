@@ -1,0 +1,204 @@
+{
+  "id": "df_a15_day07_ash12_heavy_meta",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 07/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_01.jpg",
+    "kicker": "NGÀY 07/100 • SÚNG ĐỘC LẠ DF",
+    "line1": "ASH-12 ĐẠN 12.7MM:",
+    "line2": "2 VIÊN BAY GIÁP T6?!",
+    "cta": "KHẨU SÚNG BẮN BÒ!",
+    "sub": "SÁT THƯƠNG KHỦNG NHẤT AR • GIẬT GẮT NHƯNG CỰC PHÊ • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 07/100 Build Súng Độc Lạ Delta Force: ASh-12 Đạn 12.7mm Bắn 2 Viên Bay Giáp T6!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 Ngày Build 100 Cây Súng Độc Lạ Delta Force — Ngày 07/100: ASh-12 Battle Rifle sử dụng đạn hạng nặng 12.7x55mm sát thương khủng khiếp nhất dòng súng trường!\n\n#tricklordeltaforce #deltaforce #ash12 #buildsungdeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#ash12",
+    "#buildsungdeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 07/100 • SÚNG ĐỘC LẠ",
+        "title": "KHẨU SÚNG BẮN BÒ ASH-12!",
+        "sub": "Bắn đạn 12.7mm to gấp đôi đạn thường — 2 viên bay màu địch!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày bảy trên một trăm build súng độc lạ: khẩu ASh-12 dùng đạn mười hai ly bảy siêu khủng!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÁT THƯƠNG KINH HOÀNG",
+        "title": "56 SÁT THƯƠNG MỖI VIÊN!",
+        "sub": "Bắn trúng ngực 2 đến 3 viên là giáp năm giáp sáu gục ngay!",
+        "color": "#ffe600"
+      },
+      "narration": "Mỗi viên đạn gây sát thương khủng khiếp, chỉ hai ba viên vào ngực là địch gục liền."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. CHỤP ĐẦU NÒNG",
+        "name": "Sandstorm / Muzzle Brake Hạng Nặng",
+        "fx": "Bắt buộc giảm giật dọc cực mạnh để viên thứ 2 không bay lên trời!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Phụ kiện một: bắt buộc lắp chụp đầu nòng giảm giật hạng nặng để ghim tâm không bị hất."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TAY CẦM TRƯỚC",
+        "name": "Secret Order / Resonant Foregrip",
+        "fx": "Kiểm soát độ giật ngang & tăng độ ổn định khi mở ngắm!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Phụ kiện hai: lắp tay cầm chống giật toàn diện để giữ chùm đạn cực kỳ ổn định."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. BĂNG ĐẠN 30 VIÊN",
+        "name": "30-Round 12.7mm Extended Mag",
+        "fx": "Băng mặc định 20 viên hơi ít — lên 30 viên đủ hạ cả đội!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "Phụ kiện ba: nâng lên băng ba mươi viên để thoải mái hạ gọn cả đội không cần nạp."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. KÍNH NGẮM 1X",
+        "name": "Panoramic Red Dot / Mini Reflex",
+        "fx": "Đừng lắp kính phóng to — dùng chấm đỏ 1x kiểm soát giật cực dễ!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Phụ kiện bốn: chỉ dùng kính chấm đỏ một ích để nhìn rõ và dễ ghim tâm nhất."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÁCH BẮN CHUẨN PRO",
+        "title": "NHẤP TỪNG LOẠT 3-4 VIÊN!",
+        "sub": "Đừng giữ cò liên tục — nhấp loạt ngắn cực chuẩn & không giật!",
+        "color": "#00e676"
+      },
+      "narration": "Bí kíp bắn ASh-12: hãy nhấp từng loạt ba bốn viên, chính xác tuyệt đối và cực đau."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CỰ LY ĐẸP NHẤT",
+        "title": "10 ĐẾN 40 MÉT VÔ ĐỐI!",
+        "sub": "Bắn trong tòa Admin hoặc hành lang Brakkesh cực kỳ uy lực!",
+        "color": "#00e5ff"
+      },
+      "narration": "Trong tầm mười đến bốn mươi mét, tiếng nổ trầm của ASh-12 khiến đối thủ phải khiếp sợ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "PHÁO CẦM TAY 12.7MM!",
+        "color": "#ff1744"
+      },
+      "narration": "Chơi quen nhịp giật rồi, cầm khẩu ASh-12 bắn sướng tay không khẩu nào sánh bằng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐIỂM ĐỘ PHÊ",
+        "title": "9.5/10 ĐIỂM SÁT THƯƠNG!",
+        "sub": "Khó kiểm soát cho người mới nhưng cực bá trong tay cao thủ!",
+        "color": "#ffe600"
+      },
+      "narration": "Khó bắn một chút với người mới nhưng vào tay cao thủ là vũ khí hủy diệt thực thụ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 08 BUILD SÚNG GÌ?",
+        "title": "COMMENT TÊN SÚNG TIẾP THEO!",
+        "sub": "M250, PKM hay QBZ95? Comment khẩu bạn muốn xem ngày 08!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày tám bạn muốn mình build khẩu súng độc lạ nào tiếp theo? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem đủ 100 ngày build súng 60 FPS!"
+    }
+  ]
+}
