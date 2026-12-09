@@ -1,0 +1,203 @@
+{
+  "id": "mil_d11_patriot_pac3_hypersonic_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "MISSILE DEFENSE • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v2/dv2_03.jpg",
+    "kicker": "U.S. ARMY AIR DEFENSE • 2026",
+    "line1": "HITTING A BULLET",
+    "line2": "WITH A BULLET!",
+    "cta": "PATRIOT PAC-3 MSE!",
+    "sub": "MACH 5 INTERCEPT • 180 ATTITUDE JETS • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "How U.S. Army PATRIOT PAC-3 MSE Intercepts Ballistic & Hypersonic Missiles Mid-Air (2026)!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside the U.S. Army's PATRIOT PAC-3 MSE Air Defense System in 2026: How 180 tiny attitude-control thrusters steer a Mach 5 kinetic interceptor to smash incoming ballistic and aero-ballistic missiles directly out of the sky. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#patriotmissile",
+    "#airdefense",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "IMPOSSIBLE PHYSICS",
+        "title": "BULLET HITTING A BULLET!",
+        "sub": "Closing speed over 7,000 mph — zero room for error!",
+        "color": "#ff1744"
+      },
+      "narration": "How do you shoot down a missile screaming toward you at Mach five? You hit it directly."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. HIT-TO-KILL",
+        "name": "PAC-3 MSE Kinetic Interceptor",
+        "fx": "No blast needed — pure Mach 5 impact vaporizes warheads!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Unlike older missiles that explode nearby, the PAC-3 MSE smashes straight into the enemy warhead."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. SECRET WEAPON",
+        "name": "180 Nose Attitude-Control Thrusters",
+        "fx": "Fires micro-rockets sideways for instant 50G turns!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Its secret is one hundred eighty tiny rocket thrusters around the nose for instant sideways snaps."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. 2026 RADAR",
+        "name": "LTAMDS 360-Degree GhostEye Radar",
+        "fx": "Eliminates blind spots — tracks hypersonics & swarms 360°!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Paired with the new 2026 360-degree GhostEye radar, incoming threats have zero blind spots to hide."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBAT PROVEN",
+        "title": "STOPPED REAL BALLISTIC RAIDS!",
+        "sub": "Proven in live war defending cities from Mach 5+ threats",
+        "color": "#ff1744"
+      },
+      "narration": "Live combat proved it: PAC-3 MSE batteries have intercepted real aero-ballistic missiles mid-dive."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACKED LAUNCHER",
+        "title": "12 TO 16 MISSILES PER TRUCK!",
+        "sub": "Dual-pulse rocket motor doubles altitude & defendable area",
+        "color": "#ffe600"
+      },
+      "narration": "Each launcher packs twelve sleek MSE interceptors with dual-pulse motors for huge sky coverage."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LAYERED SHIELD",
+        "title": "THAAD + PATRIOT + LASERS!",
+        "sub": "Missiles stop ballistics while 50kW lasers zap cheap drones",
+        "color": "#00e5ff"
+      },
+      "narration": "In the U.S. Army shield, THAAD guards space, Patriot guards the sky, and lasers zap drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SECONDS TO REACT",
+        "title": "AI-ASSISTED KILL WEB!",
+        "sub": "IBCS network links F-35 radars straight to Patriot launchers",
+        "color": "#00e676"
+      },
+      "narration": "Through the IBCS kill-web, even an F-35 miles away can guide a Patriot missile to target."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GUARDIAN OF THE SKIES!",
+        "color": "#00e676"
+      },
+      "narration": "Hitting a Mach five target in pitch darkness is peak modern military engineering."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE COST BATTLE",
+        "title": "$4M MISSILE VS $20K DRONE?",
+        "sub": "Why Army saves Patriot for ballistics & uses lasers on drones!",
+        "color": "#ffe600"
+      },
+      "narration": "That is why the Army saves four-million-dollar Patriots for heavy missiles, not cheap drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "BEST AIR DEFENSE ON EARTH?",
+        "sub": "Patriot PAC-3, THAAD, or Iron Dome? Comment below!",
+        "color": "#00e5ff"
+      },
+      "narration": "What is the best air defense system on Earth right now? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army weapons and missile tech!"
+    }
+  ]
+}
