@@ -1,0 +1,203 @@
+{
+  "id": "mil_d12_m1e3_abrams_nextgen_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "NEXT-GEN TANK • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v2/dv2_03.jpg",
+    "kicker": "U.S. ARMY FUTURE TANK • 2026",
+    "line1": "NEW M1E3 ABRAMS:",
+    "line2": "DRONE-PROOF BEAST?!",
+    "cta": "HYBRID ENGINE + AUTOLOADER!",
+    "sub": "10 TONS LIGHTER • SILENT STEALTH MODE • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "New U.S. Army M1E3 Abrams Tank (2026): Hybrid Engine, Autoloader & Anti-Drone Shield!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside the U.S. Army's Next-Generation M1E3 Abrams Tank Program (2026): Why the Army canceled SEPv4 to build a lighter, hybrid-electric, autoloader-equipped Abrams with integrated anti-drone Active Protection. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#abrams",
+    "#m1e3abrams",
+    "#battletank",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY REDESIGN A LEGEND?",
+        "title": "73 TONS WAS TOO HEAVY!",
+        "sub": "Modern drones & bridges forced the Army to reinvent the Abrams",
+        "color": "#ff1744"
+      },
+      "narration": "At seventy-three tons, the old Abrams was getting too heavy for bridges — so the Army built the M1E3."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. WEIGHT DROP",
+        "name": "10+ Tons Lighter (~60 Tons)",
+        "fx": "Crosses more bridges & burns 40% less fuel on the move!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "First upgrade: cutting over ten tons of bulk while slashing fuel burn by forty percent."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. SILENT WATCH",
+        "name": "Hybrid-Electric Powerpack",
+        "fx": "Runs sensors & turret completely silent with zero heat plume!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Its new hybrid-electric drive lets crews run optics and radar silently without a roaring turbine."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. ANTI-DRONE SHIELD",
+        "name": "Built-In 360° Active Protection",
+        "fx": "Blasts top-attack FPV drones & ATGMs before they touch armor!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Instead of bolted-on boxes, 360-degree anti-drone protection is baked straight into the turret."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AUTOLOADER SHIFT",
+        "title": "3-CREW ARMORED CAPSULE!",
+        "sub": "Autoloader shrinks turret profile & puts all crew inside the hull",
+        "color": "#ff1744"
+      },
+      "narration": "An autoloader shrinks the turret target while sealing all three crewmen inside an armored hull capsule."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SMARTER FIREPOWER",
+        "title": "120MM + AI TARGET TRACKING!",
+        "sub": "Fires programmable airburst rounds that shred drone swarms",
+        "color": "#00e676"
+      },
+      "narration": "Its 120-millimeter cannon fires programmable airburst shells guided by AI thermal tracking."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BUILT FOR 2040+",
+        "title": "MODULAR DIGITAL BACKBONE!",
+        "sub": "Swaps new sensors, lasers & jammers in hours in the field",
+        "color": "#00e5ff"
+      },
+      "narration": "A modular digital backbone lets troops plug in jammers or laser pods right in the field."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_03.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LESSONS FROM MODERN WAR",
+        "title": "TANKS ARE NOT DEAD — THEY EVOLVED!",
+        "sub": "Lighter, quieter, networked & shielded against every sky threat",
+        "color": "#ffe600"
+      },
+      "narration": "Critics claimed drones killed the tank — the M1E3 proves tanks just evolved faster."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "KING OF LAND WARFARE!",
+        "color": "#00e676"
+      },
+      "narration": "Lighter, quieter, and shielded from above, the next-gen Abrams is built to own 2030s battlefields."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FAST TRACKED",
+        "title": "PROTOTYPES ROLLING NOW!",
+        "sub": "Army accelerated M1E3 fielding years ahead of old timelines",
+        "color": "#00e5ff"
+      },
+      "narration": "The U.S. Army fast-tracked M1E3 prototypes years ahead of the original Cold War pace."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VOTE?",
+        "title": "M1E3 ABRAMS OR LEOPARD 2A8?",
+        "sub": "Which next-gen main battle tank rules the world? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Which next-gen tank takes the crown: M1E3 Abrams or Leopard 2A8? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army armor and future tank tech!"
+    }
+  ]
+}
