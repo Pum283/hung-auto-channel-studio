@@ -1,0 +1,233 @@
+{
+  "id": "df_b9_sineva_shield_tactics",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "ĐẶC VỤ MẤT DẠY • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_03.jpg",
+    "kicker": "ÁM ẢNH HÀNH LANG • DELTA FORCE",
+    "line1": "ĐẶC VỤ SINEVA:",
+    "line2": "KHIÊN BẤT TỬ HAY PHẾ?!",
+    "cta": "KÉO ĐỊCH + ĐẬP KHIÊN!",
+    "sub": "ĐỠ ĐẠN GIÁP T6 • MẸO KHẮC CHẾ CỰC GẮT • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Đặc Vụ Khiên Sineva Delta Force: Cơn Ác Mộng Hành Lang Hẹp & Cách Khắc Chế Trong 3 Giây!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Phân tích đặc vụ khiên chống đạn Sineva trong Delta Force: Combo dây móc kéo địch + đập khiên cực kỳ khó chịu trong hành lang hẹp, và 2 cách khắc chế Sineva chỉ trong 3 giây!\n\n#pithichlamchuot #deltaforce #sineva #meodeltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#sineva",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CƠN ÁC MỘNG PHÒNG HẸP",
+        "title": "SINEVA QUÁ KHÓ CHỊU!",
+        "sub": "Cầm khiên chắn kín mặt — bắn hết băng không mất giọt máu!",
+        "color": "#ff1744"
+      },
+      "narration": "Đang đi hành lang hẹp mà gặp đặc vụ Sineva giơ khiên lao tới thì chạy đường nào?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #1: KHIÊN THÉP",
+        "name": "Blast Shield (Khiên Chống Đạn)",
+        "fx": "Chắn đạn trước mặt & húc ngã địch ngay lập tức!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Chiếc khiên chống đạn chặn sạch sát thương phía trước và húc ngã mục tiêu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #2: DÂY MÓC",
+        "name": "Grapple Gun (Móc Kéo Địch)",
+        "fx": "Kéo thẳng địch từ xa về sát mặt cho đồng đội xả!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Khó chịu nhất là súng bắn móc kéo thẳng địch từ góc khuất về sát mặt."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #3: DÂY KẼM GAI",
+        "name": "Razor Wire (Khóa Cửa Hẹp)",
+        "fx": "Làm chậm + gây sát thương — chặn đường rút 100%!",
+        "color": "#ff1744",
+        "stat_pct": 95
+      },
+      "narration": "Rải thêm dây kẽm gai trước cửa là địch hết đường lùi, chỉ đứng chịu trận."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NHƯNG CÓ BẤT TỬ KHÔNG?",
+        "title": "2 ĐIỂM YẾU CHÍ MẠNG!",
+        "sub": "Biết 2 mẹo này bạn hạ Sineva trong đúng 3 giây!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhưng Sineva có thực sự bất tử không? Không hề! Đây là hai cách khắc chế ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KHẮC CHẾ #1",
+        "name": "Bắn Thẳng Vào Ô Kính Nhìn!",
+        "fx": "Đạn xuyên giáp bắn vỡ ô kính trên khiên cực nhanh!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Cách một: ghim tâm thẳng vào ô kính nhỏ trên khiên, vỡ kính là lộ đầu ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KHẮC CHẾ #2",
+        "name": "Ném Bom Lửa & Đạn Điện!",
+        "fx": "Lửa & điện xuyên qua khiên ép Sineva phải bỏ khiên chạy!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Cách hai: ném bom lửa hoặc tên điện xuống chân, ép đối thủ phải cất khiên."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỜI KHUYÊN DÂN CHUỘT",
+        "title": "ĐỪNG ĐỨNG GÓC CỤT!",
+        "sub": "Gặp Sineva hãy kéo ra khoảng rộng rồi vòng ra sau lưng",
+        "color": "#ff1744"
+      },
+      "narration": "Gặp Sineva tuyệt đối đừng chui vào phòng cụt, cứ kéo ra khoảng rộng mà bắn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHÙ HỢP CHẾ ĐỘ NÀO?",
+        "title": "VUA PHÒNG THỦ CẦU THANG!",
+        "sub": "Cầm Sineva đi cùng 1 đồng đội sấy đằng sau cực bá!",
+        "color": "#00e5ff"
+      },
+      "narration": "Còn nếu bạn cầm Sineva, hãy đi cùng một đồng đội đứng sau lưng yểm trợ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHƠI CHUỘT",
+        "title": "KÉO XÁC ĐỊCH VỀ GÓC KÍN!",
+        "sub": "Dùng móc kéo xác đồng đội hoặc kẻ địch vào góc loot an toàn!",
+        "color": "#ffe600"
+      },
+      "narration": "Mẹo cực dị: dùng dây móc kéo xác về góc kín để lục đồ an toàn tuyệt đối."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "NẮM TRỌN BÍ KÍP SINEVA!",
+        "color": "#00e676"
+      },
+      "narration": "Biết công biết thủ thì Sineva từ ác mộng biến thành mồi ngon ngay lập tức."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ KHÓ CHỊU",
+        "title": "9.5/10 ĐIỂM MẤT DẠY!",
+        "sub": "Đặc vụ khiến đối thủ ức chế nhất Delta Force!",
+        "color": "#ff1744"
+      },
+      "narration": "Chấm điểm độ gây ức chế thì Sineva xứng đáng chín phẩy năm trên mười."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN GHÉT AI NHẤT?",
+        "title": "SINEVA HAY HACKCLAW?!",
+        "sub": "Comment đặc vụ làm bạn cay cú nhất trong game!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn thấy đặc vụ nào khó chịu nhất Delta Force? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem mẹo khắc chế 60 FPS mỗi ngày!"
+    }
+  ]
+}
