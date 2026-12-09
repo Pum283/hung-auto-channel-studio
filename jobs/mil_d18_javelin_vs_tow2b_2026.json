@@ -1,0 +1,203 @@
+{
+  "id": "mil_d18_javelin_vs_tow2b_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ANTI-TANK TECH • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v3/dv3_05.jpg",
+    "kicker": "TANK KILLERS • 2026",
+    "line1": "JAVELIN VS TOW-2B:",
+    "line2": "WHY ROOFS EXPLODE!",
+    "cta": "TOP-ATTACK PHYSICS!",
+    "sub": "FIRE & FORGET • TANDEM WARHEAD • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Javelin vs TOW-2B Anti-Tank Missiles (2026): Why Top-Attack Physics Terrifies Tank Crews!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside U.S. Army Anti-Armor Warfare in 2026: Comparing the shoulder-fired FGM-148 Javelin (infrared fire-and-forget diving attack) vs the BGM-71 TOW-2B (fly-over downward-firing explosively formed penetrators). Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#javelin",
+    "#antitank",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "TANK CREW NIGHTMARE",
+        "title": "WHY HIT THE THINNEST ARMOR!",
+        "sub": "Tank fronts have 3 feet of steel — roofs have just 2 inches!",
+        "color": "#ff1744"
+      },
+      "narration": "A modern tank's front armor can stop cannon shells — so American missiles attack the thin roof instead."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. SHOULDER KILLER",
+        "name": "FGM-148 Javelin (Fire & Forget)",
+        "fx": "Climbs 500 feet into the sky & dives vertically onto tank roofs!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "The shoulder-fired Javelin climbs five hundred feet high, then dives straight down onto the tank roof."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. SOFT LAUNCH",
+        "name": "Fires Safely From Inside Rooms!",
+        "fx": "Small kick motor clears the soldier before main rocket ignites!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Its soft-launch motor lets infantry fire from inside buildings and vanish before the missile even lands."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. FLY-OVER BEAST",
+        "name": "TOW-2B Aero (2.8-Mile Wireless Range!)",
+        "fx": "Flies 3 feet ABOVE the tank & fires dual molten jets straight down!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Meanwhile, the TOW-2B flies three feet above a hidden tank and shoots dual molten penetrators straight down."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_05.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TANDEM WARHEADS",
+        "title": "DEFEATS REACTIVE ARMOR!",
+        "sub": "Charge #1 blasts ERA bricks; Charge #2 punches straight inside!",
+        "color": "#ff1744"
+      },
+      "narration": "Both pack tandem warheads: charge one clears reactive armor bricks, charge two punches straight through steel."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 LWCLU UPGRADE",
+        "title": "30% LIGHTER — 2X FARTHER!",
+        "sub": "New Javelin F-model locks targets over 2.5 miles in pitch dark",
+        "color": "#00e676"
+      },
+      "narration": "The newest 2026 lightweight Javelin unit cuts weight thirty percent while doubling night-vision clarity."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VEHICLE MOUNTED",
+        "title": "BRADLEYS + STRYKERS PACK BOTH!",
+        "sub": "Heavy armored columns face missile ambushes from every treeline",
+        "color": "#ffe600"
+      },
+      "narration": "Mounted on Bradleys, Strykers, and Humvees, they turn any treeline into a lethal armor trap."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE SOLDIER VS $5M TANK",
+        "title": "ULTIMATE ASYMMETRIC POWER!",
+        "sub": "A 2-man infantry team can halt an entire armored column cold",
+        "color": "#00e5ff"
+      },
+      "narration": "Two infantry soldiers with one Javelin can stop a five-million-dollar tank dead in its tracks."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SAINT JAVELIN & TOW-2B!",
+        "color": "#00e676"
+      },
+      "narration": "Whether diving from above or slicing over trenches, top-attack physics changed ground war forever."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK?",
+        "title": "JAVELIN OR TOW-2B?!",
+        "sub": "Fire-and-forget portability vs 2.8-mile vehicle punch?",
+        "color": "#ffe600"
+      },
+      "narration": "Which tank killer gets your vote: Javelin or TOW-2B? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT ARMY TECH",
+        "title": "WANT SWITCHBLADE 600 DRONE?",
+        "sub": "Comment DRONE for our next 60 FPS loitering munition breakdown!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment DRONE if you want the Switchblade 600 anti-tank drone next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army weapons and anti-armor tech!"
+    }
+  ]
+}
