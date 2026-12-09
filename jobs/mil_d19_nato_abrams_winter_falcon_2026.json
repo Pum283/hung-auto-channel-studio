@@ -1,0 +1,203 @@
+{
+  "id": "mil_d19_nato_abrams_winter_falcon_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "NATO LIVE FIRE • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v4/dv4_02.jpg",
+    "kicker": "OPERATION WINTER FALCON • 2026",
+    "line1": "U.S. & POLISH ABRAMS",
+    "line2": "LIVE FIRE IN POLAND!",
+    "cta": "700-MILE HIMARS + M777!",
+    "sub": "NATO EASTERN SHIELD • 2026 DRILLS • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Operation Winter Falcon & Saber Strike 2026: U.S. & Polish M1A2 Abrams Live Fire In Poland!",
+  "niche": "us_army_weapons_tech",
+  "description": "2026 NATO Eastern Flank Update: U.S. Army and Polish M1A2 Abrams tanks thunder across Drawsko Training Center during Operation Winter Falcon 26, backed by V Corps M777 howitzers and 700-mile simultaneous HIMARS volleys. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#nato",
+    "#abrams",
+    "#poland",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "WINTER FALCON 2026",
+        "title": "ABRAMS THUNDER IN POLAND!",
+        "sub": "U.S. & Polish M1A2 Abrams crews firing live 120mm rounds together!",
+        "color": "#ff1744"
+      },
+      "narration": "In freezing Polish forests, U.S. Army and Polish M1A2 Abrams tanks just unleashed live 120-millimeter thunder."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. SABER STRIKE 2026",
+        "name": "V Corps M777 155mm Live Fire",
+        "fx": "Precision artillery clearing paths 25 miles ahead of NATO armor!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Right behind them, U.S. Army V Corps M777 howitzers hammered live targets across Saber Strike 2026."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. 700-MILE SALVO",
+        "name": "Simultaneous Multi-State HIMARS Fire",
+        "fx": "1st Battalion 3rd Field Artillery coordinates strikes across 700 miles!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Meanwhile, Army HIMARS units proved simultaneous precision launches coordinated across seven hundred miles."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. POLAND'S 366 ABRAMS",
+        "name": "Europe's Strongest Armored Fist",
+        "fx": "Same 120mm ammo, same parts, same digital kill-web as U.S. Army!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "With hundreds of Polish Abrams sharing identical ammo and digital networks, NATO's eastern shield is seamless."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DRONE OVERWATCH",
+        "title": "SCOUT DRONES GUIDING TANKS!",
+        "sub": "Live aerial drone feeds direct 120mm shells onto hidden bunkers",
+        "color": "#ffe600"
+      },
+      "narration": "Overhead, tactical scout drones stream live coordinates straight into tank commander screens."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SUB-ZERO READINESS",
+        "title": "FIGHTING IN SNOW & MUD!",
+        "sub": "1,500-HP gas turbines fire up reliably in bitter European winter",
+        "color": "#00e676"
+      },
+      "narration": "Fifteen-hundred-horsepower turbines roar to life in bitter snow where diesel engines struggle."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORWARD DETERRENCE",
+        "title": "READY IN HOURS — NOT MONTHS!",
+        "sub": "Pre-positioned U.S. Army armored brigades already stationed in Europe",
+        "color": "#00e5ff"
+      },
+      "narration": "Pre-positioned armored brigades across Poland mean NATO can answer any crisis in hours, not months."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED INTEROPERABILITY",
+        "title": "ONE TEAM — ONE NETWORK!",
+        "sub": "U.S. artillery, Polish tanks & NATO jets fighting as one machine",
+        "color": "#ff1744"
+      },
+      "narration": "American artillery, Polish Abrams, and NATO jets now train to fight as one unified steel fist."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "IRON SHIELD ON NATO'S FLANK!",
+        "color": "#00e676"
+      },
+      "narration": "Winter Falcon and Saber Strike send one clear message: deterrence runs twenty-four-seven."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "POLAND BUILDING EUROPE'S #1 ARMY?",
+        "sub": "With 366 Abrams, K2s & HIMARS — is Poland NATO's strongest land shield?",
+        "color": "#ffe600"
+      },
+      "narration": "With hundreds of Abrams and HIMARS, is Poland building Europe's strongest land army? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT ARMY UPDATE",
+        "title": "WANT PACIFIC BALIKATAN 2026?",
+        "sub": "Comment PACIFIC for our next 60 FPS U.S. Army Indo-Pacific brief!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment PACIFIC if you want U.S. Army Indo-Pacific live-fire drills next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army and NATO live-fire intel!"
+    }
+  ]
+}
