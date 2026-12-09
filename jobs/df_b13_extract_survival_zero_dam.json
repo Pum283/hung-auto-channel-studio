@@ -1,0 +1,203 @@
+{
+  "id": "df_b13_extract_survival_zero_dam",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SỐNG SÓT CỬA RÚT • CHUỘT",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_03.jpg",
+    "kicker": "CHỐNG CAMP CỬA RÚT • ZERO DAM",
+    "line1": "ĐỪNG CHẾT OAN",
+    "line2": "Ở GIÂY RÚT CUỐI!",
+    "cta": "3 MẸO CHỐNG CAMP 100%!",
+    "sub": "GIỮ TRỌN BALO 2 TRIỆU • BẮT BÀI CHUỘT CỬA RÚT • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "3 Mẹo Chống Bị Camp Cửa Rút Zero Dam Delta Force: Mang Trọn Balo 2 Triệu Về Kho An Toàn!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Đau nhất Delta Force là ôm balo 2 triệu chạy tới cửa rút rồi bị chuột núp bụi bắn gục ở giây thứ 2! Xem ngay 3 mẹo kiểm tra góc camp và ném khói rút an toàn 99% ở Zero Dam.\n\n#pithichlamchuot #deltaforce #cuarut #zerodam #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#cuarut",
+    "#zerodam",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NỖI ĐAU LỚN NHẤT",
+        "title": "CHẾT Ở GIÂY RÚT CUỐI?!",
+        "sub": "Ôm balo 2 triệu bị bọn camp cửa rút húp trọn cực cay!",
+        "color": "#ff1744"
+      },
+      "narration": "Có gì cay hơn ôm balo hai triệu chạy tới cửa rút rồi bị bắn lén đúng giây cuối cùng?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #1: QUÉT GÓC TRƯỚC",
+        "name": "Đừng Chạy Thẳng Vào Vòng Xanh!",
+        "fx": "Ném 1 quả lựu đạn giả hoặc quét bụi cây quanh cửa rút trước!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Mẹo một: tuyệt đối không lao thẳng vào vòng rút, hãy quét kỹ bụi cây xung quanh trước."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #2: LUÔN GIỮ 2 KHÓI",
+        "name": "Ném Khói Che Toàn Bộ Vòng Rút!",
+        "fx": "Ném khói trước khi đứng đếm ngược 10 giây — địch mù 100%!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Mẹo hai: luôn giữ lại hai quả khói, ném phủ kín vòng rút rồi mới bước vào đếm ngược."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #3: ĐỪNG ĐỨNG YÊN!",
+        "name": "Nằm Sấp Hoặc Nhảy Lắc Trong Khói!",
+        "fx": "Kẻ camp hay sấy mò giữa vòng — đứng sát mép vòng cực an toàn!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Mẹo ba: đừng đứng giữa vòng rút vì bọn camp hay sấy mò, hãy nằm sát mép ngoài cùng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DẤU HIỆU CÓ NGƯỜI CAMP",
+        "title": "THẤY XÁC BOT CHƯA LOOT!",
+        "sub": "Xác bot nằm ngay cửa rút là 90% có chuột đang núp gần đó!",
+        "color": "#ff1744"
+      },
+      "narration": "Thấy xác bot mới chết ngay gần cửa rút thì chín mươi phần trăm đang có người rình."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN CỬA RÚT THÔNG MINH",
+        "title": "ƯU TIÊN CỬA TRẢ PHÍ!",
+        "sub": "Bỏ ra vài chục nghìn mua cửa rút có điều kiện ít bị camp hơn hẳn!",
+        "color": "#ffe600"
+      },
+      "narration": "Nếu ôm đồ giá trị lớn, đừng tiếc vài chục nghìn đi cửa rút trả phí cho an toàn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI TỰ BÓP PHỔ BIẾN",
+        "title": "ĐỨNG SẮP XẾP BALO Ở CỬA RÚT!",
+        "sub": "Mở túi đứng im 5 giây là tự nộp mạng cho bắn tỉa!",
+        "color": "#ff1744"
+      },
+      "narration": "Tuyệt đối đừng mở balo sắp xếp đồ ngay sát cửa rút, chỉ cần ba giây là ăn đạn tỉa."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THỜI ĐIỂM AN TOÀN",
+        "title": "RÚT KHI CÒN 4 PHÚT CUỐI!",
+        "sub": "Các đội bắn nhau xong đã rút hết — đường về cực êm!",
+        "color": "#00e676"
+      },
+      "narration": "Nếu đi solo, chờ còn khoảng bốn phút cuối hãy ra cửa rút, lúc đó cực kỳ vắng vẻ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "MANG TRỌN ĐỒ ĐỎ VỀ KHO!",
+        "color": "#00e676"
+      },
+      "narration": "Áp dụng đúng ba mẹo này, tỷ lệ mang đồ đỏ về kho an toàn tăng vọt lên chín mươi chín phần trăm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TỪNG BỊ CAMP CHƯA?",
+        "title": "COMMENT PHA CAY NHẤT!",
+        "sub": "Bạn từng mất món đồ đắt nhất ở cửa rút là gì? Kể ngay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn từng bị camp mất món đồ đắt nhất ở cửa rút là gì? Comment kể ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TIẾP THEO",
+        "title": "CHỐNG CAMP SPACE CITY?",
+        "sub": "Comment Space City nếu bạn muốn xem mẹo rút map khó nhất!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn xem thêm mẹo rút đồ không chết ở Space City thì để lại bình luận nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học bí kíp sống sót 60 FPS mỗi ngày!"
+    }
+  ]
+}
