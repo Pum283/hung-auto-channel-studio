@@ -1,0 +1,203 @@
+{
+  "id": "mil_c18_carrier_night_trap_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NAVAL AVIATION • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "kicker": "HARDEST JOB ON EARTH • 2026",
+    "line1": "LANDING AT 150 MPH",
+    "line2": "IN PITCH DARKNESS!",
+    "cta": "NIGHT CARRIER TRAP!",
+    "sub": "F-35C & SUPER HORNET • 3-FOOT WIRE TARGET • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "Why Night Carrier Landings Are The Hardest Feat In Aviation (2026): F-35C & Super Hornet Ops!",
+  "niche": "us_military_global_news",
+  "description": "Inside U.S. Navy Night Carrier Operations in 2026: How F-35C and F/A-18 Super Hornet pilots slam 30-ton fighter jets onto a pitching 300-foot deck at 150 mph in pitch darkness — hitting a steel cable at full afterburner. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usnavy",
+    "#fighterjet",
+    "#aircraftcarrier",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE HARDEST LANDING",
+        "title": "150 MPH INTO TOTAL DARKNESS!",
+        "sub": "Navy pilots call night traps harder than actual combat!",
+        "color": "#ff1744"
+      },
+      "narration": "Ask any Navy fighter pilot: landing on an aircraft carrier at night is scarier than combat."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. TINY TARGET",
+        "name": "300-Foot Pitching Steel Deck",
+        "fx": "Deck rises & falls 20 feet in rough seas at 30 knots!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "You are slamming a thirty-ton jet at one hundred fifty miles per hour onto a pitching ship."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. FULL THROTTLE",
+        "name": "Hit The Deck At Max Afterburner!",
+        "fx": "If the tailhook misses all 3 wires, you must fly off instantly!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "The moment your wheels slam steel, you push full throttle in case the tailhook misses the wire."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. 2026 TECH",
+        "name": "MAGIC CARPET Flight Control",
+        "fx": "F-35C & Super Hornet software stabilizes glideslope automatically!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "New Magic Carpet flight software cuts pilot workload in half, guiding jets straight to the three-wire."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "0 TO 165 MPH IN 2S",
+        "title": "CATAPULT LAUNCH INTO BLACK!",
+        "sub": "4 Gs smash pilots back into their seat with zero horizon visible",
+        "color": "#ff1744"
+      },
+      "narration": "Taking off is just as wild: zero to one hundred sixty-five miles per hour in two seconds flat."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RAINBOW SHIRTS",
+        "title": "TEENAGERS RUNNING THE DECK!",
+        "sub": "19-year-old sailors choreograph jets inches apart in jet blast",
+        "color": "#ffe600"
+      },
+      "narration": "On deck, nineteen-year-old sailors in color-coded jerseys choreograph jets inches apart in deafening roar."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_07.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ZERO ROOM FOR ERROR",
+        "title": "ARRESTING GEAR STOPS IN 2 SECONDS!",
+        "sub": "Hydraulic steel cables absorb millions of pounds of force daily",
+        "color": "#00e5ff"
+      },
+      "narration": "Hydraulic steel cables yank thirty tons of jet from highway speed to a dead stop in two seconds."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_08.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "24/7 GLOBAL POWER",
+        "title": "WHY ONLY THE U.S. DOES THIS AT SCALE!",
+        "sub": "Decades of hard-won night carrier mastery rivals cannot copy fast",
+        "color": "#00e676"
+      },
+      "narration": "Mastering all-weather night carrier ops takes decades — an edge no rival can copy overnight."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ELITE NAVAL AVIATORS!",
+        "color": "#ffe600"
+      },
+      "narration": "Night after night, in storms and darkness, naval aviators do the impossible on schedule."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WOULD YOU DARE?",
+        "title": "COULD YOU PASS A NIGHT TRAP?",
+        "sub": "Comment YES or NO if you'd trust yourself on a night carrier deck!",
+        "color": "#00e5ff"
+      },
+      "narration": "Would you ever dare land a fighter jet on a carrier at midnight? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT NAVAL BRIEF",
+        "title": "F-35C VS F/A-18E SUPER HORNET?",
+        "sub": "Comment HORNET for our next 60 FPS carrier showdown!",
+        "color": "#00e676"
+      },
+      "narration": "Comment HORNET if you want F-35C versus Super Hornet next."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS naval aviation and military intel!"
+    }
+  ]
+}
