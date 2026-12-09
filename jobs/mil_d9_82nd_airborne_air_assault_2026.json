@@ -1,0 +1,231 @@
+{
+  "id": "mil_d9_82nd_airborne_air_assault_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "AIRBORNE STRIKE • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v2/dv2_03.jpg",
+    "kicker": "82ND AIRBORNE • 2026 OPS",
+    "line1": "18 HOURS TO",
+    "line2": "ANYWHERE ON EARTH!",
+    "cta": "CHINOOK + BLACK HAWK!",
+    "sub": "PARATROOPERS • SLING-LOAD ARTILLERY • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "82nd Airborne 18-Hour Strike (2026): CH-47 Chinook & UH-60 Black Hawk Air Assault!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside the U.S. Army's Immediate Response Force in 2026: How 82nd Airborne paratroopers, CH-47 Chinook heavy-lift helicopters, and UH-60 Black Hawks deploy combat power anywhere on Earth in 18 hours. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#82ndairborne",
+    "#chinook",
+    "#blackhawk",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "AMERICA'S 911 FORCE",
+        "title": "WHEELS UP IN 18 HOURS!",
+        "sub": "82nd Airborne can drop a full brigade anywhere on Earth!",
+        "color": "#ff1744"
+      },
+      "narration": "When a global crisis erupts, the 82nd Airborne has just eighteen hours to get wheels up."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT BRAGG READINESS",
+        "title": "JUMPING INTO THE DARK!",
+        "sub": "Thousands of paratroopers seize enemy airfields in minutes",
+        "color": "#ffe600"
+      },
+      "narration": "Their mission is brutal: jump into contested airfields and open the door for the entire Army."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. HEAVY LIFTER",
+        "name": "CH-47F Chinook Tandem Rotor",
+        "fx": "Sling-loads 26,000 lbs of howitzers & ammo at 196 mph!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Right behind them roar CH-47 Chinooks, slinging full artillery pieces straight into combat."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. AERIAL GUNNERY",
+        "name": "Door Gunners + 196 MPH Speed",
+        "fx": "Faster than attack helicopters even with heavy cargo!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "With twin tandem rotors, the Chinook outruns most attack helicopters even under heavy load."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. ASSAULT WORKHORSE",
+        "name": "UH-60M Black Hawk Multi-Ship",
+        "fx": "Inserts 11 fully armed infantry squads at treetop level!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Beside them fly UH-60 Black Hawks skimming waves and treetops to drop assault squads fast."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 PACIFIC OPS",
+        "title": "BALIKATAN ISLAND HOPS!",
+        "sub": "Long-range over-water air assaults across the Luzon Strait",
+        "color": "#00e5ff"
+      },
+      "narration": "In 2026 Pacific exercises, Black Hawks and Chinooks proved long-range island-hopping air assault."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INSTANT FIREPOWER",
+        "title": "ARTILLERY FROM THE SKY!",
+        "sub": "M777 155mm howitzers firing within 3 minutes of touchdown",
+        "color": "#ff1744"
+      },
+      "narration": "Minutes after touching down, sling-loaded 155-millimeter howitzers are already firing live rounds."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NIGHT DOMINANCE",
+        "title": "OWNING THE DARKNESS!",
+        "sub": "Night-vision multi-ship formations strike unseen at 2 AM",
+        "color": "#00e676"
+      },
+      "narration": "Under night vision, entire air assault brigades move invisibly while defenders sleep."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NO ROAD NEEDED",
+        "title": "BYPASSING EVERY MINEFIELD!",
+        "sub": "Vertical envelopment drops troops straight behind enemy lines",
+        "color": "#ffe600"
+      },
+      "narration": "Air assault bypasses minefields, blown bridges, and mud straight to the enemy rear."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LOGISTICS MAGIC",
+        "title": "FUEL, AMMO & MEDEVAC!",
+        "sub": "Helicopters keep isolated battalions fighting for weeks",
+        "color": "#00e5ff"
+      },
+      "narration": "The same rotors bring fresh ammo in and pull wounded soldiers out in minutes."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ALL THE WAY • AIRBORNE!",
+        "color": "#00e676"
+      },
+      "narration": "From parachute canopies to rotor wash, no army projects ground power faster."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK YOUR RIDE",
+        "title": "CHINOOK OR BLACK HAWK?!",
+        "sub": "Which U.S. Army helicopter is the true legend?",
+        "color": "#ffe600"
+      },
+      "narration": "Which U.S. Army helicopter is the bigger legend: Chinook or Black Hawk?"
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT EPISODE",
+        "title": "MV-75 FLRAA TILTROTOR!",
+        "sub": "Comment FLRAA for the 320 mph Black Hawk replacement!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment FLRAA if you want the 320-mile-per-hour Black Hawk replacement next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army weapons and airborne tech!"
+    }
+  ]
+}
