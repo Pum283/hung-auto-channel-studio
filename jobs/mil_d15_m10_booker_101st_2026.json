@@ -1,0 +1,203 @@
+{
+  "id": "mil_d15_m10_booker_101st_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "AIRBORNE ARMOR • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v3/dv3_05.jpg",
+    "kicker": "U.S. ARMY FIREPOWER • 2026",
+    "line1": "105MM AIR-MOBILE",
+    "line2": "INFANTRY CANNON!",
+    "cta": "2 FIT INSIDE ONE C-17!",
+    "sub": "LIGHT BRIGADE ARMOR • BUNKER BUSTER • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "How U.S. Army Airborne & Light Brigades Bring 105mm Armored Firepower Anywhere On Earth (2026)!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside U.S. Army Light Infantry & Airborne Fire Support in 2026: Why 70-ton Abrams tanks can't go everywhere, and how air-transportable 105mm combat vehicles and 101st/82nd Airborne brigades smash bunkers on short notice. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#101stairborne",
+    "#armoredvehicle",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+43%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE INFANTRY PROBLEM",
+        "title": "70-TON TANKS CAN'T GO EVERYWHERE!",
+        "sub": "Jungles, mountains & weak bridges stop heavy main battle tanks",
+        "color": "#ff1744"
+      },
+      "narration": "When light infantry jump into mountains or islands, seventy-ton Abrams tanks cannot follow them."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. AIR-DEPLOYABLE",
+        "name": "Two 40-Ton Vehicles Per C-17!",
+        "fx": "Doubles deployment speed compared to a single heavy Abrams!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Air-deployable light armor cuts weight nearly in half, fitting two vehicles inside one C-17."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. BUNKER BUSTER",
+        "name": "105mm High-Velocity Rifled Cannon",
+        "fx": "Blasts concrete bunkers, machine-gun nests & light armor instantly!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Its 105-millimeter rifled gun smashes concrete bunkers and enemy fighting vehicles from miles out."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. THERMAL SIGHTS",
+        "name": "Abrams-Grade Fire Control System",
+        "fx": "Fires accurately at 40 mph across rough terrain in pitch dark!",
+        "color": "#00e5ff",
+        "stat_pct": 97
+      },
+      "narration": "With Abrams-grade thermal optics, gunners lock targets accurately while rolling at forty miles per hour."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_05.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "101ST AIRBORNE TEAM",
+        "title": "HELICOPTERS + MOBILE GUNS!",
+        "sub": "Air assault troops seize key terrain while mobile armor holds it",
+        "color": "#00e676"
+      },
+      "narration": "Paired with 101st Airborne air assault teams, infantry get instant armored punch on the ground."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BRIDGES & JUNGLES",
+        "title": "CROSSES WEAK RURAL BRIDGES!",
+        "sub": "Rolls straight through terrain where 70-ton tanks sink in mud",
+        "color": "#ffe600"
+      },
+      "narration": "Half the ground pressure means crossing wooden bridges and soft mud where heavy tanks sink."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NOT A TANK DUELIST",
+        "title": "BUILT TO PROTECT INFANTRY!",
+        "sub": "Clears trenches & strongpoints so paratroopers stay alive",
+        "color": "#ff1744"
+      },
+      "narration": "Its job is not dueling heavy tanks — it clears fortified strongpoints so paratroopers stay alive."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DRONE ERA UPGRADE",
+        "title": "CAGE ARMOR & JAMMERS READY!",
+        "sub": "Modern Army light armor integrates electronic drone shields",
+        "color": "#00e5ff"
+      },
+      "narration": "In 2026, electronic jammers and overhead sensors guard every light armored column from drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SPEED + STEEL FOR INFANTRY!",
+        "color": "#00e676"
+      },
+      "narration": "When infantry need heavy steel fast, air-mobile firepower changes the entire battle."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LIGHT VS HEAVY",
+        "title": "AGILITY OR MAX ARMOR?!",
+        "sub": "Do modern armies need lighter mobile guns or heavier tanks?",
+        "color": "#ffe600"
+      },
+      "narration": "Do modern armies need faster light armor or heavier main battle tanks? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT ARMY TECH",
+        "title": "STRYKER DRAGOON 30MM?",
+        "sub": "Comment STRYKER for our next 60 FPS wheeled armor breakdown!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment STRYKER if you want the 30-millimeter Dragoon breakdown next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army weapons and airborne tech!"
+    }
+  ]
+}
