@@ -1,0 +1,204 @@
+{
+  "id": "df_b14_sniper_rat_one_tap_t6",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "CHUỘT BẮN TỈA • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_03.jpg",
+    "kicker": "CHUỘT BẮN TỈA • DELTA FORCE",
+    "line1": "1 VIÊN BAY MŨ",
+    "line2": "GIÁP T6 TỪ 150M?!",
+    "cta": "3 GÓC TỈA KHÔNG AI NGỜ!",
+    "sub": "ĐẠN XUYÊN MŨ • ĐỔI GÓC NGAY SAU 1 PHÁT • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Giáo Trình Chuột Bắn Tỉa Delta Force: 3 Bí Kíp 1 Viên Bay Mũ Giáp T6 Từ 150 Mét Không Lộ Vị Trí!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Hướng dẫn chơi bắn tỉa kiểu chuột cực khó chịu trong Delta Force: Cách chọn đạn xuyên mũ T6, tránh ánh sáng lóa ống ngắm (Scope Glint) và quy tắc bắn 1 phát đổi góc ngay!\n\n#pithichlamchuot #deltaforce #bantia #sniper #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#bantia",
+    "#sniper",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CƠN ÁC MỘNG MAP LỚN",
+        "title": "1 VIÊN BAY SẠCH GIÁP T6!",
+        "sub": "Ngồi cách 150 mét chỉ cần 1 phát chuẩn là lột nguyên đội!",
+        "color": "#ff1744"
+      },
+      "narration": "Tại sao các đội mặc giáp ba triệu trên Layali Grove lại sợ nhất một con chuột cầm súng tỉa?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP #1: ÁNH LÓA KÍNH",
+        "name": "Dùng Kính 3x-4x Hoặc Mở Ngắm Đúng Lúc!",
+        "fx": "Kính 8x lóa sáng như đèn pha — chỉ mở kính khi đã thấy mục tiêu!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Bí kíp một: kính tám ích lóa sáng cực dễ lộ, hãy quan sát bằng mắt thường rồi mới bật kính."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP #2: CHỌN ĐẠN",
+        "name": "10 Viên Đạn Đỏ Trong Safe Box!",
+        "fx": "Nạp từng viên đạn xịn xuyên thẳng mũ T5-T6 — chết không mất đạn!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Bí kíp hai: cất mười viên đạn xuyên giáp cao trong hòm bảo vệ, bắn tới đâu nạp tới đó."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP #3: QUY TẮC 1 PHÁT",
+        "name": "Bắn 1 Viên -> Đổi Góc Ngay Lập Tức!",
+        "fx": "Đứng yên kê tiếp là ăn tên soi của Luna & bị bọc hậu ngay!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Bí kíp ba: dù trúng hay trượt, bắn xong một viên là lập tức đổi vị trí ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CÂU CÁ KINH ĐIỂN",
+        "title": "HẠ 1 TÊN -> KÊ XÁC CHỜ BỒ!",
+        "sub": "Đừng vội chạy ra loot — đồng đội nó chắc chắn sẽ chạy ra cứu!",
+        "color": "#ff1744"
+      },
+      "narration": "Hạ gục được một tên đừng vội chạy ra, cứ kê tâm vào xác chờ đồng đội họ ra cứu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHỤ KIỆN BẮT BUỘC",
+        "name": "GIẢM THANH NÒNG DÀI!",
+        "title": "GIẢM THANH NÒNG DÀI!",
+        "sub": "Giấu hoàn toàn tia lửa đầu nòng & hướng tiếng súng!",
+        "color": "#00e676"
+      },
+      "narration": "Luôn lắp giảm thanh nòng dài để giấu sạch tia lửa và làm đối thủ loạn hướng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG PHỤ PHÒNG THÂN",
+        "title": "LUÔN MANG G18 HOẶC 93R!",
+        "sub": "Địch áp sát dưới 15 mét rút ngay lục liên thanh sấy ngược!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ kẹp thêm khẩu lục G18 bên hông để địch áp sát thì rút ra sấy ngược ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "LUNA HOẶC HACKCLAW!",
+        "sub": "Bắn trúng 1 viên nội tại Luna đánh dấu xuyên tường cực dễ bồi!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chơi bắn tỉa cầm Luna là chuẩn bài nhất vì bắn trúng là đánh dấu xuyên tường luôn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "BÓNG MA 150 MÉT!",
+        "color": "#00e676"
+      },
+      "narration": "Kiên nhẫn một chút, một phát bắn chuẩn bằng cả tiếng đi nhặt đồ lẻ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN SÚNG TỈA NÀO?",
+        "title": "AWM HAY M700?!",
+        "sub": "Comment khẩu súng bắn tỉa tủ của bạn ngay bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn thích cảm giác một phát bay màu của AWM hay độ cơ động của M700? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KỶ LỤC BẮN XA",
+        "title": "PHA HEADSHOT XA NHẤT?",
+        "sub": "Kỷ lục bắn trúng đầu xa nhất của bạn là bao nhiêu mét?",
+        "color": "#00e5ff"
+      },
+      "narration": "Kỷ lục bắn trúng đầu xa nhất của bạn trong Delta Force là bao nhiêu mét?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học bí kíp bắn tỉa 60 FPS mỗi ngày!"
+    }
+  ]
+}
