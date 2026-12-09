@@ -1,0 +1,203 @@
+{
+  "id": "mil_c15_x37b_spaceplane_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "SPACE FORCE • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "kicker": "CLASSIFIED ORBIT • 2026",
+    "line1": "SECRET X-37B",
+    "line2": "900 DAYS IN SPACE!",
+    "cta": "AEROBRAKING MANEUVERS!",
+    "sub": "U.S. SPACE FORCE • UNMANNED ORBITAL DRONE • 60 FPS",
+    "bang": "?!"
+  },
+  "title": "U.S. Space Force Secret X-37B Spaceplane (2026): Why Its 900-Day Orbit Worries Rivals!",
+  "niche": "us_military_global_news",
+  "description": "Inside the U.S. Space Force's Most Classified Aircraft in 2026: The unmanned X-37B Orbital Test Vehicle — spending over 900 days in orbit, performing fuel-saving aerobraking orbit changes, and landing autonomously on runways. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#spaceforce",
+    "#x37b",
+    "#aerospace",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CLASSIFIED SPACEPLANE",
+        "title": "908 DAYS IN SECRET ORBIT!",
+        "sub": "No pilot, no public mission list — just silent orbital maneuvers",
+        "color": "#00e5ff"
+      },
+      "narration": "It looks like a mini Space Shuttle, has no pilot, and stays in orbit for nine hundred days."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. SPACE FORCE GHOST",
+        "name": "Boeing X-37B Orbital Test Vehicle",
+        "fx": "Launches on Falcon Heavy rockets & lands on a runway like a jet!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Meet the U.S. Space Force X-37B — launching on giant rockets and landing autonomously on runways."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. GAME CHANGER",
+        "name": "Atmospheric Aerobraking Turns!",
+        "fx": "Dips into Earth's upper atmosphere to shift orbits without fuel!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Its biggest breakthrough is aerobraking: dipping into Earth's atmosphere to change orbits with minimal fuel."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. HIGH ORBIT REACH",
+        "name": "Elliptical Deep-Space Orbits",
+        "fx": "Reaches altitudes 20x higher than the International Space Station!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Recent missions pushed into high elliptical orbits far beyond normal low-Earth spy satellites."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY RIVALS WORRY",
+        "title": "UNPREDICTABLE ORBITAL TRACK!",
+        "sub": "Normal satellites stay on fixed paths — X-37B vanishes & shifts!",
+        "color": "#ffe600"
+      },
+      "narration": "Normal satellites follow predictable tracks, while X-37B shifts lanes and vanishes from ground trackers."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PAYLOAD BAY MYSTERY",
+        "title": "NEXT-GEN QUANTUM & SOLAR TECH!",
+        "sub": "Tests space solar power, quantum sensors & reusable thermal tiles",
+        "color": "#00e5ff"
+      },
+      "narration": "Inside its pickup-truck-sized bay, engineers test classified quantum sensors and space solar beams."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SPACE DOMAIN 2026",
+        "title": "THE NEW HIGH GROUND!",
+        "sub": "GPS, missile warning & military comms all depend on orbit control",
+        "color": "#00e676"
+      },
+      "narration": "In modern warfare, whoever controls orbit controls GPS, missile warning, and global communications."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "REUSABLE FLEET",
+        "title": "OVER 4,000 DAYS IN SPACE!",
+        "sub": "Two secret spaceplanes have quietly logged a decade in orbit",
+        "color": "#ff1744"
+      },
+      "narration": "Two reusable X-37B spaceplanes have already logged over four thousand combined days in space."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SILENT GUARDIAN ABOVE EARTH!",
+        "color": "#00e5ff"
+      },
+      "narration": "While the world watches jets below, the X-37B quietly writes the future of space defense."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IS INSIDE?",
+        "title": "SCIENCE LAB OR SPY CRAFT?",
+        "sub": "What do you think X-37B's real classified mission is? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "What do you think the X-37B is really testing up there? Drop your theory below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT SPACE INTEL",
+        "title": "WANT MORE SPACE FORCE TECH?",
+        "sub": "Comment ORBIT for our next 60 FPS hypersonic & space breakdown!",
+        "color": "#00e676"
+      },
+      "narration": "Comment ORBIT if you want more 60 FPS Space Force and hypersonic breakdowns."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS military space and defense intel!"
+    }
+  ]
+}
