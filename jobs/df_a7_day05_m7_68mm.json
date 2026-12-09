@@ -1,0 +1,230 @@
+{
+  "id": "df_a7_day05_m7_68mm",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 05/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_df_laser.jpg",
+    "kicker": "NGÀY 05/100 • SÚNG ĐỘC LẠ",
+    "line1": "M7 ĐẠN 6.8MM",
+    "line2": "TTK NHANH NHẤT?!",
+    "cta": "BĂNG 45 VIÊN • CODE THẬT!",
+    "sub": "SÚNG TƯƠNG LAI QUÂN ĐỘI MỸ • 60 FPS SIÊU MƯỢT!",
+    "bang": "!!"
+  },
+  "title": "Ngày 05/100 Súng Độc Lạ DF: M7 6.8mm Băng 45 Viên Bắn Xa Cực Đau (Code Thật!)",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày build 100 cây súng độc lạ — Ngày 05/100: M7 Battle Rifle đạn 6.8mm thế hệ mới, TTK cực nhanh tầm trung-xa!\n\nMÃ CODE OPERATIONS: M7 Battle Rifle-Operations-6I8TF8O06CIU2VUUHS0T8\nMÃ CODE WARFARE: M7 Battle Rifle-Warfare-6HLOB4K09MFFCME3G7LT2\n\n#tricklordeltaforce #deltaforce #100ngaybuildsung #m7 #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#100ngaybuildsung",
+    "#m7",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 05/100 SÚNG ĐỘC LẠ",
+        "title": "M7 ĐẠN 6.8MM!",
+        "sub": "Khẩu súng tương lai quân đội Mỹ cực bá trong DF",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày năm trăm ngày súng độc lạ: M7 đạn sáu phẩy tám cực đau!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO PRO PLAYER MÊ?",
+        "title": "TTK NHANH HÀNG ĐẦU!",
+        "sub": "Sát thương tầm xa giữ nguyên, bắn 3-4 phát là gục",
+        "color": "#00e5ff"
+      },
+      "narration": "Cỡ đạn thế hệ mới giúp M7 hạ gục địch tầm xa cực kỳ nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG SÚNG",
+        "name": "M7 Tidal Ultra-Long Barrel",
+        "fx": "Tăng mạnh tầm hiệu quả & tốc độ đầu nòng!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Đầu tiên lắp nòng siêu dài Tidal cho đường đạn căng đét."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TAY CẦM",
+        "name": "Secret Order Bevel Foregrip",
+        "fx": "Triệt tiêu độ rung ngang khi sấy liên thanh!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Tiếp theo gắn tay cầm Bevel giữ tâm đứng yên khi sấy dài."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. BĂNG ĐẠN",
+        "name": "M7 6.8 45-Round Drum Mag",
+        "fx": "Thoải mái sấy gục cả đội mà không sợ hụt đạn!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Lắp ngay băng trống bốn lăm viên để cân cả đội địch."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. ĐẦU NÒNG",
+        "name": "Sandstorm Compensator",
+        "fx": "Khóa chặt giật dọc — kéo tâm cực kỳ nhẹ tay!",
+        "color": "#00e5ff",
+        "stat_pct": 97
+      },
+      "narration": "Chốt đầu nòng Sandstorm giúp kéo tâm dọc cực kỳ nhẹ nhàng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẤU TẦM XA",
+        "title": "ĂN ĐỨT CẢ DMR!",
+        "sub": "Ở cự ly 50-80m, M7 đè bẹp mọi khẩu AR thường",
+        "color": "#00e676"
+      },
+      "narration": "Ở khoảng cách năm mươi đến tám mươi mét, M7 đè bẹp mọi súng trường."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OPERATIONS CỰC MẠNH",
+        "title": "XUYÊN GIÁP T5-T6!",
+        "sub": "Đạn 6.8mm đục giáp cao cực rát ở mọi bản đồ",
+        "color": "#ffe600"
+      },
+      "narration": "Đi Operations nạp đạn vàng là xuyên tan mọi đội giáp khủng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE M7 OPERATIONS",
+        "code": "M7 Battle Rifle-Operations-6I8TF8O06CIU2VUUHS0T8",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Đây là mã M7 Operations thật, bấm dừng lưu ngay nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE M7 WARFARE",
+        "code": "M7 Battle Rifle-Warfare-6HLOB4K09MFFCME3G7LT2",
+        "hint": "Cả 2 mã đã ghim đủ dưới Mô tả video!"
+      },
+      "narration": "Bản Warfare mình cũng để sẵn dưới mô tả để copy."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐIỂM ĐỘC LẠ",
+        "title": "9.7 / 10 ĐỈNH CAO!",
+        "sub": "Đáng tiền từng xu cho anh em thích bắn trung xa",
+        "color": "#ffe600"
+      },
+      "narration": "Chấm chín phẩy bảy trên mười cho khẩu súng tương lai M7."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA ĐẠN 6.8MM!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm test thử một trận rồi về báo cảm giác nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 06/100 CHƠI GÌ?",
+        "title": "COMMENT TÊN SÚNG!",
+        "sub": "AUG, AK-12 hay AS Val? Comment ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày sáu bạn muốn độ AUG hay AK-12? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ 100 NGÀY!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force theo dõi đủ trăm ngày!"
+    }
+  ]
+}
