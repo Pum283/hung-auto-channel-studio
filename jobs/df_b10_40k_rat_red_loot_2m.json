@@ -1,0 +1,203 @@
+{
+  "id": "df_b10_40k_rat_red_loot_2m",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "KINH TẾ LÀM CHUỘT • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_03.jpg",
+    "kicker": "BÍ KÍP CÀY TIỀN • ZERO DAM",
+    "line1": "ĐỒ 40K HÚP KÉT",
+    "line2": "ĐỒ ĐỎ 2 TRIỆU?!",
+    "cta": "KHÔNG CẦN ĐẤU SÚNG!",
+    "sub": "LỘ TRÌNH 5 PHÚT • RỦI RO BẰNG 0 • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Chiến Thuật Chuột Tàng Hình Delta Force: Bỏ 40K Tiền Đồ Húp Két Đỏ 2 Triệu Trong 5 Phút!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Hướng dẫn cày tiền Tekniq Alloy siêu nhanh cho dân làm chuột Delta Force: Chỉ cần bộ đồ 40K vào Zero Dam, đi đúng lộ trình 5 phút húp két đồ đỏ không cần giao tranh trực diện!\n\n#pithichlamchuot #deltaforce #caytien #zerodam #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#caytien",
+    "#zerodam",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+32%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÀY TIỀN SIÊU LỜI",
+        "title": "VỐN 40K LÃI 2 TRIỆU?!",
+        "sub": "Chết không tiếc 1 đồng — sống mang về cả gia tài!",
+        "color": "#00e676"
+      },
+      "narration": "Cần gì mang giáp hai triệu vào cho đau tim khi vốn bốn mươi nghìn vẫn húp đồ đỏ?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 1: TRANG BỊ",
+        "name": "Súng Rẻ + Balo Xanh + Safe Box",
+        "fx": "Tổng vốn đúng 40K — nhặt 1 món tím là hòa vốn ngay!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Trang bị tối giản đúng bốn mươi nghìn: một khẩu lục hoặc tiểu liên rẻ và balo xanh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 2: ĐẶC VỤ",
+        "name": "D-Wolf Hoặc Hackclaw Chạy Nhanh",
+        "fx": "Bật tăng tốc lao thẳng vào điểm loot đầu tiên trước mọi đội!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Chọn đặc vụ chạy nhanh như D-Wolf để bứt tốc tới điểm mở két sớm nhất bản đồ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM LOOT BÍ MẬT",
+        "title": "ĐỪNG BỎ QUA ÁO KHOÁC!",
+        "sub": "Áo khoác treo tường hay rơi thẻ khóa phòng VIP triệu bạc!",
+        "color": "#ff1744"
+      },
+      "narration": "Dân chuyên không bao giờ bỏ qua áo khoác treo tường vì cực kỳ hay rơi thẻ VIP."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGUYÊN TẮC SỐNG CÒN",
+        "title": "NGHE BƯỚC CHÂN LÀ ĐỨNG IM!",
+        "sub": "Ngồi im trong góc tối 15 giây chờ đội giáp T6 đi qua!",
+        "color": "#ffe600"
+      },
+      "narration": "Nghe tiếng bước chân đội giáp sáu là ngồi im không xoay chuột, chờ họ đi qua."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 3: CẤT ĐỒ",
+        "name": "Đồ Đỏ & Vàng Vào Safe Box Ngay!",
+        "fx": "Dù có bị bắn gục vẫn giữ nguyên 100% giá trị mang về!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Mở két thấy đồ đỏ hay vàng là kéo thẳng vào hòm bảo vệ trong nửa giây."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BƯỚC 4: RÚT GỌN",
+        "title": "CỬA RÚT PHỤ PHÚT THỨ 5!",
+        "sub": "Xong 1 vòng 5 phút rút ngay — làm 6 vòng là giàu to!",
+        "color": "#00e5ff"
+      },
+      "narration": "Đúng năm phút là ra cửa rút phụ, một tiếng làm sáu vòng nhẹ nhàng kiếm vài triệu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAI LẦM CHẾT NGƯỜI",
+        "title": "THAM BẮN BỒ ĐỊCH!",
+        "sub": "Đã làm chuột kiếm tiền thì thấy địch mặc giáp to là né!",
+        "color": "#ff1744"
+      },
+      "narration": "Sai lầm lớn nhất là nổi máu anh hùng đi bắn đội giáp to rồi mất sạch balo."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO SÁNH LỢI NHUẬN",
+        "title": "RỦI RO 0% — LỜI X50!",
+        "sub": "Phù hợp cho anh em mới chơi hoặc vừa cháy túi cần gỡ!",
+        "color": "#00e676"
+      },
+      "narration": "Cách này cực chuẩn cho anh em mới chơi hoặc vừa thua đậm cần cày vốn lại."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GIÀU KHÔNG CẦN ĐẤU SÚNG!",
+        "color": "#ffe600"
+      },
+      "narration": "Cứ đánh chắc thắng bền thế này, kho đồ của bạn sớm đầy ắp đồ đỏ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHOE CHIẾN LỢI PHẨM",
+        "title": "BẠN TỪNG HÚP MÓN ĐẮT NHẤT?",
+        "sub": "Comment món đồ đỏ đắt nhất bạn từng nhặt được ở Zero Dam!",
+        "color": "#00e5ff"
+      },
+      "narration": "Món đồ đỏ đắt nhất bạn từng nhặt ở Zero Dam là gì? Comment khoe ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học bí kíp cày tiền 60 FPS mỗi ngày!"
+    }
+  ]
+}
