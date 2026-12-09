@@ -1,0 +1,231 @@
+{
+  "id": "mil_c9_minuteman_b1b_triad_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "STRATEGIC TRIAD • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v2/cv2_04.jpg",
+    "kicker": "GLOBAL STRIKE • 2026 INTEL",
+    "line1": "MACH 23 ICBM +",
+    "line2": "B-1B LANCER STRIKE!",
+    "cta": "VANDENBERG TO CENTCOM!",
+    "sub": "MINUTEMAN III LAUNCH • SUPERSONIC BOMBERS • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "Mach 23 Minuteman III ICBM & B-1B Lancer (2026): Inside America's Global Strike Power!",
+  "niche": "us_military_global_news",
+  "description": "2026 Strategic Deterrence Breakdown: Air Force Global Strike Command test-launches unarmed Minuteman III ICBMs at Mach 23 from Vandenberg while supersonic B-1B Lancer bombers deploy to CENTCOM. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#minutemaniii",
+    "#b1blancer",
+    "#usaf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "VANDENBERG LAUNCH 2026",
+        "title": "MACH 23 IN 30 MINUTES!",
+        "sub": "Unarmed Minuteman III ICBM crosses 4,200 miles of ocean",
+        "color": "#ff1744"
+      },
+      "narration": "From an underground silo in California, this missile hits Mach twenty-three in minutes."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLORY TRIP TESTS",
+        "title": "24/7 NUCLEAR DETERRENCE!",
+        "sub": "400 ICBMs standing silent alert across the American heartland",
+        "color": "#ffe600"
+      },
+      "narration": "In 2026, Air Force Global Strike Command ran multiple unarmed Minuteman Three test launches."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. INTERCONTINENTAL",
+        "name": "6,000+ Mile Global Range",
+        "fx": "Reaches any target on Earth in under 30 minutes!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "Its reentry vehicle travels over four thousand miles to Kwajalein Atoll with pinpoint precision."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SUPERSONIC HAMMER",
+        "title": "B-1B LANCER DEPLOYED!",
+        "sub": "2026 CENTCOM bomber task force launches live sorties",
+        "color": "#ff1744"
+      },
+      "narration": "Meanwhile, America's fastest heavy bomber — the B-1B Lancer — is roaring over CENTCOM."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. PAYLOAD KING",
+        "name": "75,000 LBS Internal Weapons",
+        "fx": "Carries more bombs & cruise missiles than any US jet!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "The B-1B carries seventy-five thousand pounds of precision weapons — the largest payload in the Air Force."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. VARIABLE WINGS",
+        "name": "Mach 1.25 Low-Altitude Dash",
+        "fx": "Sweeps wings back to scream beneath enemy radar!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Its swing-wings sweep back for supersonic low-level dashes straight beneath hostile radar."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UPGRADED FOR 2026",
+        "title": "NEW HYPERSONIC RACKS!",
+        "sub": "Modernized software & long-range standoff missile rails",
+        "color": "#00e5ff"
+      },
+      "narration": "Fresh 2026 software upgrades let B-1Bs carry massive long-range anti-ship and standoff missiles."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY BOTH MATTER",
+        "title": "DETERRENCE + RESPONSE!",
+        "sub": "ICBMs prevent global war; bombers strike within hours",
+        "color": "#00e676"
+      },
+      "narration": "Together, silent silos prevent world war while supersonic bombers answer crises within hours."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT-GEN REPLACEMENT",
+        "title": "SENTINEL & B-21 RAIDER!",
+        "sub": "Next decade transitions to stealthier, smarter deterrence",
+        "color": "#ffe600"
+      },
+      "narration": "As the B-21 Raider enters testing, these legacy giants still hold the global line."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FOUR AFTERBURNERS",
+        "title": "120,000 LBS OF THRUST!",
+        "sub": "Shakes the runway from miles away on every takeoff",
+        "color": "#ff1744"
+      },
+      "narration": "Four massive afterburning engines shake the ground miles away on every single launch."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GLOBAL STRIKE READY 24/7!",
+        "color": "#00e5ff"
+      },
+      "narration": "From underground silos to supersonic wings, Global Strike Command never sleeps."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SPEED VS STEALTH",
+        "title": "B-1B LANCER OR B-2 SPIRIT?",
+        "sub": "Which American heavy bomber is more iconic? Vote below!",
+        "color": "#ffe600"
+      },
+      "narration": "Which heavy bomber is more iconic: the supersonic B-1B or the stealth B-2?"
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT BRIEFING",
+        "title": "B-21 RAIDER DEEP DIVE!",
+        "sub": "Comment B-21 if you want our next stealth breakdown!",
+        "color": "#00e676"
+      },
+      "narration": "Comment B-21 if you want our next 60 FPS stealth bomber breakdown."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS defense intel and military hardware!"
+    }
+  ]
+}
