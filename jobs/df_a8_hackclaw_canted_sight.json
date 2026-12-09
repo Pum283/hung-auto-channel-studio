@@ -1,0 +1,232 @@
+{
+  "id": "df_a8_hackclaw_canted_sight",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "PHÂN TÍCH ĐẶC VỤ • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_01.jpg",
+    "kicker": "MẸO CAO THỦ • DELTA FORCE",
+    "line1": "TẠI SAO NÊN CHƠI",
+    "line2": "HACKCLAW + NGẮM NGHIÊNG?!",
+    "cta": "QUÉT XUYÊN TƯỜNG • 60 FPS!",
+    "sub": "ĐỌC VỊ TRÍ ĐỊCH TRƯỚC 5 GIÂY • BẮN GẦN XA ĐỀU MƯỢT!",
+    "bang": "?!"
+  },
+  "title": "Lý Do 90% Cao Thủ Delta Force Đều Chọn Đặc Vụ Hackclaw & Ống Ngắm Nghiêng!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Phân tích chiến thuật Delta Force: Tại sao đặc vụ Hackclaw kết hợp ống ngắm nghiêng (Canted Sight) lại thống trị cả Operations lẫn Warfare? Đọc vị trí địch xuyên tường + chuyển góc ngắm trong 0.1 giây!\n\n#tricklordeltaforce #deltaforce #hackclaw #meodeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#hackclaw",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHÂN TÍCH ĐẶC VỤ",
+        "title": "HACKCLAW QUÁ BÁ ĐẠO!",
+        "sub": "Quét vị trí tối đa 3 địch xuyên tường trong 60 mét!",
+        "color": "#00e5ff"
+      },
+      "narration": "Tại sao chín mươi phần trăm cao thủ đi solo đều khóa cứng đặc vụ Hackclaw?"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KỸ NĂNG ĐỌC BẢN ĐỒ",
+        "title": "THẤY ĐỊCH TRƯỚC 5 GIÂY!",
+        "sub": "Biết chính xác địch mặc giáp gì & đứng góc nào!",
+        "color": "#ffe600"
+      },
+      "narration": "Chiêu quét tín hiệu chỉ rõ hướng địch và cả cấp độ giáp họ đang mặc."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KỸ NĂNG #1",
+        "name": "Signal Decoder (Quét Tín Hiệu)",
+        "fx": "Chống 100% bọn núp bụi & đội phục kích cầu thang!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Gặp bọn núp bụi hay phục kích cầu thang, bật quét một phát là lộ hết."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KỸ NĂNG #2",
+        "name": "Data Knife (Phi Dao Câm Lặng)",
+        "fx": "Xử gọn bot không tiếng súng + khóa kỹ năng địch!",
+        "color": "#ff1744",
+        "stat_pct": 96
+      },
+      "narration": "Phi dao dữ liệu xử bot không phát tiếng động, giữ bí mật tuyệt đối."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KỸ NĂNG #3",
+        "name": "Flash Drone (Bay Mù Tầm Nhìn)",
+        "fx": "Tự bay theo đường quét làm mù cả đội địch trong phòng!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Thả drone mù bay thẳng vào phòng rồi đẩy vào dọn sạch cả đội."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÍ KÍP PHỤ KIỆN",
+        "title": "TẠI SAO DÙNG NGẮM NGHIÊNG?",
+        "sub": "Chuyển từ scope 3x sang chấm đỏ trong đúng 0.1 giây!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhưng bí kíp thứ hai của cao thủ mới thực sự gắt: ống ngắm nghiêng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO CHIẾN THUẬT",
+        "name": "Scope 3x + Canted Red Dot",
+        "fx": "Ngoài trời bắn 80m cực rõ — vào nhà nghiêng súng sấy!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Ngoài trời dùng kính ba ích bắn xa, vừa bước vào nhà nghiêng súng sấy ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỢI THẾ BẤT NGỜ",
+        "title": "KHÔNG BỊ LÓA KÍNH!",
+        "sub": "Bắn cận chiến bằng scope lớn rất dễ mất mục tiêu!",
+        "color": "#ff1744"
+      },
+      "narration": "Bắn gần bằng kính phóng to rất dễ mất dấu địch khi họ trượt né."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO HOÀN HẢO",
+        "title": "QUÉT -> FLASH -> NGHIÊNG SÚNG!",
+        "sub": "Chuỗi 3 bước khiến đội giáp T6 không kịp trở tay!",
+        "color": "#ffe600"
+      },
+      "narration": "Quét tín hiệu, thả drone mù, rồi nghiêng súng đẩy phòng là thắng chắc."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM YẾU CẦN NÉ",
+        "title": "KHÔNG CÓ KỸ NĂNG HỒI MÁU!",
+        "sub": "Luôn mang dư ống chích & khói vì Hackclaw thiên công",
+        "color": "#ff1744"
+      },
+      "narration": "Nhớ mang thêm thuốc hồi máu vì Hackclaw không có kỹ năng tự hồi phục."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA ĐỌC VỊ HACKCLAW!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chơi quen Hackclaw rồi bạn sẽ cảm thấy như bật radar hợp pháp."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHÙ HỢP AI NHẤT?",
+        "title": "SOLO & ĐỘI TRƯỞNG!",
+        "sub": "Dẫn đường cho cả team tránh 100% bẫy phục kích",
+        "color": "#00e676"
+      },
+      "narration": "Cực hợp cho người đi solo hoặc đội trưởng dẫn đường tránh phục kích."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ TỦ CỦA BẠN?",
+        "title": "HACKCLAW HAY LUNA?!",
+        "sub": "Comment đặc vụ bạn thích nhất để mình phân tích tiếp!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn chọn Hackclaw hay Luna để leo rank? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo cao thủ 60 FPS mỗi ngày!"
+    }
+  ]
+}
