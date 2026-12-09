@@ -1,0 +1,203 @@
+{
+  "id": "mil_c14_c17_osprey_global_airlift_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "GLOBAL AIRLIFT • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "kicker": "U.S. SUPERPOWER SECRET • 2026",
+    "line1": "HOW AMERICA MOVES",
+    "line2": "ARMIES OVERNIGHT!",
+    "cta": "C-17 + V-22 OSPREY!",
+    "sub": "170,000 LBS CARGO • DIRT RUNWAYS • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "Why Logistics Wins Wars (2026): C-17 Globemaster III & V-22 Osprey Global Strike Power!",
+  "niche": "us_military_global_news",
+  "description": "The Real Secret Behind U.S. Military Dominance in 2026: Over 220 C-17 Globemaster III heavy airlifters hauling Abrams tanks onto 3,500-foot dirt runways, paired with tiltrotor V-22 Ospreys inserting special operators anywhere on Earth. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#c17globemaster",
+    "#v22osprey",
+    "#usaf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REAL SUPERPOWER",
+        "title": "LOGISTICS WINS EVERY WAR!",
+        "sub": "No other military on Earth can move an army across oceans overnight",
+        "color": "#ffe600"
+      },
+      "narration": "Everyone obsesses over stealth jets — but America's deadliest superpower is global airlift."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. FLYING TITAN",
+        "name": "C-17 Globemaster III (220+ Fleet)",
+        "fx": "Hauls a 70-ton Abrams tank or 102 paratroopers non-stop!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "One C-17 Globemaster hauls a seventy-ton Abrams tank straight across the globe with aerial refueling."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. IMPOSSIBLE LANDING",
+        "name": "3,500-Foot Dirt Runway Capable!",
+        "fx": "Thrust reversers even let this giant jet back up on its own!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Even crazier: it lands on short dirt strips and backs up on its own using thrust reversers."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TILTROTOR SPEC-OPS",
+        "name": "CV-22 & MV-22 Osprey (300+ MPH)",
+        "fx": "Takes off like a helicopter, flies twice as fast like a plane!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "Then tiltrotor Ospreys take off vertically and race at three hundred miles per hour deep behind lines."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 CENTCOM & PACIFIC",
+        "title": "AIRBORNE EVERY 90 SECONDS!",
+        "sub": "A U.S. Air Mobility plane takes off somewhere on Earth every 90s",
+        "color": "#ffe600"
+      },
+      "narration": "Every ninety seconds, a U.S. Air Mobility aircraft takes off somewhere on planet Earth."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RAPID DRAGON 2026",
+        "title": "CARGO PLANES LAUNCHING MISSILES!",
+        "sub": "Palletized cruise missiles turn cargo jets into missile trucks!",
+        "color": "#ff1744"
+      },
+      "narration": "With Rapid Dragon pallets, even cargo jets can drop dozens of stealth cruise missiles mid-flight."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "400+ AERIAL TANKERS",
+        "title": "UNLIMITED GLOBAL REACH!",
+        "sub": "KC-46 & KC-135 gas stations in the sky keep bombers flying 24/7",
+        "color": "#00e5ff"
+      },
+      "narration": "Backed by over four hundred flying tankers, no ocean can stop American forces from arriving fast."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBAT OFFLOAD",
+        "title": "UNLOADS IN 15 MINUTES!",
+        "sub": "Drops HIMARS, ammo & troops then lifts off before radar locks",
+        "color": "#00e676"
+      },
+      "narration": "C-17 crews can drop a HIMARS launcher on a remote island and lift off again in fifteen minutes."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "AMATEURS STUDY TACTICS — PROS STUDY LOGISTICS!",
+        "color": "#ffe600"
+      },
+      "narration": "Amateurs talk weapons, professionals talk logistics — and nobody matches America in the sky."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL BASE NETWORK",
+        "title": "YOKOTA TO RAMSTEIN!",
+        "sub": "Pre-positioned hubs connect every continent in under 18 hours",
+        "color": "#00e5ff"
+      },
+      "narration": "From Yokota in Japan to Ramstein in Germany, the air bridge never stops moving."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR FAVORITE?",
+        "title": "C-17 GLOBEMASTER OR C-5 GALAXY?",
+        "sub": "Which American airlift giant is the true legend? Comment!",
+        "color": "#00e676"
+      },
+      "narration": "Which airlift giant is more iconic: the C-17 Globemaster or the C-5 Galaxy?"
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS military power and defense intel!"
+    }
+  ]
+}
