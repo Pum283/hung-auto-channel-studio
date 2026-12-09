@@ -1,0 +1,203 @@
+{
+  "id": "mil_c10_carrier_strike_group_math_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NAVAL POWER • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v2/cv2_04.jpg",
+    "kicker": "SUPERCARRIER MATH • 2026",
+    "line1": "1 U.S. CARRIER VS",
+    "line2": "ENTIRE AIR FORCES!",
+    "cta": "75 JETS + 300+ MISSILES!",
+    "sub": "FLOATING FORTRESS • 11 NUCLEAR CARRIERS • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "Why ONE U.S. Aircraft Carrier Strike Group Outguns Most Countries' Entire Air Forces (2026)!",
+  "niche": "us_military_global_news",
+  "description": "2026 Naval Power Breakdown: Inside a U.S. Navy Carrier Strike Group — 75+ combat aircraft, Aegis destroyers with 300+ VLS missile cells, nuclear attack submarines, and infinite ocean endurance. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usnavy",
+    "#aircraftcarrier",
+    "#usmilitary",
+    "#navalpower",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FLOATING SUPERPOWER",
+        "title": "1 SHIP = AN ENTIRE NATION!",
+        "sub": "A single U.S. Carrier Strike Group outguns 90% of air forces",
+        "color": "#ff1744"
+      },
+      "narration": "When one U.S. aircraft carrier pulls off a coast, it brings more airpower than entire nations."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. THE AIR WING",
+        "name": "75+ Jets: F-35C, Super Hornets & Growlers",
+        "fx": "Launches a combat jet every 30 seconds day & night!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "On deck sit over seventy-five aircraft: F-35C stealth jets, Super Hornets, and electronic jammers."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. AEGIS ESCORTS",
+        "name": "300+ Vertical Launch Missile Cells",
+        "fx": "Tomahawks for land strikes + SM-6 for ballistic defense!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Surrounding it are Aegis destroyers packing over three hundred Tomahawk and interceptor missiles."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. HIDDEN GUARDIAN",
+        "name": "Nuclear Attack Submarine Below",
+        "fx": "Hunts enemy subs & launches silent cruise missiles unseen!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Hidden beneath the waves, a nuclear attack submarine hunts enemy subs miles ahead."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INFINITE RANGE",
+        "title": "25 YEARS WITHOUT FUEL!",
+        "sub": "Twin nuclear reactors power 100,000 tons at 30+ knots",
+        "color": "#00e5ff"
+      },
+      "narration": "Twin nuclear reactors push one hundred thousand tons of steel for twenty-five years without refueling."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "EYES IN THE SKY",
+        "title": "E-2D HAWKEYE RADAR!",
+        "sub": "Sees stealth threats & sea-skimming missiles 300 miles out",
+        "color": "#ffe600"
+      },
+      "narration": "High above, E-2D Hawkeye radar planes track every jet and missile three hundred miles away."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNMATCHED SCALE",
+        "title": "11 NUCLEAR CARRIERS!",
+        "sub": "The U.S. operates more supercarriers than the world combined",
+        "color": "#ff1744"
+      },
+      "narration": "And America does not have just one — the Navy operates eleven nuclear supercarriers worldwide."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "4.5 ACRES OF AMERICA",
+        "title": "NO AIRBASE PERMISSION NEEDED!",
+        "sub": "Sails in international waters 700 miles from any target",
+        "color": "#00e676"
+      },
+      "narration": "It is four and a half acres of sovereign territory needing zero permission from foreign airbases."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORD-CLASS FUTURE",
+        "title": "EMALS ELECTROMAGNETIC LAUNCH!",
+        "sub": "33% more daily combat sorties than older Nimitz carriers",
+        "color": "#00e5ff"
+      },
+      "narration": "New Ford-class electromagnetic catapults boost daily combat sorties by over thirty percent."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "RULERS OF THE SEVEN SEAS!",
+        "color": "#ffe600"
+      },
+      "narration": "That is why the first question in any global crisis is always: where are the carriers?"
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "STILL KING OF THE OCEANS?",
+        "sub": "Can hypersonic missiles stop supercarriers? Comment below!",
+        "color": "#ff1744"
+      },
+      "narration": "Are aircraft carriers still kings of the ocean in 2026? Drop your take below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS naval power and military intel!"
+    }
+  ]
+}
