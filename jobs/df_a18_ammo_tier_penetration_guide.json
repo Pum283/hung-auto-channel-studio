@@ -1,0 +1,203 @@
+{
+  "id": "df_a18_ammo_tier_penetration_guide",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "GIÁO TRÌNH ĐẠN • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_01.jpg",
+    "kicker": "KIẾN THỨC SỐNG CÒN • DELTA FORCE",
+    "line1": "SÚNG 500K VẪN THUA",
+    "line2": "VÌ NẠP SAI ĐẠN?!",
+    "cta": "HIỂU RÕ 3 LOẠI ĐẠN CHUẨN!",
+    "sub": "ĐẠN XUYÊN GIÁP • ĐẠN RIP • MẸO XẾP BĂNG • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Tại Sao Cầm Súng 500K Vẫn Bắn Thua Trong Delta Force? Hiểu Ngay 3 Quy Tắc Chọn Đạn Chuẩn Pro!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Trong Delta Force Operations, đạn quan trọng hơn cả súng! Xem ngay 3 quy tắc chọn cấp độ đạn xuyên giáp T4/T5, đạn RIP bắn chân và mẹo xếp đạn xen kẽ giúp tiết kiệm 50% chi phí!\n\n#tricklordeltaforce #deltaforce #meodeltaforce #chondan #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#meodeltaforce",
+    "#chondan",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SỰ THẬT PHŨ PHÀNG",
+        "title": "ĐẠN QUAN TRỌNG HƠN SÚNG!",
+        "sub": "Súng 500K nạp đạn xanh bắn giáp T5 như gãi ngứa!",
+        "color": "#ff1744"
+      },
+      "narration": "Đừng thắc mắc tại sao bắn trước mười viên mà vẫn nằm — vấn đề nằm ở viên đạn trong băng!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "QUY TẮC #1: ĐẠN XUYÊN",
+        "name": "Đạn Tím (T4) & Đạn Vàng (T5)",
+        "fx": "Xuyên thẳng giáp cấp 4-5 — chỉ 4 viên vào ngực là địch gục!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Quy tắc một: đi map thường tối thiểu phải mang đạn tím cấp bốn, map khó phải lên đạn vàng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "QUY TẮC #2: ĐẠN RIP",
+        "name": "Sát Thương Thịt Cực Khủng (Bắn Chân!)",
+        "fx": "Rẻ bằng một nửa đạn vàng nhưng bắn chân xuyên qua mọi giáp T6!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Quy tắc hai: nếu ít tiền, mua đạn RIP bắn thẳng vào chân để bỏ qua hoàn toàn giáp sáu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "QUY TẮC #3: XẾP BĂNG PRO",
+        "name": "15 Viên Vàng Trên — 15 Viên Tím Dưới!",
+        "fx": "15 viên đầu đục tan giáp, 15 viên sau kết liễu — tiết kiệm 50%!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Mẹo cao thủ: xếp mười lăm viên vàng ở đầu băng để phá giáp, còn lại xếp đạn tím."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢO VỆ TIỀN ĐẠN",
+        "title": "CẤT ĐẠN XỊN TRONG SAFE BOX!",
+        "sub": "Chỉ mang 1 băng trong súng — đạn dự trữ cất hết vào hòm bảo vệ!",
+        "color": "#ffe600"
+      },
+      "narration": "Đạn vàng rất đắt nên luôn cất hết dự trữ vào hòm bảo vệ, bắn tới đâu nạp tới đó."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỪNG BẮN BOT BẰNG ĐẠN VÀNG!",
+        "title": "XỬ BOT BẰNG DAO HOẶC SÚNG PHỤ!",
+        "sub": "Mỗi băng đạn vàng tốn 80K — phí vào bot là lỗ nặng!",
+        "color": "#ff1744"
+      },
+      "narration": "Gặp bot tuyệt đối đừng xả đạn vàng kẻo lỗ nặng, cứ phi dao hoặc dùng súng phụ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÔNG THỨC CHUẨN",
+        "title": "SÚNG 150K + ĐẠN VÀNG > SÚNG 500K + ĐẠN XANH!",
+        "sub": "Luôn ưu tiên ngân sách cho đạn xịn trước khi độ súng đẹp!",
+        "color": "#00e676"
+      },
+      "narration": "Khẩu súng rẻ nạp đạn vàng luôn thắng đứt khẩu súng năm trăm nghìn nạp đạn xanh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO MUA ĐẠN RẺ",
+        "title": "SĂN GIÁ RẺ HOẶC CHẾ TRONG KHO!",
+        "sub": "Tự chế đạn vàng ở xưởng Black Site lời gần 40% mỗi ngày!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhớ vào xưởng tự chế đạn vàng mỗi ngày để tiết kiệm gần bốn mươi phần trăm tiền."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐẠN CHUẨN — BẮN LÀ THẮNG!",
+        "color": "#00e676"
+      },
+      "narration": "Nắm vững ba quy tắc chọn đạn này, bạn sẽ thấy mình hạ địch nhanh gấp đôi ngay lập tức."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN HAY DÙNG ĐẠN NÀO?",
+        "title": "ĐẠN VÀNG HAY ĐẠN RIP?!",
+        "sub": "Comment loại đạn bạn thích dùng nhất khi đi Operations!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn thuộc phe nạp đạn vàng xuyên giáp hay phe đạn RIP bắn chân? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỦ ĐỀ TIẾP THEO",
+        "title": "SO SÁNH GIÁP T4 VS T5?",
+        "sub": "Comment GIÁP nếu bạn muốn xem bài phân tích giáp 60 FPS!",
+        "color": "#00e5ff"
+      },
+      "narration": "Muốn xem thêm bài phân tích chọn giáp tiết kiệm thì comment bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo cao thủ 60 FPS mỗi ngày!"
+    }
+  ]
+}
