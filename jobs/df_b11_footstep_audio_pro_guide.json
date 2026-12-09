@@ -1,0 +1,203 @@
+{
+  "id": "df_b11_footstep_audio_pro_guide",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "MẸO ÂM THANH PRO • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_03.jpg",
+    "kicker": "BÍ KÍP CAO THỦ • DELTA FORCE",
+    "line1": "NGHE BƯỚC CHÂN",
+    "line2": "NHƯ BẬT WALLHACK?!",
+    "cta": "3 CÀI ĐẶT ÂM THANH PRO!",
+    "sub": "PHÂN BIỆT BOT & NGƯỜI • NGHE TRƯỚC 20 MÉT • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "3 Mẹo Nghe Tiếng Bước Chân Delta Force Như Bật Wallhack: Đọc Vị Mọi Đội Địch Sau Tường!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Hướng dẫn kỹ năng nghe tiếng bước chân chuẩn Pro trong Delta Force: 3 bí kíp chọn mũ tai nghe, phân biệt bước chân Bot và người chơi, cùng cách đi không phát tiếng động cho dân làm chuột!\n\n#pithichlamchuot #deltaforce #meodeltaforce #tiengbuocchan #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#meodeltaforce",
+    "#tiengbuocchan",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+33%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KỸ NĂNG QUAN TRỌNG NHẤT",
+        "title": "NGHE TRƯỚC LÀ THẮNG 80%!",
+        "sub": "Cao thủ biết địch ở đâu trước khi nhìn thấy mặt 5 giây!",
+        "color": "#00e676"
+      },
+      "narration": "Tại sao cao thủ luôn kê sẵn tâm đúng góc bạn sắp bước ra như thể bật nhìn xuyên tường?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP #1: MŨ TAI NGHE",
+        "name": "Đừng Tiết Kiệm Mũ Tăng Thính Lực!",
+        "fx": "Mũ có tai nghe tăng tầm nghe bước chân xa thêm 15-20 mét!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Bí kíp một: đừng bao giờ tiếc tiền mua mũ có tai nghe khuếch đại bước chân."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP #2: PHÂN BIỆT BOT",
+        "name": "Bot Chạy Đều — Người Hay Ngắt Quãng!",
+        "fx": "Nghe tiếng nhảy, mở hòm hay đổi súng là 100% người chơi!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Bí kíp hai: bot chạy nhịp rất đều, còn nghe tiếng nhảy hay đổi súng chắc chắn là người."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP #3: TÀNG HÌNH",
+        "name": "Giữ Nút Đi Chậm + Không Xoay Chuột Gấp!",
+        "fx": "Xoay người nhanh trên sàn gạch cũng phát tiếng sột soạt!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "Bí kíp ba: khi đang núp góc kín, tuyệt đối đừng xoay chuột gấp vì giày sẽ kêu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÀI ĐẶT TRONG GAME",
+        "title": "BẬT HRTF 3D AUDIO!",
+        "sub": "Giúp phân biệt chính xác địch đang ở tầng trên hay tầng dưới!",
+        "color": "#00e676"
+      },
+      "narration": "Vào cài đặt âm thanh bật ngay chế độ 3D để nghe rõ địch đang ở tầng trên hay dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHỌN BỀ MẶT",
+        "title": "TRÁNH DẪM KÍNH VỠ & KIM LOẠI!",
+        "sub": "Dẫm lên mảnh kính phát tiếng vang xa tới 30 mét!",
+        "color": "#ffe600"
+      },
+      "narration": "Di chuyển nhớ né mảnh kính vỡ và cầu thang sắt vì tiếng vang xa tới ba mươi mét."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHIÊU LỪA CỰC GẮT",
+        "title": "GIẢ VỜ CHẠY ĐI RỒI ĐỨNG LẠI!",
+        "sub": "Chạy 3 bước rồi bấm đi chậm — địch tưởng bạn rút sẽ tự ló ra!",
+        "color": "#ff1744"
+      },
+      "narration": "Mẹo lừa cực dị: chạy nhanh ba bước rồi dừng im, địch tưởng bạn chạy sẽ tự ló mặt."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CẨN THẬN TIẾNG HỒI MÁU",
+        "title": "CHỈ QUẤN BĂNG KHI ĐÃ KÍN GÓC!",
+        "sub": "Tiếng băng bó là tín hiệu để cả đội địch lao lên đẩy!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhớ là tiếng quấn băng và nạp đạn cực to, nghe thấy là địch lao lên đẩy ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KẾT QUẢ THỰC CHIẾN",
+        "title": "BẮT BÀI 100% ĐỘI GIÁP T6!",
+        "sub": "Ngồi im nghe trước, bắn trước — súng rẻ vẫn hạ giáp xịn!",
+        "color": "#00e676"
+      },
+      "narration": "Chỉ cần nghe trước đối thủ ba giây, bạn cầm súng rẻ vẫn dễ dàng hạ đội giáp sáu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐÔI TAI VÀNG DÂN CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Chơi game sinh tồn bắn rút, đôi tai nhạy còn quý hơn cả khẩu súng đắt tiền."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN ĐÃ BẬT CHƯA?",
+        "title": "COMMENT TAI NGHE BẠN DÙNG!",
+        "sub": "Bạn có hay bị chết oan vì nghe nhầm tầng không? Comment ngay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn có hay nghe nhầm tiếng bước chân tầng trên tầng dưới không? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học mẹo cao thủ 60 FPS mỗi ngày!"
+    }
+  ]
+}
