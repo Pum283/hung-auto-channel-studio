@@ -1,0 +1,231 @@
+{
+  "id": "mil_c6_aegis_f35c_pacific",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "INDO-PACIFIC SHIELD",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/us_mil_v2/preview_04.jpg",
+    "kicker": "INDO-PACIFIC • 2026",
+    "line1": "HOW AEGIS + F-35C",
+    "line2": "STOP HYPERSONICS!",
+    "cta": "NIFC-CA OVER-THE-HORIZON KILL",
+    "sub": "USS HIGGINS SM-2/SM-6 • E-2D HAWKEYE • F-35C NETWORK",
+    "bang": "!!"
+  },
+  "title": "Indo-Pacific Shield 2026: How F-35C, E-2D & Aegis Destroyers Kill Over-The-Horizon!",
+  "niche": "us_military_defense_news",
+  "description": "U.S. Navy Defense Tech Briefing: How NIFC-CA connects F-35C stealth fighters, E-2D Advanced Hawkeyes, and Arleigh Burke Aegis destroyers firing SM-6 missiles beyond the ship's own radar horizon. Official DVIDS HD/4K footage.",
+  "hashtags": [
+    "#usmilitary",
+    "#usnavy",
+    "#aegis",
+    "#f35c",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "OVER-THE-HORIZON KILL",
+        "title": "AEGIS + F-35C SHIELD!",
+        "sub": "Destroyers now shoot targets their own radar cannot see",
+        "color": "#ff1744"
+      },
+      "narration": "U.S. Navy destroyers can now shoot down missiles their own radar cannot even see."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE HYPERSONIC THREAT",
+        "title": "SEA-SKIMMING MISSILES!",
+        "sub": "Earth's curvature hides low-flying threats until seconds left",
+        "color": "#ffe600"
+      },
+      "narration": "Low-flying anti-ship missiles hide below the horizon until seconds before impact."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. FORWARD EYE",
+        "name": "F-35C Lightning II Sensor",
+        "fx": "Flies 200 miles ahead & spots incoming salvos early!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "That is why carrier F-35Cs fly two hundred miles ahead as stealth radar eyes."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. AIRBORNE HUB",
+        "name": "E-2D Advanced Hawkeye",
+        "fx": "Tracks hundreds of stealth & sea-skimming targets!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Overhead, the E-2D Advanced Hawkeye fuses every track across the entire fleet."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. INTERCEPTOR",
+        "name": "SM-6 & SM-2 Vertical Launch",
+        "fx": "Aegis destroyer fires blind — guided by F-35C data!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "An Aegis destroyer launches SM-6 missiles guided live by that airborne data link."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. THE NETWORK",
+        "name": "NIFC-CA Naval Kill-Web",
+        "fx": "Turns an entire Carrier Strike Group into 1 giant weapon!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Called NIFC-CA, this kill-web links every ship and jet into one giant shield."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OFFENSIVE PUNCH",
+        "title": "F/A-18F + LRASM!",
+        "sub": "Super Hornets launch stealth anti-ship missiles back",
+        "color": "#00e5ff"
+      },
+      "narration": "While Aegis blocks enemy salvos, Super Hornets launch long-range anti-ship missiles back."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "JOINT AIRPOWER",
+        "title": "B-52H STANDOFF SUPPORT!",
+        "sub": "Heavy bombers add dozens of long-range missiles",
+        "color": "#ffe600"
+      },
+      "narration": "Backing the fleet, Air Force B-52 bombers add massive long-range missile volume."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "24/7 CYCLES",
+        "title": "NONSTOP FLIGHT DECK!",
+        "sub": "Launch, recover, rearm — day and night in Pacific",
+        "color": "#00e676"
+      },
+      "narration": "On the flight deck, crews launch and recover stealth patrols around the clock."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MULTI-LAYERED",
+        "title": "SM-3 + SM-6 + ESSM!",
+        "sub": "Outer space, mid-range, and point-defense rings",
+        "color": "#ff1744"
+      },
+      "narration": "From space-level SM-3s to close-in point defense, attackers face four lethal rings."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "INVISIBLE KILL-WEB!",
+        "color": "#00e5ff"
+      },
+      "narration": "In 2026, it is no longer ship versus ship — it is network versus network."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BOTTOM LINE",
+        "title": "CARRIERS STILL SURVIVE!",
+        "sub": "Networked Aegis + F-35C keeps flattops deadly",
+        "color": "#ffe600"
+      },
+      "narration": "That networked shield is why U.S. supercarriers still command the open ocean."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT?",
+        "title": "CAN IT STOP SALVOS?",
+        "sub": "Can NIFC-CA beat mass hypersonic salvos? Comment!",
+        "color": "#00e676"
+      },
+      "narration": "Can NIFC-CA stop mass missile salvos? Drop your take below."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified naval and global defense tech briefs."
+    }
+  ]
+}
