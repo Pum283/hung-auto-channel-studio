@@ -1,0 +1,229 @@
+{
+  "id": "df_b6_day04_p90_898rpm",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 04/100 • SÚNG \"MẤT DẠY\"",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_pi_rat.jpg",
+    "kicker": "NGÀY 04/100 • SÚNG \"MẤT DẠY\"",
+    "line1": "P90 898 RPM",
+    "line2": "SẤY KHÔNG THAY ĐẠN!",
+    "cta": "50 VIÊN LASER CÀN ADMIN!",
+    "sub": "TỐC ĐỘ BẮN CỰC GẮT • KHÔNG GIẬT • CÓ CODE THẬT!",
+    "bang": "?!"
+  },
+  "title": "Ngày 04/100 Súng \"Mất Dạy\" DF: P90 50 Viên 898 RPM Sấy Bay Cả Đội Không Thay Đạn!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF — Ngày 04/100: P90 50 viên 898 RPM không giật càn quét mọi hành lang!\n\nMÃ CODE P90: P90 Submachine Gun-Warfare-6F5I9HS09B793ILS11ON5\nMÃ CODE SR-3M: SR-3M Compact Assault Rifle-Operations-6H5TRO006F3769TRGAG41\n\n#pithichlamchuot #deltaforce #100ngaysungmatday #p90 #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#100ngaysungmatday",
+    "#p90",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 04/100 SÚNG \"MẤT DẠY\"",
+        "title": "P90 50 VIÊN 898 RPM!",
+        "sub": "Sấy nguyên đội 3 người vẫn còn dư nửa băng đạn!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày bốn trăm ngày súng mất dạy: P90 năm mươi viên sấy không cần thay đạn!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO CỰC KHÓ CHỊU?",
+        "title": "NHẸ MÀ XẢ CỰC RÁT!",
+        "sub": "898 phát/phút kết hợp băng 50 viên sẵn mặc định!",
+        "color": "#ffe600"
+      },
+      "narration": "Tám trăm chín tám phát mỗi phút mà băng mặc định đã năm mươi viên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG SÚNG",
+        "name": "P90 Heavy Assault Long Barrel",
+        "fx": "Tăng tầm hiệu quả & gom đạn cực khít!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Lắp ngay nòng dài Heavy Assault để bắn trung xa vẫn cực đau."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ĐẦU NÒNG",
+        "name": "Titanium Contest Muzzle Brake",
+        "fx": "Độ giật gần như bằng 0 khi sấy liên thanh!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Gắn đầu nòng Titanium Contest cho độ giật gần như bằng không."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TAY CẦM & BÁNG",
+        "name": "Competition Hand Stop + Pad",
+        "fx": "Chạy nước rút xong giơ súng bắn tức thì!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Thêm tay chặn Competition giúp vừa chạy vừa móc súng siêu nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. ỐNG NGẮM",
+        "name": "Panoramic Red Dot Sight",
+        "fx": "Tầm nhìn thoáng sạch, bám đầu địch cực dễ!",
+        "color": "#ff1744",
+        "stat_pct": 95
+      },
+      "narration": "Chốt kính ngắm Panoramic thoáng sạch để lia tâm cực mượt."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CƠN ÁC MỘNG CẬN CHIẾN",
+        "title": "ĐỊCH THAY ĐẠN = CHẾT!",
+        "sub": "Địch bắn hết 30 viên phải nấp — bạn còn 20 viên đẩy tới!",
+        "color": "#00e676"
+      },
+      "narration": "Địch hết ba mươi viên phải thay đạn là lúc bạn lao lên sấy nốt hai mươi viên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHONG CÁCH CHUỘT",
+        "title": "ĐẨY CỬA KHÔNG DO DỰ!",
+        "sub": "Sấy trước khi ló góc (pre-fire) cực kỳ khó chịu!",
+        "color": "#ffe600"
+      },
+      "narration": "Băng năm mươi viên cho phép bạn sấy chặn góc trước khi địch kịp ló mặt."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE P90 LASER THẬT",
+        "code": "P90 Submachine Gun-Warfare-6F5I9HS09B793ILS11ON5",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Lưu ngay mã P90 laser không giật thật này nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "TẶNG THÊM MÃ SR-3M OP",
+        "code": "SR-3M Compact Assault Rifle-Operations-6H5TRO006F3769TRGAG41",
+        "hint": "Cả 2 mã đã ghim đầy đủ dưới Mô tả video!"
+      },
+      "narration": "Tặng thêm mã SR-3M bản Operations ở ngay dưới phần mô tả."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ MẤT DẠY",
+        "title": "9.6 / 10 CÀN QUÉT!",
+        "sub": "Cực kỳ dễ bắn — hợp mọi game thủ thích xả đạn",
+        "color": "#ff1744"
+      },
+      "narration": "Chấm độ mất dạy chín phẩy sáu trên mười cho khẩu P90."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "P90 KHÔNG THAY ĐẠN!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm thử một trận là bỏ luôn mấy khẩu băng nhỏ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 05/100 CHƠI GÌ?",
+        "title": "BIZON 64 VIÊN NHÉ?!",
+        "sub": "Comment khẩu mất dạy tiếp theo bạn muốn lên sóng!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày năm làm PP-19 Bizon sáu tư viên nhé? Comment ngay nào."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột theo dõi đủ trăm ngày!"
+    }
+  ]
+}
