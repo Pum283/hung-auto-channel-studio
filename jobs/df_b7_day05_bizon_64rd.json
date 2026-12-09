@@ -1,0 +1,230 @@
+{
+  "id": "df_b7_day05_bizon_64rd",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 05/100 • SÚNG \"MẤT DẠY\"",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_pi_rat.jpg",
+    "kicker": "NGÀY 05/100 • SÚNG \"MẤT DẠY\"",
+    "line1": "BIZON 64 VIÊN",
+    "line2": "NÚP CỬA RÚT LUI!",
+    "cta": "XẢ 1 BĂNG BAY CẢ 3 THẰNG!",
+    "sub": "SIÊU RẺ • BĂNG 64 VIÊN MẶC ĐỊNH • 60 FPS • CÓ CODE!",
+    "bang": "?!"
+  },
+  "title": "Ngày 05/100 Súng \"Mất Dạy\" DF: PP-19 Bizon 64 Viên Núp Cửa Rút Lui Cân Cả Squad!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF — Ngày 05/100: PP-19 Bizon băng xoắn 64 viên siêu rẻ xả gục cả đội trước cửa rút lui!\n\nMÃ CODE BIZON: Bizon Submachine Gun-Warfare-6HKHRB409MFFCME3G7LT2\n\n#pithichlamchuot #deltaforce #100ngaysungmatday #bizon #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#100ngaysungmatday",
+    "#bizon",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 05/100 SÚNG \"MẤT DẠY\"",
+        "title": "BIZON 64 VIÊN!",
+        "sub": "Súng chuột siêu rẻ mà đạn nhiều ngang súng máy!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày năm trăm ngày súng mất dạy: Bizon sáu mươi tư viên núp cửa rút lui!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM MẤT DẠY NHẤT",
+        "title": "KHÔNG TỐN TIỀN BĂNG!",
+        "sub": "Mặc định đã có 64 viên — tiết kiệm hàng chục nghìn!",
+        "color": "#ffe600"
+      },
+      "narration": "Không cần tốn tiền mua băng trống, mặc định đã sẵn sáu mươi tư viên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG SÚNG",
+        "name": "Bizon Blade Ultra-Long Barrel",
+        "fx": "Tăng tầm bắn & giữ đường đạn siêu ổn định!",
+        "color": "#00e676",
+        "stat_pct": 96
+      },
+      "narration": "Lắp ngay nòng dài Blade để bắn xa vẫn giữ sát thương cực ổn."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ỐP LÓT TAY",
+        "name": "Bizon Carbon Fiber Handguard",
+        "fx": "Giảm trọng lượng — chạy rút lui nhanh như gió!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "Gắn ốp carbon siêu nhẹ giúp bạn chạy né đạn linh hoạt tối đa."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. BÁNG & ĐẾ CẦM",
+        "name": "Balanced Grip Base + Stock",
+        "fx": "Sấy hết 64 viên mà tâm vẫn đứng im như tượng!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Thêm đế cầm cân bằng để sấy hết sáu tư viên vẫn cực kỳ êm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. ĐẠN CHUỘT",
+        "name": "Đạn 9x19mm RIP (Bắn Chân!)",
+        "fx": "64 viên RIP dư sức quét sạch cả đội 3 người!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Nạp sáu mươi tư viên đạn RIP bắn chân là dư sức quét sạch cả team ba."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÀI TỦ DÂN CHUỘT",
+        "title": "NÚP BỤI CỬA RÚT!",
+        "sub": "Đợi địch chạy mệt hết stamina là nhảy ra sấy sạch!",
+        "color": "#00e676"
+      },
+      "narration": "Cứ núp gần cửa rút lui, đợi địch hết thể lực là lao ra hốt trọn."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SIÊU LỜI KINH TẾ",
+        "title": "VỐN BÈO LÃI KHỦNG!",
+        "sub": "Bỏ 100K húp trọn balo 3 triệu của đội thắng Admin!",
+        "color": "#ffe600"
+      },
+      "narration": "Vốn bỏ ra siêu bèo nhưng một pha úp sọt là húp trọn cả balo đồ đỏ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE BIZON THẬT",
+        "code": "Bizon Submachine Gun-Warfare-6HKHRB409MFFCME3G7LT2",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Lưu ngay mã Bizon chuẩn không giật này nhé anh em."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "GHIM SẴN DƯỚI MÔ TẢ",
+        "code": "Bizon Submachine Gun-Warfare-6HKHRB409MFFCME3G7LT2",
+        "hint": "Copy 1 chạm dưới Mô tả rồi vào game test ngay!"
+      },
+      "narration": "Mã đầy đủ mình đã ghim sẵn ngay dưới phần mô tả."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ MẤT DẠY",
+        "title": "9.5 / 10 CỰC NHÂY!",
+        "sub": "Khẩu SMG bền bỉ nhất cho dân chuột đi solo",
+        "color": "#ff1744"
+      },
+      "narration": "Chấm chín phẩy năm trên mười cho độ nhây của Bizon."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHUỘT BIZON 64 VIÊN!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm thử một trận là thấy sự lợi hại của sáu tư viên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 06/100 CHƠI GÌ?",
+        "title": "SR-3M HAY UZI?!",
+        "sub": "Comment khẩu mất dạy tiếp theo bạn muốn xem!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày sáu làm SR-3M hay Uzi? Comment ngay bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột theo dõi đủ trăm ngày!"
+    }
+  ]
+}
