@@ -1,0 +1,203 @@
+{
+  "id": "mil_d10_bradley_m2a4_ambush_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ARMOR INTEL • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v2/dv2_03.jpg",
+    "kicker": "U.S. ARMY ARMOR • 2026",
+    "line1": "WHY THE BRADLEY",
+    "line2": "DESTROYS TANKS?!",
+    "cta": "25MM CANNON + TOW MISSILES!",
+    "sub": "M2A4 UPGRADE • IRON FIST APS • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Why The U.S. Army's Bradley M2A4 Keeps Destroying Main Battle Tanks (2026 Upgrade)!",
+  "niche": "us_army_weapons_tech",
+  "description": "2026 U.S. Army Armor Breakdown: How the upgraded M2A4 Bradley Fighting Vehicle combines its 25mm Bushmaster chain gun, twin TOW anti-tank missiles, and Iron Fist Active Protection System to dominate modern battlefields. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#bradley",
+    "#armoredvehicle",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BATTLEFIELD LEGEND",
+        "title": "THE TANK-KILLING SCOUT!",
+        "sub": "Why modern combat proved the Bradley is an absolute monster",
+        "color": "#ff1744"
+      },
+      "narration": "It is not even a main battle tank — yet the U.S. Army Bradley keeps knocking out heavy tanks."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. MAIN CANNON",
+        "name": "25mm M242 Bushmaster Chain Gun",
+        "fx": "200 rounds/min blinds tank optics & shreds armor sensors!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Its 25-millimeter Bushmaster chain gun fires armor-piercing rounds that blind enemy tanks in seconds."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TANK KILLER",
+        "name": "Twin TOW-2B Anti-Tank Missiles",
+        "fx": "Top-attack warhead punches straight through tank roofs!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Then come twin TOW-2B missiles that fly over enemy tanks and blast straight through the roof."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. 2026 SHIELD",
+        "name": "Iron Fist Active Protection (M2A4E1)",
+        "fx": "Intercepts incoming RPGs, ATGMs & FPV drones mid-air!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "The newest 2026 M2A4E1 adds Iron Fist active protection, blasting drones and rockets mid-air."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INFANTRY DELIVERY",
+        "title": "CARRIES 6 FULL-KIT TROOPS!",
+        "sub": "Drops dismounted infantry right onto enemy trenches safely",
+        "color": "#00e5ff"
+      },
+      "narration": "Unlike any tank, it also carries six fully armed infantrymen straight into the objective."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THERMAL SUPERIORITY",
+        "title": "SEES FIRST IN PITCH DARK!",
+        "sub": "Gen-3 FLIR spots hidden enemy armor miles through smoke",
+        "color": "#ffe600"
+      },
+      "narration": "Third-generation thermal optics spot camouflaged armor through thick smoke and pitch-black night."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TEAMWORK WITH ABRAMS",
+        "title": "THE DEADLIEST DUO!",
+        "sub": "Bradleys clear anti-tank teams while Abrams smash bunkers",
+        "color": "#00e676"
+      },
+      "narration": "Paired with M1A2 Abrams tanks, Bradleys form the deadliest mechanized fist on Earth."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW SURVIVABILITY",
+        "title": "BUILT TO TAKE HITS!",
+        "sub": "Spaced armor & reactive tiles keep crews fighting after hits",
+        "color": "#00e5ff"
+      },
+      "narration": "Spaced armor and explosive reactive tiles routinely save entire crews from direct anti-tank hits."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT COMES NEXT?",
+        "title": "XM30 NEXT-GEN IFV!",
+        "sub": "50mm cannon + unmanned turret coming to replace the legend",
+        "color": "#ffe600"
+      },
+      "narration": "Next up is the XM30 with a 50-millimeter cannon, but the Bradley still rules today."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "UNSTOPPABLE M2A4 BRADLEY!",
+        "color": "#00e676"
+      },
+      "narration": "Speed, optics, chain gun, and missiles — that is why commanders love the Bradley."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VOTE?",
+        "title": "BRADLEY OR CV90?!",
+        "sub": "What is the best infantry fighting vehicle in the world?",
+        "color": "#00e5ff"
+      },
+      "narration": "What is the best infantry fighting vehicle in the world right now? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army armor and battlefield tech!"
+    }
+  ]
+}
