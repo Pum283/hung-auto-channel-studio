@@ -1,0 +1,203 @@
+{
+  "id": "df_a14_stinger_medic_pro_guide",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "PHÂN TÍCH ĐẶC VỤ • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_01.jpg",
+    "kicker": "BÁC SĨ CHIẾN TRƯỜNG • DELTA FORCE",
+    "line1": "ĐẶC VỤ STINGER:",
+    "line2": "KHÓI HỒI MÁU BẤT TỬ?!",
+    "cta": "MẸO CỨU TEAM 2 GIÂY!",
+    "sub": "TIẾT KIỆM 500K TIỀN THUỐC • GÁNH CẢ ĐỘI • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Đặc Vụ Stinger Delta Force: Mẹo Bắn Khói Xanh Hồi Máu & Cứu Đồng Đội Trong 2 Giây!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Hướng dẫn chơi đặc vụ hỗ trợ Stinger chuẩn cao thủ trong Delta Force: Mẹo bắn súng hồi máu vào màn khói tạo khói xanh hồi máu cho cả đội, tiết kiệm hàng trăm nghìn tiền thuốc!\n\n#tricklordeltaforce #deltaforce #stinger #meodeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#stinger",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÁC SĨ GÁNH TEAM",
+        "title": "STINGER KHÔNG HỀ YẾU!",
+        "sub": "Tiết kiệm nửa triệu tiền thuốc + hồi sinh đồng đội gấp đôi tốc độ!",
+        "color": "#00e676"
+      },
+      "narration": "Ai bảo chơi hỗ trợ Stinger là chán? Đây mới là đặc vụ giúp cả đội giàu nhanh nhất!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #1: SÚNG HỒI MÁU",
+        "name": "Hive-Tech Pistol (Bắn Xuyên Tầm Xa)",
+        "fx": "Tự hồi máu không tốn thuốc + xóa sạch hiệu ứng giảm tốc!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Súng hồi máu của Stinger giúp bạn tự bơm đầy cây mà không tốn một xu mua thuốc."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÍ KÍP ẨN CỰC BÁ!",
+        "name": "Bắn Súng Hồi Máu Vào Màn Khói!",
+        "fx": "Khói trắng lập tức biến thành KHÓI XANH hồi máu cho cả đội!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Bí kíp ít người biết: bắn súng hồi máu vào màn khói sẽ biến nó thành khói xanh hồi máu!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #2: KHÓI BỨC TƯỜNG",
+        "name": "Smokescreen Drone (Vẽ Đường Khói)",
+        "fx": "Giữ chuột bẻ cong đường khói che kín hành lang & cửa rút!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Chiêu drone khói có thể bẻ cong sang trái phải để che kín cả hành lang hoặc cửa rút."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NỘI TẠI CỨU BỒ",
+        "title": "CỨU NHANH GẤP ĐÔI!",
+        "sub": "Kéo đồng đội dậy trong chớp mắt với đầy cây máu ngay lập tức!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nội tại kéo đồng đội dậy nhanh gấp đôi, dậy xong là đầy luôn cây máu chiến tiếp."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỢI ÍCH KINH TẾ",
+        "title": "TIẾT KIỆM 100% TIỀN THUỐC!",
+        "sub": "Để trống balo húp thêm đồ vàng, đồ đỏ thay vì nhét túi y tế!",
+        "color": "#ffe600"
+      },
+      "narration": "Đi Operations cầm Stinger bạn để trống nguyên balo húp đồ đỏ thay vì mang đầy thuốc."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHƠI SOLO",
+        "title": "KHÓI + BƠM MÁU + ĐẨY LẠI!",
+        "sub": "Đấu súng thua máu? Ném khói xanh bơm đầy rồi lật kèo ngay!",
+        "color": "#00e676"
+      },
+      "narration": "Đi solo đấu súng bị thấp máu, ném ngay khói xanh bơm đầy rồi quay ra lật kèo."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI CẦN TRÁNH",
+        "title": "ĐỪNG CỨU KHI CHƯA NÉM KHÓI!",
+        "sub": "Luôn thả khói che xác đồng đội trước khi lao ra cứu!",
+        "color": "#ff1744"
+      },
+      "narration": "Nhớ quy tắc vàng: luôn thả khói che kín tầm nhìn địch trước khi chạy ra cứu đồng đội."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CỘT SỐNG CỦA MỌI ĐỘI HÌNH!",
+        "color": "#00e676"
+      },
+      "narration": "Có một Stinger cứng tay trong đội, tỷ lệ rút đồ thành công tăng lên rõ rệt."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG HỢP STINGER",
+        "title": "SMG HOẶC AR CƠ ĐỘNG!",
+        "sub": "MP5, Vector hoặc M4A1 để vừa cơ động cứu bồ vừa bắn gắt",
+        "color": "#00e5ff"
+      },
+      "narration": "Hãy cầm tiểu liên hoặc M4A1 cơ động để vừa yểm trợ vừa cứu đồng đội cực nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN ĐÃ THỬ KHÓI XANH CHƯA?",
+        "title": "STINGER HAY TOXIK?!",
+        "sub": "Comment đặc vụ hỗ trợ bạn thích nhất bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn chọn Stinger hồi máu bất tử hay Toxik gây độc? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo đặc vụ 60 FPS mỗi ngày!"
+    }
+  ]
+}
