@@ -174,6 +174,20 @@
       "narration": "Which jet would you rather fly: the Mach 2.5 F-15EX or the stealth F-35?"
     },
     {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED SHIELD",
+        "title": "JAPAN + U.S. AIRPOWER!",
+        "sub": "Interoperable with Japanese F-15J & F-35 squadrons 24/7",
+        "color": "#00e676"
+      },
+      "narration": "Together with Japanese F-35 squadrons, they form a steel wall across the First Island Chain."
+    },
+    {
       "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
       "clip_offset": 5.5,
       "framing": "fit_sharp",
