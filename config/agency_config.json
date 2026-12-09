@@ -23,6 +23,7 @@
       "en-US-EmmaNeural"
     ],
     "shorts_format": "vertical_9x16",
+    "target_fps": 60,
     "long_format": "horizontal_16x9",
     "target_shorts_duration_sec": [
       30,
@@ -57,38 +58,145 @@
     ]
   },
   "daily_schedule_4_channels": {
-    "total_videos_per_day": 4,
+    "mode": "round_robin_A_B_C_D",
+    "videos_per_channel_per_day": 4,
+    "total_videos_per_day": 16,
     "default_engine": "viral_poster_v9",
-    "rolling_meta_policy": "Just-in-time daily scan — live Delta Force meta for 2 VN channels, live global military/defense news for 2 US channels",
     "min_qa_score_auto_publish": 97,
-    "slots": [
+    "production_waves_vn": [
+      "07:00",
+      "11:00",
+      "15:00",
+      "19:00"
+    ],
+    "round_robin_slots_vn": [
       {
-        "time_vn": "11:30",
+        "wave": 1,
+        "time_vn": "08:00",
+        "slot": "A1",
         "channel_id": "yt_hunghr6_deltaforce",
-        "yt_cid": "UClvcvfUrRiBJSkfohxuXSnQ",
         "lang": "vi",
-        "series": "Seri 100 ngày build 100 cây súng độc lạ (V9)"
+        "content": "Seri 100 ngày build 100 cây súng độc lạ (Meta hôm nay)"
       },
       {
-        "time_vn": "12:00",
+        "wave": 1,
+        "time_vn": "08:45",
+        "slot": "B1",
         "channel_id": "yt_truyen_1",
-        "yt_cid": "UCHduW7PPcZ9X9m7ba9khj4A",
         "lang": "vi",
-        "series": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF (V9)"
+        "content": "Seri 100 ngày 100 cây súng \"Mất dạy\" trong DF (Meta hôm nay)"
       },
       {
-        "time_vn": "19:30",
+        "wave": 1,
+        "time_vn": "09:30",
+        "slot": "C1",
         "channel_id": "yt_us_mil_4",
-        "yt_cid": "UC9-dbZBy_MtO9-AxZ3YhPUg",
         "lang": "en",
-        "series": "Global Military & Air/Naval Defense Briefings (V9)"
+        "content": "Breaking Global Military & Naval/Air Briefing #1"
       },
       {
-        "time_vn": "20:00",
+        "wave": 1,
+        "time_vn": "10:15",
+        "slot": "D1",
         "channel_id": "yt_us_mil_1",
-        "yt_cid": "UC8kCmeyzJocba4fKb0F-8og",
         "lang": "en",
-        "series": "US Army Ground Warfare & Missile Defense Briefings (V9)"
+        "content": "US Army Weapons, Air Defense & Battlefield Tech #1"
+      },
+      {
+        "wave": 2,
+        "time_vn": "12:00",
+        "slot": "A2",
+        "channel_id": "yt_hunghr6_deltaforce",
+        "lang": "vi",
+        "content": "Delta Force: Chiến thuật / Mẹo thực chiến / Bản đồ"
+      },
+      {
+        "wave": 2,
+        "time_vn": "12:45",
+        "slot": "B2",
+        "channel_id": "yt_truyen_1",
+        "lang": "vi",
+        "content": "Delta Force: Giáo trình Làm Chuột / Góc núp / Đồ đỏ"
+      },
+      {
+        "wave": 2,
+        "time_vn": "13:30",
+        "slot": "C2",
+        "channel_id": "yt_us_mil_4",
+        "lang": "en",
+        "content": "Global Conflict & Geopolitical Flashpoint Update #2"
+      },
+      {
+        "wave": 2,
+        "time_vn": "14:15",
+        "slot": "D2",
+        "channel_id": "yt_us_mil_1",
+        "lang": "en",
+        "content": "Modern Weapons & Missile Systems Breakdown #2"
+      },
+      {
+        "wave": 3,
+        "time_vn": "16:30",
+        "slot": "A3",
+        "channel_id": "yt_hunghr6_deltaforce",
+        "lang": "vi",
+        "content": "Delta Force: So sánh súng / Đạn xuyên giáp / Patch mới"
+      },
+      {
+        "wave": 3,
+        "time_vn": "17:15",
+        "slot": "B3",
+        "channel_id": "yt_truyen_1",
+        "lang": "vi",
+        "content": "Delta Force: Kinh tế súng rẻ đập đội giáp T6"
+      },
+      {
+        "wave": 3,
+        "time_vn": "18:00",
+        "slot": "C3",
+        "channel_id": "yt_us_mil_4",
+        "lang": "en",
+        "content": "US Navy / Air Force Strategic Deployment Update #3"
+      },
+      {
+        "wave": 3,
+        "time_vn": "18:45",
+        "slot": "D3",
+        "channel_id": "yt_us_mil_1",
+        "lang": "en",
+        "content": "Drone Warfare & Counter-UAS Battlefield Tech #3"
+      },
+      {
+        "wave": 4,
+        "time_vn": "20:30",
+        "slot": "A4",
+        "channel_id": "yt_hunghr6_deltaforce",
+        "lang": "vi",
+        "content": "Delta Force: Thử nghiệm Mythbusters / Mẹo húp loot"
+      },
+      {
+        "wave": 4,
+        "time_vn": "21:15",
+        "slot": "B4",
+        "channel_id": "yt_truyen_1",
+        "lang": "vi",
+        "content": "Delta Force: Highlight chiến thuật Chuột Zero Dam / Space City"
+      },
+      {
+        "wave": 4,
+        "time_vn": "22:00",
+        "slot": "C4",
+        "channel_id": "yt_us_mil_4",
+        "lang": "en",
+        "content": "Evening US Prime-Time Global War & Defense Intel #4"
+      },
+      {
+        "wave": 4,
+        "time_vn": "22:45",
+        "slot": "D4",
+        "channel_id": "yt_us_mil_1",
+        "lang": "en",
+        "content": "Evening US Prime-Time Heavy Armor & Artillery Tech #4"
       }
     ]
   }
