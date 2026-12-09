@@ -1,0 +1,203 @@
+{
+  "id": "df_b18_black_site_passive_money_500k",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "KIẾM TIỀN THỤ ĐỘNG • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v4/df4_03.jpg",
+    "kicker": "MẸO CÀY TIỀN • DELTA FORCE",
+    "line1": "KIẾM 500K MỖI NGÀY",
+    "line2": "KHÔNG CẦN VÀO TRẬN?!",
+    "cta": "XƯỞNG BLACK SITE CHUẨN!",
+    "sub": "CHẾ ĐẠN VÀNG • BÁN GIÁP XỊN • LỜI THỤ ĐỘNG • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Mẹo Kiếm 500K Tekniq Alloy Mỗi Ngày Trong Delta Force Không Cần Bắn 1 Viên Đạn Nào!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Nhiều anh em bỏ quên mỏ vàng ngay trong sảnh chờ Delta Force: Xưởng Black Site! Xem ngay 3 công thức chế đạn vàng, mũ giáp và thuốc y tế bán sàn lời hơn 500K thụ động mỗi ngày!\n\n#pithichlamchuot #deltaforce #blacksite #caytien #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#blacksite",
+    "#caytien",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "MỎ VÀNG TRONG SẢNH CHỜ",
+        "title": "NGỒI CHƠI VẪN LỜI 500K/NGÀY!",
+        "sub": "90% người mới bỏ không xưởng Black Site quá phí tiền!",
+        "color": "#00e676"
+      },
+      "narration": "Bạn có biết ngay trong sảnh chờ Delta Force có một cỗ máy in năm trăm nghìn mỗi ngày không?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC #1: BÀN CHẾ ĐẠN",
+        "name": "Chế Đạn Vàng 5.56mm Hoặc 9x39mm",
+        "fx": "Mua nguyên liệu rẻ trên sàn — chế xong bán lời ngay 150K mỗi mẻ!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Mở ngay bàn chế đạn, mua nguyên liệu giá rẻ rồi chế đạn vàng bán ra lời cực đậm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC #2: BÀN CHẾ GIÁP",
+        "name": "Chế Mũ Tai Nghe Hoặc Giáp Cấp 5",
+        "fx": "Mũ tăng thính lực luôn cháy hàng — treo lên sàn bay trong 5 giây!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Bàn chế giáp hãy ưu tiên chế mũ có tai nghe vì dân leo rank lúc nào cũng săn mua."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC #3: BÀN Y TẾ",
+        "name": "Chế Ống Chích Thể Lực & Thuốc Đỏ",
+        "fx": "Chi phí siêu rẻ — dùng đi trận hoặc bán sàn đều lời gấp đôi!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Bàn y tế đừng bỏ trống, cứ bấm chế ống chích tăng lực vừa dùng vừa bán đều lời."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CANH GIỜ BÁN",
+        "title": "TREO SÀN VÀO 20H-22H TỐI!",
+        "sub": "Giờ vàng đông người leo rank nhất — giá đạn & giáp tăng vọt 20%!",
+        "color": "#ffe600"
+      },
+      "narration": "Bí kíp bán giá cao: hãy treo đồ lên chợ vào tám đến mười giờ tối khi đông người chơi nhất."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NÂNG CẤP ƯU TIÊN",
+        "title": "LÊN KHO CHỨA & BÀN ĐẠN TRƯỚC!",
+        "sub": "Bàn chế đạn cấp cao mở khóa công thức đạn đỏ siêu lợi nhuận!",
+        "color": "#ff1744"
+      },
+      "narration": "Có tiền nhớ ưu tiên nâng cấp bàn chế đạn trước để mở khóa công thức đạn siêu lời."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỪNG BỎ QUÊN MỖI SÁNG",
+        "title": "MẤT ĐÚNG 1 PHÚT THU HOẠCH!",
+        "sub": "Sáng vào thu hoạch bấm chế mẻ mới — tối về nhận tiền tươi!",
+        "color": "#00e5ff"
+      },
+      "narration": "Sáng mở game đúng một phút thu hoạch rồi bấm chế mẻ mới, tối về tự có tiền tiêu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI HAY MẮC",
+        "title": "NHỚ TÍNH PHÍ SÀN TRƯỚC KHI CHẾ!",
+        "sub": "So giá nguyên liệu + phí sàn để luôn chọn món lời nhất ngày!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ liếc nhanh giá nguyên liệu trên chợ để luôn chọn đúng công thức lời cao nhất."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GIÀU BỀN VỮNG KHÔNG CẦN CÀY!",
+        "color": "#00e676"
+      },
+      "narration": "Duy trì thói quen này một tuần là bạn tự dưng có thêm vài triệu mua giáp xịn miễn phí."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN HAY CHẾ MÓN GÌ?",
+        "title": "COMMENT MÓN LỜI NHẤT CỦA BẠN!",
+        "sub": "Bạn đang chế đạn, giáp hay phụ kiện nào lời nhất? Chia sẻ ngay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn đang chế món nào trong xưởng Black Site thấy lời nhất? Comment chia sẻ ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_07.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TIẾP THEO",
+        "title": "CÁCH LỌC ĐỒ ĐẮT NHẤT MỖI Ô?",
+        "sub": "Comment LOOT nếu bạn muốn bảng giá trị đồ theo từng ô balo!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn xem thêm bảng giá trị đồ đắt nhất theo từng ô balo thì comment bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_09.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học bí kíp làm giàu 60 FPS mỗi ngày!"
+    }
+  ]
+}
