@@ -1,0 +1,231 @@
+{
+  "id": "df_b8_solo_boss_saeed_30s",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SĂN BOSS ZERO DAM • CHUỘT",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/overnight_pool/previews/df_03.jpg",
+    "kicker": "BÍ KÍP SĂN BOSS • ZERO DAM",
+    "line1": "SOLO BOSS SAEED",
+    "line2": "TRONG 30 GIÂY?!",
+    "cta": "HÚP SÚNG XỊN + KÉT ĐỎ!",
+    "sub": "KHÔNG MẤT GIỌT MÁU • DÂN CHUỘT PHẢI BIẾT • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Cách Chuột Solo Boss Saeed Zero Dam Trong 30 Giây Húp Két Đỏ Không Mất Giáp!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Mẹo làm chuột Zero Dam: Cách nhận biết Boss Saeed đã xuất hiện ở tòa Admin, dụ Boss ra góc cửa hẹp và hạ gục trong 30 giây không mất giáp để húp trọn súng xịn + két đồ đỏ!\n\n#pithichlamchuot #deltaforce #bosssaeed #zerodam #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#bosssaeed",
+    "#zerodam",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "ÁM ẢNH TÒA ADMIN",
+        "title": "BOSS SAEED QUÁ GẮT!",
+        "sub": "Đấu súng trực diện là ăn loạt đạn lửa bay giáp ngay!",
+        "color": "#ff1744"
+      },
+      "narration": "Gặp Boss Saeed ở tòa Admin mà đứng đấu súng tay đôi thì giáp năm cũng bay màu!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DẤU HIỆU NHẬN BIẾT",
+        "title": "NGHE TIẾNG SÚNG M249!",
+        "sub": "Nghe tiếng sấy dài + lựu đạn lửa là biết Boss đang ở đó",
+        "color": "#ffe600"
+      },
+      "narration": "Vừa tới gần nghe tiếng súng máy dài kèm bom lửa là chắc chắn có Boss."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 1: VỊ TRÍ",
+        "name": "Đứng Sát Góc Cửa Hành Lang",
+        "fx": "Tuyệt đối không đứng giữa phòng trống cho Boss lăn né!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Bước một: đứng nấp sát mép cửa hành lang, đừng bao giờ đứng giữa phòng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 2: DỤ BOSS",
+        "name": "Bắn 1 Viên Rồi Thụt Vào!",
+        "fx": "Boss Saeed sẽ tự chạy thẳng tới góc cửa để truy đuổi!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Bước hai: nhá mặt bắn một viên rồi thụt vào dụ Boss tự chạy tới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC 3: XỬ GỌN",
+        "name": "Ném Khói / Chém Dao Hoặc Sấy Đầu!",
+        "fx": "Khi Boss chạy tới sát cửa sẽ khựng 1 giây — xả trọn vào đầu!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Khi Boss vừa ló qua khung cửa sẽ khựng lại một giây, xả thẳng vào đầu."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CẢNH BÁO ĐẠN LỬA",
+        "title": "NGHE TIẾNG NÉM LÀ LÙI!",
+        "sub": "Boss ném bom lửa cực chuẩn — lùi 3 bước tránh cháy!",
+        "color": "#ffe600"
+      },
+      "narration": "Thấy tay Boss vung lên là lùi ngay ba bước tránh quả bom lửa."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_15.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHẦN THƯỞNG CỰC TO",
+        "title": "M249 + GIÁP T4 + ĐỒ ĐỎ!",
+        "sub": "Xác Boss hay rơi thẻ khóa & vật phẩm đỏ hàng triệu!",
+        "color": "#00e676"
+      },
+      "narration": "Hạ xong Boss nhớ lục kỹ túi, cực kỳ hay rơi thẻ khóa và đồ đỏ."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC SỐNG CÒN",
+        "title": "LOOT NHANH TRONG 10 GIÂY!",
+        "sub": "Tiếng súng Boss sẽ kéo 2 đội người chơi khác chạy tới!",
+        "color": "#ff1744"
+      },
+      "narration": "Lục đồ trong đúng mười giây rồi té ngay vì đội khác đang chạy tới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CẤT ĐỒ CHUẨN CHUỘT",
+        "title": "NHÉT THẺ VÀO HÒM NGAY!",
+        "sub": "Thẻ khóa & đồ đỏ vào Safe Box trước khi đổi súng!",
+        "color": "#ffe600"
+      },
+      "narration": "Ưu tiên nhét đồ đỏ và thẻ khóa vào hòm bảo vệ trước khi lấy súng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐƯỜNG TẨU THOÁT",
+        "title": "NHẢY BAN CÔNG PHÍA TÂY!",
+        "sub": "Bỏ qua cầu thang chính — nhảy thẳng ra ngoài chạy rút!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhảy thẳng ban công phía tây chuồn ra cửa rút, tránh đụng độ cầu thang."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHUỘT SĂN BOSS SAEED!",
+        "color": "#00e676"
+      },
+      "narration": "Chỉ tốn ba mươi giây là bạn đã ôm trọn tài sản của trùm Zero Dam."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_11.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐỘ LỜI",
+        "title": "LÃI GẤP 15 LẦN VỐN!",
+        "sub": "Mang đồ 50K vào săn Boss mang về hơn 1 triệu!",
+        "color": "#ffe600"
+      },
+      "narration": "Bỏ năm mươi nghìn tiền đồ mà húp về cả triệu quá xứng đáng."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_13.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN ĐÃ SĂN BOSS CHƯA?",
+        "title": "COMMENT MÓN XỊN NHẤT!",
+        "sub": "Bạn từng nhặt được đồ đỏ gì từ Boss Saeed? Khoe ngay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn từng nhặt được món gì ngon nhất từ Boss Saeed? Comment khoe ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_16.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem bí kíp săn boss 60 FPS mỗi ngày!"
+    }
+  ]
+}
