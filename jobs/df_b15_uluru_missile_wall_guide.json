@@ -1,0 +1,203 @@
+{
+  "id": "df_b15_uluru_missile_wall_guide",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "ĐẶC VỤ MẤT DẠY • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_03.jpg",
+    "kicker": "KỸ SƯ HỦY DIỆT • DELTA FORCE",
+    "line1": "ĐẶC VỤ ULURU:",
+    "line2": "TÊN LỬA BẺ LÁI XUYÊN CỬA!",
+    "cta": "DỰNG TƯỜNG + ĐỐT GÓC CAMP!",
+    "sub": "ĐIỀU KHIỂN TÊN LỬA TỪ XA • BỊT CỬA RÚT • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Đặc Vụ Uluru Delta Force: Mẹo Lái Tên Lửa Loitering Munition Bẻ Góc & Dựng Tường Bịt Cửa!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Hướng dẫn chơi đặc vụ kỹ sư Uluru cực kỳ khó chịu trong Delta Force: Cách lái tên lửa điều khiển từ xa bẻ góc bay thẳng vào phòng địch và dựng tường bê tông chặn cửa rút!\n\n#pithichlamchuot #deltaforce #uluru #meodeltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#uluru",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KỸ SƯ CỰC MẤT DẠY",
+        "title": "NGỒI TRONG NHÀ BẮN TÊN LỬA!",
+        "sub": "Không cần lộ mặt vẫn lái tên lửa bay vòng đập thẳng đầu địch!",
+        "color": "#ff1744"
+      },
+      "narration": "Có đặc vụ nào ngồi yên trong góc kín mà vẫn lái tên lửa bay vòng qua cửa sổ hạ địch không?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #1: TÊN LỬA LÁI TAY",
+        "name": "Loitering Munition (Tên Lửa Tự Lái)",
+        "fx": "Bay xa hàng trăm mét + chia 4 quả nổ nhỏ dọn sạch phòng hẹp!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Đó chính là Uluru với tên lửa tự lái, bay vòng qua tường rồi tách thành bốn quả nổ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #2: TƯỜNG BÊ TÔNG",
+        "name": "Quickset Cover (Dựng Lô Cốt Tức Thì)",
+        "fx": "Bịt kín cửa hành lang hoặc dựng tường che đạn ngay giữa đường!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Chiêu hai dựng ngay bức tường bê tông chắn sạch đạn hoặc bịt kín cửa không cho địch vào."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #3: BOM LỬA CHÁY LAN",
+        "name": "Composite Incendiary (Đốt Góc Camp)",
+        "fx": "Ném thẳng vào góc cầu thang đốt sạch bọn núp bụi & đặc vụ khiên!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "Kèm thêm lựu đạn lửa cháy lan diện rộng, chuyên trị bọn núp cầu thang và đặc vụ khiên."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #1",
+        "title": "BAY CAO LÊN RỒI BỔ NHÀO!",
+        "sub": "Bắn tên lửa bay chếch lên trời rồi lao thẳng xuống nóc địch!",
+        "color": "#00e5ff"
+      },
+      "narration": "Mẹo lái tên lửa chuẩn: bắn chếch lên cao để dễ quan sát rồi bổ nhào thẳng xuống đầu địch."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #2",
+        "title": "DỰNG TƯỜNG ĐỂ CỨU ĐỒNG ĐỘI!",
+        "sub": "Đồng đội gục ngoài trời? Bắn tường bê tông che kín rồi cứu ngay!",
+        "color": "#00e676"
+      },
+      "narration": "Đồng đội ngã giữa đường trống, bắn ngay bức tường bê tông che chắn rồi kéo dậy an toàn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO LÀM CHUỘT",
+        "title": "BỊT CỬA KÉT ADMIN ĐỂ LOOT!",
+        "sub": "Dựng tường chặn cửa phòng két — có thêm 15 giây nhét đồ đỏ!",
+        "color": "#ffe600"
+      },
+      "narration": "Mẹo chuột cực dị: dựng tường bịt cửa phòng két để có thêm thời gian cất sạch đồ đỏ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM YẾU CẦN NHỚ",
+        "title": "LÁI TÊN LỬA LÀ ĐỨNG YÊN!",
+        "sub": "Luôn núp thật kỹ hoặc nhờ đồng đội canh lưng trước khi phóng!",
+        "color": "#ff1744"
+      },
+      "narration": "Nhớ tìm góc thật kín trước khi bấm lái tên lửa vì lúc đó nhân vật bạn đứng yên hoàn toàn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ÔNG VUA PHÒNG THỦ ULURU!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm Uluru thủ tòa nhà hay săn xe tăng trong Warfare đều khiến đối thủ phát điên."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN CHỌN KỸ SƯ NÀO?",
+        "title": "ULURU HAY SHEPHERD?!",
+        "sub": "Comment kỹ sư bạn thích chơi nhất trong Delta Force!",
+        "color": "#00e5ff"
+      },
+      "narration": "Trong hai kỹ sư Uluru và Shepherd, bạn thích chơi ai hơn? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỦ ĐỀ TIẾP THEO",
+        "title": "MUỐN XEM ĐẶC VỤ NÀO NỮA?",
+        "sub": "Comment tên đặc vụ để mình làm hướng dẫn 60 FPS ngay!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn muốn mình phân tích đặc vụ nào tiếp theo? Comment ngay nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem bí kíp đặc vụ 60 FPS mỗi ngày!"
+    }
+  ]
+}
