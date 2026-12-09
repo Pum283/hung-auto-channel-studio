@@ -1,0 +1,229 @@
+{
+  "id": "df_a6_day04_scarh_50rd",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 04/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/v9_cover_df_laser.jpg",
+    "kicker": "NGÀY 04/100 • SÚNG ĐỘC LẠ",
+    "line1": "SCAR-H 50 VIÊN",
+    "line2": "ĐỤC TAN GIÁP T6!",
+    "cta": "CÓ MÃ CODE THẬT 100%!",
+    "sub": "SÁT THƯƠNG CỰC ĐẠI • BĂNG TRỐNG 50 VIÊN • BẮN XA NHƯ LASER!",
+    "bang": "!!"
+  },
+  "title": "Ngày 04/100 Súng Độc Lạ DF: SCAR-H 50 Viên Đục Tan Giáp T6 Tầm Xa (Code Thật!)",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 ngày build 100 cây súng độc lạ — Ngày 04/100: SCAR-H băng trống 50 viên bắn tầm xa cực đau!\n\nMÃ CODE WARFARE: SCAR-H Battle Rifle-Warfare-6HLOB0K09MFFCME3G7LT2\nMÃ CODE ALT: SCAR-H Battle Rifle-Warfare-6IC585K0BFAG46AS3J0KF\n\n#tricklordeltaforce #deltaforce #100ngaybuildsung #scarh #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#100ngaybuildsung",
+    "#scarh",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 04/100 SÚNG ĐỘC LẠ",
+        "title": "SCAR-H 50 VIÊN!",
+        "sub": "Súng trường chiến đấu đục giáp T6 cực rát",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày bốn trăm ngày súng độc lạ: SCAR-H năm mươi viên đục tan giáp T6!"
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÁT THƯƠNG VƯỢT TRỘI",
+        "title": "ĐẠN 7.62 SIÊU ĐAU!",
+        "sub": "Chỉ cần 3-4 viên chuẩn xác là hạ gục ở cự ly 50m",
+        "color": "#00e5ff"
+      },
+      "narration": "Dùng cỡ đạn lớn nên chỉ cần ba bốn viên là đối thủ nằm ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG SÚNG",
+        "name": "SCAR-H Beaver Long Barrel",
+        "fx": "Tăng mạnh tầm bắn & kiểm soát độ giật!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Đầu tiên lắp nòng dài Beaver khóa chặt độ giật tầm xa."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ĐẦU NÒNG",
+        "name": "Sandstorm Compensator",
+        "fx": "Triệt tiêu hoàn toàn độ nảy tâm dọc!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Thêm đầu nòng Sandstorm triệt tiêu giật dọc khi sấy liên thanh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_18.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TAY CẦM",
+        "name": "Angled Hand Stop + Tower Grip",
+        "fx": "Vừa ngắm nhanh vừa giữ tâm siêu vững!",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "Tay cầm góc nghiêng giúp giơ súng cực nhanh khi giao tranh."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_14.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BĂNG ĐẠN",
+        "name": "Băng Trống 50 Viên!",
+        "fx": "Biến súng trường hạng nặng thành trung liên!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Linh hồn bản độ: băng trống năm mươi viên biến SCAR thành trung liên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THỰC CHIẾN TẦM TRUNG",
+        "title": "ĐÈ BẸP MỌI GÓC BẮN!",
+        "sub": "Giữ vị trí đẹp là cân cả 2 đội địch đẩy lên",
+        "color": "#00e676"
+      },
+      "narration": "Cầm giữ góc tầm trung thì hai đội địch đẩy lên cũng không nổi."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO DÙNG SCAR-H",
+        "title": "BẮN ĐIỂM XẠ 5 VIÊN!",
+        "sub": "Trên 60m nhấp từng loạt ngắn là chuẩn như laser",
+        "color": "#ffe600"
+      },
+      "narration": "Ở cự ly trên sáu mươi mét, cứ nhấp từng loạt năm viên là trúng hết."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE SCAR-H WARFARE",
+        "code": "SCAR-H Battle Rifle-Warfare-6HLOB0K09MFFCME3G7LT2",
+        "hint": "Modify → Loadouts → Import → Dán mã!"
+      },
+      "narration": "Đây là mã SCAR-H thật, bạn bấm dừng để lưu ngay nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "MÃ CODE DỰ PHÒNG CHUẨN",
+        "code": "SCAR-H Battle Rifle-Warfare-6IC585K0BFAG46AS3J0KF",
+        "hint": "Cả 2 mã đã ghim đủ dưới Mô tả video!"
+      },
+      "narration": "Mình để sẵn cả hai mã dưới mô tả để copy một chạm."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐIỂM ĐỘC LẠ",
+        "title": "9.5 / 10 HẠNG NẶNG!",
+        "sub": "Sát thương cực khủng • Dư đạn • Bắn cực đã tay",
+        "color": "#ffe600"
+      },
+      "narration": "Chấm chín phẩy năm trên mười cho khẩu hạng nặng năm mươi viên."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_12.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "QUÁI VẬT SCAR-H!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm test thử một trận là nghiện tiếng nổ uy lực ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_17.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 05/100 CHƠI GÌ?",
+        "title": "COMMENT TÊN SÚNG!",
+        "sub": "M7, AKM hay AUG? Comment khẩu bạn muốn độ tiếp!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày năm bạn muốn độ M7 hay AKM? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/overnight_pool/df_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ 100 NGÀY!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force theo dõi đủ trăm ngày!"
+    }
+  ]
+}
