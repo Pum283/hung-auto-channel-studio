@@ -1,0 +1,203 @@
+{
+  "id": "mil_c17_virginia_block5_sub_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "HUNTER-KILLER • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "kicker": "U.S. NAVY STEALTH • 2026",
+    "line1": "VIRGINIA BLOCK V:",
+    "line2": "40 TOMAHAWKS UNDERSEA!",
+    "cta": "84-FOOT MISSILE MODULE!",
+    "sub": "STEALTH HUNTER-KILLER • SEAL LOCKOUT BAY • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "U.S. Navy Virginia-Class Block V Submarines (2026): 40 Tomahawks & Hypersonic Launch Tubes!",
+  "niche": "us_military_global_news",
+  "description": "Inside the U.S. Navy's Deadliest Attack Submarine in 2026: The stretched Virginia-Class Block V — adding an 84-foot Virginia Payload Module that triples Tomahawk cruise missile capacity to 40 missiles plus future hypersonic strike weapons. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usnavy",
+    "#virginiaclass",
+    "#submarine",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+43%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "STRETCHED SUPER-SUB",
+        "title": "40 MISSILES HIDDEN UNDERWATER!",
+        "sub": "The new Block V Virginia-class triples attack-sub firepower!",
+        "color": "#00e5ff"
+      },
+      "narration": "America's newest attack submarine just grew eighty-four feet longer — and tripled its missile punch."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. PAYLOAD MODULE",
+        "name": "28 Extra Vertical Launch Missiles!",
+        "fx": "Total 40 Tomahawks or future Mach 5+ hypersonic glide bodies!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Its new mid-body payload module adds twenty-eight cruise missiles, bringing total firepower to forty."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NO PERISCOPE!",
+        "name": "360° Photonics Masts + Xbox Controllers",
+        "fx": "High-def infrared cameras let crew spot ships without glass tubes!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Forget old brass periscopes: digital photonics masts feed thermal 4K video straight to control consoles."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. PUMP-JET STEALTH",
+        "name": "Acoustic Cloaking + Pump-Jet Drive",
+        "fx": "Glides silently into shallow enemy coastlines completely undetected!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "A shrouded pump-jet propulsor lets it creep into shallow hostile waters almost completely silent."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SPECIAL OPS MOTHER-SHIP",
+        "title": "BUILT-IN NAVY SEAL LOCKOUT!",
+        "sub": "Deploys 9 combat divers & underwater drones right off the seabed",
+        "color": "#00e5ff"
+      },
+      "narration": "A built-in lockout chamber launches Navy SEAL teams and spy drones right from the ocean floor."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HYPERSONIC READY",
+        "title": "CONVENTIONAL PROMPT STRIKE!",
+        "sub": "Large tubes built to fire Mach 5+ hypersonic missiles from below",
+        "color": "#ff1744"
+      },
+      "narration": "Those massive launch tubes are already sized to fire future Mach five hypersonic strike missiles."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_05.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC DOMINANCE",
+        "title": "THE ULTIMATE ANTI-SHIP HUNTER!",
+        "sub": "MK-48 ADCAP torpedoes snap enemy warships in half effortlessly",
+        "color": "#00e676"
+      },
+      "narration": "Armed with Mark-48 heavyweight torpedoes, one Virginia-class can shut down an entire enemy fleet."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_06.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LIFETIME NUCLEAR CORE",
+        "title": "33 YEARS WITHOUT REFUELING!",
+        "sub": "Never needs a mid-life reactor cut-open like older submarines",
+        "color": "#ffe600"
+      },
+      "narration": "Its lifetime nuclear reactor powers thirty-three straight years of service without ever refueling."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "APEX PREDATOR OF THE DEEP!",
+        "color": "#00e5ff"
+      },
+      "narration": "Invisible, nuclear, and packing forty precision missiles — nothing hunts like a Virginia Block V."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO WINS UNDERSEA?",
+        "title": "VIRGINIA BLOCK V OR YASEN-M?",
+        "sub": "Which attack submarine dominates the deep ocean? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Which attack sub rules the ocean floor: Virginia Block V or Yasen-M? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT NAVAL BRIEF",
+        "title": "WANT DESTROYER DDG(X) NEXT?",
+        "sub": "Comment NAVY for our next 60 FPS warship breakdown!",
+        "color": "#00e676"
+      },
+      "narration": "Comment NAVY if you want the next-gen destroyer breakdown next."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS submarine and naval warfare intel!"
+    }
+  ]
+}
