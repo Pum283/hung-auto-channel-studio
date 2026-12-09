@@ -1,0 +1,232 @@
+{
+  "id": "mil_d8_50kw_laser_stryker",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "FUTURE WEAPONS • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool/d5_04.jpg",
+    "kicker": "REAL SCI-FI WEAPON • 2026",
+    "line1": "50KW LASER GUN",
+    "line2": "ON A STRYKER?!",
+    "cta": "$1 PER SHOT • INFINITE AMMO!",
+    "sub": "U.S. ARMY DE M-SHORAD • MELTS DRONES AT LIGHT SPEED • 60 FPS",
+    "bang": "?!"
+  },
+  "title": "50kW Laser Cannon On A Stryker: Inside U.S. Army's Real-Life Sci-Fi Drone Killer!",
+  "niche": "us_army_future_weapons",
+  "description": "U.S. Army Future Tech Briefing: How the 50-kilowatt Directed Energy M-SHORAD laser mounted on an 8x8 Stryker melts hostile drone swarms, rockets, and mortars at the speed of light for roughly $1 per shot. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#laserweapon",
+    "#stryker",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "REAL-LIFE SCI-FI",
+        "title": "50KW LASER STRYKER!",
+        "sub": "Melts enemy drones out of the sky at the speed of light",
+        "color": "#00e676"
+      },
+      "narration": "The U.S. Army put a fifty-kilowatt laser cannon on an 8-by-8 Stryker — and it melts drones."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE ECONOMICS",
+        "title": "$1 SHOT VS $500K MISSILE!",
+        "sub": "No rockets to reload — just diesel fuel & electricity!",
+        "color": "#ffe600"
+      },
+      "narration": "Instead of firing half-million-dollar missiles at cheap drones, a laser shot costs about one dollar."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. BEAM POWER",
+        "name": "50-Kilowatt Solid-State Laser",
+        "fx": "Burns through drone wings & optics in 2-3 seconds!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "A fifty-kilowatt beam locks onto a drone and burns straight through its electronics in seconds."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TARGETS",
+        "name": "FPV Drones, Rockets & Mortars",
+        "fx": "Stops cheap saturation swarms before they hit troops!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "It is built to fry FPV drone swarms, rockets, and incoming mortar shells mid-air."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. MOBILITY",
+        "name": "8x8 Stryker Armored Chassis",
+        "fx": "Rolls right alongside Bradley & Abrams brigades!",
+        "color": "#00e676",
+        "stat_pct": 96
+      },
+      "narration": "Mounted on an armored Stryker, it rolls right beside frontline Bradley and Abrams units."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. LIMITATION",
+        "name": "Dust, Fog & Heavy Rain",
+        "fx": "That's why 30mm guns & Stingers back it up!",
+        "color": "#ffe600",
+        "stat_pct": 89
+      },
+      "narration": "Its one weakness is heavy dust or fog — which is why 30-millimeter cannons back it up."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "REAL FIELD TESTS",
+        "title": "TESTED IN MIDDLE EAST!",
+        "sub": "Soldiers pushed early laser Strykers in desert heat",
+        "color": "#00e5ff"
+      },
+      "narration": "Soldiers already deployed prototype laser Strykers to the Middle East to stress-test them in dust."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT UPGRADE",
+        "title": "300KW TRUCK LASERS!",
+        "sub": "Army scaling up to 300kW IFPC-HEL for cruise missiles!",
+        "color": "#ff1744"
+      },
+      "narration": "Next up, the Army is building three-hundred-kilowatt truck lasers to fry cruise missiles."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INFINITE MAGAZINE",
+        "title": "ZERO AMMO RUNOUT!",
+        "sub": "As long as the engine has fuel, the laser keeps firing!",
+        "color": "#00e676"
+      },
+      "narration": "As long as the generator has diesel, the laser magazine literally never runs empty."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SILENT & INVISIBLE",
+        "title": "NO FLASH, NO BOOM!",
+        "sub": "Infrared beam hits silently at 186,000 miles/sec!",
+        "color": "#ffe600"
+      },
+      "narration": "There is no muzzle flash and no boom — targets just catch fire out of nowhere."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SPEED OF LIGHT DEFENSE!",
+        "color": "#00e676"
+      },
+      "narration": "Lasers finally flip the cost math back in favor of the defender."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LAYERED FUTURE",
+        "title": "LASERS + GUNS + MISSILES!",
+        "sub": "Three layers working together under one radar net",
+        "color": "#00e5ff"
+      },
+      "narration": "Combine lasers, airburst guns, and missiles — drone swarms lose their cheap edge."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "FUTURE OF WAR?",
+        "sub": "Will laser weapons replace missiles against drones?",
+        "color": "#ffe600"
+      },
+      "narration": "Will lasers end the era of cheap attack drones? Comment your take below."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army future weapons briefings!"
+    }
+  ]
+}
