@@ -1,0 +1,203 @@
+{
+  "id": "mil_c19_aegis_sm3_space_intercept_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "SPACE DEFENSE • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "kicker": "U.S. NAVY AEGIS • 2026",
+    "line1": "KILLING MISSILES",
+    "line2": "OUTSIDE EARTH'S SKY!",
+    "cta": "SM-3 BLOCK IIA • MACH 13!",
+    "sub": "EXOATMOSPHERIC HIT • NO WARHEAD • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "U.S. Navy Aegis SM-3 Block IIA (2026): How Warships Shoot Down Ballistic Missiles In Space!",
+  "niche": "us_military_global_news",
+  "description": "Inside U.S. Navy Aegis Ballistic Missile Defense in 2026: How Arleigh Burke destroyers launch Mach 13 SM-3 Block IIA interceptors into outer space to obliterate incoming ballistic missiles using pure kinetic energy. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usnavy",
+    "#aegis",
+    "#missiledefense",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBAT IN SPACE",
+        "title": "DESTROYERS SHOOTING INTO SPACE!",
+        "sub": "U.S. Navy ships intercept ballistic missiles 300 miles above Earth!",
+        "color": "#00e5ff"
+      },
+      "narration": "Did you know U.S. Navy destroyers regularly shoot down enemy ballistic missiles in outer space?"
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. SPACE INTERCEPTOR",
+        "name": "SM-3 Block IIA (Mach 13+ Speed!)",
+        "fx": "Reaches 600+ miles altitude — faster than a speeding comet!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Meet the SM-3 Block Two-A: blasting out of ship decks at over Mach thirteen straight into orbit."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. PURE KINETIC",
+        "name": "Zero Explosives — 10-Ton Truck Impact!",
+        "fx": "Hits incoming warheads in space with 130 megajoules of pure force!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "It carries zero explosives — the sheer impact equals a ten-ton truck slamming at six hundred miles per hour."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. SPY-6 RADAR",
+        "name": "Flight III Destroyer Super-Radar",
+        "fx": "30x more sensitive — tracks golf-ball targets hundreds of miles up!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Guided by the new SPY-6 radar, ships track targets the size of a baseball hundreds of miles high."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBAT PROVEN",
+        "title": "FIRST REAL SPACE INTERCEPTS!",
+        "sub": "U.S. Navy destroyers already proved SM-3 in live combat operations",
+        "color": "#ff1744"
+      },
+      "narration": "This is no lab test: Navy destroyers have already scored real ballistic intercepts in live combat."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL SHIELD",
+        "title": "50+ AEGIS BMD WARSHIPS!",
+        "sub": "Patrolling the Pacific, Mediterranean & Red Sea 24/7 with allies",
+        "color": "#00e5ff"
+      },
+      "narration": "Over fifty American and allied Aegis warships form a moving missile shield across every major ocean."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_01.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AEGIS ASHORE TOO",
+        "title": "LAND BASES IN EUROPE!",
+        "sub": "Permanent SM-3 batteries in Poland & Romania guard NATO skies",
+        "color": "#00e676"
+      },
+      "narration": "On land, Aegis Ashore bases in Poland and Romania extend that same space shield across NATO."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT-GEN UPGRADE",
+        "title": "GLIDE PHASE INTERCEPTOR!",
+        "sub": "Built with Japan to hunt maneuvering Mach 8 hypersonic gliders",
+        "color": "#ffe600"
+      },
+      "narration": "Next up is the Glide Phase Interceptor, built with Japan to smash maneuvering hypersonic weapons."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SHIELD OF THE HIGH SEAS!",
+        "color": "#00e5ff"
+      },
+      "narration": "From ocean waves to the edge of space, Aegis keeps entire fleets and cities safe."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "SM-3 OR THAAD — WHICH IS BETTER?",
+        "sub": "Sea-based Aegis mobility vs land-based THAAD? Comment below!",
+        "color": "#ffe600"
+      },
+      "narration": "Which missile shield impresses you more: Navy Aegis SM-3 or Army THAAD?"
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT NAVAL BRIEF",
+        "title": "WANT ZUMWALT HYPERSONIC REFIT?",
+        "sub": "Comment ZUMWALT for our next 60 FPS stealth destroyer breakdown!",
+        "color": "#00e676"
+      },
+      "narration": "Comment ZUMWALT if you want the stealth destroyer hypersonic upgrade next."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS naval power and missile defense intel!"
+    }
+  ]
+}
