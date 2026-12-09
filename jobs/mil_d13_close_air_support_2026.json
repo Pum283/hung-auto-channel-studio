@@ -1,0 +1,189 @@
+{
+  "id": "mil_d13_close_air_support_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "CLOSE AIR SUPPORT • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v2/dv2_03.jpg",
+    "kicker": "DANGER CLOSE • 2026 OPS",
+    "line1": "30MM CHAIN GUN",
+    "line2": "SAVING TROOPS BELOW!",
+    "cta": "APACHE + A-10 BRRRT!",
+    "sub": "16 HELLFIRES • LASER PRECISION • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Danger Close (2026): How AH-64E Apache & A-10 Close Air Support Save U.S. Army Troops!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside U.S. Army & Joint Close Air Support in 2026: How AH-64E Apache gunships, 30mm chain guns, Hellfire missiles, and A-10 Thunderbolt II sorties protect pinned-down infantry within meters of enemy lines. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#apache",
+    "#a10warthog",
+    "#closeairsupport",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "DANGER CLOSE OPS",
+        "title": "THE SOUND TROOPS LOVE MOST!",
+        "sub": "When infantry get pinned down, 30mm thunder answers fast",
+        "color": "#ff1744"
+      },
+      "narration": "When U.S. Army soldiers get pinned down under heavy fire, one sound changes everything."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_01.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. HEAD-TRACKED GUN",
+        "name": "AH-64E 30mm M230 Chain Gun",
+        "fx": "Wherever the gunner looks, the 30mm cannon aims automatically!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "On the AH-64E Apache, the 30-millimeter cannon tracks wherever the gunner turns his head."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TANK ERASER",
+        "name": "16 AGM-114 Hellfire & JAGM Missiles",
+        "fx": "Destroys enemy bunkers & armor from 6 miles behind ridge lines!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Under its wings sit up to sixteen Hellfire missiles capable of erasing armor from miles away."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_05.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. DRONE TEAMING",
+        "name": "MUM-T Live Drone Control",
+        "fx": "Apache pilots fly scout drones ahead to spot ambushes safely!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "In 2026, Apache crews even control scout drones from the cockpit to spot hidden ambushes."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FLYING TANK",
+        "title": "A-10 WARTHOG STILL FLYING!",
+        "sub": "Deployed across CENTCOM in 2026 with its 30mm GAU-8 cannon",
+        "color": "#ff1744"
+      },
+      "narration": "Overhead, A-10 Warthogs still deploy to CENTCOM, unleashing seventy rounds per second."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "JTAC PRECISION",
+        "title": "LASER-GUIDED TO THE METER!",
+        "sub": "Ground controllers call strikes just 100 meters from friendlies",
+        "color": "#ffe600"
+      },
+      "narration": "Joint Terminal Attack Controllers paint targets with lasers just meters from friendly trenches."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d5_01.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NIGHT HUNTERS",
+        "title": "PITCH BLACK IS THEIR HOME!",
+        "sub": "Thermal optics spot enemy heat signatures miles in total darkness",
+        "color": "#00e676"
+      },
+      "narration": "In pitch darkness, thermal optics light up every enemy vehicle like a neon billboard."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BUILT TO SURVIVE",
+        "title": "TITANIUM TUB & ARMOR!",
+        "sub": "Both Apache & A-10 take heavy ground fire and still fly home",
+        "color": "#00e5ff"
+      },
+      "narration": "Wrapped in titanium armor and redundant hydraulics, both gunships absorb fire and bring crews home."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ANGELS ON THEIR SHOULDERS!",
+        "color": "#00e676"
+      },
+      "narration": "For soldiers on the ground, nothing beats hearing rotors and 30-millimeter thunder overhead."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_04.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR FAVORITE?",
+        "title": "AH-64E APACHE OR A-10?!",
+        "sub": "Which close air support legend do you respect most?",
+        "color": "#ffe600"
+      },
+      "narration": "Which close air support legend wins your vote: Apache or A-10 Warthog?"
+    },
+    {
+      "source_clip": "assets/military/d_pool_v2/dv2_06.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army firepower and battlefield tech!"
+    }
+  ]
+}
