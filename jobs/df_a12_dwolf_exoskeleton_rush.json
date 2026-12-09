@@ -1,0 +1,203 @@
+{
+  "id": "df_a12_dwolf_exoskeleton_rush",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "PHÂN TÍCH ĐẶC VỤ • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_01.jpg",
+    "kicker": "ĐẶC VỤ ĐỘT KÍCH • DELTA FORCE",
+    "line1": "ĐẶC VỤ D-WOLF:",
+    "line2": "CHẠY NHANH HƠN ĐẠN?!",
+    "cta": "TRƯỢT BẮN + PHÁO 3 VIÊN!",
+    "sub": "HẠ ĐỊCH HỒI MÁU + KÉO DÀI TĂNG TỐC • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Đặc Vụ D-Wolf Delta Force: Mẹo Bật Khung Xương Trượt Bắn & Pháo Tay 3 Viên Dọn Phòng!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Hướng dẫn chơi đặc vụ đột kích D-Wolf trong Delta Force: Cách tận dụng khung xương tăng tốc hồi máu khi hạ địch, kỹ thuật trượt bắn (Tactical Slide) và pháo tay 3 viên phá góc núp!\n\n#tricklordeltaforce #deltaforce #dwolf #meodeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#dwolf",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "VUA ĐỘT KÍCH",
+        "title": "D-WOLF CHẠY QUÁ NHANH!",
+        "sub": "Đặc vụ duy nhất có kỹ năng trượt bắn & hồi máu khi hạ địch!",
+        "color": "#00e5ff"
+      },
+      "narration": "Muốn đẩy nhà tốc độ bàn thờ và tự tin cân ba? Đặc vụ D-Wolf sinh ra để làm việc đó!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #1: KHUNG XƯƠNG",
+        "name": "Motorized Exoskeleton",
+        "fx": "Tăng tốc độ chạy + hạ 1 địch lập tức hồi máu & cộng thêm thời gian!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Bật khung xương trợ lực, bạn chạy như bay và cứ hạ một địch là tự động hồi máu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #2: PHÁO TAY",
+        "name": "Triple Blaster (3 Quả Nổ Liên Tiếp)",
+        "fx": "Bắn 3 quả lựu đạn dính tường ép sạch bọn núp góc chạy ra!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Chiêu pháo tay ba viên bắn thẳng vào phòng hẹp, ép sạch bọn núp góc phải chạy ra."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #3: TRƯỢT BẮN",
+        "name": "Tactical Slide (Độc Quyền D-Wolf)",
+        "fx": "Trượt cực nhanh qua khe cửa làm loạn tâm ngắm của địch!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Nội tại trượt chiến thuật giúp bạn lao qua khung cửa khiến kẻ địch không kịp kê tâm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #1",
+        "title": "NÉM KHÓI TRƯỚC KHI ĐẨY!",
+        "sub": "D-Wolf có sẵn lựu đạn khói — che tầm nhìn sniper rồi trượt vào!",
+        "color": "#00e5ff"
+      },
+      "narration": "Mẹo một: quăng khói che góc bắn tỉa rồi bật khung xương trượt thẳng vào áp sát."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #2",
+        "title": "DÙNG PHÁO TAY PHÁ XE TĂNG!",
+        "sub": "Trong Warfare, 3 quả nổ dính thẳng thân xe gây sát thương cực lớn!",
+        "color": "#ff1744"
+      },
+      "narration": "Trong chế độ Warfare, pháo tay dính thẳng vào thân xe bọc thép nổ cực kỳ rát."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG HỢP NHẤT",
+        "title": "M4A1, K416 HOẶC SR-3M!",
+        "sub": "Cần súng bắn hông chuẩn để vừa trượt vừa xả đạn mượt mà",
+        "color": "#00e676"
+      },
+      "narration": "Cầm D-Wolf hãy ưu tiên súng tốc độ xả cao như K416 hoặc SR-3M để trượt bắn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI HAY GẶP",
+        "title": "ĐỪNG CHẠY QUÁ XA ĐỒNG ĐỘI!",
+        "sub": "Chạy nhanh quá dễ bị 3 địch quây trước khi team kịp lên!",
+        "color": "#ffe600"
+      },
+      "narration": "Đừng vì chạy nhanh mà lao đi một mình quá xa đồng đội kẻo bị cả đội địch quây."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO ĐẨY PHÒNG",
+        "title": "KHÓI -> PHÁO 3 VIÊN -> TRƯỢT SẤY!",
+        "sub": "Chuỗi 3 bước phá tan mọi phòng thủ cứng nhất Zero Dam!",
+        "color": "#ff1744"
+      },
+      "narration": "Quăng khói, bắn pháo ba viên rồi bật tăng tốc trượt vào sấy là dọn sạch phòng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "TỐC ĐỘ HỦY DIỆT D-WOLF!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chơi quen D-Wolf rồi chuyển sang đặc vụ khác bạn sẽ thấy đi bộ cực kỳ chậm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO KÈO ĐỘT KÍCH",
+        "title": "D-WOLF HAY VYRON?!",
+        "sub": "Comment đặc vụ đột kích bạn thích nhất bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn chọn D-Wolf trượt bắn hay Vyron lướt phản lực? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem mẹo đặc vụ 60 FPS mỗi ngày!"
+    }
+  ]
+}
