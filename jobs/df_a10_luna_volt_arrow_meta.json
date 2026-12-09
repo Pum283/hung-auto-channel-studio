@@ -1,0 +1,217 @@
+{
+  "id": "df_a10_luna_volt_arrow_meta",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "PHÂN TÍCH ĐẶC VỤ • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_01.jpg",
+    "kicker": "META ĐỘI HÌNH • DELTA FORCE",
+    "line1": "ĐẶC VỤ LUNA:",
+    "line2": "TÊN ĐIỆN XUYÊN KHÓI!",
+    "cta": "SOI MAP + ĐỐT MÁU • 60 FPS!",
+    "sub": "MỌI TEAM LEO RANK ĐỀU CẦN • BẮN TÊN NẢY TƯỜNG!",
+    "bang": "!!"
+  },
+  "title": "Đặc Vụ Luna Delta Force: Mẹo Bắn Tên Điện Nảy Tường & Soi Địch Xuyên Khói Cực Gắt!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Hướng dẫn chơi đặc vụ Luna trong Delta Force: Cách bắn cung trinh sát soi toàn bộ đội địch xuyên khói và mẹo bắn mũi tên điện nảy tường đốt sạch máu bọn núp góc!\n\n#tricklordeltaforce #deltaforce #luna #meodeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#luna",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+32%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ QUỐC DÂN",
+        "title": "LUNA KHÔNG THỂ THIẾU!",
+        "sub": "Mọi đội hình leo rank cao đều có ít nhất 1 Luna!",
+        "color": "#00e5ff"
+      },
+      "narration": "Tại sao mọi đội hình leo rank cao trong Delta Force đều phải có một đặc vụ Luna?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #1: CUNG SOI",
+        "name": "Detection Arrow (Tên Trinh Sát)",
+        "fx": "Bắn lên trời soi đỏ toàn bộ địch đang núp sau tường & khói!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Mũi tên trinh sát bắn lên cao soi đỏ toàn bộ kẻ địch đang núp trong khói."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #2: TÊN ĐIỆN",
+        "name": "Volt Arrow (Mũi Tên Điện Nảy Tường)",
+        "fx": "Bắn đập tường nảy vào góc kín đốt sạch máu địch không cần lộ mặt!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Kinh khủng nhất là mũi tên điện: bắn đập tường nảy thẳng vào góc kín đốt máu địch."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #3: NỘI TẠI",
+        "name": "Hunter's Mark (Đánh Dấu Bị Bắn)",
+        "fx": "Bắn trúng 1 viên là cả đội nhìn thấy địch xuyên tường 3 giây!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Nội tại quá lời: chỉ cần bắn sượt một viên là cả đội thấy địch xuyên tường."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #1",
+        "title": "KHẮC CHẾ ĐẶC VỤ KHIÊN!",
+        "sub": "Bắn tên điện dưới chân Sineva ép bỏ khiên chạy ngay!",
+        "color": "#ffe600"
+      },
+      "narration": "Gặp đặc vụ khiên Sineva, bắn một phát tên điện dưới chân là đối thủ phải bỏ khiên."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #2",
+        "title": "CHẶN CỨU ĐỒNG ĐỘI!",
+        "sub": "Hạ 1 địch xong bắn tên điện vào xác ngăn đội kia cứu!",
+        "color": "#ff1744"
+      },
+      "narration": "Vừa bắn gục một tên, phóng ngay tên điện vào đó để chặn tuyệt đối pha cứu bồ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ #3",
+        "title": "BẮN CUNG SOI LÊN TRẦN!",
+        "sub": "Đừng bắn thẳng mặt — bắn lên cao phủ sóng gấp 3 lần!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bí kíp bắn cung soi: hãy bắn chếch lên cao để tầm quét rộng gấp ba lần."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG HỢP LUNA NHẤT",
+        "title": "SÚNG TỈA HOẶC M4A1 LASER!",
+        "sub": "Giữ tầm trung và xa để phát huy tối đa nội tại đánh dấu",
+        "color": "#00e676"
+      },
+      "narration": "Luna cực hợp bắn tầm trung và xa để liên tục đánh dấu mục tiêu cho đồng đội."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO HỦY DIỆT",
+        "title": "SOI KHÓI -> BẮN XUYÊN -> TÊN ĐIỆN!",
+        "sub": "Chuỗi 3 bước khiến đội địch không biết đạn bay từ đâu!",
+        "color": "#ffe600"
+      },
+      "narration": "Soi đỏ trong khói, sấy xuyên màn khói rồi bồi tên điện là dọn sạch cả đội."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM CẦN LƯU Ý",
+        "title": "GIỮ KHOẢNG CÁCH AN TOÀN!",
+        "sub": "Luna không có kỹ năng lướt — đừng lao lên đầu mở giao tranh",
+        "color": "#ff1744"
+      },
+      "narration": "Lưu ý nhỏ: Luna không có chiêu lướt chạy nên luôn đứng tuyến hai yểm trợ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "NỮ HOÀNG TRINH SÁT LUNA!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chơi chuẩn Luna, bạn chính là con mắt thần gánh cả đội leo rank."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN AI?",
+        "title": "LUNA HAY HACKCLAW?!",
+        "sub": "Comment trinh sát bạn thích nhất bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn chọn Luna soi diện rộng hay Hackclaw solo gắt? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo đặc vụ 60 FPS mỗi ngày!"
+    }
+  ]
+}
