@@ -1,0 +1,231 @@
+{
+  "id": "mil_d6_ibcs_layered_shield",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY KILL-WEB",
+  "framing": "fit_sharp",
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/us_army_v2/preview_08.jpg",
+    "kicker": "U.S. ARMY BRAIN • 2026",
+    "line1": "ANY RADAR FIRES",
+    "line2": "ANY MISSILE!",
+    "cta": "IBCS BATTLE COMMAND NETWORK",
+    "sub": "PATRIOT • THAAD • STRYKER M-SHORAD • HIMARS LINKED",
+    "bang": "!!"
+  },
+  "title": "U.S. Army IBCS Kill-Web 2026: Any Radar Can Now Fire Any Missile!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Air & Missile Defense Briefing: How the Integrated Battle Command System (IBCS) breaks down old stovepipes so Patriot, THAAD, Stryker M-SHORAD, and HIMARS share live radar tracks across the entire battlefield. Official DVIDS HD footage.",
+  "hashtags": [
+    "#usarmy",
+    "#ibcs",
+    "#patriot",
+    "#thaad",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/us_army_v2/clip_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEW ARMY SUPER-BRAIN",
+        "title": "ANY RADAR, ANY MISSILE!",
+        "sub": "IBCS fuses every U.S. Army air-defense unit into one brain",
+        "color": "#00e676"
+      },
+      "narration": "The U.S. Army just unlocked a new super-brain where any radar can fire any missile."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE OLD PROBLEM",
+        "title": "ISOLATED RADARS!",
+        "sub": "If a battery's own radar died, its launchers went blind",
+        "color": "#ff1744"
+      },
+      "narration": "For decades, if a Patriot radar got knocked out, its launchers sat completely blind."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. THE BREAKTHROUGH",
+        "name": "IBCS Network Architecture",
+        "fx": "Links Patriot, F-35, Sentinel & THAAD radars live!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "IBCS smashes those walls — fusing every sensor into one live air picture."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. UPPER TIER",
+        "name": "THAAD Ballistic Interceptor",
+        "fx": "Hits high-altitude ballistic warheads in space!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "At the top layer, THAAD smashes incoming ballistic missiles near the edge of space."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. MID TIER",
+        "name": "Patriot PAC-3 MSE 360°",
+        "fx": "Destroys cruise missiles & jets from any direction!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "In the middle layer, Patriot PAC-3 interceptors crush cruise missiles across 360 degrees."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. LOW TIER",
+        "name": "Stryker M-SHORAD 30mm",
+        "fx": "Shreds low-flying attack drones & helicopters!",
+        "color": "#ff1744",
+        "stat_pct": 96
+      },
+      "narration": "Down low, Stryker M-SHORAD vehicles shred cheap attack drones with 30-millimeter fire."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SOLDIER LEVEL",
+        "title": "ENFORCEAIR2 C-UAS!",
+        "sub": "Infantry teams hijack small quadcopters electronically",
+        "color": "#00e5ff"
+      },
+      "narration": "Right down to rifle squads, electronic warfare kits ground tiny quadcopters."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COUNTER-STRIKE",
+        "title": "HIMARS SHOOTS BACK!",
+        "sub": "Shared targeting data guides instant counter-fire!",
+        "color": "#ffe600"
+      },
+      "narration": "Even better, the exact same network cues HIMARS to destroy enemy launch sites."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NIGHT OPERATIONS",
+        "title": "M270A2 DEEP STRIKE!",
+        "sub": "Heavy rocket artillery silences enemy batteries fast",
+        "color": "#ff1744"
+      },
+      "narration": "Heavy M270A2 rocket launchers turn hostile missile sites into craters within minutes."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DISPERSED SURVIVAL",
+        "title": "HARDER TO DESTROY!",
+        "sub": "Spread launchers miles apart — still fight as 1 unit!",
+        "color": "#00e676"
+      },
+      "narration": "Launchers can now hide miles apart across forests while fighting as one unit."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CONNECTED KILL-WEB!",
+        "color": "#00e676"
+      },
+      "narration": "Poland already bought IBCS, and Guam is building a 360-degree dome around it."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 EDGE",
+        "title": "SOFTWARE WINS WARS!",
+        "sub": "Connecting existing weapons beats buying 1 silver bullet",
+        "color": "#00e5ff"
+      },
+      "narration": "In modern warfare, connecting every sensor beats any single wonder weapon."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "UNBREAKABLE DOME?",
+        "sub": "Can IBCS stop mass drone & missile raids? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Can America's IBCS kill-web stop saturation attacks? Drop your take below."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified U.S. Army air defense and tech briefs."
+    }
+  ]
+}
