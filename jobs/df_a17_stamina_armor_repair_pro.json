@@ -1,0 +1,203 @@
+{
+  "id": "df_a17_stamina_armor_repair_pro",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "MẸO SINH TỒN PRO • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_01.jpg",
+    "kicker": "BÍ KÍP OPERATIONS • DELTA FORCE",
+    "line1": "TẠI SAO CAO THỦ",
+    "line2": "KHÔNG BAO GIỜ HẾT HƠI?!",
+    "cta": "MẸO SỬA GIÁP + STAMINA!",
+    "sub": "VỨT BALO TRƯỚC KHI ĐẤU • BỘ SỬA GIÁP CHUẨN • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "3 Mẹo Quản Lý Thể Lực & Sửa Giáp Chuẩn Pro Delta Force: Vứt Balo Trước Khi Đấu Súng!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Tại sao bạn hay bị hết thể lực giữa đường trống và mặc giáp xịn vẫn chết nhanh trong Delta Force Operations? Xem ngay 3 mẹo vứt balo trước khi giao tranh, chọn bộ sửa giáp và dùng thuốc giảm đau!\n\n#tricklordeltaforce #deltaforce #meodeltaforce #operations #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#meodeltaforce",
+    "#operations",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI CHẾT NGƯỜI",
+        "title": "QUÁ TẢI LÀ TỰ NỘP MẠNG!",
+        "sub": "Mang balo nặng 40kg chạy qua đường trống là mồi ngon cho tỉa!",
+        "color": "#ff1744"
+      },
+      "narration": "Bị bắn bất ngờ giữa đường trống mà nhân vật không chạy nổi vì quá nặng? Đây là cách cao thủ xử lý!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #1: VỨT BALO NGAY!",
+        "name": "Bấm Phím Tắt Thả Balo Trước Khi Đấu!",
+        "fx": "Giảm ngay 20kg — di chuyển & nghiêng người nhanh gấp đôi!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Mẹo một: trước khi đẩy phòng, bấm thả ngay balo vào góc kín để chạy và né đạn siêu nhẹ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #2: THUỐC GIẢM ĐAU",
+        "name": "Cắn Thuốc Giảm Đau Trước Khi Vào Nhà!",
+        "fx": "Gãy chân vẫn chạy bình thường — không bao giờ bị khựng lại!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Mẹo hai: luôn cắn thuốc giảm đau trước khi vào tòa Admin để trúng đạn gãy chân vẫn chạy được."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #3: BỘ SỬA GIÁP",
+        "name": "Dùng Bộ Sửa Giáp Đúng Cấp Độ!",
+        "fx": "Bộ sửa rẻ làm tụt độ bền tối đa — giáp T5-T6 phải dùng bộ vàng!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Mẹo ba: giáp cấp năm sáu nhớ sửa bằng bộ sửa xịn để không bị tụt độ bền tối đa."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO HỒI THỂ LỰC",
+        "title": "NGỒI XUỐNG HỒI NHANH GẤP ĐÔI!",
+        "sub": "Đừng chạy cạn sạch thanh stamina — dừng ở 20% rồi ngồi hồi!",
+        "color": "#00e676"
+      },
+      "narration": "Đừng bao giờ chạy cạn sạch thể lực, hãy dừng ở hai mươi phần trăm rồi ngồi xuống hồi cực nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ỐNG CHÍCH TĂNG LỰC",
+        "title": "LUÔN MANG 1 ỐNG STAMINA!",
+        "sub": "Bị đuổi ở cửa rút chích 1 phát chạy thẳng 60 giây không mệt!",
+        "color": "#ffe600"
+      },
+      "narration": "Mang sẵn một ống tăng thể lực trong túi, lúc ôm balo nặng chạy ra cửa rút là cứu tinh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC ĐỔI GIÁP",
+        "title": "GIÁP VỠ -> ĐỔI GIÁP XÁC ĐỊCH!",
+        "sub": "Giáp vỡ 0 độ bền không chắn được đạn — lột ngay giáp địch mặc!",
+        "color": "#ff1744"
+      },
+      "narration": "Giáp vỡ về không là vô tác dụng, hạ xong địch nhớ đổi liền giáp nguyên của họ mặc vào."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THÓI QUEN PRO",
+        "title": "CẮN THUỐC -> THẢ BALO -> ĐẨY!",
+        "sub": "Đúng 3 giây chuẩn bị giúp tỷ lệ thắng giao tranh tăng vọt!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chỉ ba giây chuẩn bị: cắn giảm đau, thả balo góc kín rồi đẩy là bạn lợi thế tuyệt đối."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐẤU SÚNG NHẸ NHƯ BAY!",
+        "color": "#00e676"
+      },
+      "narration": "Áp dụng ngay mẹo thả balo này, bạn sẽ thấy mình thắng nhiều pha solo một cân ba hơn hẳn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN ĐÃ BIẾT CHƯA?",
+        "title": "HAY QUÊN NHẶT LẠI BALO?!",
+        "sub": "Bắn xong nhớ quay lại lấy balo kẻo chạy rút tay không nhé!",
+        "color": "#ffe600"
+      },
+      "narration": "Bắn thắng xong nhớ quay lại nhặt balo nhé, nhiều anh em quên chạy thẳng ra cửa rút luôn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TIẾP THEO",
+        "title": "COMMENT MẸO BẠN CẦN!",
+        "sub": "Bạn muốn xem mẹo nào nữa trong Operations? Comment ngay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn muốn mình làm thêm bí kíp gì cho chế độ Operations? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo cao thủ 60 FPS mỗi ngày!"
+    }
+  ]
+}
