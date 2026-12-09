@@ -1,0 +1,203 @@
+{
+  "id": "mil_d17_xm7_68mm_smart_optic_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "FUTURE SOLDIER • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v3/dv3_05.jpg",
+    "kicker": "U.S. ARMY INFANTRY • 2026",
+    "line1": "NEW 6.8MM XM7",
+    "line2": "+ AIMBOT SCOPE?!",
+    "cta": "REPLACING THE M4 CARBINE!",
+    "sub": "80,000 PSI ARMOR-PIERCER • LASER BALLISTICS • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "U.S. Army's New XM7 6.8mm Rifle & Smart Optic (2026): Why It's Replacing The Iconic M4!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside the U.S. Army's Next Generation Squad Weapon (NGSW) in 2026: How the 6.8mm XM7 rifle, 80,000-PSI hybrid-case ammo, and laser-calculating XM157 smart optic punch through modern body armor at 600+ meters. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#xm7",
+    "#militarytech",
+    "#infantry",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "END OF AN ERA",
+        "title": "GOODBYE 5.56MM M4 CARBINE!",
+        "sub": "After 60 years, the U.S. Army is fielding a brand-new caliber!",
+        "color": "#ff1744"
+      },
+      "narration": "After sixty years of 5.56-millimeter rifles, the U.S. Army is switching front-line troops to the 6.8mm XM7."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. ARMOR PIERCER",
+        "name": "80,000 PSI 6.8x51mm Hybrid Ammo",
+        "fx": "Steel-brass case punches through modern armor at 600 meters!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Its secret is a steel-and-brass hybrid cartridge firing at eighty thousand PSI to pierce modern body armor."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. SMART OPTIC",
+        "name": "XM157 Laser Ballistic Computer",
+        "fx": "Measures distance, wind & angle — places a glowing dot right on target!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Mounted on top sits the XM157 smart optic: press one button and a glowing dot shows exact bullet drop."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_05.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. SUPPRESSED STANDARD",
+        "name": "Every Soldier Gets A Flow-Through Suppressor",
+        "fx": "Cuts muzzle flash, sound & recoil for entire rifle squads!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Every single XM7 ships with a standard suppressor, hiding flash and letting squads hear commands clearly."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SQUAD MACHINE GUN",
+        "title": "XM250 BELT-FED PARTNER!",
+        "sub": "Same 6.8mm round, lighter than the M249 SAW with 2x punch!",
+        "color": "#ff1744"
+      },
+      "narration": "Right beside it rolls the XM250 automatic rifle — lighter than the old SAW with double the stopping power."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "101ST AIRBORNE FIELDED",
+        "title": "IN SOLDIERS' HANDS NOW!",
+        "sub": "101st Airborne & 75th Rangers already training live with XM7s",
+        "color": "#00e676"
+      },
+      "narration": "Units like the 101st Airborne are already fielding and testing the XM7 on live ranges in 2026."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_07.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG DEBATE",
+        "title": "HEAVIER RIFLE — FEWER ROUNDS!",
+        "sub": "20-round mags vs 30-round M4 mags — power vs volume of fire",
+        "color": "#ffe600"
+      },
+      "narration": "The big debate among veterans: heavier 20-round mags versus the lighter 30-round M4 carbine."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_08.mp4",
+      "clip_offset": 1.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NIGHT VISION LINK",
+        "title": "SYNCS STRAIGHT TO IVAS GOGGLES!",
+        "sub": "Soldiers can aim around corners without exposing their heads!",
+        "color": "#00e5ff"
+      },
+      "narration": "Wired to night-vision goggles, the optic even lets soldiers aim around corners safely."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "NEXT-GEN INFANTRY OVERMATCH!",
+        "color": "#00e676"
+      },
+      "narration": "Longer range, smarter optics, and armor-piercing punch — built to outrange every rival rifle."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT?",
+        "title": "NEW 6.8MM XM7 OR CLASSIC M4?",
+        "sub": "Which rifle would you carry into combat? Comment below!",
+        "color": "#ffe600"
+      },
+      "narration": "Which rifle would you trust in combat: the new 6.8mm XM7 or the classic M4?"
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT ARMY GEAR",
+        "title": "WANT JAVELIN VS TOW-2B NEXT?",
+        "sub": "Comment JAVELIN for our next 60 FPS anti-tank breakdown!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment JAVELIN if you want Javelin versus TOW-2B anti-tank tech next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army weapons and future soldier tech!"
+    }
+  ]
+}
