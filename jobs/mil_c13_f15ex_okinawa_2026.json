@@ -1,0 +1,189 @@
+{
+  "id": "mil_c13_f15ex_okinawa_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "BREAKING PACIFIC • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v2/cv2_04.jpg",
+    "kicker": "BREAKING PACIFIC • 2026",
+    "line1": "F-15EX EAGLE II",
+    "line2": "ARRIVES IN OKINAWA!",
+    "cta": "12 MISSILES • MACH 2.5!",
+    "sub": "KADENA AIR BASE • HYPERSONIC RACKS • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "F-15EX Eagle II Deploys To Okinawa (2026): Why This 12-Missile Mach 2.5 Beast Changes The Pacific!",
+  "niche": "us_military_global_news",
+  "description": "Breaking 2026 Pacific Defense Update: The U.S. Air Force permanently deploys its first F-15EX Eagle II heavy fighters to Kadena Air Base, Okinawa — bringing Mach 2.5 speed, 12+ air-to-air missiles, and massive hypersonic payload capacity to the First Island Chain. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#f15ex",
+    "#okinawa",
+    "#usaf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BREAKING PACIFIC 2026",
+        "title": "F-15EX LANDS AT KADENA!",
+        "sub": "First permanent F-15EX Eagle II jets arrive in Okinawa, Japan",
+        "color": "#ff1744"
+      },
+      "narration": "Breaking Pacific update: America's newest heavy fighter, the F-15EX Eagle II, just arrived in Okinawa."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. MISSILE TRUCK",
+        "name": "12 Air-To-Air Missiles Per Jet!",
+        "fx": "Carries triple the missiles of an F-35 stealth bay!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Why does it matter? One F-15EX hauls twelve air-to-air missiles — triple an F-35's internal load."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. PURE SPEED",
+        "name": "Mach 2.5 Twin-Engine Sprint",
+        "fx": "Scrambles to intercept threats across the Pacific in minutes!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "With twin GE engines pushing Mach two-point-five, it scrambles across the East China Sea fast."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. HYPERSONIC READY",
+        "name": "29,500 LBS Heavy Payload Capacity",
+        "fx": "Carries oversized hypersonic missiles too big for stealth bays!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Its reinforced centerline station carries giant hypersonic weapons no stealth jet can fit inside."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_06.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DIGITAL BEAST",
+        "title": "EPAWSS ELECTRONIC SHIELD!",
+        "sub": "New jammer suite blinds hostile radars & missiles automatically",
+        "color": "#ff1744"
+      },
+      "narration": "Inside sits the new EPAWSS electronic warfare suite, blinding enemy radars and tracking threats 360 degrees."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DEADLY TEAMWORK",
+        "title": "F-35 SPOTS — F-15EX FIRES!",
+        "sub": "Stealth jets sneak forward & call in 12-missile volleys!",
+        "color": "#00e5ff"
+      },
+      "narration": "Paired with stealth F-35s sneaking ahead, the F-15EX acts as a supersonic flying missile magazine."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_02.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNDEFEATED LEGACY",
+        "title": "104-0 COMBAT RECORD!",
+        "sub": "The F-15 family has never lost a single air-to-air dogfight",
+        "color": "#ffe600"
+      },
+      "narration": "It builds on the legendary Eagle airframe — undefeated at one hundred four air victories to zero."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "20,000-HOUR FRAME",
+        "title": "BUILT TO FLY UNTIL 2060!",
+        "sub": "36 brand-new F-15EX jets replacing aging Eagles at Kadena",
+        "color": "#00e676"
+      },
+      "narration": "Thirty-six new Eagle Twos are transforming Kadena Air Base into a twenty-first-century Pacific fortress."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "KING OF SPEED & PAYLOAD!",
+        "color": "#ffe600"
+      },
+      "narration": "Stealth opens the door — and the F-15EX brings twelve missiles to finish the fight."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK?",
+        "title": "F-15EX OR F-35A?!",
+        "sub": "Raw speed & 12 missiles vs invisible stealth? Comment below!",
+        "color": "#00e5ff"
+      },
+      "narration": "Which jet would you rather fly: the Mach 2.5 F-15EX or the stealth F-35?"
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS breaking Pacific and defense intel!"
+    }
+  ]
+}
