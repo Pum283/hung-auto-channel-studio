@@ -1,0 +1,232 @@
+{
+  "id": "mil_c8_f35_vs_su57_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "STEALTH SHOWDOWN • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool/c3_03.jpg",
+    "kicker": "5TH-GEN SHOWDOWN • 2026",
+    "line1": "F-35 VS SU-57:",
+    "line2": "WHO SHOOTS FIRST?!",
+    "cta": "1,100+ JETS VS ~30 JETS!",
+    "sub": "REAL STEALTH • SENSOR FUSION • PRODUCTION MATH • 60 FPS",
+    "bang": "?!"
+  },
+  "title": "F-35 Lightning II vs Su-57 Felon (2026): Real Numbers Behind The Stealth Battle!",
+  "niche": "us_military_weapon_versus",
+  "description": "2026 5th-Generation Fighter Comparison: F-35 Lightning II vs Su-57 Felon — comparing stealth radar cross-section, sensor fusion, fleet production numbers (1,100+ vs ~30), and beyond-visual-range combat. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#f35",
+    "#su57",
+    "#fighterjet",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "5TH-GEN SHOWDOWN",
+        "title": "F-35 VS SU-57 IN 2026!",
+        "sub": "Why air-show tricks do not win real stealth wars",
+        "color": "#ff1744"
+      },
+      "narration": "Everyone argues F-35 versus Su-57 — but real 2026 combat numbers end the debate fast."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ROUND 1: STEALTH",
+        "title": "GOLF BALL VS GARAGE!",
+        "sub": "F-35's all-aspect stealth hides from radar miles closer",
+        "color": "#00e5ff"
+      },
+      "narration": "Round one, stealth: the F-35 was engineered from day one for ultra-low radar signature."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. SENSORS",
+        "name": "AN/APG-81 AESA + 360° DAS",
+        "fx": "F-35 sees through its own floor & tracks missiles 360°!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Its 360-degree infrared sensors let pilots see straight through the jet floor."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. FLEET SCALE",
+        "name": "1,100+ F-35s vs ~30 Su-57s",
+        "fx": "20+ allied nations flying F-35s worldwide in 2026!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Round two, production: over eleven hundred F-35s fly globally versus roughly thirty Su-57s."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. KINEMATICS",
+        "name": "Su-57 Wins Air-Show Turns",
+        "fx": "Thrust vectoring shines up close — if it survives BVR!",
+        "color": "#ff1744",
+        "stat_pct": 88
+      },
+      "narration": "Yes, the Su-57 is faster and more agile in close dogfights — if it ever gets close."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BVR KILL CHAIN",
+        "name": "Networked AIM-120D & AIM-260",
+        "fx": "F-35 fires from 100+ miles without turning radar on!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "In real war, F-35s fire long-range missiles from over one hundred miles away silently."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED NETWORK",
+        "title": "NEVER FIGHTS ALONE!",
+        "sub": "F-35 feeds live targets to NATO F-16s, Hornets & ships",
+        "color": "#00e676"
+      },
+      "narration": "Even deadlier, one F-35 turns every nearby NATO jet and warship into a sniper."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBAT PROVEN",
+        "title": "1 MILLION FLIGHT HOURS!",
+        "sub": "Real combat sorties vs cautious standoff launches",
+        "color": "#ffe600"
+      },
+      "narration": "The F-35 fleet has logged nearly one million flight hours in real operations."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL LOGISTICS",
+        "title": "TANKERS + BASES!",
+        "sub": "Backed by the largest aerial refueling fleet on Earth",
+        "color": "#00e5ff"
+      },
+      "narration": "Backed by hundreds of tankers, F-35s project power across every ocean."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AT SEA TOO",
+        "title": "CARRIER F-35B & F-35C!",
+        "sub": "Launches from supercarriers & small assault ships",
+        "color": "#ff1744"
+      },
+      "narration": "Unlike the Su-57, F-35s also launch straight off aircraft carriers worldwide."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "STEALTH + SCALE WINS!",
+        "color": "#00e676"
+      },
+      "narration": "Air-show flips win TikTok clips — stealth, sensors, and numbers win air wars."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FINAL SCORE",
+        "title": "F-35 TAKES BVR WAR!",
+        "sub": "First look, first shot, first kill at 100+ miles",
+        "color": "#ffe600"
+      },
+      "narration": "When you never see what locked you from a hundred miles out, agility cannot save you."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT?",
+        "title": "F-35 OR SU-57?!",
+        "sub": "Who wins a real 2026 air battle? Drop your take!",
+        "color": "#00e5ff"
+      },
+      "narration": "Who wins a real 2026 air battle: F-35 or Su-57? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS military showdowns and defense intel!"
+    }
+  ]
+}
