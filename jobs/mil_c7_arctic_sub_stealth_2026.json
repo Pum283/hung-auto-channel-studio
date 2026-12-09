@@ -1,0 +1,232 @@
+{
+  "id": "mil_c7_arctic_sub_stealth_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "ARCTIC FRONTLINE • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool/c4_04.jpg",
+    "kicker": "HIGH NORTH ALERT • 2026",
+    "line1": "ARCTIC ICE WAR",
+    "line2": "HEATS UP IN 2026!",
+    "cta": "NUCLEAR SUBS + F-22 ALASKA",
+    "sub": "BEAUFORT SEA ICEX • RED FLAG-ALASKA • B-2 SPIRIT • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "Arctic Frontline 2026: U.S. Nuclear Submarines & F-22 Raptors Lock Down The High North!",
+  "niche": "us_military_defense_news",
+  "description": "Global Strategic Update: Why the melting Arctic Circle is becoming 2026's hottest military frontier — with U.S. Virginia-class nuclear submarines breaking polar ice and F-22 Raptors patrolling out of Alaska. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#arctic",
+    "#f22raptor",
+    "#submarine",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool/c4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "HIGH NORTH ALERT",
+        "title": "THE ARCTIC FRONTIER!",
+        "sub": "Melting polar routes opened a brand-new military theater",
+        "color": "#00e5ff"
+      },
+      "narration": "Melting polar ice has turned the Arctic into the fastest-heating military frontier of 2026."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALASKA SHIELD",
+        "title": "F-22 RAPTORS ON GUARD!",
+        "sub": "5th-gen stealth interceptors stationed at JBER Alaska",
+        "color": "#ffe600"
+      },
+      "narration": "Stationed in Alaska, F-22 Raptors stand twenty-four-seven watch over northern air approaches."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. UNDER ICE",
+        "name": "ICEX Nuclear Sub Operations",
+        "fx": "U.S. subs break straight through thick Arctic ice!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Beneath the frozen sea, U.S. nuclear submarines surface straight through thick Arctic ice."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. INTERCEPT",
+        "name": "NORAD Quick-Reaction Stealth",
+        "fx": "F-22s launch in rain & snow within minutes!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "In freezing rain and snow, NORAD Raptors scramble within minutes to shadow intruders."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. PACIFIC LINK",
+        "name": "Virginia-Class Fast Attack",
+        "fx": "Patrols both Arctic chokepoints & Indo-Pacific!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Virginia-class attack subs guard both the Bering Strait and deep Pacific corridors."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. POLAR STRIKE",
+        "name": "B-2 Spirit Over-The-Pole",
+        "fx": "Shortest strike route on Earth crosses the North Pole!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Remember geography: the shortest global bomber corridor crosses right over the North Pole."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ENDLESS RANGE",
+        "title": "ARCTIC REFUELING!",
+        "sub": "KC-135 tankers keep bombers & fighters aloft for days",
+        "color": "#00e5ff"
+      },
+      "narration": "Aerial tankers turn frozen airspace into an unstoppable long-range highway."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "B-52H PATROLS",
+        "title": "NORTHERN DETERRENCE!",
+        "sub": "Heavy bombers linking Alaska, Greenland & Europe",
+        "color": "#ffe600"
+      },
+      "narration": "B-52Hs regularly bridge Alaska, Greenland, and NATO bases in Europe."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED ARCTIC",
+        "title": "F-35A POLAR RING!",
+        "sub": "U.S., Norway, Finland & Canada flying F-35s together",
+        "color": "#00e676"
+      },
+      "narration": "Now Norway, Finland, Canada, and the U.S. all fly F-35s across the Arctic Circle."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNDERSEA CABLES",
+        "title": "GUARDING THE SEABED!",
+        "sub": "Protecting vital internet & power links under the sea",
+        "color": "#ff1744"
+      },
+      "narration": "Allied subs also guard critical seabed cables connecting Europe and North America."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "HIGH NORTH LOCKDOWN!",
+        "color": "#00e5ff"
+      },
+      "narration": "Whoever controls the Arctic ice controls the shortest bridge between continents."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 REALITY",
+        "title": "ICEBREAKERS + STEALTH!",
+        "sub": "Arctic dominance requires subs, stealth & NATO unity",
+        "color": "#ffe600"
+      },
+      "narration": "Combining nuclear subs and 5th-gen stealth keeps the High North locked down."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE?",
+        "title": "NEXT FLASHPOINT?",
+        "sub": "Will the Arctic become the #1 strategic zone by 2030?",
+        "color": "#00e676"
+      },
+      "narration": "Will the Arctic become the world's biggest strategic flashpoint? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified global military briefings in 60 FPS!"
+    }
+  ]
+}
