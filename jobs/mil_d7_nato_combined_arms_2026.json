@@ -1,0 +1,232 @@
+{
+  "id": "mil_d7_nato_combined_arms_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "COMBINED ARMS • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool/d3_03.jpg",
+    "kicker": "NATO STEEL FIST • 2026",
+    "line1": "HOW U.S. ARMY",
+    "line2": "BREAKS DEFENSES!",
+    "cta": "ABRAMS + APACHE + PALADIN 155MM",
+    "sub": "COMBINED-ARMS SHOCKWAVE • POLAND • LATVIA • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "NATO Steel Fist 2026: How Abrams, Apache & Paladin 155mm Crush Fortified Lines!",
+  "niche": "us_army_defense_tech",
+  "description": "U.S. Army Doctrine Briefing: Why single weapons fail in modern war — and how U.S. Army combined-arms teams synchronize M1A2 Abrams, AH-64E Apaches, M109A7 Paladins, and M777 howitzers to shatter fortified lines. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#combinedarms",
+    "#abrams",
+    "#apache",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool/d2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY DOCTRINE",
+        "title": "COMBINED-ARMS SHOCK!",
+        "sub": "Why tanks, choppers & 155mm strike as one fist",
+        "color": "#00e676"
+      },
+      "narration": "In modern warfare, lone tanks die fast — combined-arms teams break entire fronts."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHASE 1: PREPARE",
+        "title": "155MM ARTILLERY FIRST!",
+        "sub": "M777 & Paladin shells blind enemy radars & trenches",
+        "color": "#ff1744"
+      },
+      "narration": "Phase one: M777 and Paladin howitzers pound enemy radars and anti-tank nests first."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. SKY HUNTERS",
+        "name": "AH-64E Apache Overwatch",
+        "fx": "Destroys enemy armor before ground forces arrive!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Phase two: AH-64E Apaches sweep ahead, sniping hostile tanks from seven miles out."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. THE HAMMER",
+        "name": "M1A2 SEPv3 Abrams Wedge",
+        "fx": "73 tons of armor punching straight through lines!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Phase three: M1A2 Abrams tanks punch straight through smoke at forty miles an hour."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. ROLLING THUNDER",
+        "name": "M109A7 Paladin Support",
+        "fx": "Tracked 155mm keeps pace right behind the armor!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Tracked Paladins roll right behind, shifting fire every time defenders pop up."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. AIR-GROUND LINK",
+        "name": "Live Digital Target Sharing",
+        "fx": "Choppers, tanks & guns share 1 live battlefield map!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Every tank, chopper, and howitzer shares one live digital target map."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NATO UNITY",
+        "title": "ALLIED ARMOR DRILLS!",
+        "sub": "U.S., Polish & Baltic brigades training together 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Across Poland, Latvia, and Bulgaria, NATO brigades drill this choreography nonstop."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LOGISTICS WINS",
+        "title": "ARMORED AMMO FLOW!",
+        "sub": "Relentless resupply keeps guns firing day & night",
+        "color": "#ffe600"
+      },
+      "narration": "Armored resupply carriers keep 155-millimeter shells flowing without pause."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COASTAL TO LAND",
+        "title": "MULTI-THEATER READY!",
+        "sub": "Same doctrine works in Europe and the Indo-Pacific",
+        "color": "#00e676"
+      },
+      "narration": "From European forests to Pacific islands, combined arms scales anywhere."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW MASTERY",
+        "title": "SPEED + PRECISION!",
+        "sub": "Trained crews lock & fire on the move in seconds",
+        "color": "#ff1744"
+      },
+      "narration": "Elite tanker crews engage targets on the move in under five seconds."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "UNSTOPPABLE FIST!",
+        "color": "#00e676"
+      },
+      "narration": "That is why no single gadget replaces synchronized combined-arms power."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 EDGE",
+        "title": "STEEL + SENSORS!",
+        "sub": "Heavy armor backed by drones, radar & precision fire",
+        "color": "#ffe600"
+      },
+      "narration": "Heavy steel fused with live sensors remains the ultimate ground-war hammer."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d3_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK?",
+        "title": "MOST VITAL PIECE?",
+        "sub": "Abrams, Apache, or 155mm Paladin? Comment below!",
+        "color": "#00e5ff"
+      },
+      "narration": "Which piece matters most: Abrams, Apache, or Paladin? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily verified U.S. Army briefings in 60 FPS!"
+    }
+  ]
+}
