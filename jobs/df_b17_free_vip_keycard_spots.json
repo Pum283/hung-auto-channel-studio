@@ -1,0 +1,203 @@
+{
+  "id": "df_b17_free_vip_keycard_spots",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SĂN THẺ VIP • CHUỘT",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_03.jpg",
+    "kicker": "BÍ KÍP LÀM GIÀU • ZERO DAM",
+    "line1": "5 CHỖ NHẶT THẺ VIP",
+    "line2": "2 TRIỆU MIỄN PHÍ!",
+    "cta": "KHÔNG CẦN MUA CHỢ ĐEN!",
+    "sub": "ÁO KHOÁC • BÀN LÀM VIỆC • XÁC BOT • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "5 Chỗ Nhặt Thẻ Khóa Phòng VIP 2 Triệu Miễn Phí Trong Zero Dam Delta Force Ít Ai Kiểm Tra!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Đừng tốn cả triệu mua thẻ khóa phòng VIP trên chợ đen! Xem ngay 5 vị trí cực hay rơi thẻ khóa vàng và đỏ miễn phí trong bản đồ Zero Dam mà 80% người chơi thường bỏ qua!\n\n#pithichlamchuot #deltaforce #thekhoavip #zerodam #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#thekhoavip",
+    "#zerodam",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "MỎ VÀNG BỊ BỎ QUÊN",
+        "title": "THẺ VIP 2 TRIỆU NẰM ĐẦY MAP!",
+        "sub": "80% người chơi chạy thẳng vào két mà bỏ qua 5 chỗ rơi thẻ này!",
+        "color": "#00e676"
+      },
+      "narration": "Bạn có biết hàng đống thẻ khóa phòng VIP giá hai triệu nằm ngay trên đường mà ai cũng chạy lướt qua?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "VỊ TRÍ #1: ÁO KHOÁC",
+        "name": "Mọi Chiếc Áo Khoác Treo Tường!",
+        "fx": "Tỷ lệ rơi thẻ khóa phòng VIP cao nhất toàn bản đồ Zero Dam!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Vị trí một: đừng bao giờ bỏ qua bất kỳ chiếc áo khoác treo tường nào, tỷ lệ ra thẻ cực cao."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "VỊ TRÍ #2: BÀN GỖ",
+        "name": "Mặt Bàn Văn Phòng Tòa Admin & Trạm Biến Áp",
+        "fx": "Thẻ khóa hay đặt trơ trọi ngay trên mặt bàn — nhìn kỹ góc tối!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Vị trí hai: soi kỹ mặt bàn gỗ ở trạm biến áp và tòa Admin, thẻ hay nằm lộ thiên ngay đó."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "VỊ TRÍ #3: TỦ HỒ SƠ",
+        "name": "Các Ngăn Kéo Tủ Tài Liệu Văn Phòng",
+        "fx": "Mở nhanh 3 giây — cực hay ra chìa khóa + vật phẩm tình báo!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Vị trí ba: kéo hết các ngăn tủ hồ sơ văn phòng, vừa nhanh vừa hay rơi thẻ và đồ vàng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VỊ TRÍ #4: TÚI BOT ĐẶC BIỆT",
+        "title": "ĐỪNG BỎ QUA XÁC BOT KHIÊN & SÚNG MÁY!",
+        "sub": "Bot tinh anh hay giữ thẻ khóa & đạn xịn ngay trong túi áo!",
+        "color": "#ff1744"
+      },
+      "narration": "Vị trí bốn: hạ xong bot tinh anh nhớ lục túi áo, cực kỳ hay giữ thẻ khóa xịn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VỊ TRÍ #5: THÙNG ĐỒ NHỎ",
+        "title": "HỘP DỤNG CỤ & CẶP TÀI LIỆU!",
+        "sub": "Nhiều đội giáp T6 chê không mở — để dành trọn cho dân chuột!",
+        "color": "#ffe600"
+      },
+      "narration": "Vị trí năm: cặp tài liệu nhỏ ít người thèm mở lại hay giấu thẻ phòng VIP nhất."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC VÀNG KHI NHẶT",
+        "title": "NHÉT THẲNG VÀO SAFE BOX!",
+        "sub": "Thẻ khóa chỉ chiếm 1 ô — cất vào hòm bảo vệ ngay lập tức!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhặt được thẻ chỉ tốn đúng một ô, kéo thẳng vào hòm bảo vệ trong nửa giây."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NÊN DÙNG HAY BÁN?",
+        "title": "THẺ ĐỎ BÁN LỜI NGAY 2 TRIỆU!",
+        "sub": "Mới chơi ít vốn cứ bán lấy tiền mặt mua đồ cho chắc ăn!",
+        "color": "#00e676"
+      },
+      "narration": "Nếu đang thiếu vốn cứ đem thẻ đỏ lên sàn bán thẳng lấy hai triệu tiêu cho sướng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GIÀU NHANH KHÔNG CẦN ĐẤU SÚNG!",
+        "color": "#ffe600"
+      },
+      "narration": "Chỉ cần chịu khó lục kỹ năm chỗ này, mỗi tối bạn ôm về vài triệu là chuyện thường."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHOE CHIẾN TÍCH",
+        "title": "THẺ ĐẮT NHẤT BẠN TỪNG NHẶT?",
+        "sub": "Comment tên chiếc thẻ khóa đắt nhất bạn từng nhặt ở Zero Dam!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chiếc thẻ khóa đắt nhất bạn từng nhặt miễn phí ở Zero Dam là gì? Comment khoe ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TIẾP THEO",
+        "title": "5 CHỖ RƠI THẺ LAYALI GROVE?",
+        "sub": "Comment LAYALI nếu bạn muốn xem tiếp bản đồ thứ hai!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn xem thêm năm chỗ nhặt thẻ VIP miễn phí ở Layali Grove thì comment ngay nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học bí kíp cày tiền 60 FPS mỗi ngày!"
+    }
+  ]
+}
