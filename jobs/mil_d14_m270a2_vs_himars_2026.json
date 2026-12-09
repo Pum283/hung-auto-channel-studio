@@ -1,0 +1,203 @@
+{
+  "id": "mil_d14_m270a2_vs_himars_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ROCKET ARTILLERY • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v3/dv3_05.jpg",
+    "kicker": "U.S. ARMY ARTILLERY • 2026",
+    "line1": "M270A2 MLRS VS",
+    "line2": "HIMARS: DOUBLE FIREPOWER!",
+    "cta": "12 ROCKETS • 300+ MILE PRSM!",
+    "sub": "ARMORED TRACKS • MUD & SNOW PROOF • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "M270A2 MLRS vs HIMARS (2026): Why This Tracked 12-Rocket Beast Still Rules Mud & Snow!",
+  "niche": "us_army_weapons_tech",
+  "description": "2026 U.S. Army Rocket Artillery Comparison: Upgraded M270A2 MLRS vs M142 HIMARS — double the rocket pods (12 GMLRS or 4 Precision Strike Missiles), armored tracks for deep mud and snow, and 300+ mile PrSM range. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#m270",
+    "#himars",
+    "#artillery",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "HEAVYWEIGHT BIG BROTHER",
+        "title": "DOUBLE THE HIMARS FIREPOWER!",
+        "sub": "Everyone knows HIMARS — meet its armored tracked big brother!",
+        "color": "#ff1744"
+      },
+      "narration": "Everyone knows HIMARS — but meet the armored tracked beast carrying double its rockets: the M270A2."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. TWIN PODS",
+        "name": "12 GMLRS Rockets Or 4 PrSM Missiles!",
+        "fx": "Wipes out an entire grid square in one 60-second salvo!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "While HIMARS carries six rockets, the M270A2 packs twelve GPS-guided rockets in twin pods."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. 2026 UPGRADE",
+        "name": "New 600HP Engine + Armored Cab",
+        "fx": "Climbs deep European mud & Arctic snow where wheels sink!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Built on Bradley tracks with a new six-hundred-horsepower engine, it plows through mud where trucks bog down."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. LONG-RANGE KILLER",
+        "name": "Precision Strike Missile (310+ Miles)",
+        "fx": "Fires 4 hypersonic-class PrSM missiles per launcher!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Its new digital fire-control launches four Precision Strike Missiles over three hundred miles away."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY KEEP BOTH?",
+        "title": "HIMARS FLIES — M270 SMASHES!",
+        "sub": "HIMARS fits on C-130s for islands; M270 backs Abrams in Europe!",
+        "color": "#ffe600"
+      },
+      "narration": "HIMARS hops Pacific islands on C-130s, while M270 rolls right beside Abrams tanks across Europe."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SHOOT AND SCOOT",
+        "title": "GONE IN 90 SECONDS!",
+        "sub": "Fires 12 precision rounds & relocates before counter-radar locks",
+        "color": "#ff1744"
+      },
+      "narration": "It empties twelve precision rockets and vanishes before enemy counter-battery radar even locks on."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NATO LIVE FIRE 2026",
+        "title": "GRAFENWOEHR THUNDER!",
+        "sub": "U.S. & NATO artillery brigades proving live precision in Germany",
+        "color": "#00e676"
+      },
+      "narration": "In 2026 live-fire drills across Germany, M270A2 crews proved lethal accuracy under full jamming."
+    },
+    {
+      "source_clip": "assets/military/d_pool/d4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SELF-LOADING CRANE",
+        "title": "RELOADS IN 5 MINUTES!",
+        "sub": "Built-in boom swaps entire 12-rocket pods without extra trucks",
+        "color": "#00e5ff"
+      },
+      "narration": "Its built-in crane swaps entire empty pods for fresh ones in under five minutes."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_05.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "KING OF BATTLEFIELD STEEL!",
+        "color": "#00e676"
+      },
+      "narration": "Double the punch, armored tracks, and three-hundred-mile reach — the M270A2 is unstoppable."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2050 SERVICE LIFE",
+        "title": "UPGRADED FOR 25 MORE YEARS!",
+        "sub": "385+ U.S. & allied M270s converting to A2 standard right now",
+        "color": "#ffe600"
+      },
+      "narration": "Hundreds of allied M270 launchers are upgrading to the A2 standard to serve past 2050."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK?",
+        "title": "M270A2 OR HIMARS?!",
+        "sub": "Tracked double-firepower vs wheeled speed? Comment below!",
+        "color": "#00e5ff"
+      },
+      "narration": "Which rocket artillery rules: tracked M270A2 or wheeled HIMARS? Comment below."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army artillery and combat tech!"
+    }
+  ]
+}
