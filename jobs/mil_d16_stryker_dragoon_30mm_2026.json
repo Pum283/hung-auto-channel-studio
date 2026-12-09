@@ -1,0 +1,203 @@
+{
+  "id": "mil_d16_stryker_dragoon_30mm_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "WHEELED ARMOR • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v3/dv3_05.jpg",
+    "kicker": "U.S. ARMY CAVALRY • 2026",
+    "line1": "60-MPH 30MM",
+    "line2": "WHEELED BEAST!",
+    "cta": "STRYKER DRAGOON + JAVELIN!",
+    "sub": "8x8 HIGH-SPEED ARMOR • NATO FRONT LINE • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "U.S. Army Stryker Dragoon 30mm (2026): Why This 60-MPH 8x8 Beast Rules NATO's Eastern Front!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside the U.S. Army's Upgraded Stryker Dragoon (ICVD) in 2026: Combining 60-mph 8x8 highway speed, an unmanned 30mm Bushmaster II autocannon, and Javelin anti-tank missiles to outflank heavy armored formations across Europe. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#stryker",
+    "#nato",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "60-MPH CAVALRY",
+        "title": "FASTER THAN ANY TANK ON EARTH!",
+        "sub": "8x8 Stryker Dragoon races 300 miles down highways without trailers!",
+        "color": "#00e676"
+      },
+      "narration": "While heavy tanks wait for flatbed trucks, the 30-millimeter Stryker Dragoon races sixty miles per hour straight to the front."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. UNMANNED TURRET",
+        "name": "30mm XM813 Bushmaster II Cannon",
+        "fx": "Shreds enemy armored vehicles & helicopters from 2 miles away!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Up top sits an unmanned 30-millimeter autocannon that punches through rival armored vehicles two miles out."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TANK KILLER POD",
+        "name": "CROWS-J Javelin Missile Launcher",
+        "fx": "Fires fire-and-forget top-attack Javelins right from inside armor!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Add the Javelin missile pod and crews can knock out main battle tanks without opening a hatch."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_05.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. SURVIVABILITY",
+        "name": "Double-V Blast Hull + Run-Flat Tires",
+        "fx": "Deflects landmines & keeps rolling even with shredded tires!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Its double-V hull deflects mine blasts while central tire inflation keeps all eight wheels rolling."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "9-SOLDIER SQUAD",
+        "title": "FAST INFANTRY DELIVERY!",
+        "sub": "Drops a full 9-man infantry squad quietly right onto enemy flanks",
+        "color": "#00e676"
+      },
+      "narration": "Quiet rubber tires let it sneak nine armed soldiers onto enemy flanks before defenders hear engines."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NATO EASTERN FLANK",
+        "title": "2ND CAVALRY IN GERMANY!",
+        "sub": "Patrolling Poland, Lithuania & Romania ready to respond in hours",
+        "color": "#ffe600"
+      },
+      "narration": "Across Germany and Eastern Europe, Second Cavalry Dragoons deter threats with pure road speed."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_05.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MODULAR FAMILY",
+        "title": "1 CHASSIS — 10 COMBAT ROLES!",
+        "sub": "30mm cannon, 50kW laser, mortar carrier & medical evac on 1 hull",
+        "color": "#00e5ff"
+      },
+      "narration": "From 30-millimeter cannons to 50-kilowatt anti-drone lasers, one Stryker chassis does ten jobs."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_06.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AIR-DROPPABLE",
+        "title": "FITS INSIDE C-130 & C-17!",
+        "sub": "Flies straight into forward combat strips ready to roll off firing",
+        "color": "#ff1744"
+      },
+      "narration": "Light enough for C-130 and C-17 airlift, it rolls off the ramp combat-ready in minutes."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_02.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SPEED IS ARMOR IN 2026!",
+        "color": "#00e676"
+      },
+      "narration": "Speed, silence, 30-millimeter punch, and Javelins — that is modern wheeled cavalry."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_04.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHEELS VS TRACKS",
+        "title": "STRYKER 8X8 OR BRADLEY?!",
+        "sub": "Which U.S. Army troop carrier would you ride into combat?",
+        "color": "#ffe600"
+      },
+      "narration": "Which U.S. Army vehicle would you rather ride: wheeled Stryker or tracked Bradley?"
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_06.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT ARMY TECH",
+        "title": "WANT NEXT-GEN XM7 RIFLE?",
+        "sub": "Comment XM7 for our 60 FPS 6.8mm infantry weapon breakdown!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment XM7 if you want the new 6.8-millimeter Army rifle breakdown next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v3/dv3_03.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army cavalry and weapon tech!"
+    }
+  ]
+}
