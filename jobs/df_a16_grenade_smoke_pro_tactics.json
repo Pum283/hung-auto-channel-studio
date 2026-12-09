@@ -1,0 +1,203 @@
+{
+  "id": "df_a16_grenade_smoke_pro_tactics",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "MẸO CHIẾN THUẬT • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_01.jpg",
+    "kicker": "BÍ KÍP CAO THỦ • DELTA FORCE",
+    "line1": "3 MẸO NÉM KHÓI",
+    "line2": "& LỰU ĐẠN CHUẨN PRO!",
+    "cta": "THẮNG TRƯỚC KHI BẮN!",
+    "sub": "KHÓI 1 CHIỀU • NÉM NẢY TƯỜNG • CỨU TEAM 100% • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "3 Mẹo Ném Khói & Lựu Đạn Chuẩn Cao Thủ Delta Force: Thắng Giao Tranh Trước Khi Nổ Súng!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Khác biệt giữa người mới và cao thủ Delta Force nằm ở cách dùng lựu đạn và khói! Xem ngay 3 mẹo ném khói che mặt địch (không che chân mình), ném bom nảy tường và giả tiếng kéo chốt!\n\n#tricklordeltaforce #deltaforce #meodeltaforce #chienthuat #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#meodeltaforce",
+    "#chienthuat",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHÁC BIỆT CAO THỦ",
+        "title": "THẮNG TRƯỚC KHI NỔ SÚNG!",
+        "sub": "90% người mới ném khói sai chỗ làm hại chính cả đội!",
+        "color": "#ff1744"
+      },
+      "narration": "Chín mươi phần trăm người mới toàn ném khói ngay dưới chân mình — và đó là sai lầm chết người!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #1: NÉM KHÓI CHUẨN",
+        "name": "Ném Thẳng Vào Mặt Địch — Đừng Ném Chân Mình!",
+        "fx": "Bịt mù góc kê của sniper địch giúp đội bạn chạy qua cực rộng!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Mẹo một: luôn ném khói che thẳng tầm nhìn của địch thay vì ném ngay chân mình."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #2: BOM NẢY TƯỜNG",
+        "name": "Đập Cạnh Cửa Hoặc Trần Nhà!",
+        "fx": "Không cần thò mặt ra hành lang — bom tự nảy vào đúng góc núp!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Mẹo hai: tận dụng cạnh tường và khung cửa để ném lựu đạn nảy thẳng vào góc kín."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MẸO #3: GIẢ KÉO CHỐT",
+        "name": "Kéo Chốt Bom Rồi Cất Đi Để Ép Địch Chạy!",
+        "fx": "Địch nghe tiếng kéo chốt sẽ cuống cuồng chạy ra đúng tâm ngắm!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Mẹo ba: kéo chốt tạo tiếng động ép kẻ địch hoảng loạn chạy ra ngay trước nòng súng bạn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CỨU ĐỒNG ĐỘI",
+        "title": "KHÓI TRƯỚC — KÉO SAU!",
+        "sub": "Đợi khói bung kín 2 giây rồi mới chạy ra cứu đồng đội!",
+        "color": "#00e676"
+      },
+      "narration": "Khi cứu đồng đội, nhớ đợi khói bung kín hai giây rồi hãy chạy ra để không ăn đạn tỉa."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHẮC CHẾ KHÓI",
+        "title": "LUÔN MANG KÍNH NHIỆT HOẶC LUNA!",
+        "sub": "Gặp đội ném khói, bật tên soi Luna bắn xuyên khói cực dễ!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngược lại, thấy địch ném khói cứ bắn mũi tên soi của Luna vào là thấy đỏ rực."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI TỰ BÓP",
+        "title": "CHẠY XUYÊN KHÓI KHÔNG QUÉT!",
+        "sub": "Người đi ra từ khói luôn bị lộ thân trước khi kịp thấy địch!",
+        "color": "#ffe600"
+      },
+      "narration": "Đừng bao giờ chạy thẳng xuyên qua làn khói vì kẻ đứng ngoài luôn thấy bạn trước."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TỐI ƯU BALO",
+        "title": "MANG ÍT NHẤT 2 KHÓI + 2 BOM!",
+        "sub": "Đừng tiếc vài ô balo — 2 quả khói cứu cả bộ đồ 2 triệu!",
+        "color": "#00e5ff"
+      },
+      "narration": "Luôn chừa chỗ mang ít nhất hai quả khói, nó cứu bộ đồ hai triệu của bạn hàng chục lần."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "BẬC THẦY CHIẾN THUẬT DF!",
+        "color": "#00e676"
+      },
+      "narration": "Dùng chuẩn lựu đạn và khói, bạn sẽ thắng giao tranh ngay cả khi súng yếu hơn địch."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN HAY DÙNG GÌ?",
+        "title": "KHÓI, BOM LỬA HAY FLASH?!",
+        "sub": "Comment món lựu đạn bạn thấy hữu ích nhất bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn thấy khói, bom lửa hay choáng quan trọng nhất trong Delta Force? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TIẾP THEO",
+        "title": "MUỐN XEM MẸO GÌ NỮA?",
+        "sub": "Comment chủ đề bạn muốn mình phân tích 60 FPS tiếp theo!",
+        "color": "#00e5ff"
+      },
+      "narration": "Muốn xem thêm bí kíp chiến thuật nào nữa thì comment ngay bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem mẹo cao thủ 60 FPS mỗi ngày!"
+    }
+  ]
+}
