@@ -1,0 +1,202 @@
+{
+  "id": "df_b16_day07_s12k_admin_sweeper",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 07/100 • SÚNG MẤT DẠY",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_03.jpg",
+    "kicker": "NGÀY 07/100 • SÚNG MẤT DẠY DF",
+    "line1": "S12K BĂNG TRỐNG:",
+    "line2": "QUÉT SẠCH TÒA ADMIN!",
+    "cta": "CODE CHUẨN Ở CUỐI VIDEO!",
+    "sub": "2 PHÁT BAY GIÁP T6 • KHÔNG CẦN NGẮM • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 07/100 Súng Mất Dạy Delta Force: S12K Shotgun Băng Trống Quét Sạch Tòa Admin Trong 2 Giây!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 Ngày 100 Cây Súng 'Mất Dạy' Trong Delta Force — Ngày 07/100: S12K Shotgun băng trống 24 viên kết hợp đạn Dragon's Breath / Flechette quét sạch tòa Admin trong 2 giây!\nCode súng chuẩn Operations: S12K Shotgun-Operations-6LAJJTS0FDH54579O7R16\n\n#pithichlamchuot #deltaforce #s12k #buildsungdeltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#s12k",
+    "#buildsungdeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+34%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 07/100 • SÚNG MẤT DẠY",
+        "title": "CƠN ÁC MỘNG CẦU THANG!",
+        "sub": "Cầm S12K đứng góc cửa tòa Admin thì đội giáp T6 cũng khóc!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày bảy trên một trăm súng mất dạy: khẩu shotgun S12K băng trống chuyên dọn sạch tòa Admin!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO CỰC MẤT DẠY?",
+        "title": "KHÔNG CẦN NGẮM — NHẤP LÀ BAY!",
+        "sub": "Vừa nhảy vừa xả liên thanh trong phòng hẹp đối thủ không kịp bắn!",
+        "color": "#00e676"
+      },
+      "narration": "Gặp địch trong nhà không cần mở ngắm, cứ giữ tâm giữa ngực nhấp liên tục ba phát là xong."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. BĂNG TRỐNG 24 VIÊN",
+        "name": "S12K 24-Round Drum Magazine",
+        "fx": "Xả liên tục không cần thay đạn — cân gọn cả đội 3 người!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Phụ kiện một: bắt buộc lắp băng trống hai mươi tư viên để xả liên thanh dọn cả đội."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. NÒNG & CHỤP GOM ĐẠN",
+        "name": "Practical Long Barrel + Choke",
+        "fx": "Gom chùm đạn cực chặt giúp bắn đau tới tận 20 mét!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Phụ kiện hai: nòng dài kèm chụp gom đạn giúp tầm sát thương kéo xa tới hai mươi mét."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. LASER BẮN HÔNG",
+        "name": "DBAL-X2 / Green Tactical Laser",
+        "fx": "Thu nhỏ tâm bắn hông tối đa — lia tới đâu trúng tới đó!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Phụ kiện ba: tia laser bắn hông thu nhỏ vòng tâm tối đa, vừa trượt vừa bắn cực chuẩn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN ĐẠN CHUẨN",
+        "title": "ĐẠN LỬA HOẶC FLECHETTE!",
+        "sub": "Đạn lửa gây cháy mù màn hình địch — cực kỳ ức chế trong nhà!",
+        "color": "#ffe600"
+      },
+      "narration": "Nạp ngay đạn lửa rồng đốt cháy màn hình khiến đối thủ hoảng loạn không thấy đường bắn trả."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VỊ TRÍ HỦY DIỆT",
+        "title": "HÀNH LANG ADMIN & PHÒNG KÉT!",
+        "sub": "Tuyệt đối tránh ra đường trống — chỉ đánh nhau dưới 15 mét!",
+        "color": "#00e676"
+      },
+      "narration": "Chỉ cần giữ khoảng cách dưới mười lăm mét trong nhà, không khẩu súng trường nào đọ lại."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 1.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO ĐẶC VỤ",
+        "title": "VYRON HOẶC D-WOLF!",
+        "sub": "Lướt thẳng vào mặt địch xả 3 phát S12K không kịp trở tay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cầm S12K đi cùng Vyron lướt phản lực áp sát là đối thủ chỉ biết đứng nhìn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_01.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code",
+      "data": {
+        "kicker": "COPY CODE S12K NGAY!",
+        "code": "S12K Shotgun-Operations-6LAJJTS0FDH54579O7R16",
+        "sub": "Code Operations chuẩn • Copy nhanh trong phần mô tả!"
+      },
+      "narration": "Lưu lại ngay mã code S12K này hoặc copy trực tiếp trong phần mô tả bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_05.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA QUÉT NHÀ DELTA FORCE!",
+        "color": "#ff1744"
+      },
+      "narration": "Cầm cây S12K băng trống này vào Zero Dam đảm bảo đối thủ gặp là phải chạy."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 08 CHƠI SÚNG GÌ?",
+        "title": "COMMENT KHẨU BẠN MUỐN!",
+        "sub": "M870, G18 hay MP7? Comment khẩu mất dạy ngày 08 bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày tám bạn muốn mình build khẩu súng mất dạy nào tiếp theo? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 5.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem đủ 100 ngày súng mất dạy 60 FPS!"
+    }
+  ]
+}
