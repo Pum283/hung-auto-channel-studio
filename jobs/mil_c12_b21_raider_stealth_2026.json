@@ -1,0 +1,203 @@
+{
+  "id": "mil_c12_b21_raider_stealth_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "6TH-GEN STEALTH • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v2/cv2_04.jpg",
+    "kicker": "6TH-GEN BOMBER • 2026",
+    "line1": "B-21 RAIDER:",
+    "line2": "INVISIBLE TO RADAR?!",
+    "cta": "100+ STEALTH BOMBERS!",
+    "sub": "6TH-GEN FLYING WING • ZERO HEAT TRAIL • 60 FPS",
+    "bang": "?!"
+  },
+  "title": "B-21 Raider Stealth Bomber (2026): Why Enemy Radars Still Cannot Track America's 6th-Gen Ghost!",
+  "niche": "us_military_global_news",
+  "description": "2026 Stealth Aviation Deep Dive: Inside the U.S. Air Force B-21 Raider — the world's first 6th-generation stealth bomber with next-gen radar-absorbing skin, deep-buried engines, and open-architecture digital avionics. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#b21raider",
+    "#stealthbomber",
+    "#usaf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "6TH-GEN GHOST",
+        "title": "THE WORLD'S FIRST 6TH-GEN JET!",
+        "sub": "Built to slip straight through the densest air defenses on Earth",
+        "color": "#00e5ff"
+      },
+      "narration": "While rivals struggle to build fifth-gen fighters, America is already flight-testing the sixth-gen B-21 Raider."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NEXT-GEN SKIN",
+        "name": "Ultra-Durable Stealth Coating",
+        "fx": "Requires zero climate-controlled hangars like the old B-2!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Unlike the fragile B-2 Spirit, the Raider's new stealth skin survives rain, heat, and daily combat sorties."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. ZERO HEAT TRAIL",
+        "name": "Flush Conformal Engine Intakes",
+        "fx": "Hides engine blades & cools exhaust to defeat infrared sensors!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Its flush engine inlets hide metal fan blades completely and cool exhaust to fool infrared trackers."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. OPEN SOFTWARE",
+        "name": "Cloud-Style Rapid Upgrades",
+        "fx": "Downloads new weapons & jamming code like an iPhone update!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Open digital architecture lets engineers upload new weapons and electronic warfare code in weeks, not years."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_06.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NOT JUST A BOMBER",
+        "title": "FLYING COMMAND QUARTERBACK!",
+        "sub": "Collects radar intel & directs swarms of stealth drone wingmen",
+        "color": "#00e5ff"
+      },
+      "narration": "The B-21 is also a flying quarterback, directing swarms of autonomous stealth drones inside hostile airspace."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_03.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MASS PRODUCTION",
+        "title": "AT LEAST 100 RAIDERS PLANNED!",
+        "sub": "5x bigger fleet than the 20 B-2 Spirits ever built!",
+        "color": "#ffe600"
+      },
+      "narration": "Only twenty B-2s were ever built, but the Air Force plans at least one hundred B-21 Raiders."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c2_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OPTIONAL PILOT",
+        "title": "CAN FLY UNMANNED TOO!",
+        "sub": "Designed from day one for both crewed & remote long missions",
+        "color": "#00e676"
+      },
+      "narration": "Designed with optional manning, future Raiders can even fly forty-hour strike missions completely unmanned."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL REACH",
+        "title": "NO TARGET ON EARTH SAFE!",
+        "sub": "Strikes deep underground bunkers with precision stealth munitions",
+        "color": "#ff1744"
+      },
+      "narration": "From deep mountain bunkers to mobile launchers, no fortified target on Earth stays out of reach."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SILENT SHADOW OF 2026!",
+        "color": "#00e5ff"
+      },
+      "narration": "By the time an enemy radar sees anything at all, the B-21 is already heading home."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COST DISCIPLINE",
+        "title": "UNDER $700M PER BOMBER!",
+        "sub": "Less than a third of the inflation-adjusted B-2 price tag",
+        "color": "#ffe600"
+      },
+      "narration": "Even smarter, digital engineering kept each Raider under a third of the old B-2's cost."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT?",
+        "title": "B-21 RAIDER OR B-2 SPIRIT?",
+        "sub": "Which stealth flying wing looks deadlier? Comment below!",
+        "color": "#00e676"
+      },
+      "narration": "Which stealth flying wing looks deadlier: B-21 Raider or B-2 Spirit? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 5.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS stealth aviation and defense intel!"
+    }
+  ]
+}
