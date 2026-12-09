@@ -1,0 +1,231 @@
+{
+  "id": "df_a9_layali_brakkesh_traps",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "BẢN ĐỒ SINH TỬ • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_01.jpg",
+    "kicker": "CẢNH BÁO MAP LỚN • DELTA FORCE",
+    "line1": "LAYALI & BRAKKESH:",
+    "line2": "3 BẪY CHẾT PHÚT THỨ 2!",
+    "cta": "TRÁNH MẤT GIÁP T6 • 60 FPS!",
+    "sub": "ĐỌC GÓC SNIPER • CỬA RÚT BẪY • MẸO SĂN ĐỒ ĐỎ!",
+    "bang": "!!"
+  },
+  "title": "Layali Grove & Brakkesh Delta Force: 3 Cái Bẫy Khiến Đội Giáp T6 Bay Màu Phút Thứ 2!",
+  "niche": "delta_force_maps_tactics",
+  "description": "Phân tích chiến thuật bản đồ Layali Grove và Brakkesh trong Delta Force: 3 sai lầm chết người ở phút thứ 2 khiến cả đội giáp T6 mất trắng, cùng đường di chuyển an toàn ăn két đồ đỏ!\n\n#tricklordeltaforce #deltaforce #layaligrove #brakkesh #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#layaligrove",
+    "#brakkesh",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+30%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ LAYALI GROVE",
+        "title": "BAY MÀU PHÚT THỨ 2?!",
+        "sub": "Mặc giáp T6 vẫn gục nhanh nếu dính 3 cái bẫy này!",
+        "color": "#ff1744"
+      },
+      "narration": "Tại sao nhiều đội mặc full giáp sáu vào Layali Grove lại bay màu ngay phút thứ hai?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAI LẦM #1",
+        "name": "Chạy Thẳng Qua Đồi Trống Phút Đầu",
+        "fx": "Sniper địch đã kê sẵn góc từ khách sạn ở giây thứ 25!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Sai lầm một: chạy cắt qua đồi trống. Bắn tỉa địch đã kê sẵn từ giây hai lăm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÁCH KHẮC PHỤC",
+        "title": "BÁM SÁT MƯƠNG & BỤI CÂY!",
+        "sub": "Đi chậm 10 giây nhưng sống sót vào được tòa nhà trung tâm",
+        "color": "#00e676"
+      },
+      "narration": "Hãy bám sát bờ tường và bụi cây, chậm mười giây nhưng vào nhà an toàn tuyệt đối."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAI LẦM #2",
+        "name": "Mở Két Lab Khi Chưa Quét Tầng 2",
+        "fx": "Tiếng còi báo động gọi 2 đội gần nhất chạy ập lên!",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Sai lầm hai: vừa tới phòng thí nghiệm đã bấm mở két khi chưa dọn tầng hai."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ BRAKKESH",
+        "title": "MÊ CUNG PHỤC KÍCH!",
+        "sub": "Mỗi ngã tư đều có ít nhất 4 góc kê trên ban công!",
+        "color": "#00e5ff"
+      },
+      "narration": "Sang Brakkesh còn gắt hơn: mỗi ngã tư đều có bốn góc ban công kê xuống."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAI LẦM #3",
+        "name": "Bật Trực Thăng Rút Mà Không Ném Khói",
+        "fx": "Cửa rút trực thăng báo toàn bản đồ — cả lobby đổ dồn tới!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Sai lầm ba: bấm gọi trực thăng rút đồ mà không chuẩn bị sẵn lựu đạn khói."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ",
+        "title": "ĐI CỬA RÚT KHÔNG BALO!",
+        "sub": "Nhét đồ đỏ vào Safe Box — bỏ balo rút gọn trong 15 giây!",
+        "color": "#00e676"
+      },
+      "narration": "Nếu đã nhét đồ đỏ vào hòm bảo vệ, cứ đi cửa rút không balo cho chắc ăn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO ĐỘI HÌNH",
+        "title": "1 TRINH SÁT + 1 KHÓI!",
+        "sub": "Luôn có Luna hoặc Hackclaw quét góc trước khi sang đường",
+        "color": "#ffe600"
+      },
+      "narration": "Đội hình chuẩn luôn phải có một đặc vụ quét vị trí và một người cầm khói."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC VÀNG",
+        "title": "KHÔNG HAM LOOT XÁC GIỮA ĐƯỜNG!",
+        "sub": "80% pha chết oan xảy ra khi đứng lục xác ngoài trời",
+        "color": "#ff1744"
+      },
+      "narration": "Tám mươi phần trăm pha mất trắng là do đứng lục xác địch ngay giữa đường trống."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THỜI ĐIỂM VÀNG",
+        "title": "CHỜ PHÚT THỨ 15 HÃY RÚT!",
+        "sub": "Các đội bắn nhau xong rồi — đường ra cực kỳ thông thoáng",
+        "color": "#00e5ff"
+      },
+      "narration": "Chờ tới phút mười lăm khi các đội đã rút bớt, bạn đi ra cực kỳ nhẹ nhàng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SỐNG SÓT 100% MAP LỚN!",
+        "color": "#00e676"
+      },
+      "narration": "Nắm vững ba mẹo này bạn sẽ cầm đồ đỏ rời Layali và Brakkesh đều như vắt chanh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN MAP NÀO?",
+        "title": "LAYALI HAY BRAKKESH?!",
+        "sub": "Bạn thấy bản đồ nào dễ húp đồ đỏ hơn? Comment ngay!",
+        "color": "#ffe600"
+      },
+      "narration": "Bạn thích cày đồ đỏ ở Layali Grove hay Brakkesh hơn? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TIẾP THEO LÀ GÌ?",
+        "title": "PHÂN TÍCH MAP SPACE CITY!",
+        "sub": "Comment nếu bạn muốn xem 3 góc rút bí mật Space City!",
+        "color": "#00e5ff"
+      },
+      "narration": "Muốn xem thêm bí kíp rút đồ an toàn Space City thì để lại bình luận nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem chiến thuật 60 FPS mỗi ngày!"
+    }
+  ]
+}
