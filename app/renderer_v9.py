@@ -46,7 +46,8 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
     video_id = job["id"]
     fmt = job.get("format", "vertical_9x16")
     width, height = (1080, 1920) if fmt == "vertical_9x16" else (1920, 1080)
-    fps = int(job.get("fps", 30))
+    fps = int(job.get("fps", 60))
+    overlay_fps = int(job.get("overlay_fps", 30))
     voice = job.get("voice", "vi-VN-NamMinhNeural")
     rate = job.get("rate", "+25%")
     accent_color = job.get("accent_color", "#FFE600")
@@ -248,7 +249,7 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
 
         gameplay_duration = cursor_t
         total_duration = poster_dur + gameplay_duration
-        total_frames = max(fps, int(math.ceil(total_duration * fps)))
+        total_overlay_frames = max(overlay_fps, int(math.ceil(total_duration * overlay_fps)))
 
         vconcat = tmp_dir / "vconcat.txt"
         vconcat.write_text("\n".join(f"file '{p.as_posix()}'" for p in shot_clips), encoding="utf-8")
@@ -329,11 +330,11 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             cmd = [
                 ffmpeg_exe, "-y",
                 "-i", str(base_video),
-                "-f", "image2pipe", "-vcodec", "png", "-r", str(fps), "-i", "-",
+                "-f", "image2pipe", "-vcodec", "png", "-r", str(overlay_fps), "-i", "-",
                 "-i", str(master_audio),
-                "-filter_complex", "[0:v][1:v]overlay=0:0:shortest=1,format=yuv420p[vout]",
+                "-filter_complex", f"[0:v][1:v]overlay=0:0:shortest=1,fps={fps},format=yuv420p[vout]",
                 "-map", "[vout]", "-map", "2:a",
-                "-c:v", "libx264", "-preset", "fast", "-crf", "19",
+                "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-r", str(fps),
                 "-c:a", "copy", "-shortest", "-movflags", "+faststart",
                 str(final_video_path),
             ]
@@ -341,8 +342,8 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
                 ff_proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=err_fp)
                 assert ff_proc.stdin is not None
                 try:
-                    for frame_idx in range(total_frames):
-                        t = frame_idx / fps
+                    for frame_idx in range(total_overlay_frames):
+                        t = frame_idx / overlay_fps
                         page.evaluate("t => window.renderAtTime(t)", t)
                         png_bytes = page.screenshot(type="png", omit_background=True)
                         try:
