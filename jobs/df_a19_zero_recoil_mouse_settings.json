@@ -1,0 +1,203 @@
+{
+  "id": "df_a19_zero_recoil_mouse_settings",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "CÀI ĐẶT CAO THỦ • DF",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v3/df3_01.jpg",
+    "kicker": "CÀI ĐẶT CHUẨN PRO • DELTA FORCE",
+    "line1": "3 CÀI ĐẶT CHUỘT",
+    "line2": "GHIM TÂM NHƯ LASER!",
+    "cta": "BẮN KHÔNG GIẬT • 60 FPS!",
+    "sub": "FOV 105 • TẮT RUNG MÀN HÌNH • ĐỘ NHẠY ADS CHUẨN!",
+    "bang": "!!"
+  },
+  "title": "3 Cài Đặt Chuột & Màn Hình Chuẩn Pro Delta Force: Bắn Súng Nào Cũng Đầm Như Laser!",
+  "niche": "delta_force_tactics_operators",
+  "description": "Tại sao cùng 1 khẩu súng mà cao thủ sấy thẳng tắp còn bạn bắn giật tung nóc trong Delta Force? Chỉnh ngay 3 cài đặt FOV, tắt rung camera và tỷ lệ độ nhạy ngắm (ADS) chuẩn Pro!\n\n#tricklordeltaforce #deltaforce #caidatdeltaforce #ghimtam #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#caidatdeltaforce",
+    "#ghimtam",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÍ MẬT CÀI ĐẶT PRO",
+        "title": "CÙNG 1 SÚNG SAO HỌ BẮN ÊM?!",
+        "sub": "Chỉnh đúng 3 thông số này độ giật cảm giác giảm ngay 40%!",
+        "color": "#00e5ff"
+      },
+      "narration": "Tại sao cầm cùng một mã code súng mà cao thủ sấy êm ru còn bạn lại giật tung nóc?"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_04.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CÀI ĐẶT #1: GÓC NHÌN",
+        "name": "Kéo FOV Lên 105-110 + Affected!",
+        "fx": "Mở rộng tầm nhìn hai bên + giảm giật hình ảnh cực rõ rệt!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Cài đặt một: kéo góc nhìn FOV lên một trăm linh năm và bật chế độ đồng bộ ống ngắm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CÀI ĐẶT #2: TẮT RUNG",
+        "name": "Tắt Motion Blur & Giảm Camera Shake!",
+        "fx": "Màn hình không bị nhòe khi xoay nhanh hay bị bom nổ cạnh!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Cài đặt hai: tắt sạch làm mờ chuyển động và giảm rung màn hình xuống mức thấp nhất."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_07.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CÀI ĐẶT #3: ĐỘ NHẠY",
+        "name": "Tắt Mouse Acceleration + Đồng Bộ ADS",
+        "fx": "Giúp tay quen phản xạ ghim tâm đều trên mọi loại kính ngắm!",
+        "color": "#ff1744",
+        "stat_pct": 98
+      },
+      "narration": "Cài đặt ba: tắt gia tốc chuột để mỗi cú kéo tay ghim tâm luôn chính xác tuyệt đối."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO LUYỆN 3 PHÚT",
+        "title": "VÀO PHÒNG TẬP TRƯỚC KHI ĐẤU!",
+        "sub": "Sấy 5 băng vào tường 30m mỗi ngày để tay nhớ nhịp kéo xuống",
+        "color": "#00e5ff"
+      },
+      "narration": "Mỗi ngày chỉ cần vào phòng tập sấy năm băng ở khoảng cách ba mươi mét là tay lên trình ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_09.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TỐI ƯU FPS",
+        "title": "GIẢM BÓNG ĐỔ — TĂNG ĐỘ NÉT!",
+        "sub": "FPS càng cao tâm ngắm càng mượt — nhìn rõ địch núp bụi hơn!",
+        "color": "#00e676"
+      },
+      "narration": "Hạ chất lượng bóng đổ xuống thấp giúp tăng FPS và nhìn rõ địch núp trong góc tối hơn hẳn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI HAY GẶP",
+        "title": "ĐỂ ĐỘ NHẠY QUÁ CAO!",
+        "sub": "Độ nhạy cao quá dễ trượt tâm khi bắn tầm xa 50-80 mét!",
+        "color": "#ff1744"
+      },
+      "narration": "Đừng để độ nhạy chuột quá cao vì bắn tầm năm mươi mét sẽ cực kỳ dễ bị trượt tâm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_03.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHÍM TẮT QUAN TRỌNG",
+        "title": "ĐỔI NGHIÊNG NGƯỜI SANG GIỮ!",
+        "sub": "Giúp nhá mặt bắn cực nhanh rồi thụt vào né đạn tỉa!",
+        "color": "#ffe600"
+      },
+      "narration": "Thử đổi nút nghiêng người để nhá góc bắn xong thụt vào siêu nhanh tránh đạn bắn tỉa."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_02.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GHIM TÂM CHUẨN CAO THỦ!",
+        "color": "#00e676"
+      },
+      "narration": "Chỉ tốn một phút chỉnh lại ba thông số này, cảm giác bắn của bạn sẽ khác hoàn toàn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_06.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN ĐỂ DPI BAO NHIÊU?",
+        "title": "800 DPI HAY 1600 DPI?!",
+        "sub": "Comment DPI chuột bạn đang dùng để anh em tham khảo!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn đang chơi Delta Force ở mức tám trăm hay một nghìn sáu trăm DPI? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_08.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO TIẾP THEO",
+        "title": "CÀI ĐẶT ĐỒ HỌA TĂNG FPS?",
+        "sub": "Comment FPS nếu bạn muốn xem bảng cài đặt mượt nhất!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn xem thêm bảng tối ưu đồ họa mượt nhất cho máy yếu thì comment bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v3/df3_10.mp4",
+      "clip_offset": 6.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force học mẹo cao thủ 60 FPS mỗi ngày!"
+    }
+  ]
+}
