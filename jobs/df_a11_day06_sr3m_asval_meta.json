@@ -1,0 +1,203 @@
+{
+  "id": "df_a11_day06_sr3m_asval_meta",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 06/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v2/df2_01.jpg",
+    "kicker": "NGÀY 06/100 • SÚNG ĐỘC LẠ DF",
+    "line1": "SR-3M 9x39MM:",
+    "line2": "XÉ GIÁP T6 TRONG 0.3S!",
+    "cta": "CODE CHUẨN Ở CUỐI VIDEO!",
+    "sub": "GỌN NHẸ NHƯ SMG • SÁT THƯƠNG NHƯ AR • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 06/100 Build Súng Độc Lạ Delta Force: SR-3M Đạn 9x39mm Xé Tan Giáp T6 Trong 0.3 Giây!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 Ngày Build 100 Cây Súng Độc Lạ Delta Force — Ngày 06/100: SR-3M Compact Assault Rifle!\nCode súng chuẩn Operations: SR-3M Compact Assault Rifle-Operations-6H5TRO006F3769TRGAG41\n\n#tricklordeltaforce #deltaforce #sr3m #buildsungdeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#sr3m",
+    "#buildsungdeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+33%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 06/100 • SÚNG ĐỘC LẠ",
+        "title": "SR-3M QUÁI VẬT CẬN CHIẾN!",
+        "sub": "Đạn 9x39mm xuyên giáp cực mạnh + tốc độ xả 747 RPM!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày sáu trên một trăm build súng độc lạ: khẩu SR-3M nhỏ gọn nhưng xé giáp sáu trong tích tắc!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO ĐỘC LẠ?",
+        "title": "NHỎ NHƯ SMG — ĐAU NHƯ AR!",
+        "sub": "Di chuyển cực nhanh trong nhà nhưng sát thương như súng trường!",
+        "color": "#00e5ff"
+      },
+      "narration": "Nó gọn nhẹ và xoay trở nhanh như tiểu liên, nhưng sát thương lại ngang ngửa súng trường."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG SÚNG",
+        "name": "SR-3M Tactical Suppressor Barrel",
+        "fx": "Giảm thanh tích hợp + tăng vận tốc đạn & kiểm soát giật!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Phụ kiện một: lắp nòng giảm thanh chiến thuật để bắn êm ru không lộ vị trí."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. TAY CẦM TRƯỚC",
+        "name": "RK-0 / Resonant Foregrip",
+        "fx": "Khóa giật dọc cực gắt khi sấy liên thanh trong phòng hẹp!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Phụ kiện hai: tay cầm đứng khóa giật dọc giúp ghim tâm thẳng tắp vào ngực địch."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. BĂNG ĐẠN",
+        "name": "30-Round 9x39mm Extended Mag",
+        "fx": "Bắt buộc lên 30 viên để hạ gọn 2-3 địch không cần thay đạn!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Phụ kiện ba: bắt buộc nâng băng đạn ba mươi viên để sấy gọn cả đội trong nhà."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_09.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BÁNG SÚNG",
+        "name": "Skeleton / UR Spec Stock",
+        "fx": "Tăng tốc độ mở ngắm lên siêu nhanh — gặp là bắn trước!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "Phụ kiện bốn: báng gọn tăng tốc mở ngắm giúp bạn luôn nổ súng trước đối thủ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CỰ LY HỦY DIỆT",
+        "title": "DƯỚI 35 MÉT VÔ ĐỐI!",
+        "sub": "Vào tòa Admin Zero Dam hay Space City thì không có đối thủ!",
+        "color": "#00e676"
+      },
+      "narration": "Trong tầm dưới ba mươi lăm mét, khẩu SR-3M này gần như không có đối thủ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM YẾU DUY NHẤT",
+        "title": "KHÔNG BẮN XA TRÊN 60M!",
+        "sub": "Đạn 9x39mm rơi nhanh ở tầm xa — chuyên trị đấu nhà!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ đừng mang đi đấu tầm xa trên sáu mươi mét vì đạn rơi khá nhanh."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code",
+      "data": {
+        "kicker": "COPY CODE NGAY!",
+        "code": "SR-3M Compact Assault Rifle-Operations-6H5TRO006F3769TRGAG41",
+        "sub": "Code Operations chuẩn • Copy trong phần mô tả!"
+      },
+      "narration": "Lưu lại ngay mã code súng chuẩn này hoặc copy nhanh trong phần mô tả."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_05.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SÁT THỦ TÒA ADMIN!",
+        "color": "#ff1744"
+      },
+      "narration": "Cầm khẩu này kết hợp đặc vụ Hackclaw đẩy nhà là đối thủ chỉ biết khóc."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_08.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 07 LÀM SÚNG GÌ?",
+        "title": "COMMENT TÊN SÚNG BẠN MUỐN!",
+        "sub": "AS Val, ASh-12 hay M250? Comment ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày bảy bạn muốn mình build khẩu súng độc lạ nào tiếp theo? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v2/df2_10.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem đủ 100 ngày build súng 60 FPS!"
+    }
+  ]
+}
