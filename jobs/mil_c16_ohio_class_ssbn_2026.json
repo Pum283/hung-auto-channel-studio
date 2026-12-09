@@ -1,0 +1,203 @@
+{
+  "id": "mil_c16_ohio_class_ssbn_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NUCLEAR SUBS • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v3/cv3_01.jpg",
+    "kicker": "SILENT SERVICE • 2026",
+    "line1": "OHIO-CLASS SUB:",
+    "line2": "20 TRIDENT II MISSILES!",
+    "cta": "INVISIBLE UNDER EVERY SEA!",
+    "sub": "14 NUCLEAR BOOMERS • ZERO REFUELING • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "U.S. Navy Ohio-Class Nuclear Submarines (2026): Why 14 Hidden Boats Keep Global Peace!",
+  "niche": "us_military_global_news",
+  "description": "Inside the U.S. Navy's Silent Service in 2026: How 14 Ohio-class nuclear ballistic missile submarines patrol deep ocean trenches undetected for months, carrying Trident II D5 missiles as America's ultimate survivable deterrent. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usnavy",
+    "#submarine",
+    "#usmilitary",
+    "#nucleardeterrence",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+43%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SILENT SERVICE",
+        "title": "THE MOST LETHAL SHIP ON EARTH!",
+        "sub": "560 feet of black steel vanishing beneath the ocean for months",
+        "color": "#00e5ff"
+      },
+      "narration": "Right now, deep beneath the oceans, fourteen American submarines patrol in complete radio silence."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. ULTIMATE DETERRENT",
+        "name": "20 Trident II D5 Ballistic Missiles",
+        "fx": "7,000+ mile range reaching Mach 24 — impossible to pre-empt!",
+        "color": "#ff1744",
+        "stat_pct": 100
+      },
+      "narration": "Each Ohio-class submarine carries twenty Trident Two missiles with over seven thousand miles of range."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. PURE STEALTH",
+        "name": "Quieter Than Ocean Background Noise!",
+        "fx": "Sound-isolated reactors make it a black hole to enemy sonar!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Its sound-isolated nuclear reactor runs quieter than the natural ocean noise around it."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_06.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. ENDLESS ENDURANCE",
+        "name": "Makes Its Own Air & Fresh Water!",
+        "fx": "Only limited by how much food the 155-person crew can pack!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Making its own oxygen and fresh water, it stays submerged until food runs low."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TWO FULL CREWS",
+        "title": "BLUE CREW & GOLD CREW!",
+        "sub": "Swaps 155 sailors at port so every sub stays at sea 70% of the year",
+        "color": "#00e5ff"
+      },
+      "narration": "Two rotating crews — Blue and Gold — keep every submarine deployed seventy percent of the year."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_02.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CRUISE MISSILE COUSINS",
+        "title": "4 OHIO SUBS PACK 154 TOMAHAWKS!",
+        "sub": "Converted SSGNs launch SEAL teams & massive missile salvos",
+        "color": "#ff1744"
+      },
+      "narration": "Four converted sister subs pack one hundred fifty-four Tomahawk missiles plus Navy SEAL mini-subs."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT-GEN REPLACEMENT",
+        "title": "COLUMBIA-CLASS COMING!",
+        "sub": "42-year lifetime nuclear core needing zero mid-life refueling",
+        "color": "#00e676"
+      },
+      "narration": "Soon the new Columbia-class arrives with a forty-two-year nuclear core needing zero refueling."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY THEY MATTER",
+        "title": "IMPOSSIBLE TO FIND ALL 14!",
+        "sub": "Guarantees no adversary can ever win a surprise first strike",
+        "color": "#ffe600"
+      },
+      "narration": "Because nobody can track all fourteen boats, no rival can ever gamble on a surprise strike."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_03.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "PEACE THROUGH SILENT STRENGTH!",
+        "color": "#00e5ff"
+      },
+      "narration": "They hope to never fire a shot — and their silent patrol is why they never have to."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_05.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COULD YOU SERVE?",
+        "title": "90 DAYS WITH ZERO SUNLIGHT!",
+        "sub": "Could you live 90 days underwater with no internet? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Could you serve ninety days underwater with zero sunlight or Wi-Fi? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT NAVAL INTEL",
+        "title": "SEAWOLF OR VIRGINIA-CLASS?",
+        "sub": "Comment which hunter-killer sub you want broken down next!",
+        "color": "#00e676"
+      },
+      "narration": "Comment Seawolf or Virginia if you want our next submarine deep dive."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v3/cv3_04.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS naval power and submarine intel!"
+    }
+  ]
+}
