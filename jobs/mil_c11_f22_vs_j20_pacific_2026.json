@@ -1,0 +1,203 @@
+{
+  "id": "mil_c11_f22_vs_j20_pacific_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "AIR SUPERIORITY • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v2/cv2_04.jpg",
+    "kicker": "PACIFIC SHOWDOWN • 2026",
+    "line1": "F-22 RAPTOR VS",
+    "line2": "J-20 DRAGON 2026!",
+    "cta": "STEALTH + SUPERCRUISE!",
+    "sub": "ALL-ASPECT STEALTH • AIM-260 • PACIFIC SKIES • 60 FPS",
+    "bang": "?!"
+  },
+  "title": "F-22 Raptor vs J-20 Mighty Dragon (2026): Who Rules The Pacific Skies?!",
+  "niche": "us_military_weapon_versus",
+  "description": "2026 Indo-Pacific Air Superiority Comparison: U.S. Air Force F-22 Raptor (upgraded with stealth pods & infrared sensors) vs J-20 Mighty Dragon — comparing all-aspect stealth, supercruise, missiles, and combat doctrine. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usmilitary",
+    "#f22raptor",
+    "#j20",
+    "#airforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC SHOWDOWN 2026",
+        "title": "F-22 VS J-20 IN THE PACIFIC!",
+        "sub": "Two heavyweight stealth fighters built for very different wars",
+        "color": "#ff1744"
+      },
+      "narration": "If a stealth air battle erupts over the Pacific, it comes down to F-22 Raptor versus J-20."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. STEALTH SHAPE",
+        "name": "F-22 All-Aspect Stealth Dominance",
+        "fx": "Tiny radar signature from front, side & rear — no canards!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "First, stealth: the F-22 hides from radar at every angle with flat thrust-vectoring nozzles."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. J-20 ADVANTAGE",
+        "name": "Long Range & Heavy Missile Bay",
+        "fx": "Built to hunt tankers & radar planes 1,000+ miles offshore!",
+        "color": "#ffe600",
+        "stat_pct": 94
+      },
+      "narration": "The J-20 is larger and carries huge fuel loads designed to hunt American tankers far out at sea."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. 2026 F-22 UPGRADE",
+        "name": "New Stealth IRST Pods + Mirror Coating",
+        "fx": "Spots stealth jets passively without turning radar on!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "In 2026, upgraded F-22s fly with new stealth infrared pods that spot enemy jets completely silently."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SUPERCRUISE KING",
+        "title": "MACH 1.8 WITHOUT AFTERBURNER!",
+        "sub": "Raptor cruises supersonic at 60,000 feet effortlessly",
+        "color": "#00e5ff"
+      },
+      "narration": "At sixty thousand feet, the Raptor supercruises near Mach one-point-eight without lighting afterburners."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MISSILE DUEL",
+        "title": "AIM-260 JATM VS PL-15!",
+        "sub": "Long-range stealth missiles deciding battles 150 miles out",
+        "color": "#ff1744"
+      },
+      "narration": "Both sides pack extreme-range missiles, meaning whoever gets the first silent lock wins."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TEAMWORK FACTOR",
+        "title": "F-22 + F-35 + B-21 NETWORK!",
+        "sub": "Hundreds of allied F-35s across Japan, Australia & Guam",
+        "color": "#00e676"
+      },
+      "narration": "And the Raptor never flies alone — allied F-35s across Japan and Australia share live targets."
+    },
+    {
+      "source_clip": "assets/military/c_pool/c4_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REAL CHALLENGE",
+        "title": "NUMBERS & BASES MATTER!",
+        "sub": "J-20 fleet is growing fast while only ~185 F-22s exist",
+        "color": "#ffe600"
+      },
+      "narration": "The real danger for Washington is scale: J-20 production is surging while fewer than two hundred Raptors exist."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "RAPTOR STILL UNDEFEATED!",
+        "color": "#00e5ff"
+      },
+      "narration": "One-on-one, the F-22 remains the deadliest air-dominance predator ever built."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT-GEN FUTURE",
+        "title": "F-47 NGAD + LOYAL WINGMEN!",
+        "sub": "Autonomous drone wingmen multiplying every stealth pilot",
+        "color": "#ffe600"
+      },
+      "narration": "Soon, autonomous drone wingmen will multiply every American stealth fighter in the sky."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_05.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO WINS?",
+        "title": "F-22 RAPTOR OR J-20?!",
+        "sub": "Who dominates the Pacific in 2026? Drop your verdict!",
+        "color": "#ff1744"
+      },
+      "narration": "Who dominates the Pacific skies in 2026: F-22 or J-20? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v2/cv2_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS military showdowns and global intel!"
+    }
+  ]
+}
