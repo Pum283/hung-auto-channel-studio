@@ -1,0 +1,202 @@
+{
+  "id": "df_b19_day08_mp5_sd_silent_rat",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 08/100 • SÚNG MẤT DẠY",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v4/df4_03.jpg",
+    "kicker": "NGÀY 08/100 • SÚNG MẤT DẠY DF",
+    "line1": "MP5 GIẢM THANH:",
+    "line2": "ÁM SÁT KHÔNG TIẾNG ĐỘNG!",
+    "cta": "CODE CHUẨN Ở CUỐI VIDEO!",
+    "sub": "820 RPM • BẮN HÔNG CHUẨN 100% • GIÁ SIÊU RẺ • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 08/100 Súng Mất Dạy Delta Force: MP5 Giảm Thanh 820 RPM Ám Sát Không Tiếng Động!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 Ngày 100 Cây Súng 'Mất Dạy' Trong Delta Force — Ngày 08/100: MP5 Submachine Gun giảm thanh tích hợp, tốc độ bắn 820 RPM cực êm chuyên đi chuột móc lốp!\nCode súng chuẩn Operations: MP5 Submachine Gun-Operations-6HOHFOC06CIU2VUUHS0T8\n\n#pithichlamchuot #deltaforce #mp5 #buildsungdeltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#mp5",
+    "#buildsungdeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 08/100 • SÚNG MẤT DẠY",
+        "title": "MP5 SÁT THỦ CÂM LẶNG!",
+        "sub": "Bắn cách 20 mét địch không nghe thấy tiếng súng bay từ đâu!",
+        "color": "#00e676"
+      },
+      "narration": "Ngày tám trên một trăm súng mất dạy: khẩu MP5 giảm thanh giá rẻ chuyên đi móc lốp không tiếng động!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO DÂN CHUỘT MÊ?",
+        "title": "CHI PHÍ RẺ — BẮN ÊM NHƯ RU!",
+        "sub": "820 RPM + độ giật gần như bằng 0 — người mới cầm là dính!",
+        "color": "#ffe600"
+      },
+      "narration": "Giá dựng siêu rẻ nhưng tốc độ bắn tám trăm hai mươi viên một phút và gần như không giật."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG GIẢM THANH",
+        "name": "MP5 SD Integrated Suppressor Barrel",
+        "fx": "Triệt tiêu hoàn toàn tia lửa & giấu tiếng súng trên radar!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "Phụ kiện một: lắp nòng giảm thanh tích hợp SD để bắn êm ru không lộ hướng tiếng súng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. BĂNG ĐẠN 50 VIÊN",
+        "name": "MP5 50-Round Drum Magazine",
+        "fx": "Xả thoải mái hạ gọn cả đội 3 người chỉ trong 1 băng!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Phụ kiện hai: lên ngay băng trống năm mươi viên để móc lốp dọn sạch cả đội không cần nạp."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. LASER BẮN HÔNG",
+        "name": "DBAL-X2 Tactical Laser",
+        "fx": "Tâm bắn hông nhỏ xíu — vào phòng hẹp cứ lia thẳng không cần ngắm!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Phụ kiện ba: gắn thêm tia laser bắn hông, gặp địch góc hẹp cứ lia thẳng cực kỳ chuẩn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN ĐẠN CHUẨN CHUỘT",
+        "title": "ĐẠN 9MM RIP HOẶC ĐẠN TÍM!",
+        "sub": "Gặp giáp to bắn chân bằng đạn RIP — gặp giáp vừa xả ngực!",
+        "color": "#ffe600"
+      },
+      "narration": "Nạp đạn RIP chín ly bắn chân đội giáp sáu hoặc đạn tím đi dọn tòa Admin đều cực ngọt."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHIẾN THUẬT SÁT THỦ",
+        "title": "BẮN XONG ĐỔI GÓC NGAY!",
+        "sub": "Súng quá êm nên đồng đội địch sẽ loạn hướng không biết bạn ở đâu!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bắn gục một tên rồi thụt vào đổi góc, đồng đội họ sẽ quay mòng mòng không biết đạn từ đâu."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_09.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "HACKCLAW HOẶC D-WOLF!",
+        "sub": "Quét vị trí địch trước rồi lẻn ra sau lưng xả trọn 50 viên!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm MP5 đi cùng Hackclaw quét vị trí rồi vòng sau lưng là chuẩn bài sát thủ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "code",
+      "data": {
+        "kicker": "COPY CODE MP5 NGAY!",
+        "code": "MP5 Submachine Gun-Operations-6HOHFOC06CIU2VUUHS0T8",
+        "sub": "Code Operations chuẩn • Copy nhanh trong phần mô tả!"
+      },
+      "narration": "Lưu lại ngay mã code MP5 này hoặc copy trực tiếp trong phần mô tả bên dưới nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_05.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SÁT THỦ CÂM LẶNG ZERO DAM!",
+        "color": "#00e676"
+      },
+      "narration": "Rẻ, êm, nhanh và cực kỳ khó chịu — đúng chuẩn súng tủ của dân làm chuột."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_08.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 09 CHƠI SÚNG GÌ?",
+        "title": "COMMENT KHẨU BẠN THÍCH!",
+        "sub": "UZI, P90 hay G17? Comment khẩu mất dạy ngày 09 bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày chín bạn muốn mình build khẩu súng mất dạy nào tiếp theo? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_09.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem đủ 100 ngày súng mất dạy 60 FPS!"
+    }
+  ]
+}
