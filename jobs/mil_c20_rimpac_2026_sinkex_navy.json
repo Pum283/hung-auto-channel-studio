@@ -1,0 +1,203 @@
+{
+  "id": "mil_c20_rimpac_2026_sinkex_navy",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "RIMPAC 2026 • SINKEX",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/c_pool_v4/cv4_03.jpg",
+    "kicker": "RIMPAC 2026 • LIVE SINKEX",
+    "line1": "U.S. NAVY SINKS",
+    "line2": "40,000-TON WARSHIP!",
+    "cta": "SUPER HORNET + P-8A!",
+    "sub": "LIVE ANTI-SHIP MISSILES • PACIFIC DRILLS • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "RIMPAC 2026 Live SINKEX: U.S. Navy Super Hornets & P-8A Poseidon Sink 40,000-Ton Warship!",
+  "niche": "us_military_global_news",
+  "description": "2026 Pacific Naval Update: During RIMPAC 2026 and Valiant Shield 2026, U.S. Navy F/A-18F Super Hornets, P-8A Poseidon maritime hunters, and allied ships fire live anti-ship missiles to sink the decommissioned 40,000-ton amphibious assault ship USS Peleliu. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usnavy",
+    "#rimpac2026",
+    "#superhornet",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "RIMPAC 2026 LIVE FIRE",
+        "title": "SINKING A 40,000-TON GIANT!",
+        "sub": "Why the U.S. Navy towed USS Peleliu out to the Pacific to sink it",
+        "color": "#ff1744"
+      },
+      "narration": "In the middle of the Pacific, U.S. Navy jets just unleashed live anti-ship missiles on a forty-thousand-ton warship."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. MARITIME HUNTER",
+        "name": "P-8A Poseidon Anti-Ship Patrol",
+        "fx": "Hunts fleets 1,200 miles offshore & fires Harpoon & LRASM missiles!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "First on scene during Valiant Shield 2026 was the P-8A Poseidon, locking targets from miles away."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. STRIKE PACKAGE",
+        "name": "F/A-18F Super Hornets + KC-46 Tankers",
+        "fx": "Launched from Hawaii armed with stealth anti-ship glide weapons!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Next roared F/A-18F Super Hornets out of Hawaii, fueled mid-air by KC-46 tankers for long-range strikes."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. SEA-SKIMMING KILL",
+        "name": "LRASM Stealth Anti-Ship Missiles",
+        "fx": "Flies 20 feet above waves & picks weak hull points using AI!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Stealth anti-ship missiles skim just twenty feet above the waves, dodging radar to smash key hull sections."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY SINK REAL SHIPS?",
+        "title": "SIMULATORS CAN'T FAKE STEEL!",
+        "sub": "Live SINKEX proves exactly how much punishment modern hulls take",
+        "color": "#ff1744"
+      },
+      "narration": "Computer simulations cannot fake real steel: SINKEX proves how fast modern warships actually survive hits."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "29 ALLIED NATIONS",
+        "title": "WORLD'S BIGGEST NAVAL DRILL!",
+        "sub": "Japan, Australia, South Korea & NATO fleets firing as one kill-web",
+        "color": "#00e5ff"
+      },
+      "narration": "Twenty-nine allied nations join RIMPAC, linking ships, subs, and fighter jets into one Pacific kill-web."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FINAL KNOCKOUT",
+        "title": "MK-48 TORPEDO SNAPS THE KEEL!",
+        "sub": "A single nuclear submarine torpedo breaks a giant ship in half!",
+        "color": "#ffe600"
+      },
+      "narration": "When the air barrage ends, a single submarine torpedo underneath can snap the ship's keel clean in half."
+    },
+    {
+      "source_clip": "assets/military/us_mil_v2/clip_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CLEAR DETERRENCE",
+        "title": "PACIFIC MESSAGE SENT!",
+        "sub": "Proving allied anti-ship firepower across thousands of miles of ocean",
+        "color": "#00e676"
+      },
+      "narration": "Every live SINKEX sends a loud message across the Pacific: allied sea control is combat-tested."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_03.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "RULE THE PACIFIC WAVES!",
+        "color": "#ffe600"
+      },
+      "narration": "From P-8A hunters to Super Hornets and hidden submarines, no surface fleet sails unchallenged."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT?",
+        "title": "MISSILES OR TORPEDOES DEADLIER?",
+        "sub": "Which sinks a giant warship faster: stealth missiles or torpedoes?",
+        "color": "#00e5ff"
+      },
+      "narration": "Which sinks a warship faster: stealth anti-ship missiles or a submarine torpedo? Comment below."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_05.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT NAVAL BRIEF",
+        "title": "WANT LRASM MISSILE DEEP DIVE?",
+        "sub": "Comment LRASM for our next 60 FPS anti-ship weapon breakdown!",
+        "color": "#00e676"
+      },
+      "narration": "Comment LRASM if you want a 60 FPS breakdown of America's stealth anti-ship missile."
+    },
+    {
+      "source_clip": "assets/military/c_pool_v4/cv4_04.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS Pacific naval drills and military intel!"
+    }
+  ]
+}
