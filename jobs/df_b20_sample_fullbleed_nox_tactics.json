@@ -1,0 +1,203 @@
+{
+  "id": "df_b20_sample_fullbleed_nox_tactics",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "ĐẶC VỤ TÀNG HÌNH • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v5_sample/df5_01.jpg",
+    "kicker": "MẪU CHUẨN MỚI • FULL-BLEED 60 FPS",
+    "line1": "ĐẶC VỤ NOX:",
+    "line2": "TÀNG HÌNH QUÉT SẠCH TEAM!",
+    "cta": "PHI ĐĨA TRUY ĐUỔI + TẮT BƯỚC CHÂN!",
+    "sub": "100% CLIP MỚI • FULL MÀN HÌNH 9:16 • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Đặc Vụ Nox Delta Force: Sát Thủ Tàng Hình Không Tiếng Bước Chân & Phi Đĩa Truy Đuổi!",
+  "niche": "delta_force_rat_tactics",
+  "description": "Phân tích đặc vụ sát thủ Nox trong Delta Force: Kỹ năng tàng hình xóa sạch tiếng bước chân, chống quét radar và phi đĩa tự tìm mục tiêu cực kỳ khó chịu cho dân đi solo!\n\n#pithichlamchuot #deltaforce #nox #meodeltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#nox",
+    "#meodeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÁT THỦ BÓNG ĐÊM",
+        "title": "ĐẶC VỤ NOX QUÁ DỊ!",
+        "sub": "Xóa sạch tiếng bước chân — đi sát sau lưng địch không biết!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bạn nghĩ núp góc là khó chịu nhất? Gặp đặc vụ Nox tàng hình móc lốp mới thực sự ác mộng!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #1: TÀNG HÌNH",
+        "name": "Silent Assault (Xóa Bước Chân)",
+        "fx": "Chạy nhanh không phát tiếng động + chống bị trinh sát quét!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Bật chiêu một, Nox chạy cực nhanh mà không phát ra một tiếng bước chân nào."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #2: PHI ĐĨA",
+        "name": "Whirlwind Disc (Tự Tìm Mục Tiêu)",
+        "fx": "Ném vào phòng tự lăn đuổi theo địch & làm chậm cực gắt!",
+        "color": "#ff1744",
+        "stat_pct": 99
+      },
+      "narration": "Chiêu hai ném phi đĩa xoay tự động truy đuổi kẻ địch đang núp trong góc kín."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CHIÊU #3: BOM CHOÁNG",
+        "name": "Tactical Flashbang (Nổ Tức Thì)",
+        "fx": "Mù trắng màn hình địch trước khi bạn vòng ra sau lưng xả đạn!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Kèm thêm lựu đạn choáng nổ cực nhanh khiến đối thủ mù trắng không kịp phản ứng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHẮC TINH HACKCLAW",
+        "title": "CHỐNG QUÉT RADAR 100%!",
+        "sub": "Đang bật chiêu tàng hình thì Luna & Hackclaw đều không quét ra!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cực bá ở chỗ khi đang bật tàng hình, cả Luna lẫn Hackclaw đều khó lòng đọc vị bạn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO MÓC LỐP",
+        "title": "TÀNG HÌNH -> PHI ĐĨA -> SẤY LƯNG!",
+        "sub": "Hạ gục 1 tên trước khi đồng đội họ kịp xoay người lại!",
+        "color": "#00e676"
+      },
+      "narration": "Bật tàng hình vòng sau lưng, thả phi đĩa khóa chân rồi xả trọn băng vào lưng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG HỢP NOX NHẤT",
+        "title": "MP5 GIẢM THANH HOẶC SR-3M!",
+        "sub": "Súng êm kết hợp bước chân câm lặng = bóng ma thực thụ!",
+        "color": "#ffe600"
+      },
+      "narration": "Cầm thêm khẩu MP5 giảm thanh hoặc SR-3M nữa thì đúng chuẩn bóng ma trên bản đồ."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI CẦN TRÁNH",
+        "title": "KHÔNG LAO THẲNG MẶT ĐỊCH!",
+        "sub": "Nox mạnh nhất khi đánh sườn & đánh sau — đừng đấu tay đôi chính diện!",
+        "color": "#ff1744"
+      },
+      "narration": "Nhớ là Nox sinh ra để đánh sườn và móc lốp, đừng dại lao thẳng mặt đấu súng."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "BÓNG MA MÓC LỐP NOX!",
+        "color": "#00e5ff"
+      },
+      "narration": "Chơi quen nhịp đánh sườn của Nox, bạn đi solo vẫn dễ dàng xóa sổ cả đội ba người."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN CHỌN SÁT THỦ NÀO?",
+        "title": "NOX HAY HACKCLAW?!",
+        "sub": "Comment đặc vụ đi solo bạn thấy gắt nhất bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Đi solo bạn thích Nox tàng hình hay Hackclaw quét tường hơn? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐÓN XEM TIẾP",
+        "title": "MẸO CHỐNG ĐẶC VỤ NOX!",
+        "sub": "Comment nếu bạn muốn biết cách bắt bài sát thủ Nox!",
+        "color": "#00e676"
+      },
+      "narration": "Muốn xem thêm mẹo bắt bài đặc vụ Nox thì để lại bình luận nhé."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v5_sample/df5_08.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem bí kíp đặc vụ 60 FPS mỗi ngày!"
+    }
+  ]
+}
