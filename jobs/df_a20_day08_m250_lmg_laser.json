@@ -1,0 +1,204 @@
+{
+  "id": "df_a20_day08_m250_lmg_laser",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 08/100 • SÚNG ĐỘC LẠ",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/series_100d/pool_v4/df4_01.jpg",
+    "kicker": "NGÀY 08/100 • SÚNG ĐỘC LẠ DF",
+    "line1": "M250 SÚNG MÁY:",
+    "line2": "125 VIÊN KHÔNG GIẬT?!",
+    "cta": "SẤY 3 VIÊN BAY GIÁP T6!",
+    "sub": "ĐẠN 6.8MM SIÊU ĐAU • CÂN CẢ TEAM KHÔNG THAY ĐẠN • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 08/100 Build Súng Độc Lạ Delta Force: M250 Súng Máy 125 Viên Đạn 6.8mm Không Giật!",
+  "niche": "delta_force_gunsmith_100d",
+  "description": "Seri 100 Ngày Build 100 Cây Súng Độc Lạ Delta Force — Ngày 08/100: Súng máy hạng nhẹ M250 sử dụng đạn 6.8x51mm sát thương cực khủng, băng 125 viên sấy liên tục không cần thay đạn!\n\n#tricklordeltaforce #deltaforce #m250 #buildsungdeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#m250",
+    "#buildsungdeltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 08/100 • SÚNG ĐỘC LẠ",
+        "title": "QUÁI VẬT M250 6.8MM!",
+        "sub": "Súng máy duy nhất bắn đau ngang súng trường hạng nặng!",
+        "color": "#ff1744"
+      },
+      "narration": "Ngày tám trên một trăm build súng độc lạ: khẩu súng máy M250 bắn đạn sáu ly tám cực kỳ khủng khiếp!"
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM MẠNH ĐỘC NHẤT",
+        "title": "125 VIÊN KHÔNG CẦN THAY ĐẠN!",
+        "sub": "Địch đang nạp đạn thì bạn vẫn còn cả trăm viên xả thẳng mặt!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm băng một trăm hai lăm viên, bạn cứ giữ cò dọn sạch cả đội mà chẳng cần thay đạn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. NÒNG DÀI",
+        "name": "M250 Titanium Long Barrel",
+        "fx": "Tăng tầm bắn hiệu quả lên 60m + kiểm soát giật cực đầm!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Phụ kiện một: lắp nòng dài Titan giúp đạn bay cực căng và giữ tâm bắn tầm xa siêu đầm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. CHỤP ĐẦU NÒNG",
+        "name": "Sandstorm Vertical Compensator",
+        "fx": "Khóa cứng độ giật dọc khi giữ cò sấy liên thanh 30 viên!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Phụ kiện hai: chụp đầu nòng chống giật dọc biến khẩu súng máy nặng thành tia laser."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_05.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. TAY CẦM TRƯỚC",
+        "name": "Secret Order Bevel Foregrip",
+        "fx": "Giảm giật ngang + tăng tốc độ mở ngắm cho súng máy!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Phụ kiện ba: tay cầm nghiêng giúp vừa giảm rung ngang vừa cải thiện tốc độ mở ngắm."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "4. BÁNG & KÍNH",
+        "name": "416 Light Stock + Kính 2x-3x",
+        "fx": "Giữ vị trí thủ hành lang hoặc bắn tỉa tầm trung cực sướng!",
+        "color": "#ff1744",
+        "stat_pct": 97
+      },
+      "narration": "Phụ kiện bốn: báng nhẹ kết hợp kính hai ích, thủ hành lang hay bắn tầm trung đều quá phê."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NHƯỢC ĐIỂM CẦN BIẾT",
+        "title": "CÓ ĐỘ TRỄ CÒ 0.1 GIÂY!",
+        "sub": "Hãy bấm giữ cò trước khi ló góc (Pre-fire) — địch không kịp bắn!",
+        "color": "#ffe600"
+      },
+      "narration": "Bí kíp bắn M250: súng có độ trễ cò nhẹ nên cứ vừa ló góc vừa bấm bắn trước luôn."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẾ ĐỘ BÁ NHẤT",
+        "title": "VUA THỦ ĐIỂM WARFARE & ADMIN!",
+        "sub": "Đặt góc kê hành lang thì không đội nào dám bước qua!",
+        "color": "#00e5ff"
+      },
+      "narration": "Kê sẵn góc cầu thang tòa Admin hay thủ điểm Warfare, đối thủ bước ra là bay màu ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CỖ MÁY CÀY GIÁP 6.8MM!",
+        "color": "#ff1744"
+      },
+      "narration": "Chơi quen nhịp bắn trước của M250, bạn sẽ thấy nó xứng đáng là súng máy số một game."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_04.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẤM ĐIỂM SỨC MẠNH",
+        "title": "9.5/10 ĐIỂM HỎA LỰC!",
+        "sub": "Sát thương cực cao ở mọi cự ly — khắc tinh đội giáp T6!",
+        "color": "#00e676"
+      },
+      "narration": "Hỏa lực chín phẩy năm trên mười, chuyên trị các đội mặc giáp sáu thích đẩy thẳng mặt."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_07.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 09 BUILD SÚNG GÌ?",
+        "title": "COMMENT KHẨU BẠN MUỐN XEM!",
+        "sub": "PKM, M249 hay QBZ95? Comment ngay bên dưới!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày chín bạn muốn mình build khẩu súng độc lạ nào tiếp theo? Comment ngay."
+    },
+    {
+      "source_clip": "assets/series_100d/pool_v4/df4_08.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem đủ 100 ngày build súng 60 FPS!"
+    }
+  ]
+}
