@@ -1,0 +1,203 @@
+{
+  "id": "mil_d20_paladin_m109a7_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ARMORED ARTILLERY • 2026",
+  "framing": "fit_sharp",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/military/d_pool_v4/dv4_02.jpg",
+    "kicker": "KING OF BATTLE • 2026",
+    "line1": "M109A7 PALADIN:",
+    "line2": "155MM ARMORED THUNDER!",
+    "cta": "FIRES IN 60 SECONDS!",
+    "sub": "EXCALIBUR GPS SHELLS • BRADLEY CHASSIS • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "U.S. Army M109A7 Paladin (2026): How This Armored 155mm Howitzer Fires & Vanishes In 60 Seconds!",
+  "niche": "us_army_weapons_tech",
+  "description": "Inside the U.S. Army's Upgraded M109A7 Paladin Self-Propelled Howitzer in 2026: Built on a Bradley-common chassis with 600-volt electric turret drives, digital shoot-and-scoot fire control, and GPS-guided Excalibur 155mm shells. Official DVIDS HD footage (60 FPS).",
+  "hashtags": [
+    "#usarmy",
+    "#paladin",
+    "#artillery",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KING OF BATTLE",
+        "title": "STOPS, FIRES & VANISHES IN 60S!",
+        "sub": "Why towed cannons are vulnerable — and armored Paladins survive!",
+        "color": "#ff1744"
+      },
+      "narration": "In modern drone warfare, sitting still for three minutes means getting hit — unless you drive an M109A7 Paladin."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "1. 600V ELECTRIC TURRET",
+        "name": "Digital Shoot-And-Scoot Fire Control",
+        "fx": "Receives coordinates on the move — halts & fires in under 60s!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Its new 600-volt electric turret slews onto target while rolling, halting to fire in under sixty seconds."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_03.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2. GPS SNIPER SHELLS",
+        "name": "M982 Excalibur 155mm Guided Round",
+        "fx": "Hits within 4 meters from 25+ miles away — zero wasted shells!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Firing GPS-guided Excalibur shells, one Paladin drops a 100-pound warhead within yards from twenty-five miles away."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_04.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "3. BRADLEY ENGINE",
+        "name": "675-HP Chassis Built To Keep Up With Abrams",
+        "fx": "Shares tracks, transmission & parts with Bradley fighting vehicles!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Built with a Bradley engine and tracks, it keeps pace with charging Abrams tanks across mud and snow."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_01.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AMMO PARTNER",
+        "title": "M992A3 ARMORED RESUPPLY CAT!",
+        "sub": "Armored conveyor feeds 90 fresh 155mm shells safely under fire!",
+        "color": "#ffe600"
+      },
+      "narration": "Right beside it rolls an armored ammo carrier feeding ninety fresh shells via conveyor belt under fire."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MULTIPLE ROUNDS",
+        "title": "TIME-ON-TARGET BARRAGE!",
+        "sub": "Fires 3 shells at different angles that ALL land the exact same second!",
+        "color": "#ff1744"
+      },
+      "narration": "Using digital ballistics, one Paladin fires shells at different arcs that impact the target at the exact same second."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW PROTECTION",
+        "title": "SEALED ALUMINUM ARMOR!",
+        "sub": "Shields its 4-soldier crew from shrapnel, drones & counter-fire",
+        "color": "#00e676"
+      },
+      "narration": "Unlike open towed howitzers, sealed armor protects the four-soldier crew from shrapnel and counter-battery fire."
+    },
+    {
+      "source_clip": "assets/military/us_army_v2/clip_08.mp4",
+      "clip_offset": 0.8,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT COMES NEXT?",
+        "title": "52-CALIBER EXTENDED RANGE!",
+        "sub": "Next-gen Army mobile howitzers pushing 155mm reach past 40 miles",
+        "color": "#00e5ff"
+      },
+      "narration": "Next up, the Army is testing longer 52-caliber barrels to push mobile artillery past forty miles."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_01.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ARMORED THUNDER OF THE ARMY!",
+        "color": "#00e676"
+      },
+      "narration": "Fast, armored, and pinpoint accurate — the M109A7 Paladin stays King of Battle."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_03.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VOTE?",
+        "title": "PALADIN M109A7 OR PZH 2000?",
+        "sub": "Which tracked self-propelled howitzer rules NATO? Comment!",
+        "color": "#ffe600"
+      },
+      "narration": "Which tracked 155mm howitzer gets your vote: U.S. Paladin or German PzH 2000?"
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_04.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT ARMY TECH",
+        "title": "WANT M777 VS CAESAR NEXT?",
+        "sub": "Comment ARTILLERY for our next 60 FPS firepower comparison!",
+        "color": "#00e5ff"
+      },
+      "narration": "Comment ARTILLERY if you want M777 versus Caesar wheeled howitzer next."
+    },
+    {
+      "source_clip": "assets/military/d_pool_v4/dv4_02.mp4",
+      "clip_offset": 5.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE U.S. ARMY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe for daily 60 FPS U.S. Army artillery and combat tech!"
+    }
+  ]
+}
