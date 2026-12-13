@@ -44,7 +44,7 @@
         "sub": "Nhưng 80% người chơi lao sảnh chính và mất trắng bộ đồ!",
         "color": "#ffe600"
       },
-      "narration": "Vào bản đồ Brakkesh mà bạn cứ lao thẳng sảnh chính Tháp Babel thì chín mươi phần trăm là về sảnh sớm!"
+      "narration": "Vào Brakkesh mà lao thẳng sảnh Tháp Babel là về sảnh sớm!"
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_02.mp4",
@@ -59,7 +59,7 @@
         "color": "#00e676",
         "stat_pct": 98
       },
-      "narration": "Góc vàng đầu tiên là hành lang tầng hai cánh Tây, có hai hộp lớn cực dễ nổ đồ đỏ ngay đầu trận."
+      "narration": "Góc một: hành lang tầng hai cánh Tây, hai hộp lớn dễ nổ đồ đỏ."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_03.mp4",
@@ -74,7 +74,7 @@
         "color": "#00e5ff",
         "stat_pct": 99
       },
-      "narration": "Góc thứ hai là phòng máy chủ tầng ba, kiểm tra kỹ cả ba vỏ cây máy tính vì tỷ lệ ra chíp vàng rất cao."
+      "narration": "Góc hai: phòng máy chủ tầng ba, kiểm tra kỹ cả ba vỏ máy tính."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_04.mp4",
@@ -89,7 +89,7 @@
         "color": "#ff1744",
         "stat_pct": 97
       },
-      "narration": "Góc thứ ba nằm ngay quầy phụ bên hông, mở két nhanh chỉ tám giây rồi rút ngay trước khi đội giáp sáu tới."
+      "narration": "Góc ba: két quầy phụ bên hông, mở tám giây rồi rút ngay."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_05.mp4",
@@ -103,7 +103,7 @@
         "sub": "Khi có đội kéo cầu dao Tháp Babel, toàn bộ map sẽ đổ về!",
         "color": "#ff1744"
       },
-      "narration": "Nhớ kỹ nguyên tắc sống còn: hễ nghe tiếng còi kéo cầu dao Tháp Babel là ngừng lục đồ ngay lập tức."
+      "narration": "Nghe còi kéo cầu dao Tháp Babel là ngừng lục đồ ngay lập tức."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_06.mp4",
@@ -117,7 +117,7 @@
         "sub": "Canh phút thứ 12 kích hoạt sớm khi địch còn đang đấu nhau trong tháp!",
         "color": "#00e676"
       },
-      "narration": "Lúc các đội mạnh đang bận bắn nhau trong tháp, hãy chạy thẳng ra cửa Bác Sĩ kích hoạt rút lui sớm."
+      "narration": "Lúc địch bận bắn nhau, chạy thẳng ra cửa Bác Sĩ rút sớm."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_07.mp4",
@@ -131,7 +131,7 @@
         "sub": "Quét vị trí địch qua tường hoặc bật tăng tốc chạy thoát cực nhanh!",
         "color": "#00e5ff"
       },
-      "narration": "Đi cày tiền Brakkesh ngon nhất là cầm Hackclaw quét tường hoặc D-Wolf bật tăng tốc chuồn thẳng."
+      "narration": "Ngon nhất là cầm Hackclaw quét tường hoặc D-Wolf chạy thoát."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_08.mp4",
@@ -145,7 +145,7 @@
         "sub": "Không cần bắn một viên đạn nào vẫn cất gọn đồ đỏ vào Safe Box!",
         "color": "#ffe600"
       },
-      "narration": "Chỉ mất đúng tám phút đi vòng ngoài, bạn dễ dàng đút túi hai triệu Tekniq Alloy an toàn tuyệt đối."
+      "narration": "Chỉ tám phút đi vòng ngoài, bạn bỏ túi hai triệu cực an toàn."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_02.mp4",
@@ -157,7 +157,7 @@
         "text": "HÚP ĐỒ ĐỎ KHÔNG ĐẤU SÚNG!",
         "color": "#ffe600"
       },
-      "narration": "Nhét đồ đỏ vào hòm bảo vệ ngay khi nhặt được, tuyệt đối đừng tham quay lại tầng bốn."
+      "narration": "Nhét đồ đỏ vào hòm bảo vệ ngay, tuyệt đối đừng tham tầng bốn."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_04.mp4",
@@ -171,7 +171,7 @@
         "sub": "Tránh đúng khung phút thứ 5 đến thứ 10 khi các đội dồn về trung tâm!",
         "color": "#00e676"
       },
-      "narration": "Nhớ tránh khung phút thứ năm đến phút thứ mười vì đó là lúc các đội mạnh giao tranh dữ nhất."
+      "narration": "Tránh khung phút năm đến phút mười khi các đội mạnh đụng độ."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_05.mp4",
@@ -185,7 +185,7 @@
         "sub": "Comment khoe món đồ đắt nhất bạn từng nhặt được nhé!",
         "color": "#00e5ff"
       },
-      "narration": "Món đồ đỏ đắt nhất bạn từng nhặt được ở Brakkesh là gì? Bình luận khoe ngay bên dưới."
+      "narration": "Món đồ đỏ đắt nhất bạn nhặt ở Brakkesh là gì? Comment ngay."
     },
     {
       "source_clip": "assets/wave21/pool_w21_a/w21a_07.mp4",
@@ -197,7 +197,7 @@
         "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
         "color": "#00e676"
       },
-      "narration": "Đăng ký Tríck lỏr Delta Force để xem lộ trình cày tiền 60 FPS mới nhất mỗi ngày!"
+      "narration": "Đăng ký Tríck lỏr Delta Force xem mẹo cày tiền 60 FPS mỗi ngày!"
     }
   ]
 }
