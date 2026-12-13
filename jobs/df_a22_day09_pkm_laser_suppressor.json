@@ -1,0 +1,203 @@
+{
+  "id": "df_a22_day09_pkm_laser_suppressor",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 09/100 • SÚNG ĐỘC LẠ",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave22/posters/df_a22_day09_pkm_laser_suppressor_bg.jpg",
+    "kicker": "NGÀY 09/100 • SÚNG ĐỘC LẠ",
+    "line1": "PKM 100 VIÊN:",
+    "line2": "SẤY KHÔNG GIẬT?!",
+    "cta": "CODE CHUẨN + XÉ TAN CẢ ĐỘI 3!",
+    "sub": "ĐẠN 7.62X54R CỰC ĐAU • FULL 9:16 • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Ngày 09/100 Build Súng Độc Lạ Delta Force: PKM 100 Viên Sấy Không Giật Quét Sạch Team!",
+  "niche": "delta_force_gun_build",
+  "description": "Ngày 09/100 Seri 100 ngày build 100 cây súng độc lạ trong Delta Force: Khẩu súng máy PKM băng 100 viên đạn 7.62x54R sấy cực đầm không cần thay đạn khi đấu cả đội 3!\n\n📌 MÃ CODE SÚNG THẬT (Operations): PKM General Machine Gun-Operations-6HOHJU006CIU2VUUHS0T8\n\n#tricklordeltaforce #deltaforce #pkm #100ngaybuildsung #buildsungsdf #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#pkm",
+    "#100ngaybuildsung",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 09/100 • SÚNG ĐỘC LẠ",
+        "title": "PKM 100 VIÊN SẤY NHƯ LASER!",
+        "sub": "Đạn 7.62x54R cực đau — gặp cả đội 3 vẫn xả trọn không cần nạp!",
+        "color": "#ffe600"
+      },
+      "narration": "Ngày chín build súng độc lạ: biến khẩu PKM nặng nề thành máy sấy không giật!"
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #1: NÒNG & ĐẦU NÒNG",
+        "name": "PKM Trench Barrel + Sandstorm",
+        "fx": "Triệt tiêu độ giật đứng & giữ đường đạn gom chặt ở 50m!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Lắp nòng Trench cùng đầu nòng Sandstorm để ghìm độ giật đứng cực đầm."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #2: TAY CẦM & BÁNG",
+        "name": "Secret Order Bevel + Heavy Stock",
+        "fx": "Ổn định ngang cực cao — đứng sấy liên tục không bị lắc tâm!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Tay cầm vát kèm báng nặng giúp tâm súng đứng im khi sấy liên tục."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #3: ĐẠN 7.62X54R",
+        "name": "Đạn BT Cấp 5 (Xuyên Giáp T5-T6)",
+        "fx": "4 viên gục giáp T6 — áp đảo hoàn toàn khi thủ hành lang!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Nạp đạn BT cấp năm vào băng trăm viên, bốn viên là gục giáp sáu."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CODE SÚNG THẬT 100%",
+        "title": "6HOHJU006CIU2VUUHS0T8",
+        "sub": "PKM General Machine Gun-Operations-6HOHJU006CIU2VUUHS0T8 (Ở Mô Tả!)",
+        "color": "#00e676"
+      },
+      "narration": "Mã code chuẩn cộng đồng đã ghim sẵn trong mô tả, dán thẳng vào game."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHỐNG NẶNG",
+        "title": "CẦM DAO CHẠY -> KÊ GÓC BẬT NGẮM!",
+        "sub": "PKM di chuyển chậm — đổi dao khi chạy và kê sẵn góc trước khi địch ló!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ đổi dao khi di chuyển, tới hành lang thì kê sẵn góc trước khi địch ló."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ ĐỈNH NHẤT",
+        "title": "ADMIN ZERO DAM & SPACE CITY!",
+        "sub": "Hành lang hẹp là sân khấu để PKM quét sạch 3 tên trong 1 băng!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cầm PKM thủ hành lang tòa Admin thì cả đội ba không có cửa lao vào."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỢI THẾ 100 VIÊN",
+        "title": "ĐỊCH THAY ĐẠN = ĐỊCH VỀ SẢNH!",
+        "sub": "Địch hết 30 viên phải lùi — bạn còn 70 viên sấy thẳng xuyên cửa!",
+        "color": "#ff3b30"
+      },
+      "narration": "Địch hết ba mươi viên phải nấp thay đạn, còn bạn vẫn dư bảy mươi viên."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "QUÁI VẬT HÀNH LANG PKM!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn cảm giác càn quét cả bản đồ thì phải thử ngay bản build PKM này."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "ULURU HOẶC SHEPHERD THỦ GÓC!",
+        "sub": "Chặn cửa bằng tường & bẫy rồi xả trọn 100 viên không khoan nhượng!",
+        "color": "#00e676"
+      },
+      "narration": "Đi chung đặc vụ Uluru dựng tường chặn cửa rồi xả đạn là chuẩn bài."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 10 BUILD CÂY NÀO?",
+        "title": "COMMENT TÊN SÚNG ĐỘC LẠ!",
+        "sub": "Đội ngũ sẽ săn code chuẩn & test clip 60 FPS lên sóng ngay!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày mười bạn muốn build cây súng độc lạ nào? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_a/w22a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem trọn bộ một trăm ngày build súng!"
+    }
+  ]
+}
