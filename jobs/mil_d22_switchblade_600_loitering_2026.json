@@ -1,0 +1,203 @@
+{
+  "id": "mil_d22_switchblade_600_loitering_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY DRONE TECH • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave22/posters/mil_d22_switchblade_600_loitering_2026_bg.jpg",
+    "kicker": "U.S. ARMY DRONE TECH • 2026",
+    "line1": "SWITCHBLADE 600:",
+    "line2": "40KM TANK HUNTER!",
+    "cta": "JAVELIN WARHEAD IN A BACKPACK!",
+    "sub": "40 MIN LOITER • TOP-ATTACK • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "U.S. Army Switchblade 600 Kamikaze Drone (2026): Javelin Warhead That Hunts Tanks 40km Away!",
+  "niche": "us_army_drones",
+  "description": "Inside the U.S. Army's Switchblade 600 loitering munition fielded under the Replicator & LASSO programs in 2026: tube-launched in 10 minutes with a Javelin anti-armor warhead and 40 km range.\n\n#usarmy #switchblade600 #militarydrone #tankhunter #militarytech #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#switchblade600",
+    "#militarydrone",
+    "#tankhunter",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY LASSO • 2026",
+        "title": "A FLYING JAVELIN IN A TUBE!",
+        "sub": "Switchblade 600 turns any infantry squad into a 40km tank killer!",
+        "color": "#4ade80"
+      },
+      "narration": "Imagine a Javelin anti-tank warhead with wings that hunts armor forty kilometers away!"
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PORTABLE LAUNCH",
+        "name": "10-Minute Tube Launch Anywhere",
+        "fx": "No runway needed — pops out of a compact tube and unfolds mid-air!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Soldiers set up Switchblade six hundred in ten minutes and fire straight from a tube."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "40 MIN ENDURANCE",
+        "name": "40+ KM Range & Silent Electric Cruise",
+        "fx": "Loiters overhead hunting concealed artillery and armored columns!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Its silent electric motor cruises forty minutes hunting hidden tanks and radars."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ANTI-ARMOR PUNCH",
+        "name": "Javelin-Class Tandem Warhead",
+        "fx": "Dives at 115 mph straight through a tank's thinnest top armor!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "When locked on, it dives at one hundred fifteen miles per hour onto top armor."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WAVE-OFF SAFETY",
+        "title": "ABORT & RE-ENGAGE MID-DIVE!",
+        "sub": "Operator can pull up seconds before impact if civilians appear!",
+        "color": "#4ade80"
+      },
+      "narration": "Unlike a normal missile, operators can abort mid-dive and pick a new target."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MASS PRODUCTION • 2026",
+        "title": "THOUSANDS FIELDED VIA REPLICATOR!",
+        "sub": "U.S. Army scaling low-cost smart drones across infantry brigades!",
+        "color": "#ffe600"
+      },
+      "narration": "Through Project Replicator, the Army is fielding thousands of these smart drones."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "JAM-RESISTANT LINK",
+        "title": "AI VISUAL TARGET LOCK!",
+        "sub": "Finishes the terminal dive even if enemy jammers cut the radio link!",
+        "color": "#00e5ff"
+      },
+      "narration": "Encrypted optics let Switchblade stay locked even under heavy electronic jamming."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VEHICLE MULTIPLIER",
+        "title": "MULTI-PACK ON BRADLEYS & JLTVS!",
+        "sub": "Armored trucks can ripple-launch swarms over the horizon!",
+        "color": "#4ade80"
+      },
+      "narration": "Mounted on JLTVs and Bradleys, one truck can launch entire anti-armor swarms."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "40KM FLYING JAVELIN!",
+        "color": "#4ade80"
+      },
+      "narration": "Infantry squads now carry their own precision strike air force on their backs."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COST ASYMMETRY",
+        "title": "FRACTION OF A $5M TANK'S COST!",
+        "sub": "One portable drone neutralizes multi-million dollar armored vehicles!",
+        "color": "#ffe600"
+      },
+      "narration": "One portable drone can knock out a five-million-dollar tank from beyond sight."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "ARE DRONES ENDING MAIN BATTLE TANKS?",
+        "sub": "Drop your take in the comments below!",
+        "color": "#00e5ff"
+      },
+      "narration": "Are loitering drones changing tank warfare forever? Drop your take below!"
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_d/w22d_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US ARMY!",
+        "color": "#4ade80"
+      },
+      "narration": "Subscribe to US Army for daily sixty FPS combat tech breakdowns!"
+    }
+  ]
+}
