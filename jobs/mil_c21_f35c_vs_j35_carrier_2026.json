@@ -160,6 +160,20 @@
       "narration": "But with China rapidly scaling stealth production, the Indo-Pacific carrier balance is shifting faster than ever."
     },
     {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "EMALS CATAPULT EDGE",
+        "title": "FASTER SORTIES IN ROUGH SEAS!",
+        "sub": "Electromagnetic launch lets both navies surge heavy stealth payloads!",
+        "color": "#00e676"
+      },
+      "narration": "Both electromagnetic catapult systems launch heavier fuel and missile loads faster than any ski-jump carrier ever could."
+    },
+    {
       "source_clip": "assets/wave21/pool_w21_c/w21c_06.mp4",
       "clip_offset": 4.5,
       "framing": "clean_fill",
@@ -168,10 +182,22 @@
       "data": {
         "kicker": "WHO RULES THE PACIFIC?",
         "title": "F-35C OR J-35 IN 2030?!",
-        "sub": "Drop your take in the comments and subscribe for daily 60 FPS defense intel!",
+        "sub": "Drop your take in the comments below!",
         "color": "#00e5ff"
       },
-      "narration": "Which stealth carrier jet do you back? Drop your take below and subscribe to US Military!"
+      "narration": "Which stealth carrier jet do you think dominates the Pacific by twenty-thirty? Comment your pick below."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#00e5ff"
+      },
+      "narration": "Subscribe to US Military for daily sixty FPS naval and aviation defense breakdowns!"
     }
   ]
 }
