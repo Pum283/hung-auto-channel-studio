@@ -1,0 +1,203 @@
+{
+  "id": "df_b22_boss_reis_layali_hotel_solo",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SĂN BOSS LAYALI • CHUỘT",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave22/posters/df_b22_boss_reis_layali_hotel_solo_bg.jpg",
+    "kicker": "SĂN BOSS LAYALI • CHUỘT",
+    "line1": "SOLO BOSS REIS:",
+    "line2": "HÚP ĐỒ ĐỎ 30 GIÂY!",
+    "cta": "GÓC ĐỨNG AN TOÀN KHÔNG MẤT MÁU!",
+    "sub": "KHÁCH SẠN EMPRESS • THẺ VIP • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Cách Chuột Solo Boss Reis Khách Sạn Layali Grove Trong 30 Giây: Húp Đồ Đỏ & Thẻ VIP!",
+  "niche": "delta_force_boss_guide",
+  "description": "Hướng dẫn dân làm chuột đi solo hạ gục Boss Reis tại Khách sạn Empress bản đồ Layali Grove trong Delta Force chỉ trong 30 giây không mất giọt máu nào, húp trọn giáp T4, thẻ khóa VIP và đồ đỏ!\n\n#pithichlamchuot #deltaforce #bossreis #layaligrove #meodeltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#bossreis",
+    "#layaligrove",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SĂN BOSS LAYALI GROVE",
+        "title": "SOLO BOSS REIS KHÔNG MẤT MÁU!",
+        "sub": "Boss cầm S12K cực đau — nhưng chỉ cần 1 góc đứng là xử gọn trong 30s!",
+        "color": "#ff3b30"
+      },
+      "narration": "Gặp Boss Reis ở Khách sạn Layali đừng đấu tay đôi, để Pi chỉ góc ăn gọn!"
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC #1: TÁCH CẬN VỆ",
+        "name": "Xử 3 Lính Khiên Trước Ở Cổng Phụ",
+        "fx": "Bắn lộ tiếng ở cửa hông để cận vệ chạy ra từng tên một!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Bước một: bắn nhử ở cửa hông để ba lính cận vệ chạy ra từng tên."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC #2: GÓC KÊ BẤT TỬ",
+        "name": "Cầu Thang Tầng 2 Khách Sạn",
+        "fx": "Boss Reis cầm shotgun tầm gần — đứng trên cầu thang bắn đầu cực nhàn!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Bước hai: leo cầu thang tầng hai, Boss cầm shotgun không bắn tới bạn."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BƯỚC #3: ĐẶC VỤ DỄ NHẤT",
+        "name": "Hackclaw Phi Dao Hoặc Uluru Đốt Lửa",
+        "fx": "1 quả bom cháy hoặc phi dao vô hiệu hóa ngay khi Boss đang lao lên!",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Cầm Hackclaw phi dao hoặc Uluru ném bom cháy là Boss đứng hình ngay."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHẦN THƯỞNG CỰC KHỦNG",
+        "title": "S12K ĐỘ FULL + THẺ KHÓA VIP!",
+        "sub": "Túi Boss Reis tỷ lệ cực cao rớt thẻ VIP Layali & vật phẩm đồ đỏ!",
+        "color": "#ffe600"
+      },
+      "narration": "Hạ xong nhớ lục kỹ túi Boss vì hay rớt thẻ khóa VIP và đồ đỏ triệu bạc."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CẢNH BÁO CHUỘT",
+        "title": "LỤC XONG CẤT SAFE BOX RỒI CHUỒN!",
+        "sub": "Tiếng súng săn Boss sẽ kéo cả 2 đội gần đó chạy tới khách sạn!",
+        "color": "#ff3b30"
+      },
+      "narration": "Lục xong nhét ngay đồ quý vào hòm bảo vệ vì đội khác đang chạy tới."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỖI CHẾT NGƯỜI",
+        "title": "TUYỆT ĐỐI KHÔNG ÔM GÓC HẸP!",
+        "sub": "Để Boss Reis áp sát dưới 8m là ăn 2 phát S12K về sảnh tức thì!",
+        "color": "#ff3b30"
+      },
+      "narration": "Tuyệt đối không để Boss áp sát dưới tám mét kẻo ăn hai phát về sảnh."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỐI THOÁT NHANH",
+        "title": "NHẢY BAN CÔNG RÚT CỔNG TÂY!",
+        "sub": "Bỏ qua sảnh chính — nhảy ban công sau cắt thẳng ra điểm rút lui!",
+        "color": "#00e676"
+      },
+      "narration": "Nhảy thẳng ban công phía sau rồi cắt rừng ra điểm rút lui cực an toàn."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "30 GIÂY HÚP BOSS REIS!",
+        "color": "#ffe600"
+      },
+      "narration": "Vốn gần như bằng không mà thu về bộ đồ tiền triệu ngay đầu trận."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO NHẬN BIẾT BOSS",
+        "title": "NGHE TIẾNG NHẠC & PHÁO SÁNG!",
+        "sub": "Vào gần Khách sạn thấy nhạc nổi lên là chắc chắn Boss Reis đang ở trong!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cứ nghe nhạc khách sạn nổi lên là biết ngay Boss Reis đang chờ bạn."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẠN SĂN BOSS NÀO NHIỀU NHẤT?",
+        "title": "SAEED HAY BOSS REIS DỄ HƠN?!",
+        "sub": "Comment món đồ ngon nhất bạn từng lụm từ xác Boss nhé!",
+        "color": "#00e676"
+      },
+      "narration": "Bạn thấy Boss Saeed hay Boss Reis dễ ăn hơn? Comment ngay bên dưới."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_b/w22b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ff3b30"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột học mẹo săn Boss 60 FPS mỗi ngày!"
+    }
+  ]
+}
