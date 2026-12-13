@@ -29,7 +29,7 @@
   "format": "vertical_9x16",
   "language": "en",
   "voice": "en-US-AndrewNeural",
-  "rate": "+34%",
+  "rate": "+38%",
   "bgm_volume": 0.22,
   "shots": [
     {
@@ -44,7 +44,7 @@
         "sub": "U.S. Navy F-35C vs PLAN J-35 — the first stealth deck rivalry in history!",
         "color": "#00e5ff"
       },
-      "narration": "For the first time ever, two rival stealth jets launch off catapult carriers!"
+      "narration": "Two rival fifth-gen stealth jets now launch off catapult carriers!"
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_02.mp4",
@@ -59,7 +59,7 @@
         "color": "#ffe600",
         "stat_pct": 97
       },
-      "narration": "F-35C packs one massive F135 engine; J-35 uses twin engines for ocean safety."
+      "narration": "F-35C runs one massive F135 engine; J-35 uses twin engines."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_03.mp4",
@@ -74,7 +74,7 @@
         "color": "#00e676",
         "stat_pct": 99
       },
-      "narration": "Huge folding wings give F-35C nearly twenty thousand pounds of internal fuel."
+      "narration": "Huge folding wings pack twenty thousand pounds of internal fuel."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_04.mp4",
@@ -89,7 +89,7 @@
         "color": "#00e5ff",
         "stat_pct": 100
       },
-      "narration": "F-35C dominates with live sensor fusion linked directly to Aegis warships."
+      "narration": "F-35C leads with live sensor fusion linked to Aegis warships."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_05.mp4",
@@ -103,7 +103,7 @@
         "sub": "Built strictly as an air-superiority interceptor without VTOL bulk!",
         "color": "#ff3b30"
       },
-      "narration": "Without a lift fan, the sleeker J-35 targets higher supersonic speed."
+      "narration": "With no lift fan, sleeker J-35 aims for higher speed."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_06.mp4",
@@ -117,7 +117,7 @@
         "sub": "U.S. Navy F-35C squadrons already deploy combat-ready across the Pacific!",
         "color": "#ffe600"
       },
-      "narration": "U.S. Navy F-35C squadrons are combat-deployed, while J-35 is still integrating."
+      "narration": "U.S. Navy F-35C is combat-deployed; J-35 is still integrating."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_07.mp4",
@@ -131,7 +131,7 @@
         "sub": "Both jets fight beyond visual range from internal stealth bays!",
         "color": "#00e676"
       },
-      "narration": "In Pacific combat, victory comes down to stealth and long-range BVR missiles."
+      "narration": "Pacific duels come down to stealth and long-range BVR missiles."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_08.mp4",
@@ -145,7 +145,7 @@
         "sub": "Stealth jet + nuclear carrier + MQ-25 tanker = unmatched reach!",
         "color": "#00e5ff"
       },
-      "narration": "Right now, mature sensors and MQ-25 tankers give the U.S. Navy the edge."
+      "narration": "Mature sensors and MQ-25 tankers give the U.S. Navy the edge."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_02.mp4",
@@ -157,7 +157,7 @@
         "text": "F-35C VS J-35 SHOWDOWN!",
         "color": "#ffe600"
       },
-      "narration": "Yet China's rapid stealth production is shifting the Pacific balance fast."
+      "narration": "Yet China's rapid stealth production is shifting Pacific airpower fast."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_04.mp4",
@@ -171,7 +171,7 @@
         "sub": "Electromagnetic launch lets both navies surge heavy stealth payloads!",
         "color": "#00e676"
       },
-      "narration": "Electromagnetic catapults launch heavier stealth payloads than any ski-jump deck."
+      "narration": "Electromagnetic catapults launch heavier stealth payloads in rough seas."
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_06.mp4",
@@ -185,7 +185,7 @@
         "sub": "Drop your take in the comments below!",
         "color": "#00e5ff"
       },
-      "narration": "Who rules the Pacific sky: F-35C or J-35? Comment your pick!"
+      "narration": "Who rules the Pacific sky: F-35C or J-35? Comment below!"
     },
     {
       "source_clip": "assets/wave21/pool_w21_c/w21c_08.mp4",
@@ -197,7 +197,7 @@
         "text": "SUBSCRIBE TO US MILITARY!",
         "color": "#00e5ff"
       },
-      "narration": "Subscribe to US Military for daily sixty FPS defense breakdowns!"
+      "narration": "Subscribe to US Military for daily sixty FPS defense intel!"
     }
   ]
 }
