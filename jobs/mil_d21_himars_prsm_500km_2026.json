@@ -1,0 +1,177 @@
+{
+  "id": "mil_d21_himars_prsm_500km_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY NEXT-GEN • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave21/posters/mil_d21_himars_prsm_500km_2026_bg.jpg",
+    "kicker": "U.S. ARMY NEXT-GEN • 2026",
+    "line1": "HIMARS PRSM:",
+    "line2": "500KM KILL SHOT!",
+    "cta": "2 MISSILES PER POD • REPLACING ATACMS!",
+    "sub": "MACH 3+ STRIKE • ANTI-SHIP SEEKER • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "U.S. Army PrSM Missile on HIMARS (2026): 500km Hypersonic-Speed Strike Replacing ATACMS!",
+  "niche": "us_army_artillery",
+  "description": "Inside the U.S. Army's Precision Strike Missile (PrSM) fielded on M142 HIMARS and M270A2 launchers in 2026: double the payload of ATACMS, over 500 km range, and an upcoming multi-mode anti-ship seeker.\n\n#usarmy #himars #prsm #artillery #militarytech #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#himars",
+    "#prsm",
+    "#artillery",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY ARTILLERY • 2026",
+        "title": "GOODBYE ATACMS — MEET PRSM!",
+        "sub": "Same HIMARS truck, double the missiles, and nearly double the range!",
+        "color": "#4ade80"
+      },
+      "narration": "The U.S. Army just gave HIMARS its deadliest upgrade ever: the Precision Strike Missile replacing the legendary ATACMS!"
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "DOUBLE FIREPOWER",
+        "name": "2 PrSM Missiles Per HIMARS Pod",
+        "fx": "ATACMS only fit 1 per pod — PrSM doubles every launcher's salvo!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "While an M142 HIMARS could only carry one ATACMS ballistic missile, its slimmer PrSM pod packs two missiles per truck — and four on an M270."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "EXTREME REACH",
+        "name": "500+ KM Operational Range",
+        "fx": "Shatters the old 300km treaty limit to strike deep command hubs!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Freed from old treaty limits, PrSM flies past five hundred kilometers at blistering supersonic speeds to obliterate air defenses and radar sites."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "INCREMENT 2 SEEKER",
+        "name": "Land-Based Ship Killer (LBASM)",
+        "fx": "Multi-mode radar + infrared seeker tracks moving warships at sea!",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Even wilder: Increment Two adds a dual radar and infrared seeker, turning U.S. Army HIMARS trucks on tiny islands into deadly anti-ship batteries."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HIRAIN TACTICS",
+        "title": "C-130 AIRDROP -> FIRE -> VANISH!",
+        "sub": "Rolls off a cargo plane, fires 500km, and escapes in under 10 minutes!",
+        "color": "#4ade80"
+      },
+      "narration": "Paired with C-130 rapid infiltration, a HIMARS crew can land on a remote airstrip, fire two PrSM missiles, and vanish before counter-battery fire arrives."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SURVIVABILITY",
+        "title": "STEEP TERMINAL DIVE + JAM-PROOF!",
+        "sub": "GPS-denied inertial guidance punches straight through electronic warfare!",
+        "color": "#ffe600"
+      },
+      "narration": "Built to fight under heavy electronic jamming, PrSM dives near-vertically onto targets, giving enemy interceptors mere seconds to react."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT'S NEXT: INCREMENT 4",
+        "title": "RAMJET PRSM TARGETING 1,000 KM!",
+        "sub": "Future propulsion doubles the reach again from the exact same launcher!",
+        "color": "#00e5ff"
+      },
+      "narration": "And the Army isn't stopping there — Increment Four is already testing ramjet propulsion to push HIMARS reach toward one thousand kilometers."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GAME CHANGER",
+        "title": "ARTILLERY BECOMES STRATEGIC POWER!",
+        "sub": "One mobile truck now threatens airbases and warships 500km away!",
+        "color": "#4ade80"
+      },
+      "narration": "With PrSM entering frontline units, one agile Army truck now holds strategic targets across entire seas at risk."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "500KM HIMARS KILL SHOT!",
+        "color": "#4ade80"
+      },
+      "narration": "Two missiles per pod, five hundred kilometers of reach, and zero warning for the target."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "IS PRSM THE #1 ARMY UPGRADE?",
+        "sub": "Comment below and subscribe to US Army for daily 60 FPS tech breakdowns!",
+        "color": "#ffe600"
+      },
+      "narration": "Is PrSM the biggest U.S. Army firepower leap of the decade? Comment below and subscribe to US Army!"
+    }
+  ]
+}
