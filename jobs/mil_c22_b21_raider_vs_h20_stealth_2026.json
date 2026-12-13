@@ -1,0 +1,203 @@
+{
+  "id": "mil_c22_b21_raider_vs_h20_stealth_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "STEALTH BOMBER DUEL • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave22/posters/mil_c22_b21_raider_vs_h20_stealth_2026_bg.jpg",
+    "kicker": "STEALTH BOMBER DUEL • 2026",
+    "line1": "B-21 VS H-20:",
+    "line2": "GHOST WING WAR!",
+    "cta": "6TH-GEN STEALTH • ZERO RADAR TRACE!",
+    "sub": "GLOBAL STRIKE • PACIFIC RANGE • 60 FPS",
+    "bang": "VS"
+  },
+  "title": "B-21 Raider vs China's H-20 Stealth Bomber (2026): Next-Gen Flying Wing Showdown!",
+  "niche": "global_military_aviation",
+  "description": "Inside the 2026 next-generation stealth bomber rivalry: the U.S. Air Force B-21 Raider already in flight testing vs China's upcoming Xian H-20 strategic flying wing.\n\n#usmilitary #b21raider #h20 #stealthbomber #usaf #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#b21raider",
+    "#h20",
+    "#stealthbomber",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+38%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "STRATEGIC AIR POWER • 2026",
+        "title": "THE 6TH-GEN FLYING WING RACE!",
+        "sub": "U.S. Air Force B-21 Raider vs China's long-awaited Xian H-20!",
+        "color": "#00e5ff"
+      },
+      "narration": "The world's first sixth-generation stealth bomber is flying, and Beijing wants an answer!"
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "REALITY CHECK",
+        "name": "B-21 Flying Now vs H-20 Still Hidden",
+        "fx": "Multiple B-21 Raiders are in active flight testing at Edwards AFB!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Multiple B-21 Raiders are already flight-testing in California while H-20 remains hidden."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ALL-BAND STEALTH",
+        "name": "Flush Intakes + Sawtooth Exhaust",
+        "fx": "Engineered to defeat low-frequency anti-stealth radars from every angle!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "B-21's flush intakes and seamless skin defeat low-frequency radars from every angle."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STRATEGIC REACH",
+        "name": "5,000+ NM Global Strike Range",
+        "fx": "Strikes deep inland targets anywhere on Earth with aerial refueling!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "With aerial refueling, B-21 penetrates the toughest air defenses anywhere on Earth."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT H-20 AIMS FOR",
+        "title": "PACIFIC SECOND ISLAND CHAIN!",
+        "sub": "Built to hold Guam and distant Pacific airbases at risk!",
+        "color": "#ff3b30"
+      },
+      "narration": "China's H-20 is designed to reach Guam and threaten distant Pacific bases."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DIGITAL BACKBONE",
+        "title": "OPEN SOFTWARE + DRONE WINGMEN!",
+        "sub": "B-21 commands loyal stealth drones and upgrades weapons like software!",
+        "color": "#ffe600"
+      },
+      "narration": "B-21 uses open digital architecture to command stealth drones mid-mission."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FLEET SCALE",
+        "title": "100+ B-21 RAIDERS PLANNED!",
+        "sub": "Five times larger than the 20-aircraft B-2 Spirit fleet!",
+        "color": "#00e676"
+      },
+      "narration": "Unlike the twenty-jet B-2 fleet, the USAF plans over one hundred Raiders."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MAINTENANCE EDGE",
+        "title": "DAILY SORTIES WITHOUT HANGAR DRAMA!",
+        "sub": "Next-gen stealth coatings cut turnaround time in half!",
+        "color": "#00e5ff"
+      },
+      "narration": "New rugged stealth coatings let B-21 fly far more sorties than B-2."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GHOST WING SUPREMACY!",
+        "color": "#ffe600"
+      },
+      "narration": "Decades of Northrop flying-wing experience give America a huge stealth lead."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DUAL-CAPABLE PAYLOAD",
+        "title": "JASSM-ER + LRASM + NUCLEAR!",
+        "sub": "Carries long-range stealth cruise missiles and anti-ship weapons!",
+        "color": "#00e676"
+      },
+      "narration": "B-21 hauls stealth anti-ship missiles, stand-off weapons, and nuclear payloads."
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TAKE",
+        "title": "CAN H-20 MATCH THE B-21?!",
+        "sub": "Drop your take in the comments below!",
+        "color": "#00e5ff"
+      },
+      "narration": "Can China's H-20 ever match the B-21 Raider? Comment below!"
+    },
+    {
+      "source_clip": "assets/wave22/pool_w22_c/w22c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#00e5ff"
+      },
+      "narration": "Subscribe to US Military for daily sixty FPS stealth aviation intel!"
+    }
+  ]
+}
