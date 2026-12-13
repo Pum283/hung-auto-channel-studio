@@ -1,0 +1,177 @@
+{
+  "id": "mil_c21_f35c_vs_j35_carrier_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "CARRIER SHOWDOWN • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave21/posters/mil_c21_f35c_vs_j35_carrier_2026_bg.jpg",
+    "kicker": "CARRIER SHOWDOWN • 2026",
+    "line1": "F-35C VS J-35:",
+    "line2": "STEALTH DECK DUEL!",
+    "cta": "FORD EMALS VS FUJIAN CARRIER!",
+    "sub": "SENSOR FUSION • COMBAT RADIUS • 60 FPS",
+    "bang": "VS"
+  },
+  "title": "F-35C vs China's J-35 Stealth Carrier Fighter (2026): CATOBAR Combat Showdown!",
+  "niche": "global_military_aviation",
+  "description": "A technical 2026 defense comparison between the U.S. Navy F-35C Lightning II flying off Ford-class EMALS carriers and China's twin-engine J-35 naval stealth fighter designed for the Type 003 Fujian.\n\n#usmilitary #f35c #j35 #aircraftcarrier #navalaviation #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#f35c",
+    "#j35",
+    "#aircraftcarrier",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+28%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC AIR POWER • 2026",
+        "title": "TWO 5TH-GEN CARRIER STEALTH JETS!",
+        "sub": "U.S. Navy F-35C vs PLAN J-35 — the first stealth deck rivalry in history!",
+        "color": "#00e5ff"
+      },
+      "narration": "For the first time in naval history, two rival nations are fielding fifth-generation stealth fighters off electromagnetic catapult carriers!"
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PROPULSION",
+        "name": "Single F135 vs Twin WS-19 Engines",
+        "fx": "F-35C packs 43,000 lbf single thrust; J-35 relies on twin-engine redundancy!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "The F-35C runs the massive F135 engine delivering forty-three thousand pounds of thrust, while the J-35 uses a twin-engine layout for open-ocean safety."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "COMBAT RADIUS",
+        "name": "F-35C: 670+ Nautical Miles",
+        "fx": "Larger folding wings carry nearly 20,000 lbs of internal fuel!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Thanks to its oversized folding wings, the F-35C carries nearly twenty thousand pounds of internal fuel, reaching targets over six hundred seventy nautical miles away."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SENSOR FUSION",
+        "name": "AN/APG-81 AESA + 360° EODAS",
+        "fx": "Sees through the fuselage & networks live with Aegis destroyers!",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "Where the F-35C pulls ahead is battle-tested sensor fusion, linking its radar and three-sixty infrared cameras directly to Aegis cruisers and E-2D Hawkeyes."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE J-35 ADVANTAGE",
+        "title": "SLIM AIRFRAME + MACH 1.8+ SPEED!",
+        "sub": "Built strictly as an air-superiority interceptor without VTOL bulk!",
+        "color": "#ff3b30"
+      },
+      "narration": "Because the J-35 was never compromised by a vertical-lift fan, its sleeker airframe targets higher top speeds and lower supersonic drag."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DECK EXPERIENCE GAP",
+        "title": "10+ YEARS OF LIVE CARRIER OPS!",
+        "sub": "U.S. Navy F-35C squadrons already deploy combat-ready across the Pacific!",
+        "color": "#ffe600"
+      },
+      "narration": "Yet naval aviation is unforgiving: the U.S. Navy already has combat-deployed F-35C squadrons, while the Fujian's J-35 wing is only entering deck integration."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BVR MISSILES",
+        "title": "AIM-260 JATM VS PL-15E!",
+        "sub": "Both jets fight beyond visual range from internal stealth bays!",
+        "color": "#00e676"
+      },
+      "narration": "In a Pacific clash, neither pilot would ever see the other — victory comes down to stealth coatings, radar detection range, and long-range missiles."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE VERDICT • 2026",
+        "title": "NETWORKED FLEET WINS THE SKY!",
+        "sub": "Stealth jet + nuclear carrier + MQ-25 tanker = unmatched reach!",
+        "color": "#00e5ff"
+      },
+      "narration": "Right now, the F-35C's mature sensors, nuclear carriers, and aerial tankers give the U.S. Navy a decisive operational edge."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "F-35C VS J-35 SHOWDOWN!",
+        "color": "#ffe600"
+      },
+      "narration": "But with China rapidly scaling stealth production, the Indo-Pacific carrier balance is shifting faster than ever."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_c/w21c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO RULES THE PACIFIC?",
+        "title": "F-35C OR J-35 IN 2030?!",
+        "sub": "Drop your take in the comments and subscribe for daily 60 FPS defense intel!",
+        "color": "#00e5ff"
+      },
+      "narration": "Which stealth carrier jet do you back? Drop your take below and subscribe to US Military!"
+    }
+  ]
+}
