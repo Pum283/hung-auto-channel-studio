@@ -160,6 +160,20 @@
       "narration": "Two missiles per pod, five hundred kilometers of reach, and zero warning for the target."
     },
     {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALLIED INTEROPERABILITY",
+        "title": "AUSTRALIA & NATO JOINING PRSM!",
+        "sub": "Shared launchers turn Indo-Pacific & European allies into a unified strike web!",
+        "color": "#00e5ff"
+      },
+      "narration": "With Australia and NATO allies already operating HIMARS, PrSM plugs straight into allied launchers with zero redesign."
+    },
+    {
       "source_clip": "assets/wave21/pool_w21_d/w21d_05.mp4",
       "clip_offset": 4.5,
       "framing": "clean_fill",
@@ -168,10 +182,22 @@
       "data": {
         "kicker": "YOUR VERDICT",
         "title": "IS PRSM THE #1 ARMY UPGRADE?",
-        "sub": "Comment below and subscribe to US Army for daily 60 FPS tech breakdowns!",
+        "sub": "Drop your verdict in the comments below!",
         "color": "#ffe600"
       },
-      "narration": "Is PrSM the biggest U.S. Army firepower leap of the decade? Comment below and subscribe to US Army!"
+      "narration": "Is PrSM the biggest U.S. Army firepower leap of the decade? Drop your verdict below."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_d/w21d_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US ARMY!",
+        "color": "#4ade80"
+      },
+      "narration": "Subscribe to US Army for daily sixty FPS weapons and battlefield tech breakdowns!"
     }
   ]
 }
