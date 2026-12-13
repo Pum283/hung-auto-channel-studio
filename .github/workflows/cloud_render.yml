@@ -11,7 +11,9 @@ on:
 jobs:
   cloud-render:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
+    permissions:
+      contents: write
     strategy:
       fail-fast: false
       matrix:
@@ -41,7 +43,17 @@ jobs:
           echo "=== Cloud Rendering: ${{ matrix.job_file }} ==="
           python -m app.cli render "${{ matrix.job_file }}"
 
-      - name: Upload Rendered V3 Video + Thumbnail
+      - name: Upload Rendered V3 Video + Thumbnail to Unlimited GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view cloud-renders >/dev/null 2>&1 || gh release create cloud-renders --title "Cloud Renders" --notes "Rolling cloud rendered Shorts" --prerelease || true
+          for f in output/*.mp4 output/*_thumb.png output/*_qa_sheet.jpg; do
+            [ -f "$f" ] && gh release upload cloud-renders "$f" --clobber
+          done
+
+      - name: Upload Rendered V3 Video + Thumbnail (Artifact Backup)
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: rendered-${{ strategy.job-index }}
@@ -49,4 +61,4 @@ jobs:
             output/*.mp4
             output/*_thumb.png
             output/*_qa_sheet.jpg
-          retention-days: 14
+          retention-days: 1
