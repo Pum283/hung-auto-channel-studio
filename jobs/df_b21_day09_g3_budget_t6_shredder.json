@@ -44,7 +44,7 @@
         "sub": "Sát thương cơ bản 39/viên — rẻ bằng 1/4 khẩu SCAR-H nhưng đau y hệt!",
         "color": "#ff3b30"
       },
-      "narration": "Ngày chín trong một trăm cây súng mất dạy: cầm khẩu G3 chỉ một trăm ba mươi nghìn đi săn đội giáp sáu!"
+      "narration": "Ngày chín súng mất dạy: cầm G3 một trăm ba mươi nghìn săn giáp sáu!"
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_02.mp4",
@@ -59,7 +59,7 @@
         "color": "#ffe600",
         "stat_pct": 97
       },
-      "narration": "Lắp ngay nòng dài kết hợp đầu nòng thép giảm giật để mỗi phát bắn tầm xa đều cắm thẳng vào ngực địch."
+      "narration": "Lắp nòng dài và đầu nòng thép giảm giật cho đầm tay tầm xa."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_03.mp4",
@@ -74,7 +74,7 @@
         "color": "#00e5ff",
         "stat_pct": 96
       },
-      "narration": "Tay cầm RK không đi cùng báng nhẹ giúp súng vừa êm vừa mở ống ngắm nhanh không bị nặng nề."
+      "narration": "Tay cầm RK không kèm báng nhẹ giúp mở ống ngắm cực nhanh."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_04.mp4",
@@ -89,7 +89,7 @@
         "color": "#ff3b30",
         "stat_pct": 100
       },
-      "narration": "Bí quyết mất dạy nằm ở băng đạn: cất đạn M62 trong hòm bảo vệ, chỉ nạp đúng hai mươi viên lên súng."
+      "narration": "Cất đạn M62 trong hòm bảo vệ, chỉ nạp đúng hai mươi viên lên súng."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_05.mp4",
@@ -103,7 +103,7 @@
         "sub": "G3 Battle Rifle-Operations-6K5FG7K05VS836I7GOOM4 (Xem ở Mô Tả!)",
         "color": "#00e676"
       },
-      "narration": "Mã code chuẩn cộng đồng mình đã ghim sẵn trong phần mô tả, anh em chỉ việc sao chép dán thẳng vào game."
+      "narration": "Mã code chuẩn cộng đồng đã ghim sẵn trong mô tả, dán thẳng vào game."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_06.mp4",
@@ -117,7 +117,7 @@
         "sub": "Địch cầm SMG bắn không tới — còn bạn 3 viên cho về sảnh!",
         "color": "#ffe600"
       },
-      "narration": "Cầm G3 tuyệt đối đừng ôm góc cận chiến, cứ đứng cách ba mươi đến năm mươi mét kê sẵn đường địch chạy."
+      "narration": "Đừng cận chiến, cứ đứng cách ba mươi đến năm mươi mét kê góc."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_07.mp4",
@@ -131,7 +131,7 @@
         "sub": "Mất súng không tiếc 1 đồng — thắng 1 pha lời gấp 15 lần!",
         "color": "#00e5ff"
       },
-      "narration": "Thua thì mất có hơn trăm nghìn, nhưng chỉ cần bắn rụng một tên giáp sáu là bạn lời ngay gấp mười lăm lần."
+      "narration": "Thua mất trăm nghìn, thắng một pha giáp sáu là lời gấp mười lăm lần."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_08.mp4",
@@ -145,7 +145,7 @@
         "sub": "Tốc độ bắn G3 chậm nhưng cực đau — đừng giữ cò sấy bừa!",
         "color": "#ff3b30"
       },
-      "narration": "Nhớ bóp cò theo nhịp ba viên một lần, đạn găm chuẩn một điểm khiến đối thủ không kịp bấm hồi máu."
+      "narration": "Bóp cò nhịp ba viên một lần để đạn găm chuẩn một điểm cực đau."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_02.mp4",
@@ -157,7 +157,7 @@
         "text": "VUA SÚNG GIÁ RẺ G3!",
         "color": "#ffe600"
       },
-      "narration": "Nếu anh em đang cháy túi Tekniq Alloy, khẩu G3 này chính là chân ái để lật kèo nhanh nhất."
+      "narration": "Đang cháy túi thì khẩu G3 này là chân ái để lật kèo nhanh nhất."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_04.mp4",
@@ -171,7 +171,7 @@
         "sub": "Quét lộ vị trí trước rồi bắn điểm xạ 3 viên gọn lẹ!",
         "color": "#00e5ff"
       },
-      "narration": "Kết hợp thêm đặc vụ Luna hoặc Hackclaw quét vị trí trước thì địch chạy đằng trời."
+      "narration": "Cầm thêm Luna hoặc Hackclaw quét trước thì địch chạy đằng trời."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_05.mp4",
@@ -185,7 +185,7 @@
         "sub": "Pi sẽ săn code chuẩn & test clip thật lên sóng ngày mai!",
         "color": "#00e676"
       },
-      "narration": "Ngày mười anh em muốn Pi làm cây súng mất dạy nào tiếp theo? Bình luận tên súng ngay nhé."
+      "narration": "Ngày mười bạn muốn Pi làm cây súng mất dạy nào? Comment ngay."
     },
     {
       "source_clip": "assets/wave21/pool_w21_b/w21b_08.mp4",
@@ -197,7 +197,7 @@
         "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
         "color": "#ff3b30"
       },
-      "narration": "Đăng ký Pi Thích làm Chuột để theo dõi trọn bộ một trăm ngày súng mất dạy 60 FPS!"
+      "narration": "Đăng ký Pi Thích làm Chuột xem trọn bộ một trăm ngày súng mất dạy!"
     }
   ]
 }
