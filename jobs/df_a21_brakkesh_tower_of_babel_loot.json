@@ -160,6 +160,20 @@
       "narration": "Nhét đồ đỏ vào hòm bảo vệ ngay khi nhặt được, tuyệt đối đừng tham quay lại tầng bốn."
     },
     {
+      "source_clip": "assets/wave21/pool_w21_a/w21a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHỌN GIỜ",
+        "title": "ĐI PHÚT ĐẦU HOẶC PHÚT CUỐI!",
+        "sub": "Tránh đúng khung phút thứ 5 đến thứ 10 khi các đội dồn về trung tâm!",
+        "color": "#00e676"
+      },
+      "narration": "Nhớ tránh khung phút thứ năm đến phút thứ mười vì đó là lúc các đội mạnh giao tranh dữ nhất."
+    },
+    {
       "source_clip": "assets/wave21/pool_w21_a/w21a_05.mp4",
       "clip_offset": 4.5,
       "framing": "clean_fill",
