@@ -160,6 +160,20 @@
       "narration": "Nếu anh em đang cháy túi Tekniq Alloy, khẩu G3 này chính là chân ái để lật kèo nhanh nhất."
     },
     {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP G3 NHẤT",
+        "title": "LUNA HOẶC HACKCLAW KÊ TẦM TRUNG!",
+        "sub": "Quét lộ vị trí trước rồi bắn điểm xạ 3 viên gọn lẹ!",
+        "color": "#00e5ff"
+      },
+      "narration": "Kết hợp thêm đặc vụ Luna hoặc Hackclaw quét vị trí trước thì địch chạy đằng trời."
+    },
+    {
       "source_clip": "assets/wave21/pool_w21_b/w21b_05.mp4",
       "clip_offset": 4.5,
       "framing": "clean_fill",
