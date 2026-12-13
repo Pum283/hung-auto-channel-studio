@@ -1,0 +1,189 @@
+{
+  "id": "df_b21_day09_g3_budget_t6_shredder",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 09/100 • SÚNG MẤT DẠY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave21/posters/df_b21_day09_g3_budget_t6_shredder_bg.jpg",
+    "kicker": "NGÀY 09/100 • SÚNG MẤT DẠY",
+    "line1": "G3 7.62MM 130K:",
+    "line2": "ĐỤC NÁT GIÁP T6?!",
+    "cta": "CODE CHUẨN + ĐẠN M62 XUYÊN GIÁP!",
+    "sub": "VỐN SIÊU RẺ • BẮN ĐAU NHƯ SNIPER • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Ngày 09/100 Súng Mất Dạy Delta Force: G3 7.62mm Giá 130K Đục Nát Giáp T6 Cực Sốc!",
+  "niche": "delta_force_gun_build",
+  "description": "Ngày 09/100 Seri 100 cây súng 'Mất dạy' trong Delta Force: Khẩu G3 Battle Rifle giá chỉ ~130K dùng đạn 7.62x51mm M62 bắn rụng giáp T6 chỉ trong vài viên!\n\n📌 MÃ CODE SÚNG THẬT (Operations): G3 Battle Rifle-Operations-6K5FG7K05VS836I7GOOM4\n\n#pithichlamchuot #deltaforce #g3 #buildsungsdf #100ngaysungmatday #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#g3",
+    "#100ngaysungmatday",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+35%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 09/100 • SÚNG MẤT DẠY",
+        "title": "G3 130K XÉ NÁT GIÁP T6!",
+        "sub": "Sát thương cơ bản 39/viên — rẻ bằng 1/4 khẩu SCAR-H nhưng đau y hệt!",
+        "color": "#ff3b30"
+      },
+      "narration": "Ngày chín trong một trăm cây súng mất dạy: cầm khẩu G3 chỉ một trăm ba mươi nghìn đi săn đội giáp sáu!"
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #1: NÒNG & ĐẦU NÒNG",
+        "name": "G3 Long Barrel + Steel Muzzle",
+        "fx": "Tăng tầm bắn lên 62m & ghìm độ giật đứng cực đầm tay!",
+        "color": "#ffe600",
+        "stat_pct": 97
+      },
+      "narration": "Lắp ngay nòng dài kết hợp đầu nòng thép giảm giật để mỗi phát bắn tầm xa đều cắm thẳng vào ngực địch."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #2: TAY CẦM & BÁNG",
+        "name": "RK-0 Foregrip + Skeleton Stock",
+        "fx": "Vừa giữ độ ổn định khi sấy vừa mở tâm ngắm cực nhanh!",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "Tay cầm RK không đi cùng báng nhẹ giúp súng vừa êm vừa mở ống ngắm nhanh không bị nặng nề."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #3: ĐẠN BẮT BUỘC",
+        "name": "Đạn 7.62x51mm M62 (Cấp 5)",
+        "fx": "Xuyên thủng giáp T5-T6 chỉ sau 3 đến 4 viên trúng ngực!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Bí quyết mất dạy nằm ở băng đạn: cất đạn M62 trong hòm bảo vệ, chỉ nạp đúng hai mươi viên lên súng."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CODE SÚNG THẬT 100%",
+        "title": "6K5FG7K05VS836I7GOOM4",
+        "sub": "G3 Battle Rifle-Operations-6K5FG7K05VS836I7GOOM4 (Xem ở Mô Tả!)",
+        "color": "#00e676"
+      },
+      "narration": "Mã code chuẩn cộng đồng mình đã ghim sẵn trong phần mô tả, anh em chỉ việc sao chép dán thẳng vào game."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỐI CHƠI CHUỘT G3",
+        "title": "KÊ GÓC 30–50M BẮN ĐIỂM XẠ!",
+        "sub": "Địch cầm SMG bắn không tới — còn bạn 3 viên cho về sảnh!",
+        "color": "#ffe600"
+      },
+      "narration": "Cầm G3 tuyệt đối đừng ôm góc cận chiến, cứ đứng cách ba mươi đến năm mươi mét kê sẵn đường địch chạy."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO SÁNH CHI PHÍ",
+        "title": "VỐN 130K HÚP BỘ ĐỒ 2 TRIỆU!",
+        "sub": "Mất súng không tiếc 1 đồng — thắng 1 pha lời gấp 15 lần!",
+        "color": "#00e5ff"
+      },
+      "narration": "Thua thì mất có hơn trăm nghìn, nhưng chỉ cần bắn rụng một tên giáp sáu là bạn lời ngay gấp mười lăm lần."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LƯU Ý QUAN TRỌNG",
+        "title": "BẮN NHỊP 3 VIÊN 1 LẦN!",
+        "sub": "Tốc độ bắn G3 chậm nhưng cực đau — đừng giữ cò sấy bừa!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhớ bóp cò theo nhịp ba viên một lần, đạn găm chuẩn một điểm khiến đối thủ không kịp bấm hồi máu."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA SÚNG GIÁ RẺ G3!",
+        "color": "#ffe600"
+      },
+      "narration": "Nếu anh em đang cháy túi Tekniq Alloy, khẩu G3 này chính là chân ái để lật kèo nhanh nhất."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 10 LÀM CÂY NÀO?",
+        "title": "COMMENT TÊN SÚNG BẠN MUỐN!",
+        "sub": "Pi sẽ săn code chuẩn & test clip thật lên sóng ngày mai!",
+        "color": "#00e676"
+      },
+      "narration": "Ngày mười anh em muốn Pi làm cây súng mất dạy nào tiếp theo? Bình luận tên súng ngay nhé."
+    },
+    {
+      "source_clip": "assets/wave21/pool_w21_b/w21b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ff3b30"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột để theo dõi trọn bộ một trăm ngày súng mất dạy 60 FPS!"
+    }
+  ]
+}
