@@ -1,0 +1,203 @@
+{
+  "id": "mil_c23_virginia_vs_yasen_sub_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "DEEP SEA DUEL • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave23/posters/mil_c23_virginia_vs_yasen_sub_2026_bg.jpg",
+    "kicker": "DEEP SEA DUEL • 2026",
+    "line1": "VIRGINIA VS",
+    "line2": "YASEN-M SUB!",
+    "cta": "QUIETEST NUCLEAR HUNTERS ON EARTH!",
+    "sub": "SONAR • HYPERSONICS • 60 FPS",
+    "bang": "VS"
+  },
+  "title": "U.S. Virginia-Class vs Russia's Yasen-M Nuclear Sub (2026): Silent Ocean Duel!",
+  "niche": "global_military_naval",
+  "description": "Comparing the two deadliest nuclear attack submarines patrolling the Arctic and Atlantic in 2026: U.S. Navy Virginia-Class Block V vs Russia's Project 885M Yasen-M. Drop 1 (Virginia) or 2 (Yasen-M) in the comments!\n\n#usmilitary #submarine #usnavy #virginiaclass #yasenm #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#submarine",
+    "#usnavy",
+    "#virginiaclass",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+40%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SILENT WARFARE • 2026",
+        "title": "TWO DEADLIEST NUCLEAR HUNTERS!",
+        "sub": "U.S. Virginia-Class vs Russia's Yasen-M — whoever hears first wins!",
+        "color": "#00e5ff"
+      },
+      "narration": "Beneath the Arctic ice, two silent nuclear hunters play the deadliest game on Earth!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ACOUSTIC STEALTH",
+        "name": "Pump-Jet Propulsor vs Rafted Hull",
+        "fx": "Virginia-Class is quieter than the background ocean itself!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Virginia's pump-jet propulsor makes it quieter than the ocean around it."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SONAR EYES",
+        "name": "Large Aperture Bow Array",
+        "fx": "Detects rival subs miles earlier in freezing Arctic waters!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Its massive bow sonar array hears enemy propellers miles before being spotted."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "FIREPOWER",
+        "name": "40 Tomahawks vs 32 Zircon/Kalibr",
+        "fx": "Block V Virginia packs 40 missiles; Yasen-M carries Mach 8 Zircons!",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Block Five Virginia hauls forty Tomahawks, while Yasen-M fires Mach eight Zircons."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE YASEN-M THREAT",
+        "title": "600M DEEP-DIVE TITANIUM EDGE!",
+        "sub": "Built to slip through the GIUK Gap and threaten Atlantic fleets!",
+        "color": "#ff3b30"
+      },
+      "narration": "Yasen-M dives deeper and packs heavy anti-ship missiles built for Atlantic ambushes."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FLEET NUMBERS",
+        "title": "24+ VIRGINIAS VS 5 YASEN-M!",
+        "sub": "U.S. Navy outnumbers Yasen-M nearly five to one at sea!",
+        "color": "#ffe600"
+      },
+      "narration": "Yet numbers matter: over twenty-four Virginias patrol against just five Yasen-M subs."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TORPEDO DUEL",
+        "title": "MK 48 ADCAP HEAVY TORPEDO!",
+        "sub": "Wire-guided acoustic killer snaps a submarine's keel in seconds!",
+        "color": "#00e5ff"
+      },
+      "narration": "Close-in duels come down to Mark Forty-Eight wire-guided torpedoes and crew training."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL NETWORK",
+        "title": "P-8A POSEIDON + SOSUS WEB!",
+        "sub": "Virginia never hunts alone — allied aircraft and seabed sensors lock on!",
+        "color": "#00e676"
+      },
+      "narration": "Virginia never hunts alone — NATO seabed sensors and P-8A aircraft track every move."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SILENT OCEAN SUPREMACY!",
+        "color": "#00e5ff"
+      },
+      "narration": "In submarine warfare, stealth and superior sonar decide everything in seconds."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 VERDICT",
+        "title": "QUIETEST CREW SURVIVES!",
+        "sub": "America's acoustic lead and 5-to-1 fleet size still dominate!",
+        "color": "#ffe600"
+      },
+      "narration": "Superior quieting and a five-to-one fleet edge still keep the U.S. Navy ahead."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK YOUR WINNER!",
+        "title": "1: VIRGINIA — 2: YASEN-M?!",
+        "sub": "Which nuclear hunter rules the deep? Drop 1 or 2 in the comments!",
+        "color": "#ff3b30"
+      },
+      "narration": "Which sub rules the deep: drop one for Virginia or two for Yasen-M!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_c/w23c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#00e5ff"
+      },
+      "narration": "Subscribe to US Military for daily sixty FPS naval warfare breakdowns!"
+    }
+  ]
+}
