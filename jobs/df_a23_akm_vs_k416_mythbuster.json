@@ -1,0 +1,203 @@
+{
+  "id": "df_a23_akm_vs_k416_mythbuster",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "SO SÁNH GÂY SỐC • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave23/posters/df_a23_akm_vs_k416_mythbuster_bg.jpg",
+    "kicker": "SO SÁNH GÂY SỐC • DF",
+    "line1": "AKM 120K VS",
+    "line2": "K416 600K?!",
+    "cta": "SÚNG ĐẮT GẤP 5 CÓ THẮNG?!",
+    "sub": "PHÂN TÍCH CHỈ SỐ THẬT • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "AKM 120K vs K416 600K Trong Delta Force: Súng Đắt Gấp 5 Có Thực Sự Thắng?!",
+  "niche": "delta_force_mythbusters",
+  "description": "So sánh chỉ số thực tế AKM giá 120K dùng đạn 7.62x39mm với K416 giá 600K trong Delta Force! Súng đắt gấp 5 lần có thực sự thắng ở tầm trung? Anh em phe nào bình luận 1 (AKM) hoặc 2 (K416) ngay bên dưới!\n\n#tricklordeltaforce #deltaforce #akm #k416 #sosanhsungdf #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#akm",
+    "#k416",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "MYTHBUSTERS DELTA FORCE",
+        "title": "AKM 120K VS K416 600K!",
+        "sub": "Chênh nhau gấp 5 lần tiền — nhưng bảng sát thương sẽ làm bạn sốc!",
+        "color": "#ffe600"
+      },
+      "narration": "K416 giá sáu trăm nghìn đắt gấp năm lần AKM, nhưng có chắc thắng không?"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SÁT THƯƠNG CƠ BẢN",
+        "name": "AKM: 40 Dame vs K416: 31 Dame",
+        "fx": "Đạn 7.62mm của AKM đục giáp T5-T6 đau hơn hẳn mỗi viên!",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Xét sát thương mỗi viên, AKM bốn mươi điểm đục giáp đau hơn K416 hẳn chín điểm."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TỐC ĐỘ BẮN (RPM)",
+        "name": "K416: 880 RPM vs AKM: 600 RPM",
+        "fx": "Dưới 20 mét K416 xả đạn như tia chớp — áp đảo cận chiến!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Nhưng dưới hai mươi mét, K416 tám trăm tám mươi viên phút xả cực kỳ áp đảo."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TẦM TRUNG 35–60M",
+        "name": "AKM Bắn Điểm Xạ 3 Viên Gục!",
+        "fx": "K416 tụt sát thương xa — còn AKM giữ dame cực sâu ở 50m!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Ra khỏi ba mươi lăm mét, K416 tụt sát thương trong khi AKM vẫn ba viên gục."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÀI TOÁN KINH TẾ",
+        "title": "CHẾT 1 TRẬN K416 = 5 TRẬN AKM!",
+        "sub": "Cầm AKM 120K ăn được 1 đội K416 là lãi ròng nửa triệu ngay!",
+        "color": "#ffe600"
+      },
+      "narration": "Mất một khẩu K416 bằng năm khẩu AKM, thắng một pha là lãi nửa triệu."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỘ GIẬT THỰC TẾ",
+        "title": "K416 DỄ BẮN — AKM CẦN KỸ NĂNG!",
+        "sub": "Tân binh sấy K416 dính ngay, còn AKM phải ghìm nhịp chuẩn!",
+        "color": "#00e5ff"
+      },
+      "narration": "Tân binh cầm K416 sấy dính ngay, còn AKM cần ghìm nhịp ba viên cực chuẩn."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ PHÙ HỢP",
+        "title": "ADMIN CHỌN K416 — LAYALI CHỌN AKM!",
+        "sub": "Hành lang hẹp chọn tốc bắn, bản đồ rộng chọn sát thương nặng!",
+        "color": "#00e676"
+      },
+      "narration": "Đẩy tòa Admin thì chọn K416, còn đi Layali hay Brakkesh thì AKM lên ngôi."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÍ QUYẾT ĐẠN",
+        "title": "ĐẠN BP CẤP 5 XÉ NÁT GIÁP T6!",
+        "sub": "Nạp 20 viên BP vào AKM — đội giáp 3 triệu vẫn bay màu!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nạp hai mươi viên đạn BP cấp năm vào AKM, đội giáp ba triệu vẫn bay màu."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐẮT CHƯA CHẮC THẮNG!",
+        "color": "#ffe600"
+      },
+      "narration": "Đắt gấp năm lần chưa chắc đã thắng nếu bạn đứng sai cự ly của súng."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KẾT LUẬN THỰC CHIẾN",
+        "title": "CẬN CHIẾN K416 — TẦM TRUNG AKM!",
+        "sub": "Hiểu đúng cự ly là bạn đã thắng 70% pha đấu súng!",
+        "color": "#00e5ff"
+      },
+      "narration": "Hiểu đúng cự ly là bạn đã nắm bảy mươi phần trăm phần thắng trong tay."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: AKM 120K — PHE 2: K416 600K!",
+        "sub": "Anh em thuộc phe nào? Comment số 1 hoặc số 2 bên dưới!",
+        "color": "#ff3b30"
+      },
+      "narration": "Anh em chọn AKM một trăm hai hay K416 sáu trăm? Comment một hoặc hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_a/w23a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem thêm các kèo so sánh 60 FPS mỗi ngày!"
+    }
+  ]
+}
