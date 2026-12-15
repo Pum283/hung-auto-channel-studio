@@ -1,0 +1,203 @@
+{
+  "id": "df_b23_day10_mp7_rat_shredder",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 10/100 • SÚNG MẤT DẠY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave23/posters/df_b23_day10_mp7_rat_shredder_bg.jpg",
+    "kicker": "NGÀY 10/100 • SÚNG MẤT DẠY",
+    "line1": "MP7 950 RPM:",
+    "line2": "XÉ GIÁP 0.25S!",
+    "cta": "CODE CHUẨN + BẮN MÙ SIÊU DÍNH!",
+    "sub": "NGÀY 10/100 SÚNG MẤT DẠY • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 10/100 Súng Mất Dạy Delta Force: MP7 950 RPM Bắn Mù Không Cần Ngắm Xé Nát Tòa Admin!",
+  "niche": "delta_force_gun_build",
+  "description": "Ngày 10/100 Seri 100 cây súng 'Mất dạy' trong Delta Force: Khẩu MP7 tốc độ bắn 950 RPM bắn mù (Hipfire) siêu dính trong tòa Admin Zero Dam!\n\n📌 MÃ CODE SÚNG THẬT (Operations): MP7 Submachine Gun-Operations-6I92JEG06CIU2VUUHS0T8\n\nAnh em chọn MP7 hay Vector? Comment 1 (MP7) hoặc 2 (Vector) ngay nhé!\n\n#pithichlamchuot #deltaforce #mp7 #100ngaysungmatday #buildsungsdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#mp7",
+    "#100ngaysungmatday",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+36%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 10/100 • SÚNG MẤT DẠY",
+        "title": "MP7 950 RPM XÉ GIÁP 0.25S!",
+        "sub": "Tốc độ bắn điên rồ + bắn mù không cần bật ống ngắm cực kỳ mất dạy!",
+        "color": "#ff3b30"
+      },
+      "narration": "Ngày mười súng mất dạy: cầm khẩu MP7 bắn mù không cần ngắm xé nát tòa Admin!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #1: LASER & NÒNG",
+        "name": "PEQ-2 Laser + MP7 Long Barrel",
+        "fx": "Kéo độ chuẩn bắn mù lên kịch trần — chạy nhảy xả vẫn dính 100%!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Lắp ngay đèn laser PEQ hai cùng nòng dài để bắn mù dính như gắn nam châm."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #2: BĂNG 40 VIÊN",
+        "name": "40-Round Extended Mag + Grip",
+        "fx": "Xả trọn 1 băng đủ hạ liền 2 tên giáp T5 trong phòng hẹp!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Lắp băng bốn mươi viên kèm tay cầm nhẹ, một băng đủ hạ liền hai tên."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #3: ĐẠN 4.6X30MM",
+        "name": "Đạn AP SX Cấp 4–5 (Xuyên Giáp)",
+        "fx": "Tốc độ 950 RPM kết hợp đạn xuyên giáp = địch không kịp bấm hồi máu!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Chín trăm năm mươi viên phút kèm đạn xuyên giáp khiến địch không kịp phản xạ."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CODE SÚNG THẬT 100%",
+        "title": "6I92JEG06CIU2VUUHS0T8",
+        "sub": "MP7 Submachine Gun-Operations-6I92JEG06CIU2VUUHS0T8 (Ở Mô Tả!)",
+        "color": "#00e676"
+      },
+      "narration": "Mã code chuẩn cộng đồng đã ghim sẵn trong mô tả, dán thẳng vào game."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỐI CHƠI CHUỘT MP7",
+        "title": "VỪA NHẢY GÓC VỪA XẢ HIPFIRE!",
+        "sub": "Địch còn đang giơ ống ngắm AR lên thì bạn đã xả xong 15 viên!",
+        "color": "#ffe600"
+      },
+      "narration": "Địch còn đang giơ ống ngắm AR lên thì bạn đã xả xong mười lăm viên rồi."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỢI THẾ VƯỢT VECTOR",
+        "title": "TẦM BẮN XA HƠN & ÍT TỐN ĐẠN!",
+        "sub": "MP7 kiểm soát giật dễ hơn Vector nhiều — tầm 25m vẫn sấy ngon!",
+        "color": "#00e5ff"
+      },
+      "narration": "So với Vector, MP7 ít hao đạn hơn và tầm hai lăm mét vẫn sấy cực đầm."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "D-WOLF HOẶC NOX LAO CẬN CHIẾN!",
+        "sub": "Bật tăng tốc trượt thẳng vào phòng xả MP7 không cho địch thở!",
+        "color": "#00e676"
+      },
+      "narration": "Cầm D-Wolf trượt bắn hoặc Nox tàng hình áp sát là chuẩn bài mất dạy nhất."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA BẮN MÙ MP7!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn làm vua cận chiến tòa Admin thì phải lưu ngay khẩu MP7 này."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LƯU Ý SỐNG CÒN",
+        "title": "CẤM ĐẤU SÚNG XA TRÊN 40 MÉT!",
+        "sub": "Luôn kéo giao tranh vào trong nhà & hành lang hẹp!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhớ tuyệt đối đừng đấu súng ngoài trời trên bốn mươi mét nhé."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: MP7 — PHE 2: VECTOR?!",
+        "sub": "Vua SMG cận chiến là cây nào? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Vua cận chiến là MP7 hay Vector? Comment số một hoặc số hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_b/w23b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ff3b30"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột đón xem ngày mười một súng mất dạy 60 FPS!"
+    }
+  ]
+}
