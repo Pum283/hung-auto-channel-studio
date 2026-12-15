@@ -1,0 +1,203 @@
+{
+  "id": "mil_d23_dark_eagle_hypersonic_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY HYPERSONIC • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#4ADE80",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave23/posters/mil_d23_dark_eagle_hypersonic_2026_bg.jpg",
+    "kicker": "U.S. ARMY HYPERSONIC • 2026",
+    "line1": "DARK EAGLE:",
+    "line2": "MACH 17 STRIKE!",
+    "cta": "2,775 KM RANGE • UNSTOPPABLE GLIDE!",
+    "sub": "1ST MULTI-DOMAIN TASK FORCE • 60 FPS",
+    "bang": "!!"
+  },
+  "title": "U.S. Army Dark Eagle Hypersonic Missile (2026): Mach 17 Strike Unstoppable By Any Radar!",
+  "niche": "us_army_hypersonic",
+  "description": "Inside the U.S. Army's Dark Eagle Long-Range Hypersonic Weapon (LRHW) in 2026: mobile truck-launched boost-glide warhead flying past Mach 17 over 2,775 km. Can any air defense stop it? Comment YES or NO!\n\n#usarmy #darkeagle #hypersonic #missile #militarytech #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#darkeagle",
+    "#hypersonic",
+    "#missile",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+40%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY LRHW • 2026",
+        "title": "MEET DARK EAGLE: MACH 17!",
+        "sub": "A truck-launched hypersonic glider that outruns every air defense on Earth!",
+        "color": "#4ade80"
+      },
+      "narration": "The U.S. Army's Dark Eagle fires from a mobile truck and screams past Mach seventeen!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BLISTERING SPEED",
+        "name": "13,000+ MPH Boost-Glide Body",
+        "fx": "Crosses 2,775 kilometers in minutes with zero ballistic arc!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "At thirteen thousand miles per hour, it crosses nearly three thousand kilometers in minutes."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "UNPREDICTABLE PATH",
+        "name": "Low-Altitude Maneuvering Glide",
+        "fx": "Skims below radar horizons and swerves mid-flight to dodge interceptors!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Instead of a predictable arc, it skims low and swerves mid-flight past radar."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KINETIC DEVASTATION",
+        "name": "Pure Hypersonic Impact Energy",
+        "fx": "Strikes so fast the kinetic energy alone vaporizes reinforced bunkers!",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Its hypersonic kinetic impact shatters command bunkers and radar sites without nuclear warheads."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MOBILE BATTERY",
+        "title": "8 MISSILES ON 4 ARMY TRUCKS!",
+        "sub": "C-17 air-transportable — deploys anywhere in the Pacific overnight!",
+        "color": "#4ade80"
+      },
+      "narration": "One battery packs eight Dark Eagles on four trucks that fly anywhere on C-17s."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SHARED WITH U.S. NAVY",
+        "title": "SAME GLIDE BODY ON ZUMWALT & SUBS!",
+        "sub": "Joint Army-Navy weapon strikes from land, destroyers, and submarines!",
+        "color": "#00e5ff"
+      },
+      "narration": "Even wilder: the U.S. Navy is putting the exact same glider on Zumwalt destroyers."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "A2/AD BUSTER",
+        "title": "OPENS THE DOOR FOR F-35 & B-21!",
+        "sub": "Knocks out S-400 & HQ-9 air-defense webs in the opening minutes!",
+        "color": "#ffe600"
+      },
+      "narration": "Dark Eagle's real job is blinding enemy air-defense webs before stealth jets arrive."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GAME CHANGER • 2026",
+        "title": "ARMY ARTILLERY GOES INTERCONTINENTAL!",
+        "sub": "No enemy radar gets more than seconds of warning!",
+        "color": "#4ade80"
+      },
+      "narration": "Ground artillery just leaped from fifty kilometers to nearly three thousand kilometers."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "MACH 17 DARK EAGLE!",
+        "color": "#4ade80"
+      },
+      "narration": "Thirteen thousand miles per hour, mobile on roads, and nearly impossible to track."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STRATEGIC SHIFT",
+        "title": "SPEED IS THE NEW STEALTH!",
+        "sub": "When a missile moves 5 km per second, interceptors run out of time!",
+        "color": "#ffe600"
+      },
+      "narration": "At five kilometers per second, traditional missile defenses simply run out of time."
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "CAN ANY RADAR STOP MACH 17?!",
+        "sub": "Comment YES or NO below — let's debate!",
+        "color": "#ff3b30"
+      },
+      "narration": "Can any air defense stop Mach seventeen Dark Eagle? Comment YES or NO!"
+    },
+    {
+      "source_clip": "assets/wave23/pool_w23_d/w23d_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US ARMY!",
+        "color": "#4ade80"
+      },
+      "narration": "Subscribe to US Army for daily sixty FPS next-gen weapons breakdowns!"
+    }
+  ]
+}
