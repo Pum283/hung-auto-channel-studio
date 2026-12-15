@@ -29,7 +29,7 @@
   "format": "vertical_9x16",
   "language": "vi",
   "voice": "vi-VN-NamMinhNeural",
-  "rate": "+44%",
+  "rate": "+42%",
   "bgm_volume": 0.24,
   "shots": [
     {
@@ -44,7 +44,7 @@
         "sub": "Chênh nhau gấp 5 lần tiền — nhưng bảng sát thương sẽ làm bạn sốc!",
         "color": "#ffe600"
       },
-      "narration": "K416 giá sáu trăm nghìn đắt gấp năm lần AKM, nhưng có chắc thắng không?"
+      "narration": "K416 đắt gấp năm lần AKM, có chắc thắng không?"
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_02.mp4",
@@ -59,7 +59,7 @@
         "color": "#ff3b30",
         "stat_pct": 98
       },
-      "narration": "Xét sát thương mỗi viên, AKM bốn mươi điểm đục giáp đau hơn K416 hẳn chín điểm."
+      "narration": "Sát thương AKM bốn mươi điểm, đau hơn K416 chín điểm."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_03.mp4",
@@ -74,7 +74,7 @@
         "color": "#00e5ff",
         "stat_pct": 99
       },
-      "narration": "Nhưng dưới hai mươi mét, K416 tám trăm tám mươi viên phút xả cực kỳ áp đảo."
+      "narration": "Dưới hai mươi mét, K416 tám trăm tám mươi vòng áp đảo."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_04.mp4",
@@ -89,7 +89,7 @@
         "color": "#00e676",
         "stat_pct": 97
       },
-      "narration": "Ra khỏi ba mươi lăm mét, K416 tụt sát thương trong khi AKM vẫn ba viên gục."
+      "narration": "Ngoài ba lăm mét, AKM vẫn ba viên gục cực sâu."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_05.mp4",
@@ -103,7 +103,7 @@
         "sub": "Cầm AKM 120K ăn được 1 đội K416 là lãi ròng nửa triệu ngay!",
         "color": "#ffe600"
       },
-      "narration": "Mất một khẩu K416 bằng năm khẩu AKM, thắng một pha là lãi nửa triệu."
+      "narration": "Chết một khẩu K416 bằng năm khẩu AKM một trăm hai."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_06.mp4",
@@ -117,7 +117,7 @@
         "sub": "Tân binh sấy K416 dính ngay, còn AKM phải ghìm nhịp chuẩn!",
         "color": "#00e5ff"
       },
-      "narration": "Tân binh cầm K416 sấy dính ngay, còn AKM cần ghìm nhịp ba viên cực chuẩn."
+      "narration": "Tân binh sấy K416 dính ngay, AKM cần ghìm nhịp chuẩn."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_07.mp4",
@@ -131,7 +131,7 @@
         "sub": "Hành lang hẹp chọn tốc bắn, bản đồ rộng chọn sát thương nặng!",
         "color": "#00e676"
       },
-      "narration": "Đẩy tòa Admin thì chọn K416, còn đi Layali hay Brakkesh thì AKM lên ngôi."
+      "narration": "Tòa Admin chọn K416, Layali và Brakkesh chọn AKM."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_08.mp4",
@@ -145,7 +145,7 @@
         "sub": "Nạp 20 viên BP vào AKM — đội giáp 3 triệu vẫn bay màu!",
         "color": "#ff3b30"
       },
-      "narration": "Nạp hai mươi viên đạn BP cấp năm vào AKM, đội giáp ba triệu vẫn bay màu."
+      "narration": "Nạp đạn BP cấp năm vào AKM, giáp sáu vẫn bay màu."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_02.mp4",
@@ -157,7 +157,7 @@
         "text": "ĐẮT CHƯA CHẮC THẮNG!",
         "color": "#ffe600"
       },
-      "narration": "Đắt gấp năm lần chưa chắc đã thắng nếu bạn đứng sai cự ly của súng."
+      "narration": "Đắt gấp năm lần chưa chắc thắng nếu đứng sai cự ly."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_04.mp4",
@@ -171,7 +171,7 @@
         "sub": "Hiểu đúng cự ly là bạn đã thắng 70% pha đấu súng!",
         "color": "#00e5ff"
       },
-      "narration": "Hiểu đúng cự ly là bạn đã nắm bảy mươi phần trăm phần thắng trong tay."
+      "narration": "Hiểu đúng cự ly là bạn nắm bảy mươi phần trăm thắng."
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_06.mp4",
@@ -185,7 +185,7 @@
         "sub": "Anh em thuộc phe nào? Comment số 1 hoặc số 2 bên dưới!",
         "color": "#ff3b30"
       },
-      "narration": "Anh em chọn AKM một trăm hai hay K416 sáu trăm? Comment một hoặc hai ngay!"
+      "narration": "Anh em chọn AKM hay K416? Comment một hoặc hai ngay!"
     },
     {
       "source_clip": "assets/wave23/pool_w23_a/w23a_08.mp4",
@@ -197,7 +197,7 @@
         "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
         "color": "#ffe600"
       },
-      "narration": "Đăng ký Tríck lỏr Delta Force xem thêm các kèo so sánh 60 FPS mỗi ngày!"
+      "narration": "Đăng ký Tríck lỏr Delta Force xem kèo 60 FPS mỗi ngày!"
     }
   ]
 }
