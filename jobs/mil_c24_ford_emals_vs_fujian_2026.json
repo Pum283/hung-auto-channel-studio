@@ -1,0 +1,202 @@
+{
+  "id": "mil_c24_ford_emals_vs_fujian_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NAVAL SHOWDOWN • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave24/posters/mil_c24_ford_emals_vs_fujian_2026_bg.jpg",
+    "kicker": "SUPERCARRIER SHOWDOWN • 2026",
+    "line1": "USS FORD EMALS",
+    "line2": "VS FUJIAN!",
+    "cta": "NUCLEAR VS ELECTROMAGNETIC!",
+    "sub": "PACIFIC CARRIER MATH • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "USS Gerald R. Ford vs China's Fujian Carrier: Electromagnetic Catapult Showdown in 2026!",
+  "niche": "us_military_showdown",
+  "description": "Only two nations operate electromagnetic aircraft catapults at sea: the U.S. Navy's nuclear USS Gerald R. Ford (CVN-78) and China's Fujian (Type 003). Who dominates Pacific air power? Comment 1 (Ford) or 2 (Fujian)!\n\n#usmilitary #usnavy #ussgeraldrford #aircraftcarrier #militarytech #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#usnavy",
+    "#ussgeraldrford",
+    "#aircraftcarrier",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SUPERCARRIER SHOWDOWN",
+        "title": "USS FORD VS CHINA'S FUJIAN!",
+        "sub": "Only two carriers on Earth launch jets with electromagnetic rails!",
+        "color": "#00e5ff"
+      },
+      "narration": "Only two carriers on Earth launch jets with electromagnetic catapults."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PROPULSION GAP",
+        "name": "Ford: Twin A1B Nuclear Reactors",
+        "fx": "Unlimited range for 25 years — Fujian relies on conventional fuel!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "USS Gerald R Ford runs twin nuclear reactors with unlimited range."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CATAPULT COUNT",
+        "name": "Ford: 4 EMALS vs Fujian: 3 EMALS",
+        "fx": "An extra launch track pushes Ford past 160 combat sorties per day!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Ford packs four electromagnetic catapults while Fujian carries three."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SORTIE GENERATION",
+        "title": "160 LAUNCHES EVERY 24 HOURS!",
+        "sub": "Smooth magnetic acceleration protects stealth airframes from steam stress!",
+        "color": "#00e5ff"
+      },
+      "narration": "Four tracks let Ford launch over one hundred sixty sorties daily."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FUJIAN'S BREAKTHROUGH",
+        "title": "80,000-TON PACIFIC CHALLENGER!",
+        "sub": "Launches J-35 stealth jets and KJ-600 airborne radar planes!",
+        "color": "#ff3b30"
+      },
+      "narration": "Still, China's eighty thousand ton Fujian launches stealth J-35 fighters."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AIR WING ADVANTAGE",
+        "title": "75+ AIRCRAFT & COMBAT-PROVEN CREWS!",
+        "sub": "Decades of night-carrier operations cannot be built overnight!",
+        "color": "#ffe600"
+      },
+      "narration": "Ford deploys seventy five aircraft backed by decades of combat experience."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "POWER MARGIN",
+        "title": "NUCLEAR GRID FOR FUTURE LASERS!",
+        "sub": "A1B reactors generate 3x the electrical power of Nimitz carriers!",
+        "color": "#00e676"
+      },
+      "narration": "Ford's reactors generate triple the electricity for future directed energy."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REAL DECIDER",
+        "title": "LOGISTICS & SUBMARINE ESCORTS!",
+        "sub": "A supercarrier never fights alone — Virginia subs guard below!",
+        "color": "#00e5ff"
+      },
+      "narration": "In the open Pacific, nuclear logistics and submarine escorts decide everything."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "4 CATAPULTS + NUCLEAR!",
+        "color": "#ffe600"
+      },
+      "narration": "Nuclear power plus four catapults keeps Ford the undisputed king."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2030 FORECAST",
+        "title": "FOUR FORD-CLASS CARRIERS INBOUND!",
+        "sub": "Kennedy, Enterprise, and Doris Miller extend America's blue-water lead!",
+        "color": "#00e5ff"
+      },
+      "narration": "Three more Ford-class carriers are already under construction for the fleet."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "FORD (1) OR FUJIAN (2)?!",
+        "sub": "Which carrier dominates the Pacific by 2030? Comment 1 or 2!",
+        "color": "#ff3b30"
+      },
+      "narration": "Which supercarrier dominates by twenty thirty? Comment one or two below!"
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_c/w24c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe to US military for daily sixty FPS naval showdowns!"
+    }
+  ]
+}
