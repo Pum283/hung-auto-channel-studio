@@ -1,0 +1,203 @@
+{
+  "id": "mil_d24_m1e3_abrams_next_gen_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "FUTURE U.S. ARMY • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E676",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave24/posters/mil_d24_m1e3_abrams_next_gen_2026_bg.jpg",
+    "kicker": "FUTURE U.S. ARMY • 2026",
+    "line1": "M1E3 ABRAMS:",
+    "line2": "DRONE-PROOF TANK!",
+    "cta": "HYBRID ENGINE + AUTOLOADER!",
+    "sub": "NEXT-GEN ARMOR BREAKDOWN • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "U.S. Army M1E3 Abrams Next-Gen Tank: Hybrid Stealth, Autoloader & Anti-Drone Shield!",
+  "niche": "us_army_future_tech",
+  "description": "The U.S. Army cancelled the heavier SEPv4 to build the radical M1E3 Abrams: 10+ tons lighter, hybrid-electric stealth drive, autoloader, and built-in counter-drone active protection! Can tanks survive the drone era? Comment YES or NO!\n\n#usarmy #m1e3abrams #abramstank #futureweapons #militarytech #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#m1e3abrams",
+    "#abramstank",
+    "#futureweapons",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FUTURE U.S. ARMY • 2026",
+        "title": "MEET THE M1E3 ABRAMS!",
+        "sub": "The U.S. Army redesigned America's deadliest tank for the drone age!",
+        "color": "#00e676"
+      },
+      "narration": "The U.S. Army is reinventing the Abrams tank for the drone era."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "WEIGHT REDUCTION",
+        "name": "Slashing Weight Below 60 Tons!",
+        "fx": "Old M1A2 hit 73 tons — M1E3 crosses bridges old tanks crushed!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Current Abrams weigh seventy three tons; M1E3 slashes weight under sixty."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "HYBRID-ELECTRIC DRIVE",
+        "name": "Silent Battery Stalking Mode!",
+        "fx": "Cuts fuel burn 40% and hides thermal heat from enemy drones!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "A hybrid electric drive cuts fuel use forty percent and runs silent."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BUILT-IN ANTI-DRONE APS",
+        "name": "360° Active Protection Dome!",
+        "fx": "Intercepts top-attack FPV drones and anti-tank missiles automatically!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Integrated active protection shoots down top-attack drones and missiles automatically."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW SURVIVABILITY",
+        "title": "AUTOLOADER & UNMANNED TURRET!",
+        "sub": "3-soldier crew sits sealed inside an armored hull capsule!",
+        "color": "#00e676"
+      },
+      "narration": "An autoloader shrinks the crew to three inside an armored capsule."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AI TARGETING",
+        "title": "HUNTER-KILLER THERMAL SENSORS!",
+        "sub": "AI spots hidden anti-tank teams in milliseconds across 4 kilometers!",
+        "color": "#ffe600"
+      },
+      "narration": "AI sensors spot hidden anti-tank teams instantly from four kilometers away."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LOGISTICS REVOLUTION",
+        "title": "HALF THE FUEL TRUCKS NEEDED!",
+        "sub": "Longer range means armored brigades push deeper without stopping!",
+        "color": "#00e5ff"
+      },
+      "narration": "Hybrid efficiency means armored brigades advance twice as far without refueling."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MODULAR UPGRADES",
+        "title": "BUILT FOR 2040+ BATTLEFIELDS!",
+        "sub": "Swap radars, jammers, and directed-energy pods like software!",
+        "color": "#00e676"
+      },
+      "narration": "Open architecture lets soldiers swap anti-drone jammers right in the field."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "LIGHTER. SILENT. LETHAL!",
+        "color": "#ffe600"
+      },
+      "narration": "Lighter, silent, and drone-proof — the Abrams just evolved completely."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "ARE TANKS STILL KING OF LAND WAR?!",
+        "sub": "With built-in anti-drone domes, heavy armor strikes back!",
+        "color": "#ff3b30"
+      },
+      "narration": "With built-in anti-drone domes, heavy armor is far from obsolete."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "CAN TANKS SURVIVE DRONES?!",
+        "sub": "Comment YES or NO below — let's debate!",
+        "color": "#00e5ff"
+      },
+      "narration": "Can next-gen tanks survive the drone era? Comment yes or no!"
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_d/w24d_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US ARMY!",
+        "color": "#00e676"
+      },
+      "narration": "Subscribe to US Army for daily sixty FPS future weapons breakdowns!"
+    }
+  ]
+}
