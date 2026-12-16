@@ -1,0 +1,203 @@
+{
+  "id": "df_a24_day10_asval_silent_shredder",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 10/100 • SÚNG ĐỘC LẠ",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave24/posters/df_a24_day10_asval_silent_shredder_bg.jpg",
+    "kicker": "NGÀY 10/100 • SÚNG ĐỘC LẠ",
+    "line1": "AS VAL 9X39:",
+    "line2": "XÉ GIÁP IM LẶNG!",
+    "cta": "CODE CHUẨN + GIẢM THANH TÍCH HỢP!",
+    "sub": "NGÀY 10/100 BUILD SÚNG ĐỘC LẠ • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 10/100 Build Súng Độc Lạ Delta Force: AS Val 9x39mm Giảm Thanh Sẵn Xé Nát Giáp T6 Trong 0.2s!",
+  "niche": "delta_force_gun_build",
+  "description": "Ngày 10/100 Seri 100 cây súng độc lạ trong Delta Force: AS Val dùng đạn 9x39mm giảm thanh tích hợp, tốc bắn điên rồ xé giáp T6 cận chiến không tiếng động!\n\n📌 MÃ CODE SÚNG THẬT (Operations): AS Val Assault Rifle-Operations-6K5TDKO073PJM0S450OEV\n📌 CODE HIPFIRE PHỤ: AS Val Assault Rifle-Operations-6I8TIH806CIU2VUUHS0T8\n\nAnh em chọn AS Val hay K416 trong nhà? Comment 1 (AS Val) hoặc 2 (K416) ngay!\n\n#tricklordeltaforce #deltaforce #asval #100ngaybuildsung #buildsungsdf #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#asval",
+    "#100ngaybuildsung",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 10/100 • SÚNG ĐỘC LẠ",
+        "title": "AS VAL: SÁT THỦ KHÔNG TIẾNG ĐỘNG!",
+        "sub": "Tích hợp sẵn giảm thanh + đạn 9x39mm xé tan giáp T6 trong 0.2 giây!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày mười súng độc lạ: AS Val giảm thanh sẵn xé giáp sáu cực khét!"
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #1: NÒNG DÀI",
+        "name": "VSS Tsunami Long Barrel Combo",
+        "fx": "Tăng vận tốc đạn & tầm bắn — khắc phục điểm yếu rớt đạn của 9x39!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Lắp ngay nòng dài Tsunami để tăng tốc độ đạn và tầm bắn."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #2: BĂNG ĐẠN LỚN",
+        "name": "VSS 45-Round Mag + Bevel Grip",
+        "fx": "Tốc bắn 972 RPM nuốt đạn cực nhanh — bắt buộc băng 45 viên!",
+        "color": "#ff3b30",
+        "stat_pct": 99
+      },
+      "narration": "Bắt buộc lắp băng bốn lăm viên kèm tay cầm Secret Order Bevel."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #3: BÁNG & NGẮM",
+        "name": "MRGS Skeleton Stock + Cobra Sight",
+        "fx": "Vào ngắm siêu nhanh — quẩy phòng hẹp như SMG nhưng dame AR!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Ghép báng Skeleton cùng kính Cobra cho tốc độ ngắm siêu nhanh."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CODE SÚNG THẬT 100%",
+        "title": "6K5TDKO073PJM0S450OEV",
+        "sub": "AS Val Assault Rifle-Operations-6K5TDKO073PJM0S450OEV (Ở Mô Tả!)",
+        "color": "#ffe600"
+      },
+      "narration": "Mã code chuẩn cộng đồng đã ghim sẵn dưới mô tả, dán thẳng vào game."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TỐC BẮN HỦY DIỆT",
+        "title": "972 RPM + ĐẠN BP 9X39MM!",
+        "sub": "Đối thủ chưa kịp quay mặt lại thì thanh giáp T6 đã bốc hơi!",
+        "color": "#ff3b30"
+      },
+      "narration": "Gần một nghìn viên phút kèm đạn chín nhân ba chín xóa sổ giáp sáu."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỢI THẾ TÀNG HÌNH",
+        "title": "BẮN KHÔNG LỘ TIẾNG XA!",
+        "sub": "Cả đội địch ở ngoài hành lang không nghe rõ hướng bạn phục kích!",
+        "color": "#00e5ff"
+      },
+      "narration": "Âm thanh giảm thanh cực êm giúp bạn phục kích mà không lộ vị trí."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LƯU Ý THỰC CHIẾN",
+        "title": "CHỈ MẠNH DƯỚI 35 MÉT!",
+        "sub": "Cặp đôi hoàn hảo với AWM ở Space City hoặc chiến độc lập trong Admin!",
+        "color": "#00e676"
+      },
+      "narration": "Lưu ý AS Val chỉ bá đạo dưới ba lăm mét, đi kèm AWM là hết bài."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "VUA CẬN CHIẾN IM LẶNG!",
+        "color": "#00e5ff"
+      },
+      "narration": "Muốn làm sát thủ không tiếng động thì phải thử ngay khẩu này."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "NOX HOẶC HACKCLAW ĐÁNH ÚP!",
+        "sub": "Tàng hình áp sát sau lưng rồi xả 15 viên là lụm sạch balo!",
+        "color": "#ffe600"
+      },
+      "narration": "Cầm Nox hoặc Hackclaw áp sát sau lưng xả đạn là lụm sạch balo."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: AS VAL — PHE 2: K416?!",
+        "sub": "Vua đấu trong nhà là cây nào? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#ff3b30"
+      },
+      "narration": "Anh em chọn AS Val hay K416 trong nhà? Comment một hoặc hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_a/w24a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force đón xem ngày mười một 60 FPS nhé!"
+    }
+  ]
+}
