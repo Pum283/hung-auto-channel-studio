@@ -1,0 +1,202 @@
+{
+  "id": "df_b24_rip_leg_vs_t5_armor_mythbuster",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "BÓC PHỐT CHỈ SỐ • CHUỘT",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave24/posters/df_b24_rip_leg_vs_t5_armor_mythbuster_bg.jpg",
+    "kicker": "BÓC PHỐT CHỈ SỐ • CHUỘT",
+    "line1": "ĐẠN RIP 20K",
+    "line2": "VS ĐẠN VÀNG?!",
+    "cta": "BẮN CHÂN NHANH HƠN ĐỤC GIÁP?!",
+    "sub": "SO SÁNH CHỈ SỐ THẬT • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Đạn RIP 20K Bắn Chân vs Đạn Vàng T5 300K Trong Delta Force: Dân Chuột Giết Đội Giáp 6 Nhanh Hơn?!",
+  "niche": "delta_force_mythbusters",
+  "description": "Bóc phốt chỉ số thật trong Delta Force: Đạn RIP giá siêu rẻ bắn chân bỏ qua hoàn toàn giáp T6 có thực sự hạ gục nhanh hơn đạn vàng T5 đắt gấp 15 lần?!\n\nAnh em phe nào? Comment 1 (Đạn RIP bắn chân) hoặc 2 (Đạn Vàng T5 đục ngực) ngay bên dưới!\n\n#pithichlamchuot #deltaforce #danrip #lamchuotdf #sosanhdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#danrip",
+    "#lamchuotdf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÓC PHỐT CHỈ SỐ • CHUỘT",
+        "title": "ĐẠN RIP 20K VS ĐẠN VÀNG 300K!",
+        "sub": "Mặc giáp T6 ba triệu mà trúng 6 viên RIP vào chân vẫn nằm thẳng cẳng!",
+        "color": "#ffe600"
+      },
+      "narration": "Đạn RIP hai mươi nghìn bắn chân có nhanh hơn đạn vàng ba trăm nghìn?"
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CƠ CHẾ ĐẠN RIP",
+        "name": "Bỏ Qua 100% Giáp T6 & Mũ T6!",
+        "fx": "Sát thương thịt nhân 1.8 lần — giáp xịn mấy cũng thành đồ trang trí!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Đạn RIP nhân sát thương thịt cực cao và bỏ qua hoàn toàn giáp sáu."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THỜI GIAN HẠ GỤC (TTK)",
+        "name": "Vector / G18 RIP: Chỉ 0.32 Giây!",
+        "fx": "Nhanh ngang ngửa đạn vàng T5 bắn vào ngực giáp T6!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Cầm Vector hoặc G18 nạp RIP sấy chân chỉ mất đúng không phẩy ba giây."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỢI NHUẬN KHỦNG KHIẾP",
+        "title": "GIÁP ĐỊCH NGUYÊN VẸN 100% ĐỘ BỀN!",
+        "sub": "Bắn chân không làm hỏng giáp — lột nguyên bộ giáp T6 mới tinh bán lãi gấp đôi!",
+        "color": "#00e676"
+      },
+      "narration": "Đỉnh nhất là giáp địch còn nguyên độ bền, lột về bán lãi gấp đôi."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÀI TOÁN RỦI RO",
+        "title": "CHẾT MẤT 20K — THẮNG HÚP 3 TRIỆU!",
+        "sub": "Một băng đạn vàng giá bằng cả 10 trận đi làm chuột đạn RIP!",
+        "color": "#ffe600"
+      },
+      "narration": "Thua chỉ mất hai mươi nghìn, thắng một pha húp trọn ba triệu ngon ơ."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM YẾU CHÍ MẠNG",
+        "title": "ĐỊCH NẤP SAU VẬT CẢN = TẮT ĐIỆN!",
+        "sub": "Nếu địch chỉ ló đầu sau tường thì đạn RIP gãi ngứa cho giáp T6!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhưng nếu địch nấp sau thùng chỉ ló đầu thì đạn RIP hoàn toàn tắt điện."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHI NÀO CHỌN ĐẠN VÀNG?",
+        "title": "ĐẤU SÚNG MẶT ĐỐI MẶT TẦM TRUNG!",
+        "sub": "Xuyên thẳng đầu và ngực mọi góc bắn — ổn định hơn khi đi team 3!",
+        "color": "#00e5ff"
+      },
+      "narration": "Đi đội ba đấu súng tầm trung thì đạn vàng vẫn xuyên đầu ổn định hơn."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHUỘT CAO THỦ",
+        "title": "PHỤC KÍCH CỬA HẸP & CẦU THANG!",
+        "sub": "Ép địch chạy lộ cả người rồi kéo tâm thẳng xuống đầu gối!",
+        "color": "#00e676"
+      },
+      "narration": "Bí quyết là rình cửa hẹp ép địch lộ chân rồi sấy thẳng xuống gối."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GIÁP 3 TRIỆU THÀNH VÔ DỤNG!",
+        "color": "#ffe600"
+      },
+      "narration": "Một phát hiện khiến mấy ông mặc giáp sáu gặp chuột phải khóc thét."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBO NGON NHẤT",
+        "title": "G18 HOẶC MP5 NẠP 9MM RIP!",
+        "sub": "Vốn rẻ như bèo nhưng tốc bắn biến chân địch thành tổ ong!",
+        "color": "#ff3b30"
+      },
+      "narration": "Combo rẻ nhất là G18 hoặc MP5 nạp đạn chín ly RIP là đủ húp."
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: ĐẠN RIP — PHE 2: ĐẠN VÀNG!",
+        "sub": "Anh em đi raid chọn phe nào? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Anh em phe đạn RIP hay phe đạn vàng? Comment số một hoặc hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave24/pool_w24_b/w24b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem thêm mẹo làm chuột 60 FPS mỗi ngày!"
+    }
+  ]
+}
