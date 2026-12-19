@@ -1,0 +1,203 @@
+{
+  "id": "df_b25_space_city_solo_rat_red_loot",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "GIÁO TRÌNH CHUỘT • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave25/posters/df_b25_space_city_solo_rat_red_loot_bg.jpg",
+    "kicker": "GIÁO TRÌNH CHUỘT • SPACE CITY",
+    "line1": "SOLO SPACE CITY:",
+    "line2": "3 GÓC HÚP ĐỒ ĐỎ!",
+    "cta": "KHÔNG CẦN ĐẤU SÚNG VẪN GIÀU!",
+    "sub": "LỘ TRÌNH LÀM CHUỘT • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Giáo Trình Chuột Space City Delta Force: 3 Góc Húp Đồ Đỏ An Toàn Nhất Cho Solo!",
+  "niche": "delta_force_rat_guide",
+  "description": "Giáo trình làm chuột bản đồ khó nhất Delta Force — Space City! 3 góc húp đồ đỏ & mẹo rút lui Không Balo / Đường Tên Lửa an toàn nhất cho dân solo vốn nhỏ!\n\nĐi Space City bạn chọn làm chuột hay đẩy giao tranh? Comment 1 (Chuột) hoặc 2 (Đẩy luôn)!\n\n#pithichlamchuot #deltaforce #spacecity #lamchuotdf #dodo #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#spacecity",
+    "#lamchuotdf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "GIÁO TRÌNH CHUỘT • SPACE CITY",
+        "title": "3 GÓC HÚP ĐỒ ĐỎ SPACE CITY!",
+        "sub": "Bản đồ toàn đội giáp T6 nhưng dân chuột solo vẫn húp triệu bạc về ngon!",
+        "color": "#ff3b30"
+      },
+      "narration": "Space City toàn đội giáp sáu, nhưng dân chuột vẫn húp đồ đỏ cực dễ!"
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GÓC #1: KHU NHÂN VIÊN",
+        "name": "Hộp Đồ Đỏ & Máy Chủ Vành Đai!",
+        "fx": "Ít đội tranh lúc 2 phút đầu — nhặt sạch linh kiện vàng rồi chuồn!",
+        "color": "#ffe600",
+        "stat_pct": 98
+      },
+      "narration": "Góc một là dãy phòng máy chủ vành đai, cực ít đội tranh hai phút đầu."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GÓC #2: HẦM ĐEN & THÙNG KÍN",
+        "name": "Kiểm Tra Kệ Áo Khoác & Hòm Đen!",
+        "fx": "Tỷ lệ rớt thẻ chìa khóa VIP và đồ đỏ cực cao mà ai cũng lướt qua!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Góc hai là dãy áo khoác và hòm đen hay rớt thẻ khóa VIP tiền triệu."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GÓC #3: TÒA CHỈ HUY PHÚT 15",
+        "name": "Vào Sau Khi Các Đội Bắn Nhau Xong!",
+        "fx": "Đợi tiếng súng lắng xuống rồi vào lụm xác & đồ thừa không tốn viên đạn!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Góc ba là đợi phút mười lăm vào tòa chỉ huy nhặt sạch xác còn dư."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC VÀNG SPACE CITY",
+        "title": "NHÉT ĐỒ ĐỎ VÀO SAFE BOX NGAY!",
+        "sub": "Chỉ cần 1 món đồ đỏ vào hộp bảo vệ là hòa vốn gấp 5 lần ngay lập tức!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ nguyên tắc sống còn: húp được đồ đỏ là nhét ngay vào hộp bảo vệ."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CỬA RÚT LUI AN TOÀN",
+        "title": "CỔNG KHÔNG BALO (NO BACKPACK)!",
+        "sub": "Đeo giáp ngực nhiều ô rồi rút cổng không balo — né 100% bẫy phục kích!",
+        "color": "#00e5ff"
+      },
+      "narration": "Mặc áo ngực nhiều ô rồi rút cổng không balo để né sạch bẫy phục kích."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TRANG BỊ CHUỘT CHUẨN",
+        "title": "VỐN DƯỚI 120K + ĐẠN RIP!",
+        "sub": "Đủ vé vào bản đồ — chết không tiếc, thắng một trận giàu cả tuần!",
+        "color": "#ff3b30"
+      },
+      "narration": "Mang đúng bộ đồ trăm hai kèm đạn RIP, thua không tiếc mà thắng cực đậm."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CẤM LÀM ĐIỀU NÀY",
+        "title": "ĐỪNG KÉO CẦN RÚT TÊN LỬA SỚM!",
+        "sub": "Còi hú cả bản đồ sẽ kéo 3 đội giáp T6 lao tới săn bạn ngay!",
+        "color": "#00e676"
+      },
+      "narration": "Tuyệt đối đừng kéo cần rút tên lửa sớm kẻo cả bản đồ kéo tới săn."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHUỘT VĂN MINH LÃI ĐẬM!",
+        "color": "#ffe600"
+      },
+      "narration": "Biết đúng ba góc này, Space City thành mỏ vàng cho dân solo."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ TỐT NHẤT",
+        "title": "HACKCLAW HOẶC STINGER SOLO!",
+        "sub": "Tự hồi máu, tự quét địch — sống dai nhất Space City!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cầm Hackclaw hoặc Stinger tự hồi máu là sống dai nhất bản đồ này."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: LÀM CHUỘT — PHE 2: ĐẨY LUÔN!",
+        "sub": "Đi Space City bạn chọn kiểu nào? Comment 1 hoặc 2 ngay nhé!",
+        "color": "#ff3b30"
+      },
+      "narration": "Đi Space City bạn thích làm chuột hay đẩy luôn? Comment một hoặc hai!"
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_b/w25b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem thêm lộ trình húp đồ đỏ 60 FPS!"
+    }
+  ]
+}
