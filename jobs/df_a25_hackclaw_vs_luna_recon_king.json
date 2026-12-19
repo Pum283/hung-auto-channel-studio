@@ -1,0 +1,203 @@
+{
+  "id": "df_a25_hackclaw_vs_luna_recon_king",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "ĐẶC VỤ PRO • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave25/posters/df_a25_hackclaw_vs_luna_recon_king_bg.jpg",
+    "kicker": "SO KÈO ĐẶC VỤ • DF",
+    "line1": "HACKCLAW VS",
+    "line2": "LUNA TRINH SÁT!",
+    "cta": "AI GÁNH TEAM MẠNH HƠN?!",
+    "sub": "PHÂN TÍCH KỸ NĂNG THẬT • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Hackclaw vs Luna Trong Delta Force: Đặc Vụ Trinh Sát Nào Gánh Team Mạnh Hơn?!",
+  "niche": "delta_force_operators",
+  "description": "So kèo trực diện 2 đặc vụ trinh sát hot nhất Delta Force: Hackclaw (Quét tín hiệu + Dao phi tắt chiêu + Flash Drone) vs Luna (Mũi tên quét xuyên tường + Tên điện ép góc)!\n\nAnh em chọn Hackclaw hay Luna? Comment 1 (Hackclaw) hoặc 2 (Luna) ngay bên dưới!\n\n#tricklordeltaforce #deltaforce #hackclaw #luna #dacvudeltaforce #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#hackclaw",
+    "#luna",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO KÈO ĐẶC VỤ • DF",
+        "title": "HACKCLAW VS LUNA: VUA TRINH SÁT!",
+        "sub": "Một người là sát thủ móc lốp, một người là radar sống của cả đội!",
+        "color": "#00e5ff"
+      },
+      "narration": "Hackclaw hay Luna mới là đặc vụ trinh sát gánh đội mạnh nhất?"
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "QUÉT BẢN ĐỒ",
+        "name": "Luna: Quét Xa — Hackclaw: Quét Giáp!",
+        "fx": "Hackclaw đọc luôn cấp giáp địch, còn Luna soi vị trí xuyên cả khói!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Luna bắn tên quét từ xa, còn Hackclaw soi rõ cả cấp giáp địch."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KHỐNG CHẾ GIAO TRANH",
+        "name": "Flash Drone vs Mũi Tên Điện!",
+        "fx": "Drone Hackclaw làm mù góc hẹp, tên điện Luna ép địch rời chỗ núp!",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Drone Hackclaw làm mù cực gắt, còn tên điện Luna ép địch rời góc."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VŨ KHÍ BÍ MẬT",
+        "name": "DAO PHI HACKCLAW TẮT CHIÊU ĐỊCH!",
+        "title": "DAO PHI HACKCLAW TẮT KỸ NĂNG!",
+        "sub": "Phi trúng là khóa toàn bộ kỹ năng địch và hạ gục cực êm không lộ tiếng!",
+        "color": "#00e676"
+      },
+      "narration": "Phi dao Hackclaw khóa sạch chiêu địch và dứt điểm cực kỳ im lặng."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NỘI TẠI LUNA",
+        "title": "BẮN TRÚNG LÀ HIỆN VIỀN ĐỎ!",
+        "sub": "Chỉ cần quẹt trúng 1 viên là cả đội nhìn thấy địch chạy sau tường!",
+        "color": "#ffe600"
+      },
+      "narration": "Nội tại Luna cực bá: bắn trúng một viên là hiện viền đỏ cả đội thấy."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐI SOLO CHỌN AI?",
+        "title": "SOLO CHỌN HACKCLAW 100%!",
+        "sub": "Bước chân ngồi siêu êm + phi dao xử bot không cần nổ súng!",
+        "color": "#00e5ff"
+      },
+      "narration": "Đi solo móc lốp thì Hackclaw ăn đứt nhờ bước chân cực êm."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐI TEAM 3 CHỌN AI?",
+        "title": "TEAM 3 CHỌN LUNA ÁP ĐẢO!",
+        "sub": "Bắn tên quét tòa Admin rồi ném lựu đạn phối hợp cực kỳ khó chịu!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhưng đi đội ba công nhà thì Luna hỗ trợ tầm nhìn áp đảo hơn hẳn."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ PHÙ HỢP",
+        "title": "ZERO DAM: HACKCLAW — LAYALI: LUNA!",
+        "sub": "Bản đồ kín ưu tiên Hackclaw, bản đồ rộng nhiều bụi chọn Luna!",
+        "color": "#00e676"
+      },
+      "narration": "Trong tòa nhà chọn Hackclaw, bản đồ rộng nhiều bụi thì chọn Luna."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "KHÔNG AI THAY THẾ ĐƯỢC!",
+        "color": "#ffe600"
+      },
+      "narration": "Mỗi đặc vụ là một phong cách thống trị riêng trong Delta Force."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO PRO",
+        "title": "NHÌN CẤP GIÁP RỒI MỚI ĐẨY!",
+        "sub": "Hackclaw quét thấy giáp T6 thì né, thấy giáp T3 thì lao vào húp!",
+        "color": "#00e5ff"
+      },
+      "narration": "Mẹo hay: Hackclaw quét thấy giáp sáu thì né, giáp thấp thì đẩy ngay."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: HACKCLAW — PHE 2: LUNA?!",
+        "sub": "Anh em tủ đặc vụ nào hơn? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#ff3b30"
+      },
+      "narration": "Anh em chọn Hackclaw hay Luna? Comment số một hoặc hai ngay nhé!"
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_a/w25a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem phân tích đặc vụ 60 FPS mỗi ngày!"
+    }
+  ]
+}
