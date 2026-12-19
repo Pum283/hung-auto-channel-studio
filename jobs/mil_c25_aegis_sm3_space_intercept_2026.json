@@ -1,0 +1,202 @@
+{
+  "id": "mil_c25_aegis_sm3_space_intercept_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "IMPOSSIBLE PHYSICS • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave25/posters/mil_c25_aegis_sm3_space_intercept_2026_bg.jpg",
+    "kicker": "U.S. NAVY AEGIS • 2026",
+    "line1": "SHOOTING MISSILES",
+    "line2": "IN OUTER SPACE!",
+    "cta": "SM-3 KINETIC KILL VEHICLE!",
+    "sub": "HITTING A BULLET WITH A BULLET • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "How U.S. Navy Aegis Destroyers Shoot Down Ballistic Missiles in Outer Space!",
+  "niche": "us_military_physics",
+  "description": "How does a U.S. Navy Arleigh Burke destroyer destroy a Mach 15 ballistic warhead above Earth's atmosphere with ZERO explosives? Inside the Aegis SPY radar and SM-3 Block IIA kinetic kill vehicle! Can missile defense beat saturation swarms? Comment YES or NO!\n\n#usmilitary #usnavy #aegis #sm3missile #missiledefense #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#usnavy",
+    "#aegis",
+    "#sm3missile",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. NAVY AEGIS • 2026",
+        "title": "INTERCEPTING MISSILES IN SPACE!",
+        "sub": "A single Navy destroyer can vaporize a warhead 1,000 kilometers up!",
+        "color": "#00e5ff"
+      },
+      "narration": "A single U.S. Navy destroyer can shoot down missiles in outer space."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE RADAR BRAIN",
+        "name": "AN/SPY-6 Aegis Phased Array",
+        "fx": "Tracks 100+ incoming targets simultaneously beyond the horizon!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "First, Aegis SPY radars lock onto warheads over a thousand kilometers away."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE INTERCEPTOR",
+        "name": "SM-3 Block IIA — Mach 13+ Climb!",
+        "fx": "Blasts out of a Mk 41 vertical cell straight into vacuum space!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Then an SM-3 interceptor blasts out of vertical cells into vacuum space."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ZERO EXPLOSIVES",
+        "title": "PURE KINETIC COLLISION!",
+        "sub": "No warhead inside — just a 10-ton truck worth of impact energy!",
+        "color": "#ff3b30"
+      },
+      "narration": "Shockingly, the SM-3 carries zero explosives — it uses pure collision energy."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IN SPACE VACUUM",
+        "title": "INFRARED KILL VEHICLE DETACHES!",
+        "sub": "Tiny side thrusters steer it centimeter-by-centimeter at 16,000 mph!",
+        "color": "#00e5ff"
+      },
+      "narration": "Above the atmosphere, an infrared kill vehicle steers with tiny thrusters."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BULLET HITS BULLET",
+        "title": "CLOSING SPEED: 10 KM PER SECOND!",
+        "sub": "One direct hit turns an enemy warhead into harmless space dust!",
+        "color": "#ffe600"
+      },
+      "narration": "At ten kilometers per second, one direct hit vaporizes the warhead instantly."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COMBAT PROVEN",
+        "title": "FIRST REAL SPACE INTERCEPTS IN 2024!",
+        "sub": "U.S. Navy destroyers proved SM-3 in live combat for the first time!",
+        "color": "#00e676"
+      },
+      "narration": "U.S. Navy destroyers proved SM-3 in real combat intercepts over the sea."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE COST DILEMMA",
+        "title": "$28 MILLION EACH — 96 CELLS PER SHIP!",
+        "sub": "That's why the Navy is racing to reload VLS cells right at sea!",
+        "color": "#ff3b30"
+      },
+      "narration": "Each missile costs millions, pushing the Navy to test reloading at sea."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SHIELD OF THE FLEET!",
+        "color": "#00e5ff"
+      },
+      "narration": "Aegis turns every destroyer into a floating orbital defense fortress."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEXT UPGRADE",
+        "title": "HYPERSONIC GLIDE PHASE INTERCEPTOR!",
+        "sub": "Next-gen GPI missiles will hunt Mach 10 gliders mid-flight!",
+        "color": "#ffe600"
+      },
+      "narration": "Next up, Glide Phase Interceptors will hunt maneuvering hypersonic gliders too."
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "CAN DEFENSE BEAT A SWARM?!",
+        "sub": "Comment YES or NO below — let's debate!",
+        "color": "#ff3b30"
+      },
+      "narration": "Can missile defense ever beat a saturation swarm? Comment yes or no!"
+    },
+    {
+      "source_clip": "assets/wave25/pool_w25_c/w25c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe to US military for daily sixty FPS defense physics!"
+    }
+  ]
+}
