@@ -1,0 +1,202 @@
+{
+  "id": "mil_d26_apache_ah64e_hellfire_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "DANGER CLOSE • U.S. ARMY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E676",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave26/posters/mil_d26_apache_ah64e_hellfire_2026_bg.jpg",
+    "kicker": "U.S. ARMY AVIATION • 2026",
+    "line1": "AH-64E APACHE:",
+    "line2": "DRONE COMMANDER!",
+    "cta": "16 HELLFIRES + DRONE SWARM LINK!",
+    "sub": "MUM-T COCKPIT TECH • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "U.S. Army AH-64E Apache Guardian: Controlling Killer Drones From the Cockpit!",
+  "niche": "us_army_firepower",
+  "description": "The U.S. Army's AH-64E Apache Guardian isn't just an attack helicopter — its MUM-T datalink lets pilots steer armed drones ahead, launch 35 km Spike NLOS missiles, and track 128 targets in seconds! Attack helicopters (1) or Drone Swarms (2)? Comment below!\n\n#usarmy #apachehelicopter #ah64e #hellfire #militarytech #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#apachehelicopter",
+    "#ah64e",
+    "#hellfire",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY AVIATION • 2026",
+        "title": "AH-64E APACHE: DRONE COMMANDER!",
+        "sub": "Pilots now steer scout and strike drones straight from the cockpit!",
+        "color": "#00e676"
+      },
+      "narration": "The U.S. Army's AH-64E Apache now commands killer drones straight from its cockpit."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MUM-T DATALINK",
+        "name": "Manned-Unmanned Teaming (Level 4)",
+        "fx": "Apache hides behind hills while its drone spots & lasers enemy tanks!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Manned-unmanned teaming lets pilots hide behind ridges while drones scout ahead."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "LONGBOW RADAR",
+        "name": "Tracks 128 Targets in 30 Seconds!",
+        "fx": "Prioritizes the 16 deadliest air defenses and tanks automatically!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Its mast-mounted Longbow radar tracks one hundred twenty eight targets in seconds."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STANDOFF PUNCH",
+        "title": "16 HELLFIRES + 35 KM SPIKE NLOS!",
+        "sub": "Strikes enemy radar batteries from way beyond MANPADS range!",
+        "color": "#ff3b30"
+      },
+      "narration": "Armed with sixteen Hellfires and Spike missiles, Apache strikes from thirty five kilometers."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "EYE-TRACKED CANNON",
+        "title": "M230 30MM FOLLOWS THE GUNNER'S EYES!",
+        "sub": "Turn your helmet left — the 625-RPM chain gun locks instantly!",
+        "color": "#ffe600"
+      },
+      "narration": "Up close, a thirty millimeter chain gun aims wherever the gunner looks."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NIGHT PREDATOR",
+        "title": "DUAL THERMAL & NIGHT-VISION EYES!",
+        "sub": "Hunts armor in pitch darkness, sandstorms, and thick smoke!",
+        "color": "#00e676"
+      },
+      "narration": "Dual thermal sensors turn pitch black nights into clear hunting grounds."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SURVIVABILITY",
+        "title": "ARMORED AGAINST 23MM CANNON FIRE!",
+        "sub": "Self-sealing fuel tanks & missile jammers keep the crew alive!",
+        "color": "#00e5ff"
+      },
+      "narration": "Armored cabins, self-sealing fuel tanks, and infrared jammers protect the crew."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEW ROLE IN 2026",
+        "title": "LAUNCHING AIR-LAUNCHED EFFECTS!",
+        "sub": "Apache drops loitering kamikaze drones to clear enemy air defenses!",
+        "color": "#ff3b30"
+      },
+      "narration": "Now Apaches even launch loitering drones to hunt enemy air defenses first."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "TANK KILLER EVOLVED!",
+        "color": "#00e676"
+      },
+      "narration": "By teaming with drones, the Apache stays lethal on modern battlefields."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE DEBATE",
+        "title": "ARE ATTACK HELICOPTERS OBSOLETE?!",
+        "sub": "With 35 km missiles and drone wingmen, Guardian fights back!",
+        "color": "#ffe600"
+      },
+      "narration": "With thirty five kilometer missiles, attack helicopters are adapting fast."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "APACHE (1) OR DRONE SWARMS (2)?!",
+        "sub": "What owns close air support? Comment 1 or 2 below!",
+        "color": "#ff3b30"
+      },
+      "narration": "Apache Guardian or drone swarms — who owns close air support? Comment one or two!"
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_d/w26d_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US ARMY!",
+        "color": "#00e676"
+      },
+      "narration": "Subscribe to US Army for daily sixty FPS aviation breakdowns!"
+    }
+  ]
+}
