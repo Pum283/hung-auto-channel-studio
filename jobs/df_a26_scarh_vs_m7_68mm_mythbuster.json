@@ -1,0 +1,202 @@
+{
+  "id": "df_a26_scarh_vs_m7_68mm_mythbuster",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "SO SÁNH GÂY SỐC • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave26/posters/df_a26_scarh_vs_m7_68mm_mythbuster_bg.jpg",
+    "kicker": "SO SÁNH GÂY SỐC • DF",
+    "line1": "SCAR-H 7.62 VS",
+    "line2": "M7 6.8MM?!",
+    "cta": "KHẨU NÀO XÉ GIÁP T6 NHANH HƠN?!",
+    "sub": "PHÂN TÍCH CHỈ SỐ THẬT • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "SCAR-H 7.62 vs M7 6.8mm Delta Force: Khẩu Nào Đục Giáp T6 Nhanh Hơn?!",
+  "niche": "delta_force_mythbusters",
+  "description": "So kèo 2 khẩu Battle Rifle mạnh nhất Delta Force: SCAR-H đạn 7.62x51mm vs M7 đạn 6.8x51mm! Khẩu nào đục giáp T6 nhanh hơn và dễ kiểm soát hơn ở tầm 40–70 mét?\n\nAnh em chọn SCAR-H hay M7? Comment 1 (SCAR-H) hoặc 2 (M7) ngay bên dưới!\n\n#tricklordeltaforce #deltaforce #scarh #m7 #sosanhsungdf #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#scarh",
+    "#m7",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO SÁNH GÂY SỐC • DF",
+        "title": "SCAR-H 7.62 VS M7 6.8MM!",
+        "sub": "Hai quái vật đục giáp T6 mạnh nhất game — khẩu nào thắng thực chiến?!",
+        "color": "#ffe600"
+      },
+      "narration": "SCAR-H bảy ly sáu hay M7 sáu ly tám đục giáp sáu nhanh hơn?"
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TỐC ĐỘ BẮN (RPM)",
+        "name": "M7: 649 RPM vs SCAR-H: 585 RPM",
+        "fx": "M7 nhả đạn nhanh hơn hẳn — cận trung áp đảo giao tranh!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "M7 bắn sáu trăm bốn chín viên phút, nhanh hơn SCAR-H sáu mươi viên."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SÁT THƯƠNG & XUYÊN GIÁP",
+        "name": "Đạn 7.62x51 M62 vs 6.8x51 Hybrid",
+        "fx": "SCAR-H dame cơ bản 40 cực đầm — 3 viên vào ngực bay sạch giáp!",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Nhưng đạn bảy ly sáu của SCAR-H giữ sát thương mỗi viên cực kỳ nặng."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỘ GIẬT & SẤY XA",
+        "title": "SCAR-H ĐẦM HƠN — M7 GIẬT HƠN!",
+        "sub": "SCAR-H build 250K đã sấy thẳng tắp, M7 cần build 500K mới êm!",
+        "color": "#00e676"
+      },
+      "narration": "SCAR-H độ hai trăm rưỡi đã sấy cực đầm, còn M7 tốn gấp đôi tiền."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VẬN TỐC ĐẠN XA",
+        "title": "M7 6.8MM BAY NHANH NHƯ LASER!",
+        "sub": "Trên 60 mét ở Layali hay Brakkesh, M7 ít phải đón đầu mục tiêu hơn!",
+        "color": "#ffe600"
+      },
+      "narration": "Bắn xa trên sáu mươi mét, đạn sáu ly tám của M7 bay cực kỳ thẳng."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÀI TOÁN KINH TẾ",
+        "title": "SCAR-H LỜI HƠN 200K MỖI TRẬN!",
+        "sub": "Phụ kiện SCAR-H rẻ hơn nhiều — chết đỡ xót ví hơn M7!",
+        "color": "#00e5ff"
+      },
+      "narration": "Tính kinh tế thì SCAR-H rẻ hơn hẳn hai trăm nghìn mỗi trận raid."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẤU 1V1 CẬN TRUNG",
+        "title": "DƯỚI 35 MÉT: M7 HẠ GỤC NHANH HƠN!",
+        "sub": "Nhờ tốc bắn cao hơn, M7 thắng thế khi chạm trán bất ngờ!",
+        "color": "#ff3b30"
+      },
+      "narration": "Chạm mặt dưới ba lăm mét, tốc bắn giúp M7 hạ địch nhanh hơn một nhịp."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN SÚNG THEO BẢN ĐỒ",
+        "title": "ZERO DAM: SCAR-H — SPACE CITY: M7!",
+        "sub": "Vốn vừa chơi SCAR-H, ví dày full đồ T6 thì chốt ngay M7!",
+        "color": "#00e676"
+      },
+      "narration": "Vốn vừa cầm SCAR-H cực ngon, còn ví dày thì M7 là quái vật."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CẢ HAI ĐỀU XÉ GIÁP T6!",
+        "color": "#ffe600"
+      },
+      "narration": "Cả hai đều là vua phá giáp, khác nhau đúng ở túi tiền và cự ly."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CHỌN ĐẠN",
+        "title": "NẠP ĐẠN TÍM CẤP 4 ĐỦ CHƠI!",
+        "sub": "Không cần đạn vàng đắt đỏ, đạn tím hai khẩu này đã cực đau!",
+        "color": "#00e5ff"
+      },
+      "narration": "Mẹo hay: cả hai chỉ cần nạp đạn tím cấp bốn đã đục cực đau."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: SCAR-H — PHE 2: M7 6.8MM!",
+        "sub": "Vua Battle Rifle là cây nào? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#ff3b30"
+      },
+      "narration": "Anh em chọn SCAR-H hay M7? Comment số một hoặc số hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_a/w26a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem thêm so kèo 60 FPS mỗi ngày!"
+    }
+  ]
+}
