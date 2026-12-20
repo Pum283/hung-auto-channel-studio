@@ -1,0 +1,202 @@
+{
+  "id": "mil_c26_f22_raptor_vs_j20_stealth_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "STEALTH SHOWDOWN • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave26/posters/mil_c26_f22_raptor_vs_j20_stealth_2026_bg.jpg",
+    "kicker": "5TH-GEN SHOWDOWN • 2026",
+    "line1": "F-22 RAPTOR VS",
+    "line2": "CHINA'S J-20!",
+    "cta": "WHO SEES FIRST OVER THE PACIFIC?!",
+    "sub": "BEYOND VISUAL RANGE MATH • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "F-22 Raptor vs China's J-20 Stealth Fighter: Who Wins Beyond Visual Range?!",
+  "niche": "us_military_showdown",
+  "description": "The U.S. Air Force's F-22 Raptor vs China's J-20 Mighty Dragon — radar cross-section, supercruise, AIM-260 vs PL-15 missiles, and Pacific range! Who wins first-shot BVR? Comment 1 (F-22) or 2 (J-20)!\n\n#usmilitary #usaf #f22raptor #j20 #stealthfighter #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#usaf",
+    "#f22raptor",
+    "#j20",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "5TH-GEN SHOWDOWN • 2026",
+        "title": "F-22 RAPTOR VS CHINA'S J-20!",
+        "sub": "In stealth air combat, the jet that sees first shoots first — and wins!",
+        "color": "#00e5ff"
+      },
+      "narration": "In fifth-generation air combat, the jet that sees first wins instantly."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STEALTH SIGNATURE",
+        "name": "F-22: Marble-Sized All-Aspect RCS",
+        "fx": "All-angle stealth hides Raptor even from the sides and rear!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "The F-22 Raptor keeps a marble-sized radar signature from every angle."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "J-20'S DESIGN TRADE",
+        "name": "Front Canards Boost Agility, Risk Radar",
+        "fx": "J-20 maximizes frontal stealth — but side angles reflect more radar!",
+        "color": "#ff3b30",
+        "stat_pct": 94
+      },
+      "narration": "China's J-20 focuses stealth up front, while forward canards risk reflections."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SUPERCRUISE POWER",
+        "title": "RAPTOR CRUISES AT MACH 1.8!",
+        "sub": "No afterburner needed — giving its missiles massive launch energy!",
+        "color": "#00e676"
+      },
+      "narration": "Twin F119 engines let the Raptor supercruise at Mach one point eight."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE MISSILE RACE",
+        "title": "AIM-260 JATM VS PL-15 (200+ KM)!",
+        "sub": "Both jets hunt AWACS and tankers from beyond 120 miles away!",
+        "color": "#00e5ff"
+      },
+      "narration": "At long range, America's AIM-260 faces China's dual-pulse PL-15 missile."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NUMBERS GAP",
+        "title": "J-20 FLEET SURPASSES 250+ JETS!",
+        "sub": "F-22 production stopped at 187 — so USAF pairs Raptors with F-35s!",
+        "color": "#ffe600"
+      },
+      "narration": "China now fields over two hundred fifty J-20s while F-22s number fewer."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 RAPTOR UPGRADE",
+        "title": "STEALTH FUEL PODS + IRST SENSORS!",
+        "sub": "New infrared pods spot J-20s passively without turning on radar!",
+        "color": "#00e676"
+      },
+      "narration": "New stealth fuel tanks and infrared pods extend the Raptor's Pacific reach."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DOGFIGHT REALITY",
+        "title": "2D THRUST VECTORING DOMINATES!",
+        "sub": "If a merge ever happens, Raptor's nose-pointing physics are unmatched!",
+        "color": "#ff3b30"
+      },
+      "narration": "If they ever merge close, F-22 thrust vectoring still dominates the sky."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "STEALTH + SENSORS WIN!",
+        "color": "#00e5ff"
+      },
+      "narration": "Pure all-aspect stealth still gives the Raptor the first-shot edge."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TEAM FIGHT FACTOR",
+        "title": "F-22 + F-35 + DRONE WINGMEN!",
+        "sub": "Neither jet fights alone — sensor networks decide the Pacific!",
+        "color": "#ffe600"
+      },
+      "narration": "Ultimately, F-22s paired with F-35s and loyal wingmen decide the fight."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "F-22 RAPTOR (1) OR J-20 (2)?!",
+        "sub": "Who wins beyond visual range? Comment 1 or 2 below!",
+        "color": "#ff3b30"
+      },
+      "narration": "Who wins beyond visual range? Comment one for F-22 or two for J-20!"
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_c/w26c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe to US military for daily sixty FPS stealth showdowns!"
+    }
+  ]
+}
