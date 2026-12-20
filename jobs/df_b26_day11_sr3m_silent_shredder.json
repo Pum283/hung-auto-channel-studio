@@ -1,0 +1,203 @@
+{
+  "id": "df_b26_day11_sr3m_silent_shredder",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "NGÀY 11/100 • SÚNG MẤT DẠY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave26/posters/df_b26_day11_sr3m_silent_shredder_bg.jpg",
+    "kicker": "NGÀY 11/100 • SÚNG MẤT DẠY",
+    "line1": "SR-3M 9X39:",
+    "line2": "XÉ GIÁP T6 0.2S!",
+    "cta": "CODE CHUẨN + GIẢM THANH ECHO!",
+    "sub": "NGÀY 11/100 SÚNG MẤT DẠY • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 11/100 Súng Mất Dạy Delta Force: SR-3M 9x39mm Bắn Mù Xé Giáp T6 Tòa Admin!",
+  "niche": "delta_force_gun_build",
+  "description": "Ngày 11/100 Seri 100 cây súng 'Mất dạy' trong Delta Force: SR-3M nhỏ gọn nhưng bắn đạn 9x39mm xuyên giáp T6 cực khét trong tòa Admin!\n\n📌 MÃ CODE SÚNG THẬT (Operations): SR-3M Compact Assault Rifle-Operations-6I92L1C06CIU2VUUHS0T8\n\nAnh em chọn SR-3M hay AS Val? Comment 1 (SR-3M) hoặc 2 (AS Val) ngay nhé!\n\n#pithichlamchuot #deltaforce #sr3m #100ngaysungmatday #buildsungsdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#sr3m",
+    "#100ngaysungmatday",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+42%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 11/100 • SÚNG MẤT DẠY",
+        "title": "SR-3M: NHỎ GỌN NHƯNG XÉ GIÁP T6!",
+        "sub": "Ngoại hình bé bằng khẩu SMG nhưng táng đạn 9x39mm đau ngang súng trường!",
+        "color": "#ff3b30"
+      },
+      "narration": "Ngày mười một súng mất dạy: SR-3M bé xíu nhưng xé giáp sáu cực gắt!"
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #1: NÒNG THÉP",
+        "name": "SR-3M Cast Steel Tactical Barrel",
+        "fx": "Kéo tầm bắn xa hơn hẳn và giảm giật dọc khi sấy liên thanh!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Lắp ngay nòng thép Cast Steel để tăng tầm bắn và giảm giật cực êm."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #2: BĂNG 45 VIÊN",
+        "name": "VSS 45-Round Mag + X25U Grip",
+        "fx": "Một băng 45 viên dư sức xóa sổ cả đội 3 trong hành lang Admin!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Ghép băng bốn lăm viên của VSS cùng tay cầm nghiêng X25U."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN #3: GIẢM THANH ECHO",
+        "name": "Echo Suppressor + Balanced Grip",
+        "fx": "Bắn siêu êm không lộ tiếng, vào ngắm nhanh hơn mọi khẩu AR!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Lắp giảm thanh Echo kèm báng cân bằng để vào ngắm nhanh như chớp."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CODE SÚNG THẬT 100%",
+        "title": "6I92L1C06CIU2VUUHS0T8",
+        "sub": "SR-3M Compact Assault Rifle-Operations-6I92L1C06CIU2VUUHS0T8",
+        "color": "#ffe600"
+      },
+      "narration": "Mã code chuẩn cộng đồng đã ghim sẵn dưới mô tả, dán thẳng vào game."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TẠI SAO MẤT DẠY?",
+        "title": "CHẠY NHANH NHƯ SMG — DAME NHƯ AR!",
+        "sub": "Địch tưởng bạn cầm SMG yếu ớt nhưng trúng 4 viên 9x39 là nằm ngay!",
+        "color": "#ff3b30"
+      },
+      "narration": "Địch tưởng bạn cầm súng nhỏ yếu, nhưng bốn viên chín ly là nằm sàn."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỐI CHƠI CHUỘT SR-3M",
+        "title": "RÌNH GÓC HẸP — SẤY KHÔNG CẦN NGẮM!",
+        "sub": "Cự ly dưới 25 mét sấy mù dính cực khít, không cho địch kịp phản công!",
+        "color": "#00e5ff"
+      },
+      "narration": "Dưới hai lăm mét chỉ cần sấy mù góc hẹp là địch không kịp trở tay."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO VỚI AS VAL",
+        "title": "RẺ HƠN, NHẸ HƠN & CƠ ĐỘNG HƠN!",
+        "sub": "Vốn lắp nhẹ ví hơn AS Val nhưng sát thương cận chiến ngang ngửa!",
+        "color": "#00e676"
+      },
+      "narration": "So với AS Val, SR-3M nhẹ hơn, rẻ hơn và chạy góc cực linh hoạt."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "QUÁI VẬT TÒA ADMIN!",
+        "color": "#ffe600"
+      },
+      "narration": "Muốn làm ác mộng tòa Admin thì phải lưu ngay khẩu SR-3M này."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "D-WOLF HOẶC NOX LAO ÁP SÁT!",
+        "sub": "Bật tăng tốc lao vào phòng xả 45 viên là sạch bóng đội địch!",
+        "color": "#ff3b30"
+      },
+      "narration": "Cầm D-Wolf trượt bắn hoặc Nox tàng hình móc lốp là hết nước chấm."
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: SR-3M — PHE 2: AS VAL?!",
+        "sub": "Vua đạn 9x39mm là cây nào? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#00e5ff"
+      },
+      "narration": "Vua đạn chín nhân ba chín là SR-3M hay AS Val? Comment một hoặc hai!"
+    },
+    {
+      "source_clip": "assets/wave26/pool_w26_b/w26b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ff3b30"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột đón xem ngày mười hai súng mất dạy 60 FPS!"
+    }
+  ]
+}
