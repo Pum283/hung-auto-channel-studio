@@ -1,0 +1,202 @@
+{
+  "id": "df_a28_armor_t4_vs_t6_mythbuster",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "SO SÁNH GÂY SỐC • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave28/posters/df_a28_armor_t4_vs_t6_mythbuster_bg.jpg",
+    "kicker": "SO SÁNH GÂY SỐC • DF",
+    "line1": "GIÁP T4 150K VS",
+    "line2": "GIÁP T6 1.2 TRIỆU?!",
+    "cta": "ĐẮT GẤP 8 CÓ ĐÁNG MUA?!",
+    "sub": "TEST ĐẠN CẤP 5 THỰC TẾ • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Giáp T4 150K vs Giáp T6 1.2 Triệu Delta Force: Đắt Gấp 8 Có Đáng Tiền Không?!",
+  "niche": "delta_force_mythbusters",
+  "description": "So sánh chỉ số thực tế Giáp T4 giá 150K với Giáp T6 giá 1.2 triệu trong Delta Force khi ăn đạn Tím T4 và đạn Vàng T5! Đắt gấp 8 lần có thực sự cứu mạng bạn không?\n\nAnh em đi raid mặc Giáp T4 hay Giáp T6? Comment 1 (T4) hoặc 2 (T6) ngay!\n\n#tricklordeltaforce #deltaforce #giapt6 #giapt4 #sosanhdf #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#giapt6",
+    "#giapt4",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO SÁNH GÂY SỐC • DF",
+        "title": "GIÁP T4 150K VS GIÁP T6 1.2 TRIỆU!",
+        "sub": "Chênh nhau gấp 8 lần tiền — nhưng gặp đạn T5 thì chênh bao nhiêu viên?!",
+        "color": "#ffe600"
+      },
+      "narration": "Giáp sáu đắt gấp tám lần giáp bốn, liệu có đáng bỏ tiền mua không?"
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GẶP ĐẠN TÍM CẤP 4",
+        "name": "Giáp T6 Chặn Hơn 60% Sát Thương!",
+        "fx": "Mặc T6 gặp đội đạn T4 bạn như xe tăng — chịu thêm 4 viên đạn!",
+        "color": "#00e5ff",
+        "stat_pct": 99
+      },
+      "narration": "Gặp địch bắn đạn tím cấp bốn, giáp sáu giúp bạn chịu thêm bốn viên."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GẶP ĐẠN VÀNG CẤP 5",
+        "name": "Giáp T6 Chỉ Hơn T4 Đúng 1–2 Viên!",
+        "fx": "Với tốc bắn 880 RPM của K416, 2 viên chỉ là 0.13 giây!",
+        "color": "#ff3b30",
+        "stat_pct": 95
+      },
+      "narration": "Nhưng gặp đạn vàng cấp năm, giáp sáu chỉ sống hơn đúng không phẩy một giây."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BÀI TOÁN KINH TẾ",
+        "title": "CHẾT 1 BỘ T6 = 8 BỘ T4!",
+        "sub": "Mất 1 bộ T6 ở Space City bay sạch 1.2 triệu — T4 chết đi lại ngay!",
+        "color": "#ffe600"
+      },
+      "narration": "Mất một bộ giáp sáu bằng tám bộ giáp bốn, chết một trận xót cả tuần."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TỐC ĐỘ CHẠY & NGHE TIẾNG",
+        "title": "GIÁP T6 TRỪ TỐC CHẠY & GIẢM ÂM!",
+        "sub": "Nhiều mũ T6 bịt kín tai — không nghe tiếng chuột móc lốp sau lưng!",
+        "color": "#00e676"
+      },
+      "narration": "Đeo mũ sáu nặng làm chậm bước chạy và nhiều mũ còn bịt kín tiếng chân."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO CAO THỦ CHƠI KHÔN",
+        "title": "ÁO GIÁP T5 + MŨ T4 NGHE TIẾNG RÕ!",
+        "sub": "Combo cân bằng nhất: chống đạn T4 cực tốt mà vẫn nghe bước chân 100%!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cao thủ thường mặc áo năm kèm mũ bốn để vừa trâu vừa nghe rõ chân."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHI NÀO MẶC T6?",
+        "title": "CHỈ MẶC T6 KHI ĐI TEAM 3 FULL ĐỒ!",
+        "sub": "Có đồng đội che lưng và hồi sinh thì giáp T6 mới phát huy hết giá trị!",
+        "color": "#ff3b30"
+      },
+      "narration": "Chỉ nên mặc giáp sáu khi đi đội ba cứng có đồng đội bảo kê."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHI NÀO MẶC T4?",
+        "title": "ĐI SOLO & FARM ZERO DAM NORMAL!",
+        "sub": "T4 giá rẻ đủ chặn sạch bot và tân binh — chết không hề tiếc!",
+        "color": "#00e676"
+      },
+      "narration": "Còn đi solo farm đồ thì giáp bốn là lựa chọn lời nhất mọi thời đại."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "GIÁP XỊN KHÔNG CỨU SAI VỊ TRÍ!",
+        "color": "#ffe600"
+      },
+      "narration": "Nhớ nhé: giáp một triệu hai cũng không cứu nổi pha đứng sai góc."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LỜI KHUYÊN VÀNG",
+        "title": "TIẾT KIỆM TIỀN GIÁP ĐỂ MUA ĐẠN XỊN!",
+        "sub": "Đạn cấp 5 quan trọng gấp 3 lần giáp cấp 6 khi đấu 1v1!",
+        "color": "#00e5ff"
+      },
+      "narration": "Bí quyết pro: tiết kiệm tiền giáp để nạp đạn cấp năm mới là chân ái."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: GIÁP T4 — PHE 2: GIÁP T6!",
+        "sub": "Anh em đi raid hay mặc giáp nào? Comment 1 hoặc 2 ngay nhé!",
+        "color": "#ff3b30"
+      },
+      "narration": "Anh em thuộc phe giáp bốn hay giáp sáu? Comment một hoặc hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_a/w28a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force xem thêm bóc phốt chỉ số 60 FPS!"
+    }
+  ]
+}
