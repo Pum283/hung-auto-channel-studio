@@ -1,0 +1,203 @@
+{
+  "id": "df_b27_black_site_1m_alloy_guide",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "KINH TẾ CHUỘT • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave27/posters/df_b27_black_site_1m_alloy_guide_bg.jpg",
+    "kicker": "KINH TẾ CHUỘT • BLACK SITE",
+    "line1": "KIẾM 1 TRIỆU/NGÀY",
+    "line2": "KHÔNG CẦN BẮN!",
+    "cta": "MẸO CHẾ ĐỒ BLACK SITE SIÊU LỜI!",
+    "sub": "BÍ KÍP LÀM GIÀU • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Mẹo Black Site Delta Force: Kiếm 1 Triệu Tekniq Alloy Mỗi Ngày Không Cần Bắn!",
+  "niche": "delta_force_economy",
+  "description": "Bí kíp kiếm 1 triệu Tekniq Alloy thụ động mỗi ngày cho dân làm chuột Delta Force chỉ bằng 3 bàn chế tạo Black Site + săn giá sàn Chợ Đấu Giá!\n\nBạn thích cày tiền bằng đi bắn hay chế đồ Black Site? Comment 1 (Đi bắn) hoặc 2 (Chế đồ)!\n\n#pithichlamchuot #deltaforce #blacksite #tekniqalloy #lamchuotdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#deltaforce",
+    "#blacksite",
+    "#tekniqalloy",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KINH TẾ CHUỘT • BLACK SITE",
+        "title": "KIẾM 1 TRIỆU/NGÀY KHÔNG CẦN BẮN!",
+        "sub": "3 bàn chế tạo Black Site tự in tiền ngay cả khi bạn đang đi ngủ!",
+        "color": "#ffe600"
+      },
+      "narration": "Mẹo kiếm một triệu Tekniq Alloy mỗi ngày ngay cả khi bạn đang ngủ!"
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÀN #1: BÀN ĐẠN (AMMO)",
+        "name": "Chế Đạn Vàng T5 (5.56 / 7.62 / 9x39)",
+        "fx": "Mua nguyên liệu rẻ trên sàn, chế xong bán lãi ròng 180K–250K/lượt!",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Bàn một là chế đạn vàng cấp năm, mỗi lượt bán lãi hơn hai trăm nghìn."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÀN #2: BÀN GIÁP (ARMOR)",
+        "name": "Chế Giáp T5 & Mũ Chống Đạn T5!",
+        "fx": "Chiều tối cuối tuần giá giáp tăng vọt — bán đúng khung giờ ăn đậm!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Bàn hai chế giáp cấp năm rồi canh tối cuối tuần bán lời cực đậm."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BÀN #3: Y TẾ & PHỤ KIỆN",
+        "name": "Chế Bộ Hồi Giáp & Ống Tiêm Stamina!",
+        "fx": "Mặt hàng tiêu hao cực nhanh — đặt lên sàn 5 giây là bay sạch!",
+        "color": "#00e676",
+        "stat_pct": 97
+      },
+      "narration": "Bàn ba chế bộ sửa giáp và ống tiêm, đăng lên năm giây là hết sạch."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAI LẦM CHẾT NGƯỜI",
+        "title": "QUÊN TRỪ PHÍ SÀN ĐẤU GIÁ!",
+        "sub": "Luôn tính giá nguyên liệu + phí sàn trước khi bấm chế kẻo lỗ ngược!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhớ tính kỹ tiền nguyên liệu cộng phí sàn kẻo chế xong lại lỗ ngược."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHUNG GIỜ VÀNG BÁN HÀNG",
+        "title": "MUA SÁNG SỚM — BÁN 20H–23H TỐI!",
+        "sub": "Giờ cao điểm người chơi mua đạn giáp liên tục, giá cao hơn 15–20%!",
+        "color": "#ffe600"
+      },
+      "narration": "Mẹo buôn sàn: mua nguyên liệu sáng sớm và xả hàng lúc tối đông người."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỒ THỪA TRONG RAID",
+        "title": "ĐỔI ĐỒ XANH LẤY ĐỒ TÍM Ở TRẠM ĐỔI!",
+        "sub": "Nhiều món rác ngoài raid đổi ở Supply Station lãi gấp 3 lần bán thẳng!",
+        "color": "#00e5ff"
+      },
+      "narration": "Đồ nhặt trong raid nhớ qua trạm đổi hàng lấy giáp đạn lãi gấp ba."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUY TẮC DÂN CHUỘT GIÀU",
+        "title": "KHÔNG BAO GIỜ ĐỂ BÀN CHẾ TRỐNG!",
+        "sub": "Trước khi tắt máy nhớ bấm đủ 4 bàn — sáng dậy nhận ngay nửa triệu!",
+        "color": "#00e676"
+      },
+      "narration": "Trước khi tắt máy nhớ bấm đủ bàn chế, sáng dậy nhận ngay nửa triệu."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "TIỀN ĐẺ RA TIỀN 24/7!",
+        "color": "#ffe600"
+      },
+      "narration": "Áp dụng đúng công thức này bạn không bao giờ sợ cháy túi khi raid."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO NHỎ LÃI TO",
+        "title": "ƯU TIÊN NÂNG BÀN CHẾ LÊN CẤP 3!",
+        "sub": "Mở khóa công thức đạn vàng là bước ngoặt giúp bạn giàu siêu tốc!",
+        "color": "#00e5ff"
+      },
+      "narration": "Hãy nâng bàn chế đạn lên cấp ba sớm nhất để mở khóa đạn vàng."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: ĐI BẮN — PHE 2: CHẾ ĐỒ!",
+        "sub": "Bạn kiếm tiền chính bằng cách nào? Comment 1 hoặc 2 ngay nhé!",
+        "color": "#ff3b30"
+      },
+      "narration": "Bạn cày tiền bằng đi bắn hay chế đồ Black Site? Comment một hoặc hai!"
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_b/w27b_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ PI LÀM CHUỘT!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Pi Thích làm Chuột xem thêm mẹo húp triệu bạc 60 FPS!"
+    }
+  ]
+}
