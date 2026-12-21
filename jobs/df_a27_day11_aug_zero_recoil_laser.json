@@ -1,0 +1,203 @@
+{
+  "id": "df_a27_day11_aug_zero_recoil_laser",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 11/100 • SÚNG ĐỘC LẠ",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave27/posters/df_a27_day11_aug_zero_recoil_laser_bg.jpg",
+    "kicker": "NGÀY 11/100 • SÚNG ĐỘC LẠ",
+    "line1": "AUG A3 LASER:",
+    "line2": "80M KHÔNG GIẬT!",
+    "cta": "CODE CHUẨN + SẤY THẲNG TẮP!",
+    "sub": "NGÀY 11/100 BUILD SÚNG ĐỘC LẠ • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "Ngày 11/100 Build Súng Độc Lạ Delta Force: AUG A3 Không Giật Sấy Xa 80m Như Laser!",
+  "niche": "delta_force_gun_build",
+  "description": "Ngày 11/100 Seri 100 cây súng độc lạ trong Delta Force: Khẩu AUG A3 sấy tầm xa 80 mét đứng yên như tia laser, siêu dễ bắn cho tân binh lẫn cao thủ đi Layali & Brakkesh!\n\n📌 MÃ CODE SÚNG THẬT (Operations): AUG Assault Rifle-Operations-6I04C2G0FSH6GRF76DG60\n📌 CODE PHỤ TẦM XA: AUG Assault Rifle-Operations-6GTC61G06F3769TRGAG41\n\nAnh em chọn AUG hay M4A1 đi tầm xa? Comment 1 (AUG) hoặc 2 (M4A1) ngay!\n\n#tricklordeltaforce #deltaforce #aug #100ngaybuildsung #buildsungsdf #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#deltaforce",
+    "#aug",
+    "#100ngaybuildsung",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGÀY 11/100 • SÚNG ĐỘC LẠ",
+        "title": "AUG A3: TIA LASER 80 MÉT!",
+        "sub": "Sấy nguyên băng tầm xa tâm đứng im — địch chưa kịp núp đã gục!",
+        "color": "#00e5ff"
+      },
+      "narration": "Ngày mười một súng độc lạ: AUG bắn xa tám mươi mét đứng im như laser!"
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ƯU ĐIỂM SỐ 1",
+        "name": "Độ Ổn Định Ngắm Đứng Top Game!",
+        "fx": "Tâm ngắm gần như không rung lắc khi sấy liên thanh tầm trung-xa!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Điểm ăn tiền của AUG là độ ổn định ống ngắm đứng đầu toàn game."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHỤ KIỆN BẮT BUỘC",
+        "name": "Nòng Dài + Tay Cầm Giảm Giật Dọc",
+        "fx": "Kéo tầm sát thương tối đa lên 65m — bắn đâu dính đó!",
+        "color": "#00e676",
+        "stat_pct": 98
+      },
+      "narration": "Lắp nòng dài kèm tay cầm giảm giật dọc để kéo tầm sát thương."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BĂNG ĐẠN & NGẮM",
+        "name": "Băng 45 Viên + Ống Ngắm 2X-3X",
+        "fx": "Tận dụng lợi thế tầm xa — bắn tỉa luôn mấy ông cầm SMG!",
+        "color": "#ff3b30",
+        "stat_pct": 97
+      },
+      "narration": "Ghép băng bốn lăm viên cùng kính ba ích là cân trọn tầm xa."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CODE SÚNG THẬT 100%",
+        "title": "6I04C2G0FSH6GRF76DG60",
+        "sub": "AUG Assault Rifle-Operations-6I04C2G0FSH6GRF76DG60 (Ở Mô Tả!)",
+        "color": "#ffe600"
+      },
+      "narration": "Mã code chuẩn cộng đồng đã ghim sẵn dưới mô tả, dán thẳng vào game."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN ĐỒ ĐỈNH NHẤT",
+        "title": "LAYALI GROVE & BRAKKESH!",
+        "sub": "Bắn xuyên bãi trống 70 mét cực dễ — đội địch không kịp chạy!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cầm AUG đi Layali hay Brakkesh bắn xuyên bãi trống cực kỳ sướng tay."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHI PHÍ SIÊU MỀM",
+        "title": "VỐN ĐỘ RẺ HƠN M4A1 & K416!",
+        "sub": "Không cần đắp phụ kiện 600K mà độ giật vẫn êm ru ngay từ đầu!",
+        "color": "#00e676"
+      },
+      "narration": "Độ AUG rẻ hơn M4A1 nhiều mà tâm vẫn êm ru ngay từ phát đầu."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LƯU Ý THỰC CHIẾN",
+        "title": "TRÁNH ĐẤU SÁT VÁCH DƯỚI 10M!",
+        "sub": "Tốc bắn AUG vừa phải — hãy giữ cự ly 25–70 mét để áp đảo!",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhớ tránh cận chiến dưới mười mét, hãy giữ đúng tầm ba mươi đến bảy mươi."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "TÂN BINH CẦM LÀ DÍNH!",
+        "color": "#ffe600"
+      },
+      "narration": "Khẩu súng dễ kiểm soát nhất cho cả tân binh lẫn cao thủ đi raid."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ HỢP NHẤT",
+        "title": "LUNA HOẶC STINGER HỖ TRỢ XA!",
+        "sub": "Bắn tên quét rồi sấy laser AUG từ xa — cực kỳ khó chịu!",
+        "color": "#00e5ff"
+      },
+      "narration": "Cầm Luna quét địch rồi sấy laser AUG từ xa là cực kỳ khó chịu."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY!",
+        "title": "PHE 1: AUG — PHE 2: M4A1?!",
+        "sub": "Vua 5.56mm tầm xa là cây nào? Comment 1 hoặc 2 ngay bên dưới!",
+        "color": "#ff3b30"
+      },
+      "narration": "Anh em chọn AUG hay M4A1 tầm xa? Comment một hoặc hai ngay!"
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_a/w27a_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ĐĂNG KÝ TRÍCK LỎR DF!",
+        "color": "#ffe600"
+      },
+      "narration": "Đăng ký Tríck lỏr Delta Force đón xem ngày mười hai 60 FPS nhé!"
+    }
+  ]
+}
