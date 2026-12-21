@@ -1,0 +1,203 @@
+{
+  "id": "mil_d27_javelin_vs_trophy_aps_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ARMOR SHOWDOWN • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave27/posters/mil_d27_javelin_vs_trophy_aps_2026_bg.jpg",
+    "kicker": "TANK VS MISSILE • 2026",
+    "line1": "JAVELIN TOP-ATTACK",
+    "line2": "VS TROPHY APS!",
+    "cta": "CAN A RADAR SHIELD STOP JAVELIN?!",
+    "sub": "MILLISECOND INTERCEPT MATH • 60 FPS!",
+    "bang": "?!"
+  },
+  "title": "Javelin Top-Attack vs Trophy Active Protection: Which Wins in 2026?!",
+  "niche": "us_army_showdown",
+  "description": "The U.S. Army's fire-and-forget FGM-148 Javelin dives straight onto a tank's thinnest roof armor — while Trophy Active Protection blasts incoming missiles out of the sky in milliseconds! Who wins? Comment 1 (Javelin) or 2 (Trophy APS)!\n\n#usarmy #javelin #trophyaps #abramstank #militarytech #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#javelin",
+    "#trophyaps",
+    "#abramstank",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "TANK VS MISSILE • 2026",
+        "title": "JAVELIN VS TROPHY RADAR SHIELD!",
+        "sub": "America's deadliest tank-killer meets the shield protecting Abrams!",
+        "color": "#ff3b30"
+      },
+      "narration": "America's deadliest tank killer faces the radar shield protecting Abrams tanks."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "JAVELIN'S KILL MOVE",
+        "name": "160-Meter Steep Top-Attack Dive!",
+        "fx": "Climbs sky-high, then dives onto the tank's thin 30mm roof armor!",
+        "color": "#ffe600",
+        "stat_pct": 99
+      },
+      "narration": "Javelin climbs one hundred sixty meters high, then dives straight onto tank roofs."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TANDEM WARHEAD",
+        "name": "Dual Charges Punch Through ERA!",
+        "fx": "First charge strips reactive armor — second melts 800mm of steel!",
+        "color": "#00e5ff",
+        "stat_pct": 98
+      },
+      "narration": "Its tandem warhead strips reactive armor before melting through thick steel."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ENTER TROPHY APS",
+        "name": "360° RADAR + SHOTGUN INTERCEPTOR!",
+        "title": "360° RADAR + MILLISECOND SHOTGUN!",
+        "sub": "Detects incoming missiles instantly and fires an explosive pellet wall!",
+        "color": "#00e676"
+      },
+      "narration": "Trophy counters with four radars that fire an intercept blast in milliseconds."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INSTANT COUNTER-FIRE",
+        "title": "POINTS TANK GUN AT THE SHOOTER!",
+        "sub": "Trophy tracks the launch point and slews the turret back automatically!",
+        "color": "#ff3b30"
+      },
+      "narration": "Even crazier, Trophy pinpoints the shooter so the tank fires straight back."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE HIGH-ANGLE TEST",
+        "title": "STEEP TOP-ATTACK IS THE HARDEST SHOT!",
+        "sub": "Older shields missed vertical dives — Trophy 2026 upgraded sky coverage!",
+        "color": "#ffe600"
+      },
+      "narration": "Steep top-attack dives challenge radars, forcing Trophy to upgrade upward coverage."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AMMO LIMIT REALITY",
+        "title": "TROPHY RELOADS — BUT SALVOS OVERWHELM!",
+        "sub": "Fire two Javelins seconds apart from one side and the shield runs dry!",
+        "color": "#00e5ff"
+      },
+      "narration": "Still, Trophy carries limited interceptors — two rapid missiles can overwhelm it."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRE AND FORGET",
+        "title": "SOLDIER VANISHES BEFORE IMPACT!",
+        "sub": "Infrared lock lets infantry relocate 10 seconds before the missile hits!",
+        "color": "#00e676"
+      },
+      "narration": "Meanwhile, Javelin's infrared lock lets soldiers vanish before impact even happens."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SWORD VS SHIELD AT MACH 1!",
+        "color": "#ffe600"
+      },
+      "narration": "Every armored battle today is a millisecond duel between sword and shield."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY U.S. ARMY USES BOTH",
+        "title": "JAVELIN FOR INFANTRY — TROPHY FOR ABRAMS!",
+        "sub": "The Army trains with both to stay ahead of every anti-tank threat!",
+        "color": "#00e5ff"
+      },
+      "narration": "That is why the U.S. Army equips infantry with Javelin and Abrams with Trophy."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "JAVELIN (1) OR TROPHY APS (2)?!",
+        "sub": "In a 1v1 showdown, which tech wins? Comment 1 or 2 below!",
+        "color": "#ff3b30"
+      },
+      "narration": "In a one-on-one showdown, who wins? Comment one for Javelin or two for Trophy!"
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_d/w27d_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US ARMY!",
+        "color": "#00e676"
+      },
+      "narration": "Subscribe to US Army for daily sixty FPS armor showdowns!"
+    }
+  ]
+}
