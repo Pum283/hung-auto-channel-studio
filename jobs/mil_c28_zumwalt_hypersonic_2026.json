@@ -1,0 +1,202 @@
+{
+  "id": "mil_c28_zumwalt_hypersonic_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NAVAL STEALTH • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave28/posters/mil_c28_zumwalt_hypersonic_2026_bg.jpg",
+    "kicker": "U.S. NAVY STEALTH • 2026",
+    "line1": "USS ZUMWALT:",
+    "line2": "HYPERSONIC GHOST!",
+    "cta": "12 MACH-17 MISSILES ON A STEALTH HULL!",
+    "sub": "BIGGEST COMEBACK AT SEA • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "USS Zumwalt Stealth Destroyer: Why America Armed It With Hypersonic Missiles!",
+  "niche": "us_military_naval",
+  "description": "Once mocked for its cancelled deck guns, the U.S. Navy's 16,000-ton stealth destroyer USS Zumwalt (DDG-1000) just got the ultimate upgrade: 12 Conventional Prompt Strike Mach 17 hypersonic missiles! Smart comeback (1) or Too Expensive (2)? Comment below!\n\n#usmilitary #usnavy #usszumwalt #hypersonic #stealthship #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#usnavy",
+    "#usszumwalt",
+    "#hypersonic",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. NAVY STEALTH • 2026",
+        "title": "USS ZUMWALT'S HYPERSONIC COMEBACK!",
+        "sub": "The Navy's strangest stealth ship just became a Mach 17 sniper!",
+        "color": "#00e5ff"
+      },
+      "narration": "America's futuristic stealth destroyer just received the deadliest upgrade at sea."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STEALTH HULL PHYSICS",
+        "name": "16,000 Tons — Radar Size of a Fishing Boat!",
+        "fx": "Tumblehome wave-piercing hull slashes radar reflection by 50x!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "At sixteen thousand tons, Zumwalt's angled hull looks like a tiny fishing boat."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE OLD PROBLEM",
+        "name": "Two 155mm Deck Guns Had $800K Shells!",
+        "fx": "So the Navy ripped out the forward turret to install giant launch tubes!",
+        "color": "#ff3b30",
+        "stat_pct": 95
+      },
+      "narration": "After cancelling its costly deck guns, the Navy ripped out the forward turret."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE 2026 WEAPON",
+        "title": "12 MACH-17 HYPERSONIC MISSILES!",
+        "sub": "Four massive tubes hold 3 Conventional Prompt Strike gliders each!",
+        "color": "#00e676"
+      },
+      "narration": "In its place sit giant tubes carrying twelve Mach seventeen hypersonic missiles."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GLOBAL STRIKE REACH",
+        "title": "HITS TARGETS 2,775 KM AWAY IN MINUTES!",
+        "sub": "Launches from stealth open ocean — zero warning for enemy air bases!",
+        "color": "#00e5ff"
+      },
+      "narration": "Zumwalt can now strike fortified targets nearly three thousand kilometers away."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ELECTRIC SUPERGRID",
+        "title": "78 MEGAWATTS OF ONBOARD POWER!",
+        "sub": "Enough electricity to power a small city — ready for future lasers!",
+        "color": "#ffe600"
+      },
+      "narration": "Its seventy eight megawatt electric grid can power future high-energy lasers."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "80 PERIPHERAL VLS CELLS",
+        "title": "ARMORED CELLS AROUND THE SHIP'S EDGE!",
+        "sub": "If a missile hits the hull, peripheral cells vent blasts outward safely!",
+        "color": "#00e676"
+      },
+      "narration": "Eighty armored missile cells line the outer hull to protect the crew inside."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRST-STRIKE HUNTER",
+        "title": "3 ZUMWALTS PATROL THE PACIFIC!",
+        "sub": "Zumwalt, Monsoor, and Lyndon B. Johnson now lead hypersonic naval ops!",
+        "color": "#ff3b30"
+      },
+      "narration": "All three Zumwalt stealth ships are converting into Pacific hypersonic hunters."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "STEALTH + MACH 17!",
+        "color": "#00e5ff"
+      },
+      "narration": "Stealth hull plus Mach seventeen missiles turned a mistake into a monster."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE COST QUESTION",
+        "title": "$4 BILLION PER SHIP — WORTH IT NOW?!",
+        "sub": "No other surface warship on Earth carries this hypersonic punch!",
+        "color": "#ffe600"
+      },
+      "narration": "At four billion dollars each, no other surface warship matches this strike power."
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "GENIUS COMEBACK (1) OR OVERPRICED (2)?!",
+        "sub": "Was upgrading Zumwalt the right call? Comment 1 or 2 below!",
+        "color": "#ff3b30"
+      },
+      "narration": "Genius comeback or still overpriced? Comment one or two right below!"
+    },
+    {
+      "source_clip": "assets/wave28/pool_w28_c/w28c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe to US military for daily sixty FPS naval breakdowns!"
+    }
+  ]
+}
