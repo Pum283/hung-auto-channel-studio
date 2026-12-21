@@ -1,0 +1,202 @@
+{
+  "id": "mil_c27_nuclear_sub_silent_physics_2026",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "IMPOSSIBLE PHYSICS • 2026",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave27/posters/mil_c27_nuclear_sub_silent_physics_2026_bg.jpg",
+    "kicker": "U.S. NAVY STEALTH • 2026",
+    "line1": "SILENT NUCLEAR",
+    "line2": "SUBMARINES!",
+    "cta": "QUIETER THAN THE OCEAN ITSELF!",
+    "sub": "PUMP-JET ACOUSTIC PHYSICS • 60 FPS!",
+    "bang": "!!"
+  },
+  "title": "How U.S. Navy Nuclear Submarines Hide Completely Silent Underwater!",
+  "niche": "us_military_physics",
+  "description": "How does a 10,000-ton nuclear-powered U.S. Navy submarine move underwater quieter than the ambient ocean itself? Inside pump-jet propulsors, sound-isolated rafts, and anechoic hull tiles! Will AI ocean sensors ever end submarine stealth? Comment YES or NO!\n\n#usmilitary #usnavy #nuclearsubmarine #virginiaclass #militarytech #Shorts",
+  "hashtags": [
+    "#usmilitary",
+    "#usnavy",
+    "#nuclearsubmarine",
+    "#virginiaclass",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. NAVY STEALTH • 2026",
+        "title": "QUIETER THAN THE OCEAN ITSELF!",
+        "sub": "A 10,000-ton nuclear sub leaves a literal hole in enemy sonar!",
+        "color": "#00e5ff"
+      },
+      "narration": "A ten thousand ton U.S. Navy nuclear submarine moves quieter than the ocean."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SECRET #1: PUMP-JET",
+        "name": "Ducted Propulsor Stops Cavitation!",
+        "fx": "Regular propellers boil water into loud bubbles — pump-jets silence them!",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "First, a shrouded pump-jet eliminates noisy cavitation bubbles at high speed."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SECRET #2: FLOATING DECKS",
+        "name": "Engines Mounted on Giant Rubber Springs!",
+        "fx": "Machinery never touches the outer steel hull, blocking vibration!",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "Inside, entire decks and turbines float on shock mounts away from the hull."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SECRET #3: HULL COATING",
+        "title": "THOUSANDS OF ANECHOIC RUBBER TILES!",
+        "sub": "Absorbs enemy active sonar pings like a stealth black hole!",
+        "color": "#ff3b30"
+      },
+      "narration": "Outside, thousands of rubber anechoic tiles swallow enemy active sonar pings."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SECRET #4: NATURAL CONVECTION",
+        "title": "REACTOR COOLS WITH PUMPS TURNED OFF!",
+        "sub": "At patrol speed, hot water circulates silently with zero moving parts!",
+        "color": "#00e5ff"
+      },
+      "narration": "At patrol speed, the nuclear reactor cools by natural convection with pumps off."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THERMAL LAYERS",
+        "title": "HIDING BELOW THE THERMOCLINE!",
+        "sub": "Cold deep water bends enemy sonar beams right over the submarine!",
+        "color": "#ffe600"
+      },
+      "narration": "Captains also dive below temperature layers that bend enemy sonar beams away."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW DISCIPLINE",
+        "title": "RIG FOR ULTRA-QUIET RUNNING!",
+        "sub": "Sailors wear soft shoes and never drop a wrench during stealth patrol!",
+        "color": "#00e676"
+      },
+      "narration": "During silent running, even a dropped wrench can echo for miles underwater."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNLIMITED ENDURANCE",
+        "title": "90 DAYS UNDERWATER WITHOUT SURFACING!",
+        "sub": "Nuclear power makes oxygen and fresh water straight from seawater!",
+        "color": "#ff3b30"
+      },
+      "narration": "Because reactors never need air, crews stay hidden for months at a time."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "THE ULTIMATE APEX PREDATOR!",
+        "color": "#00e5ff"
+      },
+      "narration": "Pure acoustic engineering makes nuclear submarines the apex ocean predator."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FUTURE THREAT",
+        "title": "AI DRONES & QUANTUM MAGNETOMETERS?",
+        "sub": "Navies are racing to see if future sensors can make oceans transparent!",
+        "color": "#ffe600"
+      },
+      "narration": "Now nations are racing with AI drones to try breaking submarine stealth."
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT!",
+        "title": "WILL SUBS STAY INVISIBLE IN 2040?!",
+        "sub": "Comment YES or NO below — let's debate!",
+        "color": "#ff3b30"
+      },
+      "narration": "Will nuclear submarines stay invisible by twenty forty? Comment yes or no!"
+    },
+    {
+      "source_clip": "assets/wave27/pool_w27_c/w27c_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SUBSCRIBE TO US MILITARY!",
+        "color": "#ffe600"
+      },
+      "narration": "Subscribe to US military for daily sixty FPS stealth physics!"
+    }
+  ]
+}
