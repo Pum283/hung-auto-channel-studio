@@ -1,0 +1,208 @@
+{
+  "id": "mil_d30_stinger_vs_verba",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "US VS RUSSIA • AIR DEFENSE",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/mil_d30_stinger_vs_verba_bg.jpg",
+    "kicker": "SHOULDER-FIRED",
+    "line1": "1981",
+    "line2": "VS 2014",
+    "cta": "STINGER OR VERBA?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "Stinger vs Russia's Verba: Which Stops Drones Better?",
+  "niche": "us_military_showdown",
+  "description": "1981: the U.S. Army fields the FIM-92 Stinger, a missile one soldier fires from the shoulder. Since 2014, Russia has fielded the 9K333 Verba with a three-band seeker.\nPublished reach: about 4.8 km for Stinger; up to 6.4 km for Verba, according to its Russian maker KBM. Stinger has four decades of upgrades behind it, including a proximity fuze for drones, and the Army now wants a replacement for under $200,000 a missile, with Lockheed Martin and Raytheon competing.\nWhich would you trust against a drone? Comment STINGER or VERBA.\n\nSources: U.S. Army; Army Recognition; KBM via Interfax (2014); TWZ.com and Military Times (2026) on the replacement program.\nFootage: U.S. Marines and U.S. Army via DVIDS (Stinger; use does not imply DoD endorsement). Verba scenes show a display model at the ARMY-2016 forum.\nVerba photos: Vitaly V. Kuzmin, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), cropped/zoomed\nClips adapted from Vitaly V. Kuzmin photos, CC BY-SA 4.0\nThumbnail Verba photo: Ministry of Defence of the Russian Federation (mil.ru), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), cropped, color-adjusted\n\n#stinger #verba #drones #usarmy #airdefense #manpads #Shorts",
+  "hashtags": [
+    "#stinger",
+    "#verba",
+    "#drones",
+    "#usarmy",
+    "#airdefense",
+    "#manpads",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_01.mp4",
+      "clip_offset": 8.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "1981 • U.S. ARMY",
+        "title": "FIM-92 STINGER",
+        "sub": "A missile one soldier can carry and fire",
+        "color": "#ffe600"
+      },
+      "narration": "In 1981, the US Army fielded the shoulder-fired Stinger."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_11.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SINCE 2014 • RUSSIA",
+        "title": "9K333 VERBA",
+        "sub": "Russia's newer MANPADS • shown: display model",
+        "color": "#ff3b30"
+      },
+      "narration": "Russia's Verba arrived in 2014."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STINGER SEEKER",
+        "name": "Infrared + Ultraviolet",
+        "fx": "Two channels to tell a target from a flare",
+        "color": "#ffe600",
+        "stat_pct": 93
+      },
+      "narration": "Stinger tracks heat, plus ultraviolet to spot flares."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "VERBA SEEKER",
+        "name": "Three-Band Seeker",
+        "fx": "Built to beat decoys, per its maker • display model",
+        "color": "#ff3b30",
+        "stat_pct": 96
+      },
+      "narration": "Verba uses a three-band seeker to beat decoys."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_05.mp4",
+      "clip_offset": 8.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STINGER REACH",
+        "name": "About 4.8 km",
+        "fx": "Commonly cited U.S. figure",
+        "color": "#00e5ff",
+        "stat_pct": 75
+      },
+      "narration": "Stinger's reach: about 4.8 kilometers."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_12.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "VERBA REACH",
+        "name": "Up to 6.4 km",
+        "fx": "Claimed by maker KBM • display model shown",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Verba: up to 6.4 kilometers, its Russian maker says."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_07.mp4",
+      "clip_offset": 3.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE OTHER SIDE",
+        "title": "40+ YEARS OF UPGRADES",
+        "sub": "Newer versions add a proximity fuze for drones",
+        "color": "#00e676"
+      },
+      "narration": "Stinger has four decades of upgrades, even a drone fuze."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_08.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NEW JOB",
+        "title": "STOPPING DRONES",
+        "sub": "Small, cheap targets",
+        "color": "#ff3b30"
+      },
+      "narration": "Both are now asked to stop drones."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_09.mp4",
+      "clip_offset": 1.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT'S NEXT",
+        "title": "UNDER $200,000 A MISSILE",
+        "sub": "The Army's goal for Stinger's replacement",
+        "color": "#ffe600"
+      },
+      "narration": "The Army wants a replacement under $200,000 each."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_07.mp4",
+      "clip_offset": 12.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RACE",
+        "title": "LOCKHEED VS RAYTHEON",
+        "sub": "Next-generation short-range interceptor",
+        "color": "#00e5ff"
+      },
+      "narration": "Lockheed and Raytheon are competing to build it."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_14.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "NEW SEEKER OR UPGRADES?",
+        "color": "#00e5ff"
+      },
+      "narration": "Newer seeker, or proven upgrades?"
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d3/w30d3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "STINGER OR VERBA?",
+        "sub": "Comment STINGER or VERBA",
+        "color": "#ffe600"
+      },
+      "narration": "Which would you trust? Comment STINGER or VERBA?"
+    }
+  ]
+}
