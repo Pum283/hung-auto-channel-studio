@@ -1,0 +1,205 @@
+{
+  "id": "mil_d31_bradley_vs_puma",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "US VS GERMANY • IFV",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/mil_d31_bradley_vs_puma_bg.jpg",
+    "kicker": "US VS GERMANY · IFV",
+    "line1": "MORE SEATS",
+    "line2": "VS MORE ARMOR!",
+    "cta": "BRADLEY OR PUMA?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "Bradley vs Puma: Which Keeps Soldiers Safer?",
+  "niche": "us_military_showdown",
+  "description": "October 5, 2026, Fort Hood, Texas. The 1st Cavalry Division's 3rd Armored Brigade Combat Team began fielding the M2A4E1, the Army's newest Bradley.\nThe Bradley has served since 1981. The A4 weighs about 36 tonnes (80,000 lb) and carries 3 crew plus up to 7 soldiers, with a 25mm Bushmaster cannon. Germany's Puma, delivered since 2015, weighs 43 tonnes with full Level C armor and carries 3 crew plus 6 soldiers, with a 30mm cannon that fires airburst rounds. KNDS valued a 200-vehicle Puma order at about €4.2 billion (Dec. 2025).\nWhich would you ride in? Comment BRADLEY or PUMA.\n\nSources: DVIDS (Oct. 6, 2026); CRS IF12094 (Oct. 15, 2026); BAE Systems; Bundeswehr; KNDS (Dec. 19, 2025); Rheinmetall.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: M2A4E1 Bradleys at Fort Hood, Texas (Oct. 2026 photos); 1st Cavalry Division training (Oct. 2026); M2A3 Bradleys in South Korea (Sept. 2026); German Pumas in U.S. Army photos from Germany (2016 and 2022).\n\n#bradley #puma #ifv #usarmy #usmilitary #bundeswehr #Shorts",
+  "hashtags": [
+    "#bradley",
+    "#puma",
+    "#ifv",
+    "#usarmy",
+    "#usmilitary",
+    "#bundeswehr",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT HOOD, TEXAS • OCT 5, 2026",
+        "title": "NEWEST BRADLEYS ARRIVE",
+        "sub": "M2A4E1 • 3rd ABCT, 1st Cavalry Division",
+        "color": "#ffe600"
+      },
+      "narration": "October 5, Fort Hood: new Bradleys arrive."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE UNIT",
+        "title": "1ST CAVALRY DIVISION",
+        "sub": "3rd Armored Brigade begins fielding",
+        "color": "#00e5ff"
+      },
+      "narration": "The 1st Cavalry Division started fielding the M2A4E1."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BRADLEY SINCE",
+        "name": "1981",
+        "fx": "In U.S. Army service • shown: M2A3, South Korea, 2026",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "The Bradley has served since 1981."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_02.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "NEWEST BRADLEY",
+        "name": "~36 t",
+        "fx": "A4 version, about 80,000 lb • shown: M2A4E1, Fort Hood, 2026 photo",
+        "color": "#00e5ff",
+        "stat_pct": 84
+      },
+      "narration": "The latest version weighs about 36 tonnes."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BRADLEY CARRIES",
+        "title": "3 CREW + UP TO 7",
+        "sub": "25mm Bushmaster cannon • shown: 1st Cav, Fort Hood, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "It carries three crew and up to seven soldiers."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GERMANY'S ANSWER",
+        "title": "PUMA",
+        "sub": "Delivered since 2015 • shown: German Puma, 2016 photo",
+        "color": "#ff3b30"
+      },
+      "narration": "Germany's answer: the Puma, since 2015."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PUMA, FULL ARMOR",
+        "name": "43 t",
+        "fx": "Protection level C • shown: Puma, Germany, 2022 photo",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "With full armor, the Puma weighs 43 tonnes."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PUMA CARRIES",
+        "title": "3 CREW + 6",
+        "sub": "30mm airburst cannon • shown: U.S. and German soldiers board a Puma, 2022 photo",
+        "color": "#ff3b30"
+      },
+      "narration": "The Puma: three crew and six soldiers."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_07.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PRICE TAG",
+        "title": "~€4.2B FOR 200",
+        "sub": "Order total, per KNDS (Dec 2025) • shown: 2016 photo",
+        "color": "#ffe600"
+      },
+      "narration": "200 Pumas cost 4.2 billion euros, per KNDS."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "MORE SEATS vs MORE ARMOR",
+        "color": "#00e676"
+      },
+      "narration": "More seats, or more armor?"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "WHICH KEEPS THEM SAFER?",
+        "color": "#ffe600"
+      },
+      "narration": "Which keeps soldiers safer?"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d2/w31d2_12.mp4",
+      "clip_offset": 5.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "BRADLEY or PUMA?",
+        "sub": "Comment BRADLEY or PUMA",
+        "color": "#00e5ff"
+      },
+      "narration": "Which would you ride in? Comment BRADLEY or PUMA?"
+    }
+  ]
+}
