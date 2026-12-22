@@ -1,0 +1,207 @@
+{
+  "id": "mil_d31_m2_vs_kord",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "US VS RUSSIA • HEAVY MACHINE GUNS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/mil_d31_m2_vs_kord_bg.jpg",
+    "kicker": ".50 CAL VS 12.7MM",
+    "line1": "1930s CLASSIC",
+    "line2": "VS 1990s KORD!",
+    "cta": "M2 OR KORD?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "Why the Army Still Uses the M2 Browning",
+  "niche": "us_military_showdown",
+  "description": "September 30, 2026, Biddeford, Maine. Rheinmetall announced a $20.7 million order to build 3,104 new MK93 mounts, and upgrade 245 more, for the Army's M2 .50-cal and MK19.\nThe M2 Browning has served the U.S. Army since the 1930s. It weighs about 84 lb and has an effective range of about 1,830 m (2,000 yd); since 2011 the M2A1 version adds a quick-change barrel. Russia's Kord 12.7x108mm, made by the Degtyarev plant in Kovrov, entered service in the late 1990s and is reported at about 25.5 kg.\nWhich would you mount? Comment M2 or KORD.\n\nSources: Rheinmetall (Sept. 30, 2026); The Defense Post; Soldier Systems Daily; U.S. Army (army.mil, 2009 and 2012); General Dynamics; FAS. Kord figures come from secondary sources.\nFootage: U.S. Army and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). M2 scenes: Army qualification in Estonia (Dec. 2026), Army Reserve range (June 2024) and Marine Corps M2A1 live fire (Sept. 2025).\nKord photos: Sergeev Pavel (CC BY-SA 3.0), Vitaly V. Kuzmin (CC BY-SA 4.0), Nickel nitride (CC0), via Wikimedia Commons — cropped, zoomed\nThumbnail/clip adapted from Vitaly V. Kuzmin photo, CC BY-SA 4.0\n\n#m2browning #kord #machinegun #usarmy #usmilitary #50cal #Shorts",
+  "hashtags": [
+    "#m2browning",
+    "#kord",
+    "#machinegun",
+    "#usarmy",
+    "#usmilitary",
+    "#usvsrussia",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY • M2 .50-CAL",
+        "title": "3,104 NEW GUN MOUNTS",
+        "sub": "Ordered Sept. 30, 2026 • shown: Estonia, Dec. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "September 30, Maine: new mounts ordered for a 1930s gun."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STILL IN SERVICE",
+        "title": "THE M2 .50-CAL",
+        "sub": "In Army service since the 1930s • shown: Army Reserve, 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the M2 Browning, and the Army still uses it."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "M2 WEIGHT",
+        "name": "84 lb",
+        "fx": "About 38 kg, gun only",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "The M2 weighs about 84 pounds."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_04.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "M2 RANGE",
+        "name": "~1,830 m",
+        "fx": "Effective, about 2,000 yd • shown: Army Reserve, 2024",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "Effective range: about 1,830 meters."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_05.mp4",
+      "clip_offset": 0.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "M2A1 UPGRADE",
+        "title": "QUICK-CHANGE BARREL",
+        "sub": "Fielded from 2011 • shown: U.S. Marines M2A1, 2025",
+        "color": "#00e676"
+      },
+      "narration": "The M2A1 adds a quick-change barrel."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NEWER RIVAL",
+        "title": "KORD 12.7MM",
+        "sub": "Degtyarev plant, Kovrov • shown: 2009 photo",
+        "color": "#ff3b30"
+      },
+      "narration": "Its newer rival: Russia's Kord."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KORD WEIGHT",
+        "name": "~25.5 kg",
+        "fx": "Reported, about 56 lb • shown: 2011 expo",
+        "color": "#ff3b30",
+        "stat_pct": 67
+      },
+      "narration": "It's reportedly lighter: about 25 kilograms."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IN SERVICE",
+        "title": "LATE 1990s",
+        "sub": "Replaced the older NSV • shown: 2020 expo",
+        "color": "#ff3b30"
+      },
+      "narration": "It entered service in the late 1990s."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_05.mp4",
+      "clip_offset": 4.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAME CLASS",
+        "title": ".50 CAL vs 12.7×108",
+        "sub": "Both half-inch guns • shown: U.S. Marines M2A1, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Both fire half-inch heavy rounds."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_11.mp4",
+      "clip_offset": 5.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARMY M2 INVENTORY",
+        "title": "54,000+",
+        "sub": "Per the U.S. Army, 2012",
+        "color": "#00e5ff"
+      },
+      "narration": "In 2012, the Army had over 54,000 M2s."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "PROVEN vs LIGHTER",
+        "color": "#ffe600"
+      },
+      "narration": "Proven for decades, or lighter and newer?"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_d1/w31d1_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "M2 or KORD?",
+        "sub": "Comment M2 or KORD",
+        "color": "#00e5ff"
+      },
+      "narration": "Which is better? Comment M2 or KORD?"
+    }
+  ]
+}
