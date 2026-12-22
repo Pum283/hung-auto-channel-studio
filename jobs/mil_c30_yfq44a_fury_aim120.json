@@ -1,0 +1,208 @@
+{
+  "id": "mil_c30_yfq44a_fury_aim120",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "ROBOT WINGMAN • USAF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/mil_c30_yfq44a_fury_aim120_bg.jpg",
+    "kicker": "ROBOT WINGMAN",
+    "line1": "NO PILOT.",
+    "line2": "LIVE TARGET!",
+    "cta": "FIRE ORDER FROM AN F-15EX",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "This Drone Fighter Just Fired a Real Missile",
+  "niche": "us_military_airpower",
+  "description": "December 2026, Florida. During the Emerald Flag exercise, Air Force Chief of Staff Gen. Ken Wilsbach, flying in an F-15EX, ordered a YFQ-44A Fury drone to fire a live AIM-120 missile at a live target. The Air Force announced it on Dec. 11; it was the first time a Collaborative Combat Aircraft fired at a live target. Anduril, Fury's maker, says the target was shot down; the Air Force has not confirmed a hit.\nFury is an uncrewed \"robot wingman\" built to fly alongside crewed fighters.\nWould you trust a robot wingman? Comment YES or NO.\n\nFootage shows earlier Fury and YFQ-42A tests and other F-15EX jets, not the Dec. 11 shot. Video: U.S. Department of Defense via DVIDS; use does not imply DoD endorsement.\n\nSources: U.S. Air Force (Dec. 11, 2026) via TWZ.com, The Aviationist, DefenseScoop; Anduril (Dec. 16, 2026) for the hit claim and the 406-day figure.\n\n#usairforce #drones #usmilitary #yfq44a #cca #f15ex #aim120 #Shorts",
+  "hashtags": [
+    "#usairforce",
+    "#drones",
+    "#usmilitary",
+    "#yfq44a",
+    "#cca",
+    "#f15ex",
+    "#aim120",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "EMERALD FLAG • FLORIDA",
+        "title": "ONE ORDER: FIRE",
+        "sub": "Gen. Ken Wilsbach • shown: earlier Fury test",
+        "color": "#00e5ff"
+      },
+      "narration": "In Florida this December, the Air Force chief told a drone: fire."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_02.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CREWED JET",
+        "title": "F-15EX EAGLE II",
+        "sub": "The order came from inside the fighter",
+        "color": "#ffe600"
+      },
+      "narration": "He gave the order while flying in an F-15EX."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_03.mp4",
+      "clip_offset": 9.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE DRONE",
+        "name": "YFQ-44A Fury",
+        "fx": "No pilot on board",
+        "color": "#00e5ff",
+        "stat_pct": 96
+      },
+      "narration": "The drone: a YFQ-44A Fury, with no pilot."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE WEAPON",
+        "name": "AIM-120 AMRAAM",
+        "fx": "A live missile at a live target",
+        "color": "#ff3b30",
+        "stat_pct": 99
+      },
+      "narration": "It fired an AIM-120 missile at a live target."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "A FIRST",
+        "title": "FIRST CCA SHOT AT A LIVE TARGET",
+        "sub": "Shown: a YFQ-42A, another CCA, in an earlier test",
+        "color": "#ffe600"
+      },
+      "narration": "The first live-target shot for drones like this."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DID IT HIT?",
+        "title": "ANDURIL: TARGET DOWN",
+        "sub": "Fury's maker, Anduril",
+        "color": "#ff3b30"
+      },
+      "narration": "Anduril says the target went down."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_07.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "AIR FORCE: NOT CONFIRMED",
+        "color": "#ffe600"
+      },
+      "narration": "The Air Force hasn't confirmed that part."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_06.mp4",
+      "clip_offset": 6.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IS A CCA?",
+        "title": "A ROBOT WINGMAN",
+        "sub": "Collaborative Combat Aircraft",
+        "color": "#00e676"
+      },
+      "narration": "Fury is a CCA: a robot wingman."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_08.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE IDEA",
+        "title": "FLY NEXT TO FIGHTERS",
+        "sub": "Shown: YFQ-42A, another CCA",
+        "color": "#00e5ff"
+      },
+      "narration": "CCAs are built to fly alongside crewed fighters."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_03.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SPEED",
+        "name": "406 Days",
+        "fx": "First flight to combat capability — per Anduril",
+        "color": "#ffe600",
+        "stat_pct": 94
+      },
+      "narration": "Per Anduril: 406 days from first flight."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HUMAN IN CHARGE",
+        "title": "PERSON DECIDES, DRONE SHOOTS",
+        "sub": "The order still came from the jet",
+        "color": "#00e676"
+      },
+      "narration": "A human still made the call."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_c1/w30c1_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "TRUST IT: YES OR NO?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Would you trust a robot wingman? Comment YES or NO?"
+    }
+  ]
+}
