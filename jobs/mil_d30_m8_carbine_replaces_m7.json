@@ -1,0 +1,205 @@
+{
+  "id": "mil_d30_m8_carbine_replaces_m7",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "NEXT-GEN RIFLE • U.S. ARMY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/mil_d30_m8_carbine_replaces_m7_bg.jpg",
+    "kicker": "U.S. ARMY · 6.8MM",
+    "line1": "3.5 IN SHORTER",
+    "line2": "1+ LB OFF!",
+    "cta": "XM8 → NOW THE M8",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "How the Army Made Its New Rifle Lighter",
+  "niche": "us_army_infantry",
+  "description": "December 2026, Fort Bragg, North Carolina. Some U.S. Army units are set to start receiving the M8, a carbine version of the Army's new M7 rifle, according to SIG Sauer.\nThe M8 fires the same 6.8mm round, but its barrel is about 3.5 inches shorter and it is more than a pound lighter. The Army accepted its first deliveries in April 2026, when it was still called the XM8; the X was dropped this fall. About 50,000 M7s had already been delivered.\nM7 or M8: which would you carry? Comment M7 or M8.\n\nSources: Military Times (Oct. 6, 2026); Stars and Stripes (Oct. 7, 2026); army.mil (April 2026); Army Recognition.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). M8 scenes (then called XM8): Best Squad Competition, Fort Benning, Georgia (Sept. 2026), and U.S. Army photos (2026). M7 scenes: 25th Infantry Division (2026) and PAE Maneuver Ground (Feb. 2026). M4 scenes: Fort Benning (Sept. 2026). No footage is from Fort Bragg.\n\n#m8carbine #usarmy #sigsauer #ngsw #rifle #militarytech #Shorts",
+  "hashtags": [
+    "#m8carbine",
+    "#usarmy",
+    "#sigsauer",
+    "#ngsw",
+    "#rifle",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY • NEW CARBINE",
+        "title": "THE M8 CARBINE",
+        "sub": "Fort Bragg units from Dec., per SIG Sauer • shown: XM8, Fort Benning, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "SIG Sauer says units at Fort Bragg get a new rifle this December."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IT IS",
+        "title": "A CARBINE VERSION OF THE M7",
+        "sub": "Built by SIG Sauer",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the M8: a lighter carbine version of the Army's M7."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAME PUNCH",
+        "name": "6.8mm Round",
+        "fx": "Same cartridge as the M7 • shown: M7 + 6.8 mm magazine",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "It fires the same 6.8 millimeter round."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SHORTER",
+        "name": "Barrel −3.5 in",
+        "fx": "About 3.5 inches shorter",
+        "color": "#00e5ff",
+        "stat_pct": 88
+      },
+      "narration": "They made the barrel about 3.5 inches shorter."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "LIGHTER",
+        "name": "1+ lb Lighter",
+        "fx": "More than a pound off the rifle",
+        "color": "#00e676",
+        "stat_pct": 90
+      },
+      "narration": "And the rifle is more than a pound lighter."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY IT MATTERS",
+        "title": "EASIER IN TIGHT SPACES",
+        "sub": "Vehicles, aircraft, rooms • shown: M7 rifle, Philippines, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Shorter is easier in vehicles, aircraft and tight rooms."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "APRIL 2026",
+        "title": "FIRST DELIVERIES ACCEPTED",
+        "sub": "Announced by the U.S. Army • shown: XM8, Fort Benning, Sept. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "In April, the Army accepted the first deliveries."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALREADY OUT THERE",
+        "title": "~50,000 M7 RIFLES",
+        "sub": "Delivered before the M8",
+        "color": "#ff3b30"
+      },
+      "narration": "About 50,000 M7s are already out there."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "XM8 → M8",
+        "color": "#ffe600"
+      },
+      "narration": "This fall, the XM8 officially became the M8."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE OLD GUARD",
+        "title": "M4A1 CARBINE",
+        "sub": "The rifle many units still carry",
+        "color": "#00e676"
+      },
+      "narration": "Many soldiers still carry the M4 carbine today."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SHORT OR FULL-SIZE?",
+        "color": "#00e5ff"
+      },
+      "narration": "Light and short, or full-size?"
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "M7 OR M8?",
+        "sub": "Comment M7 or M8 below",
+        "color": "#ffe600"
+      },
+      "narration": "M7 or M8? Comment M7 or M8?"
+    }
+  ]
+}
