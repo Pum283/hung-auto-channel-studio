@@ -1,0 +1,206 @@
+{
+  "id": "mil_d30_laser_gauntlet_dugway",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "COUNTER-DRONE • U.S. ARMY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/mil_d30_laser_gauntlet_dugway_bg.jpg",
+    "kicker": "PENTAGON TEST · UTAH",
+    "line1": "NO AMMO.",
+    "line2": "JUST LIGHT!",
+    "cta": "LASER OR MISSILE?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "How Four Lasers Faced the Pentagon's Drone Gauntlet",
+  "niche": "us_army_air_defense",
+  "description": "Early December 2026, Dugway Proving Ground, Utah. In the Directed Energy Gauntlet, run by the joint counter-drone task force JIATF-401 with the Pentagon's SCADE program, four companies' high-energy lasers faced Group 1 and 2 drones, singles and swarms, across six test scenarios.\nSeven teams were invited and four demonstrated. Targets were small quadcopters and fixed-wing drones, sometimes several at once. JIATF-401 is led by Army Brig. Gen. Matt Ross. Each of the four companies received $1 million for the next design steps. Why lasers? A missile can cost far more than the drone it shoots down.\nLasers or missiles: which would you trust against drones? Comment LASER or MISSILE.\n\nSources: JIATF-401; DroneXL (Dec. 16, 2026); Defence Industry Europe (Dec. 15, 2026); AFCEA SIGNAL (Dec. 10, 2026).\nFootage: earlier U.S. Army and Air Force laser and drone tests (DVIDS), not the Dugway event.\n\n#laserweapon #counterdrone #usarmy #directedenergy #drones #militarytech #Shorts",
+  "hashtags": [
+    "#laserweapon",
+    "#counterdrone",
+    "#usarmy",
+    "#directedenergy",
+    "#drones",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "DUGWAY, UTAH • DEC 2026",
+        "title": "THE DRONE GAUNTLET",
+        "sub": "JIATF-401 + Pentagon SCADE • shown: earlier Army test",
+        "color": "#ffe600"
+      },
+      "narration": "This December at Dugway, Utah: the Pentagon's drone gauntlet."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_10.mp4",
+      "clip_offset": 6.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TEST",
+        "title": "4 COMPANIES • 4 LASERS",
+        "sub": "Run by JIATF-401 • shown: an earlier drone test",
+        "color": "#00e5ff"
+      },
+      "narration": "Four companies brought high-energy lasers."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_02.mp4",
+      "clip_offset": 2.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE TEST",
+        "name": "Singles + Swarms",
+        "fx": "Six scenarios — per AFCEA SIGNAL",
+        "color": "#00e676",
+        "stat_pct": 95
+      },
+      "narration": "They had to stop single drones and whole swarms."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CUT",
+        "title": "7 TEAMS INVITED • 4 TOOK PART",
+        "sub": "Four companies demonstrated their lasers",
+        "color": "#ff3b30"
+      },
+      "narration": "Seven teams were invited; only four took part."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_05.mp4",
+      "clip_offset": 1.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TARGETS",
+        "title": "QUADCOPTERS + FIXED-WING",
+        "sub": "Small Group 1–2 drones, sometimes several at once",
+        "color": "#ff3b30"
+      },
+      "narration": "Targets were small quadcopters and fixed-wing drones."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY LASERS?",
+        "title": "THE COST PROBLEM",
+        "sub": "A missile can cost far more than the drone it hits",
+        "color": "#ffe600"
+      },
+      "narration": "Why lasers? A missile can cost far more than the drone."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "COST PER SHOT",
+        "name": "Mostly Electricity",
+        "fx": "No new missile for every target",
+        "color": "#00e676",
+        "stat_pct": 99
+      },
+      "narration": "A laser shot mostly costs the electricity behind it."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_06.mp4",
+      "clip_offset": 9.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT'S NEXT",
+        "title": "$1 MILLION EACH",
+        "sub": "For the next design steps",
+        "color": "#00e5ff"
+      },
+      "narration": "Each company got one million dollars to keep going."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CATCH",
+        "title": "WEATHER MATTERS",
+        "sub": "Clouds, dust and smoke can weaken a beam",
+        "color": "#ff3b30"
+      },
+      "narration": "The catch: clouds and dust can weaken the beam."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_08.mp4",
+      "clip_offset": 10.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO RAN IT",
+        "title": "JIATF-401",
+        "sub": "A joint task force led by an Army general",
+        "color": "#ffe600"
+      },
+      "narration": "The task force behind it is led by an Army general."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_07.mp4",
+      "clip_offset": 5.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHEAP LASER OR MISSILE?",
+        "color": "#00e5ff"
+      },
+      "narration": "Cheap laser shots, or proven missiles?"
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_04.mp4",
+      "clip_offset": 3.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "LASER OR MISSILE?",
+        "sub": "Comment LASER or MISSILE below",
+        "color": "#00e5ff"
+      },
+      "narration": "Which would you trust? Comment LASER or MISSILE?"
+    }
+  ]
+}
