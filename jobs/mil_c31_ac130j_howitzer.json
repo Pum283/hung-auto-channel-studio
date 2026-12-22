@@ -1,0 +1,204 @@
+{
+  "id": "mil_c31_ac130j_howitzer",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "GUNSHIP • AFSOC",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/mil_c31_ac130j_howitzer_bg.jpg",
+    "kicker": "AFSOC GUNSHIP",
+    "line1": "105MM HOWITZER",
+    "line2": "+ 30MM CANNON!",
+    "cta": "105 OR 30?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "This Plane Fires a Howitzer Out Its Side",
+  "niche": "us_military_airpower",
+  "description": "September 2, 2026, Eglin Range, Florida. During a live-fire demonstration, Chief Master Sgt. of the Air Force David Wolfe loaded a 105mm round into an AC-130J Ghostrider's howitzer.\nThe AC-130J, flown by Air Force Special Operations Command, carries a 105mm howitzer and a 30mm GAU-23/A cannon that fire out the side of the aircraft. It first flew in January 2014, and the Air Force flies about 30 of them, according to Air & Space Forces Magazine.\nWhich gun would you fire? Comment 105 or 30.\n\nSources: U.S. Air Force / AFSOC (Sept. 2026); AFSOC fact sheet; Air & Space Forces Magazine; The War Zone.\nPhotos: U.S. Air Force photos by Senior Airman Isabel Tanner (Sept. 2, 2026).\nFootage: U.S. Air Force and U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Only the two photos are from the Sept. 2, 2026 demonstration. Flight and ramp scenes: 27th Special Operations Wing (March 2023). Gun and crew scenes: 1st Special Operations Wing training (2020-2025). The ground howitzer shown is a U.S. Army M777 155 mm in Germany (Nov. 2026).\n\n#ac130j #ghostrider #gunship #usairforce #usmilitary #specialoperations #Shorts",
+  "hashtags": [
+    "#ac130j",
+    "#ghostrider",
+    "#gunship",
+    "#usairforce",
+    "#usmilitary",
+    "#specialoperations",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. AIR FORCE GUNSHIP",
+        "title": "A LIVE-FIRE DEMO",
+        "sub": "Florida, Sept. 2, 2026 • shown: file footage, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "September 2, over Florida: a live-fire demo begins."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "EGLIN RANGE • SEPT. 2, 2026",
+        "title": "CMSAF DAVID WOLFE",
+        "sub": "Top enlisted airman • Air Force photo, that day",
+        "color": "#ffe600"
+      },
+      "narration": "The Air Force's top enlisted airman loads a 105-millimeter round."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_10.mp4",
+      "clip_offset": 3.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PLANE",
+        "title": "AC-130J GHOSTRIDER",
+        "sub": "A howitzer inside a flying plane • shown: 105 mm rounds, 2020",
+        "color": "#00e5ff"
+      },
+      "narration": "Into a howitzer, aboard a flying AC-130J."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MAIN GUN",
+        "name": "105mm Howitzer",
+        "fx": "Fires out the side of the plane",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "The gun points out the side of the plane."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_05.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SECOND GUN",
+        "name": "30mm GAU-23/A",
+        "fx": "A rapid-fire cannon",
+        "color": "#ffe600",
+        "stat_pct": 70
+      },
+      "narration": "It also carries a 30-millimeter cannon."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRST FLIGHT",
+        "title": "JANUARY 2014",
+        "sub": "Per Air & Space Forces • shown: CSAF Gen. Wilsbach at the controls, Sept. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "It first flew in 2014."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_07.mp4",
+      "clip_offset": 7.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO FLIES IT",
+        "title": "AIR FORCE SPECIAL OPERATIONS",
+        "sub": "AFSOC • shown: 27th Special Operations Wing, 2023",
+        "color": "#00e676"
+      },
+      "narration": "It belongs to Air Force Special Operations Command."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE IDEA",
+        "title": "ARTILLERY, USUALLY ON THE GROUND",
+        "sub": "Usually towed or driven • shown: Army M777 155 mm, Germany",
+        "color": "#ffe600"
+      },
+      "narration": "A howitzer usually sits on the ground."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "HERE, THE ARTILLERY FLIES",
+        "color": "#ff3b30"
+      },
+      "narration": "Here, the artillery flies."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FLEET",
+        "title": "ABOUT 30 AIRCRAFT",
+        "sub": "Per Air & Space Forces Magazine • shown: 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "The Air Force flies about 30 of them, per Air & Space Forces."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "BIG GUN OR FAST CANNON?",
+        "color": "#ffe600"
+      },
+      "narration": "Big howitzer or fast cannon?"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_c4/w31c4_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK ONE",
+        "title": "105MM OR 30MM?",
+        "sub": "Comment 105 or 30",
+        "color": "#00e676"
+      },
+      "narration": "Which gun would you fire? Comment 105 or 30?"
+    }
+  ]
+}
