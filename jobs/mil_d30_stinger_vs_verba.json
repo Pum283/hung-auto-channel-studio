@@ -192,7 +192,7 @@
     },
     {
       "source_clip": "assets/wave30/pool_w30_d3/w30d3_01.mp4",
-      "clip_offset": 4.5,
+      "clip_offset": 5.6,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
