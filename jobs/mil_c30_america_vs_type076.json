@@ -107,6 +107,21 @@
       "narration": "China's answer is the Type 076, the Sichuan."
     },
     {
+      "source_clip": "assets/wave30/pool_w30_c2/w30c2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SICHUAN KEEPS",
+        "name": "A Well Deck",
+        "fx": "For landing craft • shown: USS Boxer, a US ship",
+        "color": "#ffe600",
+        "stat_pct": 94
+      },
+      "narration": "Sichuan keeps a well deck, like this US ship."
+    },
+    {
       "source_clip": "assets/wave30/pool_w30_c2/w30c2_12.mp4",
       "clip_offset": 1.0,
       "framing": "clean_fill",
@@ -114,26 +129,11 @@
       "overlay": "card",
       "data": {
         "kicker": "OCTOBER 2026 • CHINA'S CLAIM",
-        "title": "GJ-21 DRONE: OFF & BACK ON",
-        "sub": "A flight deck built for fixed-wing drones",
+        "title": "GJ-21: OFF & BACK ON",
+        "sub": "A deck built for fixed-wing drones • shown: first sea trial, Nov. 2025",
         "color": "#ff3b30"
       },
-      "narration": "China says a stealth drone took off and landed on it."
-    },
-    {
-      "source_clip": "assets/wave30/pool_w30_c2/w30c2_05.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "attachment",
-      "data": {
-        "slot": "IT ALSO KEEPS",
-        "name": "A Well Deck",
-        "fx": "For landing craft • shown: USS Boxer, a US ship",
-        "color": "#ffe600",
-        "stat_pct": 94
-      },
-      "narration": "It also keeps a well deck, like this US ship."
+      "narration": "China says a stealth drone took off and landed on Sichuan."
     },
     {
       "source_clip": "assets/wave30/pool_w30_c2/w30c2_08.mp4",
@@ -176,8 +176,8 @@
       "narration": "Same size, opposite bets."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
-      "clip_offset": 1.0,
+      "source_clip": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+      "clip_offset": 8.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
