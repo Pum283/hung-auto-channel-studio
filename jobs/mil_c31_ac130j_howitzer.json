@@ -122,7 +122,7 @@
     },
     {
       "source_clip": "assets/wave31/pool_w31_c4/w31c4_07.mp4",
-      "clip_offset": 7.5,
+      "clip_offset": 8.9,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
