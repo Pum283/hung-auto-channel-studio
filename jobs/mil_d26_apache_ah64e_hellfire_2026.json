@@ -8,11 +8,11 @@
   "accent_color": "#00E676",
   "poster_duration": 0.45,
   "poster": {
-    "image": "assets/wave26/posters/mil_d26_apache_ah64e_hellfire_2026_bg.jpg",
+    "image": "assets/wave26/posters/mil_d26_apache_ah64e_hellfire_2026_bg_v2_dvids.jpg",
     "kicker": "U.S. ARMY AVIATION • 2026",
-    "line1": "AH-64E APACHE:",
+    "line1": "AH-64 APACHE:",
     "line2": "DRONE COMMANDER!",
-    "cta": "16 HELLFIRES + DRONE SWARM LINK!",
+    "cta": "APACHE OR DRONES?",
     "sub": "",
     "bang": "!!"
   },
