@@ -1,0 +1,226 @@
+{
+  "id": "df_b31_m14_re_vs_700k",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SO KÈO RẺ vs ĐẮT • CHUỘT",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/df_b31_m14_re_vs_700k_bg.jpg",
+    "kicker": "M14 CHO CHUỘT",
+    "line1": "TRẦN 137K",
+    "line2": "HAY LẮP KÍN ĐỒ?",
+    "cta": "TRẦN HAY LẮP?",
+    "sub": "TTK 0,25 GIÂY • GAMEWITH 22/12",
+    "bang": "!!"
+  },
+  "title": "M14 Trần 137K vs Lắp Kín Đồ: Chuột Có Cần Bỏ Thêm Tiền?",
+  "niche": "delta_force",
+  "description": "So kèo cho chuột: M14 súng trần vs M14 lắp kín đồ trong Chiến Dịch.\nGiá M14 súng trần trên chợ theo deltaforcetools.gg (dữ liệu cập nhật 23/12/2026 05:30 giờ GMT+8): 137.125 (khoảng 137K). Cùng trang ghi giá thấp nhất 68.550 (khoảng 69K), cao nhất 237.350 (khoảng 237K). Giá chợ đổi theo giờ, xem lại trong game trước khi mua.\nGiá lắp kín đồ tùy từng phụ kiện, mỗi món mua riêng trên chợ; kênh chưa có nguồn ghi đủ tên từng món của một bản lắp M14 nên không cộng tổng.\nChỉ số M14 ở Chiến Dịch theo GameWith (cập nhật 22/12/2026): sát thương 39, băng gốc 10 viên, tốc bắn 727, tiếng súng vang 600 m. Thời gian hạ gục địch mặc giáp vàng (125 độ bền) bằng đạn vàng (TTK): 0,25 giây.\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nChuột chọn sao? Comment TRẦN hoặc LẮP nhé!\n\nNguồn: deltaforcetools.gg (giá chợ, 23/12/2026); GameWith (M14, cập nhật 22/12/2026).\n\nNhiều cảnh minh họa quay ở chế độ Chiến Trường; giá và chỉ số trong video là của Chiến Dịch.\nNguồn hình (YouTube): MTDelta, DragonAK, Razor, Dream Universe, Delta Force Clips.\nHình game © TiMi Studio Group / Team Jade.\n\n#pithichlamchuot #GarenaDeltaForceVN #GarenaDeltaForce #M14 #lamchuotdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#M14",
+    "#deltaforce",
+    "#lamchuotdf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "M14 CHO CHUỘT",
+        "title": "TRẦN hay LẮP KÍN?",
+        "sub": "Súng trần 137K vs lắp kín đồ",
+        "color": "#ffe600"
+      },
+      "narration": "M14 cho chuột: mua trần, hay lắp kín đồ?"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_05.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GIÁ CHỢ 23/12",
+        "name": "137K",
+        "fx": "M14 súng trần • deltaforcetools",
+        "color": "#00e5ff",
+        "stat_pct": 58
+      },
+      "narration": "Súng trần đang một trăm ba mươi bảy nghìn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_02.mp4",
+      "clip_offset": 0.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GIÁ M14 TỪNG CÓ",
+        "name": "69K – 237K",
+        "fx": "Thấp nhất – cao nhất • deltaforcetools",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Có lúc rẻ chỉ khoảng sáu mươi chín nghìn!"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "M14 TRẦN • SÁT THƯƠNG",
+        "name": "39",
+        "fx": "Chiến Dịch • GameWith 22/12",
+        "color": "#00e676",
+        "stat_pct": 80
+      },
+      "narration": "Súng trần đã đấm ba mươi chín mỗi viên."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_04.mp4",
+      "clip_offset": 8.95,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "HẠ ĐỊCH GIÁP VÀNG",
+        "name": "0,25 giây",
+        "fx": "Đạn vàng, giáp 125 • GameWith (TTK)",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Hạ địch mặc giáp vàng chỉ không phẩy hai lăm giây."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_02.mp4",
+      "clip_offset": 8.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BĂNG GỐC",
+        "name": "10 viên",
+        "fx": "Hết đạn rất nhanh • GameWith",
+        "color": "#ff3b30",
+        "stat_pct": 30
+      },
+      "narration": "Nhưng băng gốc chỉ mười viên."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_05.mp4",
+      "clip_offset": 7.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TIẾNG SÚNG VANG",
+        "name": "600 m",
+        "fx": "Dễ lộ vị trí • theo GameWith",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Và tiếng súng vang tới sáu trăm mét."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_07.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LẮP KÍN ĐỒ THÌ SAO?",
+        "title": "TIỀN TĂNG THEO MÓN",
+        "sub": "Mỗi phụ kiện mua riêng trên chợ",
+        "color": "#00e5ff"
+      },
+      "narration": "Lắp kín đồ thì mỗi món lại tốn thêm tiền."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_09.mp4",
+      "clip_offset": 2.75,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LẮP ĐỂ LÀM GÌ?",
+        "title": "ĐỠ GIẬT, DỄ NGẮM",
+        "sub": "Màn chỉnh súng • Calibrate",
+        "color": "#ffe600"
+      },
+      "narration": "Đổi lại, súng đỡ giật và dễ ngắm hơn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_06.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RỦI RO CỦA CHUỘT",
+        "title": "CHẾT LÀ MẤT HẾT",
+        "sub": "Súng và đồ lắp đều rơi lại",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhưng chết là mất cả súng lẫn đồ lắp."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_01.mp4",
+      "clip_offset": 4.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PI KHUYÊN",
+        "title": "VỐN NHỎ: M14 TRẦN",
+        "sub": "Hạ địch giáp vàng 0,25 giây",
+        "color": "#00e676"
+      },
+      "narration": "Pi khuyên: vốn nhỏ cứ cầm M14 trần."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_03.mp4",
+      "clip_offset": 3.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KHI NÀO LẮP KÍN?",
+        "title": "DƯ VỐN, ĐÁNH XA",
+        "sub": "Và mua lúc giá M14 xuống thấp",
+        "color": "#00e5ff"
+      },
+      "narration": "Dư vốn, hay đánh xa thì mới lắp kín."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b6/w31b6_06.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "TRẦN HAY LẮP KÍN?",
+        "sub": "Comment TRẦN hoặc LẮP",
+        "color": "#ff3b30"
+      },
+      "narration": "Chuột chọn sao? Comment trần hay lắp?"
+    }
+  ]
+}
