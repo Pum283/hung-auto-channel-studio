@@ -62,8 +62,8 @@
       "narration": "Chuột liều vào đây có hoàn vốn nổi không?"
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_03.mp4",
-      "clip_offset": 3.8,
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_06.mp4",
+      "clip_offset": 10.05,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -162,8 +162,8 @@
       "narration": "Theo bản Trung, cửa rút mở ở phía ngược với phóng xạ."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_06.mp4",
-      "clip_offset": 10.5,
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_03.mp4",
+      "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -177,7 +177,7 @@
     },
     {
       "source_clip": "assets/wave30/pool_w30_b1/w30b1_10.mp4",
-      "clip_offset": 11.5,
+      "clip_offset": 7.2,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
