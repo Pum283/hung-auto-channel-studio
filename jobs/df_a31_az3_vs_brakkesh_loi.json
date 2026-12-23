@@ -1,0 +1,223 @@
+{
+  "id": "df_a31_az3_vs_brakkesh_loi",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "SO KÈO MAP KHÓ • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/df_a31_az3_vs_brakkesh_loi_bg.jpg",
+    "kicker": "VỐN VÀO MAP KHÓ",
+    "line1": "600K vs 550K",
+    "line2": "VÀO MAP NÀO?",
+    "cta": "AZ3 HAY BRAKKESH?",
+    "sub": "THEO THÔNG BÁO 18/12 & GAMEWITH",
+    "bang": "!!"
+  },
+  "title": "Vốn 600K Hay 550K: Chuột Nên Vào AZ3 Hay Brakkesh Khó?",
+  "niche": "delta_force",
+  "description": "So kèo vốn vào hai map khó trong Chiến Dịch: AZ3 Supercritical vs Brakkesh khó.\nGiá trị đồ tối thiểu phải mang vào (Entry Value) là vốn của bạn, không phải phí; chết thì mất đồ.\n- AZ3 Supercritical: 600.000 Tekniq Alloys, cần Chiến Dịch cấp 30, mở từ bản cập nhật 18/12/2026 tới 26/01/2027 (thông báo chính thức Delta Force).\n- Brakkesh khó: 550.000, cần cấp 27, chỉ mở thứ Bảy và Chủ Nhật; vào đắt hơn mức thường nhưng có thêm khu khám phá (theo GameWith, cập nhật 22/12/2026).\nRủi ro theo GameWith: cả hai bản khó đều không có cửa rút tự do (cửa rút nào cũng kèm điều kiện); AZ3 có phóng xạ bắt đầu lan từ phút 5, mạnh nhất ở phút 10 và phủ nửa bản đồ.\nMức thấp hơn theo GameWith: AZ3 112.500 (cấp 14), Brakkesh 187.500 (cấp 15).\nChưa nguồn nào công bố giá trị đồ nhặt được trung bình của từng map, nên video không so lời lỗ.\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn vào map nào? Comment AZ3 hoặc BRAKKESH nhé!\n\nNguồn: thông báo chính thức Delta Force (Garena S9D5WV, 18/12/2026); GameWith (AZ3 cập nhật 18/12/2026, Brakkesh cập nhật 22/12/2026).\n\nNguồn hình (YouTube): Delta Force Game (trailer chính thức Brakkesh 2.0 và AZ3), AimarBoi, DeltaNox, DELTA_FiX, Minda999.\nHình game © TiMi Studio Group / Team Jade.\n\n#tricklordeltaforce #GarenaDeltaForceVN #GarenaDeltaForce #AZ3 #Brakkesh #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#AZ3",
+    "#Brakkesh",
+    "#deltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_01.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "MAP KHÓ • VỐN MANG VÀO",
+        "title": "600K vs 550K",
+        "sub": "AZ3 Supercritical vs Brakkesh khó",
+        "color": "#ffe600"
+      },
+      "narration": "AZ3 sáu trăm nghìn, Brakkesh năm trăm năm mươi nghìn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_13.mp4",
+      "clip_offset": 0.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐÂY LÀ GÌ?",
+        "title": "GIÁ TRỊ ĐỒ TỐI THIỂU",
+        "sub": "Entry Value: đồ phải mang vào trận",
+        "color": "#00e5ff"
+      },
+      "narration": "Đây là giá trị đồ tối thiểu để vào map khó."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_02.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "AZ3 SUPERCRITICAL",
+        "name": "600.000",
+        "fx": "Thông báo chính thức 18/12/2026",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Số của AZ3 lấy từ thông báo chính thức."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BRAKKESH KHÓ",
+        "name": "550.000",
+        "fx": "Theo GameWith 22/12/2026",
+        "color": "#ff3b30",
+        "stat_pct": 92
+      },
+      "narration": "Số của Brakkesh thì theo GameWith."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_08.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RỦI RO",
+        "title": "CHẾT LÀ MẤT VỐN",
+        "sub": "Đồ mang vào là vốn, không phải vé",
+        "color": "#ff3b30"
+      },
+      "narration": "Nhớ: đồ mang vào là vốn, chết là mất."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_14.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM GIỐNG • GAMEWITH",
+        "title": "KHÔNG CỬA RÚT TỰ DO",
+        "sub": "Cả hai bản khó: cửa rút nào cũng có điều kiện",
+        "color": "#00e5ff"
+      },
+      "narration": "Cả hai map đều không có cửa rút tự do."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CẤP CHIẾN DỊCH",
+        "name": "30 vs 27",
+        "fx": "AZ3 chính thức • Brakkesh theo GameWith",
+        "color": "#ffe600",
+        "stat_pct": 90
+      },
+      "narration": "AZ3 cần cấp ba mươi, Brakkesh cấp hai mươi bảy."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_02.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RỦI RO AZ3 • GAMEWITH",
+        "title": "PHÓNG XẠ TỪ PHÚT 5",
+        "sub": "Mạnh nhất phút 10, phủ nửa bản đồ",
+        "color": "#ff3b30"
+      },
+      "narration": "AZ3 có phóng xạ từ phút thứ năm."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_04.mp4",
+      "clip_offset": 8.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM KHÁC 1",
+        "title": "BRAKKESH: CUỐI TUẦN",
+        "sub": "Chế độ khó chỉ mở thứ 7, CN • theo GameWith",
+        "color": "#00e5ff"
+      },
+      "narration": "Nhưng Brakkesh khó chỉ mở cuối tuần."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_14.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỂM KHÁC 2",
+        "title": "AZ3: TỚI 26/01",
+        "sub": "Mở từ 18/12/2026 • thông báo chính thức",
+        "color": "#ffe600"
+      },
+      "narration": "AZ3 thì mở tới hai mươi sáu tháng một."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BRAKKESH KHÓ CÓ GÌ?",
+        "title": "THÊM KHU ĐỂ LỤC",
+        "sub": "Theo GameWith: vé cao, thêm chỗ khám phá",
+        "color": "#00e676"
+      },
+      "narration": "Brakkesh khó mở thêm khu để lục đồ."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_01.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VIỆN KẾT LUẬN",
+        "title": "NGÀY THƯỜNG: AZ3",
+        "sub": "Cuối tuần thử Brakkesh khó",
+        "color": "#00e676"
+      },
+      "narration": "Viện kết luận: ngày thường AZ3, cuối tuần Brakkesh."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a5/w31a5_13.mp4",
+      "clip_offset": 2.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "AZ3 HAY BRAKKESH?",
+        "sub": "Comment AZ3 hoặc BRAKKESH",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment AZ3 hay Brakkesh?"
+    }
+  ]
+}
