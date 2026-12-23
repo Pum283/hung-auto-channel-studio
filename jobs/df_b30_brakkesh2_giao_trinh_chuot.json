@@ -50,8 +50,8 @@
       "narration": "Ba góc chuột solo ở khu Babel mới của Brakkesh hai chấm không."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b2/w30b2_02.mp4",
-      "clip_offset": 0.3,
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_08.mp4",
+      "clip_offset": 1.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -137,7 +137,7 @@
     },
     {
       "source_clip": "assets/wave30/pool_w30_b2/w30b2_08.mp4",
-      "clip_offset": 0.3,
+      "clip_offset": 7.4,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -151,8 +151,8 @@
       "narration": "Góc ba: chọn cửa rút xa đám đông, ít bị canh hơn."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b2/w30b2_01.mp4",
-      "clip_offset": 4.6,
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_03.mp4",
+      "clip_offset": 7.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -191,8 +191,8 @@
       "narration": "Còn Brakkesh Khó, theo trang Timesaver, chỉ mở cuối tuần."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b2/w30b2_08.mp4",
-      "clip_offset": 9.5,
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_07.mp4",
+      "clip_offset": 5.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
