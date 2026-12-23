@@ -8,11 +8,11 @@
   "accent_color": "#FF3B30",
   "poster_duration": 0.45,
   "poster": {
-    "image": "assets/wave27/posters/mil_d27_javelin_vs_trophy_aps_2026_bg_v3_clean.jpg",
-    "kicker": "TANK VS MISSILE • 2026",
-    "line1": "JAVELIN TOP-ATTACK",
+    "image": "assets/fix_d2/posters/mil_d27_javelin_vs_trophy_aps_2026_bg_v4_dvids.jpg",
+    "kicker": "TANK VS MISSILE",
+    "line1": "JAVELIN MISSILE",
     "line2": "VS TROPHY APS!",
-    "cta": "CAN A RADAR SHIELD STOP JAVELIN?!",
+    "cta": "JAVELIN OR TROPHY?",
     "sub": "",
     "bang": "?!"
   },
