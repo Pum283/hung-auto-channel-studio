@@ -1,0 +1,980 @@
+{
+ "id": "long_d01_army_counter_drone",
+ "engine": "long_16x9_v1",
+ "format": "horizontal_16x9",
+ "wave": "long_d01",
+ "channel_id": "yt_us_mil_1",
+ "language": "en",
+ "voice": "en-US-AndrewNeural",
+ "rate": "+12%",
+ "accent_color": "#FFC400",
+ "bgm_volume": 0.1,
+ "segment_sec": 75.0,
+ "niche": "military",
+ "title": "How the U.S. Army Stops Drones: Laser, Stinger, IFPC and Patriot",
+ "hashtags": [
+  "usarmy",
+  "counterdrone",
+  "airdefense"
+ ],
+ "description_intro": "How does the U.S. Army stop drones? Not with one weapon, but with four layers: laser, Stinger, IFPC and Patriot. Each one covers a gap the others leave, and each one costs very differently to fire.\n\nA War Department official told army.mil (Aug. 31, 2026) that directed energy is \"better than us firing a $2 million missile at [an inexpensive] drone.\"\n\nKey facts\n- The 50 kW DE M-SHORAD laser was assessed in FY2023–2024; the Army decided not to buy more or field it to units (CRS IF12397).\n- Aug. 25–26, 2026: JTF-Southern Border used the 20 kW AMP-HEL to engage and defeat three hostile drones (JTF-SB release, DVIDS news 573423).\n- SGT Stout carries eight Stinger missiles, an XM914 30 mm cannon, an M240 machine gun and a radar; the FY2027 request is $712.7 million for 14 systems (CRS IF12397).\n- IFPC Increment 2 is designed to defeat cruise missiles, drones, and rockets, artillery and mortars; the FY2026 request was $831 million for 62 launchers, 148 AIM-9X and 24 magazines (CRS IF12421).\n- Patriot is designed to engage aircraft, UAVs, cruise missiles and short-range ballistic missiles; CRS asks about its use against \"low-cost drones\" (CRS IF13299).\n\nWhich layer would you fund first: LASER, STINGER, IFPC or PATRIOT? Tell us in the comments.\n\n[[CHAPTERS]]\n\nReports cited\n- CRS IF13299, \"U.S. Army's Patriot Air and Missile Defense System,\" updated Nov. 23, 2026: https://www.everycrsreport.com/reports/IF13299.html\n- CRS IF12397, \"U.S. Army's Maneuver Short-Range Air Defense (M-SHORAD) System—SGT Stout,\" updated Apr. 28, 2026: https://www.everycrsreport.com/reports/IF12397.html\n- CRS IF12421, \"The U.S. Army's Indirect Fire Protection Capability System,\" updated Nov. 18, 2026: https://www.everycrsreport.com/reports/IF12421.html\n- CRS IF12797, \"Defense Primer: Categories of Uncrewed Aircraft Systems,\" Oct. 25, 2024: https://www.everycrsreport.com/reports/IF12797.html\n- army.mil, \"Army lasers blast drones, proving directed-energy weapons are future,\" Aug. 31, 2026: https://www.army.mil/article/294984\n- army.mil, \"US Army tests laser weapons, aiming at a future of energy-based air defense,\" June 27, 2025: https://www.army.mil/article/286677\n- JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423); DVIDS video 1028935 caption (AMP-HEL, 20 kW)\n- DOT&E FY2019 Annual Report, Stinger; Raytheon news release, June 1, 2017 (manufacturer)\n\nPatriot launches shown: PAC-2 (Palau, Aug. 2025), one PAC-3 MSE (White Sands, 2020; the source video notes its playback speed was altered for security reasons) and a live-fire exercise in El Paso, Texas, Nov. 2023 (interceptor type not stated). IFPC scenes are from Korea, 2026: a loading drill at Camp Humphreys and Freedom Shield 26. Patriot radar shown: Fort Sill, 2023. Directed-energy test system shown: MFIX, Fort Sill, Nov. 2019.\n\n[[SOURCES]]",
+ "chapters": [
+  {
+   "title": "Why four weapons?",
+   "card": false,
+   "scenes": [
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_01.mp4",
+     "clip_offset": 5.4,
+     "label": "Scarlet Dragon 26.3 · Fort Bragg, Sept. 2026 · DVIDS 1025113",
+     "narration": "Why fire \"a $2 million missile\" at a cheap drone? One War Department official says a laser does it better.",
+     "note": "Biên kịch 23/12 tối (Quản lý giao): offset 6,9 → 5,4 để khỏi chạy quá cuối clip 14,0 s. Thời lượng cảnh thật = giọng + 0,6 s: 6,60 + 0,6 = 7,2 s → 5,4–12,6 s; khuôn ước 8,3 s → 5,4–13,7. Clip chỉ có bầy drone trên trời, không cảnh cắt. Chồng khoảng 1,3 s với đoạn Short laser d30 (4,5–6,7), trong giới hạn L10.",
+     "zoom": 1.4,
+     "anchor": [
+      0.52,
+      0.53
+     ],
+     "source": {
+      "id": "1025113",
+      "url": "https://www.dvidshub.net/video/1025113",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "That's the official's own figure, for one missile fired at an inexpensive drone.",
+     "data": {
+      "kicker": "WAR DEPARTMENT OFFICIAL",
+      "big": "$2M",
+      "label": "\"…firing a $2 million missile at [an inexpensive] drone\"",
+      "rows": [],
+      "source": "army.mil, Aug. 31, 2026 (article 294984)"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d3/w30d3_08.mp4",
+     "clip_offset": 3.0,
+     "label": "Target drone · SWORD 26, Gotland, Sweden · DVIDS 1006413",
+     "narration": "And drones keep multiplying: Congress's researchers say their use in war has grown exponentially.",
+     "source": {
+      "id": "1006413",
+      "url": "https://www.dvidshub.net/video/1006413",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
+     "clip_offset": 2.0,
+     "label": "PAC-2 launch · Tenacious Archer 25, Palau · DVIDS 975010",
+     "narration": "So why does the Army still need four different weapons to stop them? Short answer: layers.",
+     "source": {
+      "id": "dvids:975010",
+      "url": "https://www.dvidshub.net/video/975010",
+      "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+      "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Are all drones the same?",
+   "scenes": [
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_05.mp4",
+     "clip_offset": 3.7,
+     "zoom": 1.08,
+     "anchor": [
+      0.35,
+      0.7
+     ],
+     "label": "Target drone · White Sands, 2015 · DVIDS 426053",
+     "narration": "First question: is a drone just a drone? To the Pentagon, no.",
+     "note": "Video của WSMR Public Affairs (cùng nơi với fix_02 có con dấu): QA soi cả khung 16:9.",
+     "source": {
+      "id": "426053",
+      "url": "https://www.dvidshub.net/video/426053",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "compare",
+     "narration": "It sorts them into five groups by weight, altitude and speed. Group 1 tops out at 20 pounds, Group 2 at 55.",
+     "data": {
+      "title": "DoD drone groups (3–5 are heavier)",
+      "metric": "Max takeoff weight",
+      "unit": "lb",
+      "source": "CRS IF12797, Oct. 2024; Air Force Policy Directive 11-5",
+      "items": [
+       {
+        "name": "Group 1",
+        "value": 20,
+        "label": "up to 20 lb",
+        "note": "AFPD 11-5"
+       },
+       {
+        "name": "Group 2",
+        "value": 55,
+        "label": "up to 55 lb",
+        "note": "CRS IF12797"
+       }
+      ]
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "For counter-drone policy, Groups 1 to 3 count as \"small,\" and the Army leads the defense.",
+     "data": {
+      "kicker": "COUNTER-DRONE POLICY",
+      "big": "GROUPS 1–3",
+      "label": "count as \"small UAS\"; the Army leads the defense",
+      "rows": [],
+      "source": "DoDD 3800.01E, via CRS IF12797, Oct. 2024"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "So the Army doesn't bet on one weapon. It stacks four layers: laser, Stinger, IFPC and Patriot.",
+     "data": {
+      "kicker": "THE ARMY'S ANSWER",
+      "big": "4 LAYERS",
+      "label": "Laser • Stinger • IFPC • Patriot",
+      "rows": [],
+      "source": "CRS IF12397, Apr. 2026; CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_06.mp4",
+     "clip_offset": 3.5,
+     "label": "AMP-HEL on a JLTV · Rio Grande Valley, 2026 · DVIDS 1026151",
+     "narration": "So, are all drones the same? No, and no single weapon fits them all.",
+     "source": {
+      "id": "1026151",
+      "url": "https://www.dvidshub.net/video/1026151",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Can a laser really stop a drone?",
+   "scenes": [
+    {
+     "type": "stat",
+     "narration": "Layer one, the closest ring. Can a laser really stop a drone?",
+     "data": {
+      "kicker": "LAYER 1 OF 4",
+      "big": "LASER",
+      "label": "the closest ring",
+      "rows": [],
+      "source": "CRS IF12397, Apr. 2026; DVIDS video 1028935"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_03.mp4",
+     "clip_offset": 2.6,
+     "label": "MFIX directed-energy test · Fort Sill, 2019 · DVIDS 722412",
+     "narration": "The Army's first try, begun in 2019, was a heavy one:",
+     "source": {
+      "id": "722412",
+      "url": "https://www.dvidshub.net/video/722412",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_09.mp4",
+     "clip_offset": 6.5,
+     "label": "MFIX test system · Fort Sill, 2019 · DVIDS 722412",
+     "narration": "a 50-kilowatt laser on a Stryker: DE M-SHORAD.",
+     "note": "QA 2 23/12: hình là hệ thử MFIX, không phải DE M-SHORAD; nhãn ghi đúng.",
+     "source": {
+      "id": "722412",
+      "url": "https://www.dvidshub.net/video/722412",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Soldiers assessed it in 2023 and 2024. Then the Army decided: no more buys, and no fielding to units.",
+     "data": {
+      "kicker": "DE M-SHORAD • 50 kW",
+      "big": "NO BUYS",
+      "label": "Army: no further procurement, not fielded to units",
+      "rows": [
+       {
+        "value": "2019",
+        "label": "work begins"
+       },
+       {
+        "value": "$123M",
+        "label": "Raytheon contract, 2021"
+       },
+       {
+        "value": "FY2023–24",
+        "label": "soldier assessment"
+       }
+      ],
+      "source": "CRS IF12397, Apr. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_09.mp4",
+     "clip_offset": 0.0,
+     "label": "MFIX directed-energy test · Fort Sill, 2019 · DVIDS 722412",
+     "narration": "An official said fitting 50 kilowatts into a vehicle that's always moving was \"proving challenging.\"",
+     "source": {
+      "id": "722412",
+      "url": "https://www.dvidshub.net/video/722412",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_07.mp4",
+     "clip_offset": 7.2,
+     "label": "AMP-HEL on a JLTV · JTF-Southern Border, Aug. 2026 · DVIDS 1022178",
+     "narration": "The laser that made it to the field is smaller: AMP-HEL, 20 kilowatts, \"designed to destroy small drones.\"",
+     "note": "Biên kịch 23/12 tối (Quản lý giao): offset 7,6 → 7,2 để khỏi chạy quá cuối clip 15,0 s. Thời lượng cảnh thật = 6,79 + 0,6 = 7,4 s → 7,2–14,6 s; khuôn ước 7,5 s → 7,2–14,7. Vẫn qua chỗ cắt 12–12,5 s như map cũ. Chồng 0,2 s với đoạn Short laser d30 (5,5–7,4).",
+     "source": {
+      "id": "1022178",
+      "url": "https://www.dvidshub.net/video/1022178",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "In August 2026, border troops used it to \"engage and defeat\" three hostile drones.",
+     "data": {
+      "kicker": "JTF-SOUTHERN BORDER",
+      "big": "3",
+      "label": "hostile drones engaged and defeated with AMP-HEL",
+      "rows": [
+       {
+        "value": "Aug. 25–26",
+        "label": "2026, overnight"
+       }
+      ],
+      "source": "JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423)"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "The big selling point, in an official's words: \"low cost per shot, with deep magazines.\"",
+     "data": {
+      "kicker": "WAR DEPARTMENT OFFICIAL",
+      "big": "LOW COST",
+      "label": "\"low cost per shot, with deep magazines\"",
+      "rows": [],
+      "source": "army.mil, Aug. 31, 2026 (article 294984)"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_04.mp4",
+     "clip_offset": 8.0,
+     "label": "Air Force laser test · White Sands, 2018 · DVIDS 646591",
+     "narration": "Lasers can stop small drones, but the Army still calls missiles and guns \"a crucial backup.\"",
+     "note": "Biên kịch 23/12 tối (Quản lý giao): giữ offset 8,0 (đầu cảnh toàn cảnh, sau chỗ cắt 7,5–8), rút lời 19 → 16 từ để khỏi chạy quá cuối clip 14,97 s: khuôn ước 6,8 s → 8,0–14,8. Giọng cũ 6,46 s (19 từ) nên giọng mới ngắn hơn; CHƯA đo lại (đo giọng tạm dừng tới sáng 24/12). Video của WSMR Public Affairs: QA soi cả khung 16:9. Short laser d30 dùng 0,5–5,7 s.",
+     "source": {
+      "id": "646591",
+      "url": "https://www.dvidshub.net/video/646591",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    }
+   ]
+  },
+  {
+   "title": "What protects soldiers on the move?",
+   "scenes": [
+    {
+     "type": "stat",
+     "narration": "Layer two. Troops don't sit still. So what protects soldiers on the move?",
+     "data": {
+      "kicker": "LAYER 2 OF 4",
+      "big": "STINGER",
+      "label": "protects units on the move",
+      "rows": [],
+      "source": "CRS IF12397, Apr. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d3/w30d3_01.mp4",
+     "clip_offset": 0.4,
+     "label": "Stinger live fire · KMEP 26.1, South Korea · DVIDS 1000629",
+     "narration": "The Stinger: a lightweight missile that ground troops can carry and fire from the shoulder.",
+     "source": {
+      "id": "1000629",
+      "url": "https://www.dvidshub.net/video/1000629",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d3/w30d3_05.mp4",
+     "clip_offset": 0.1,
+     "label": "SGT Stout · Fort Hood, 2026 · DVIDS 1006452",
+     "narration": "In the early 2000s, the Army cut back its short-range air defense. As drones multiplied, it decided its moving units needed it again.",
+     "source": {
+      "id": "1006452",
+      "url": "https://www.dvidshub.net/video/1006452",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "The answer is SGT Stout: a Stryker with eight Stinger missiles, a 30-millimeter cannon, a machine gun and its own radar.",
+     "data": {
+      "kicker": "SGT STOUT (M-SHORAD)",
+      "big": "8",
+      "label": "Stinger missiles on one Stryker",
+      "rows": [
+       {
+        "value": "30 mm",
+        "label": "XM914 cannon"
+       },
+       {
+        "value": "7.62 mm",
+        "label": "M240 machine gun"
+       },
+       {
+        "value": "+ radar",
+        "label": "multi-mission radar"
+       }
+      ],
+      "source": "CRS IF12397, Apr. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d3/w30d3_07.mp4",
+     "clip_offset": 5.8,
+     "zoom": 1.1,
+     "anchor": [
+      0.25,
+      0.5
+     ],
+     "label": "Avenger live fire · SWORD 26, Gotland · DVIDS 1006355",
+     "narration": "Stingers also fly from the Avenger. And a version with a proximity fuze was built with small drones in mind.",
+     "source": {
+      "id": "1006355",
+      "url": "https://www.dvidshub.net/video/1006355",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Its maker says two of them intercepted two small drones in a 2017 Army test.",
+     "data": {
+      "kicker": "2017 ARMY TEST, PER RAYTHEON",
+      "big": "2 FOR 2",
+      "label": "proximity-fuzed Stingers vs. small drones",
+      "rows": [],
+      "source": "Raytheon news release, June 1, 2017 (manufacturer); DOT&E FY2019 Annual Report (Stinger)"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Its successor, NGSRI, first flew successfully in late 2025. A pick is planned for fiscal 2028.",
+     "data": {
+      "kicker": "STINGER'S SUCCESSOR: NGSRI",
+      "big": "FY2028",
+      "label": "the Army plans to pick one vendor",
+      "rows": [
+       {
+        "value": "Mar. 2023",
+        "label": "Lockheed Martin, Raytheon"
+       },
+       {
+        "value": "late 2025",
+        "label": "first successful flight"
+       },
+       {
+        "value": "2026–27",
+        "label": "testing"
+       }
+      ],
+      "source": "CRS IF12397, Apr. 2026"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Meanwhile, the Army's 2027 budget request asks for $712.7 million for 14 SGT Stout systems.",
+     "data": {
+      "kicker": "FY2027 BUDGET REQUEST",
+      "big": "$712.7M",
+      "label": "for 14 SGT Stout systems",
+      "rows": [],
+      "source": "CRS IF12397, Apr. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_01.mp4",
+     "clip_offset": 0.0,
+     "label": "SGT Stout · Fort Hood, 2026 · DVIDS 1006452",
+     "narration": "So what protects troops on the move? Stinger, on shoulders and on Strykers. But a base can't move. Who guards that?",
+     "note": "QA 2 23/12: clip 8,81 s, ước cần ~8,7 s: đo giọng trước khi dựng.",
+     "source": {
+      "id": "1006452",
+      "url": "https://www.dvidshub.net/video/1006452",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Who guards the bases?",
+   "scenes": [
+    {
+     "type": "stat",
+     "narration": "Layer three. Who guards the bases? Meet IFPC, the Indirect Fire Protection Capability.",
+     "data": {
+      "kicker": "LAYER 3 OF 4",
+      "big": "IFPC",
+      "label": "Indirect Fire Protection Capability",
+      "rows": [],
+      "source": "CRS IF12421, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_02.mp4",
+     "clip_offset": 0.3,
+     "label": "IFPC launcher loading · Camp Humphreys, Korea, 2026 · DVIDS 1017742",
+     "narration": "It's a mobile launcher, built to protect \"critical fixed or semi-fixed assets.\"",
+     "note": "QA 2 23/12: toàn cảnh nạp khối ống phóng.",
+     "source": {
+      "id": "1017742",
+      "url": "https://www.dvidshub.net/video/1017742",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_03.mp4",
+     "clip_offset": 0.3,
+     "label": "IFPC loading drill · Camp Humphreys, Korea, 2026 · DVIDS 1017742",
+     "narration": "Its job, according to the Army: defeat cruise missiles, drones, and rockets, artillery and mortars.",
+     "note": "QA 2 23/12: khối ống phóng in chữ INERT, không phải bắn thật.",
+     "source": {
+      "id": "1017742",
+      "url": "https://www.dvidshub.net/video/1017742",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "For fiscal 2026, the Army asked $831 million for 62 launchers and 148 AIM-9X missiles.",
+     "data": {
+      "kicker": "IFPC INC 2 • FY2026 REQUEST",
+      "big": "$831M",
+      "label": "bridges the gap between short-range defense and Patriot",
+      "rows": [
+       {
+        "value": "62",
+        "label": "launchers"
+       },
+       {
+        "value": "148",
+        "label": "AIM-9X missiles"
+       },
+       {
+        "value": "24",
+        "label": "magazines"
+       }
+      ],
+      "source": "CRS IF12421, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_04.mp4",
+     "clip_offset": 1.8,
+     "label": "IFPC launcher · Camp Humphreys, Korea, 2026 · DVIDS 1017742",
+     "narration": "That's the Sidewinder, best known from fighter jets, launched from the ground.",
+     "note": "QA 2 23/12: hình là nạp ống phóng, không phải bắn; vào sau mốc cắt 1,67 s.",
+     "source": {
+      "id": "1017742",
+      "url": "https://www.dvidshub.net/video/1017742",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_08.mp4",
+     "clip_offset": 2.2,
+     "label": "IFPC launcher controls · Freedom Shield 26 · DVIDS 999679",
+     "narration": "First up: a battalion at Joint Base Lewis-McChord, planned for fiscal 2026, per CRS.",
+     "source": {
+      "id": "dvids:999679",
+      "url": "https://www.dvidshub.net/video/999679",
+      "credit": "Army Highlights Next-Generation IFPC System During Freedom Shield 26, B-roll — 35th Air Defense Artillery Brigade",
+      "license": "public domain – US gov (DVIDS 999679); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Guam is due to get all 20 launchers in fiscal 2027; nine battalions are planned by 2033.",
+     "data": {
+      "kicker": "IFPC FIELDING PLAN",
+      "big": "9",
+      "label": "battalions planned by FY2033",
+      "rows": [
+       {
+        "value": "FY2026",
+        "label": "1-51 ADA, JBLM (planned)"
+       },
+       {
+        "value": "Q3 FY2027",
+        "label": "Guam: all 20 launchers"
+       },
+       {
+        "value": "FY2033",
+        "label": "9th battalion"
+       }
+      ],
+      "source": "CRS IF12421, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_05.mp4",
+     "clip_offset": 0.0,
+     "label": "High-power microwave · 1-51 ADA · DVIDS 1023100",
+     "narration": "IFPC was also meant to get energy weapons: a high-power microwave, aimed at swarms of small drones…",
+     "note": "QA 2 23/12: clip 7,69 s, ước cần ~7,5 s: đo giọng trước khi dựng; cắt cảnh ở 4,39 s.",
+     "source": {
+      "id": "1023100",
+      "url": "https://www.dvidshub.net/video/1023100",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d1/w30d1_03.mp4",
+     "clip_offset": 7.8,
+     "label": "MFIX directed-energy test · Fort Sill, 2019 · DVIDS 722412",
+     "narration": "…and a high-energy laser.",
+     "note": "Thay fix_02 (con dấu White Sands Missile Range ở góc). Đoạn khác cảnh 3.2 (2,6–7,6 s); Short laser d30 dùng 0,6–2,5.",
+     "source": {
+      "id": "722412",
+      "url": "https://www.dvidshub.net/video/722412",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "No more microwaves are planned beyond prototypes, and the laser version was reportedly dropped in September 2026.",
+     "data": {
+      "kicker": "IFPC ENERGY WEAPONS",
+      "big": "2",
+      "label": "versions planned: microwave (HPM) and laser (HEL)",
+      "rows": [
+       {
+        "value": "HPM",
+        "label": "no further buys planned"
+       },
+       {
+        "value": "HEL",
+        "label": "reportedly dropped, Sept. 2026"
+       }
+      ],
+      "source": "CRS IF12421, Nov. 2026"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "So who guards the bases? IFPC, with missiles doing the work. And above it sits the top layer.",
+     "data": {
+      "kicker": "ANSWER",
+      "big": "IFPC",
+      "label": "missiles guard the bases; Patriot sits above",
+      "rows": [],
+      "source": "CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Can Patriot shoot down drones?",
+   "scenes": [
+    {
+     "type": "stat",
+     "narration": "Layer four, the outer ring. Can Patriot shoot down drones?",
+     "data": {
+      "kicker": "LAYER 4 OF 4",
+      "big": "PATRIOT",
+      "label": "the outer ring",
+      "rows": [],
+      "source": "CRS IF13299, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
+     "clip_offset": 16.9,
+     "label": "PAC-2 launcher · Tenacious Archer 25, Palau · DVIDS 975010",
+     "narration": "On paper, yes. Congress's researchers say Patriot is designed to engage aircraft, drones, cruise missiles and short-range ballistic missiles.",
+     "source": {
+      "id": "dvids:975010",
+      "url": "https://www.dvidshub.net/video/975010",
+      "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+      "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "A Patriot unit's radar can track more than 100 targets, and its launchers hold 4 to 16 missiles.",
+     "data": {
+      "kicker": "A PATRIOT UNIT",
+      "big": "100+",
+      "label": "targets the radar can track",
+      "rows": [
+       {
+        "value": "3",
+        "label": "operators, typical"
+       },
+       {
+        "value": "4–16",
+        "label": "interceptors per launcher"
+       },
+       {
+        "value": "<9 s",
+        "label": "launcher ready to fire"
+       }
+      ],
+      "source": "CRS IF13299, Nov. 2026 (citing Janes and MDAA)"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_06.mp4",
+     "clip_offset": 0.3,
+     "label": "Patriot radar · Fort Sill, 2023 · DVIDS 876843",
+     "narration": "The interceptor the Army is buying now, PAC-3 MSE, is described as able to intercept \"unmanned aerial systems.\"",
+     "note": "QA 2 23/12: radar Patriot, ngược sáng.",
+     "source": {
+      "id": "876843",
+      "url": "https://www.dvidshub.net/video/876843",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_01.mp4",
+     "clip_offset": 0.6,
+     "label": "PAC-2 launch · Tenacious Archer 25, Palau · DVIDS 975010",
+     "narration": "But Patriot was first built for high-performance aircraft, and later took on ballistic missiles: the big, fast threats.",
+     "source": {
+      "id": "dvids:975010",
+      "url": "https://www.dvidshub.net/video/975010",
+      "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+      "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "The same report asks how far Patriot is postured against threats it \"was not designed to counter,\" like low-cost drones.",
+     "data": {
+      "kicker": "CRS OVERSIGHT QUESTION",
+      "big": "DRONES?",
+      "label": "\"…threats that the system was not designed to counter\"",
+      "rows": [],
+      "source": "CRS IF13299, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/long_d01_army_counter_drone/fix_07.mp4",
+     "clip_offset": 3.0,
+     "label": "PAC-3 MSE launch · White Sands, 2020 · playback speed altered · DVIDS 782612",
+     "narration": "\"What is the cost-benefit analysis of this posture?\" it asks.",
+     "note": "QA 2 23/12: tên lửa rời bệ ở ~4,0 s của clip.",
+     "source": {
+      "id": "782612",
+      "url": "https://www.dvidshub.net/video/782612",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_09.mp4",
+     "clip_offset": 0.2,
+     "zoom": 1.08,
+     "anchor": [
+      0.4,
+      0.2
+     ],
+     "label": "Patriot live fire · El Paso, Texas, 2023 · DVIDS 902897",
+     "narration": "So can Patriot shoot down drones? It can. But even Congress's researchers question aiming it at cheap ones.",
+     "source": {
+      "id": "dvids:902897",
+      "url": "https://www.dvidshub.net/video/902897",
+      "credit": "Patriot Live Fire B-roll — Video by Sgt. Christian Morton, 32nd Army Air and Missile Defense Command",
+      "license": "public domain – US gov (DVIDS 902897); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    }
+   ]
+  },
+  {
+   "title": "So which layer stops which drone?",
+   "scenes": [
+    {
+     "type": "stat",
+     "narration": "Time to put the layers together. Small drones near the troops: the 20-kilowatt laser.",
+     "data": {
+      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
+      "big": "LASER",
+      "label": "small drones near the troops (AMP-HEL, 20 kW)",
+      "rows": [
+       {
+        "value": "3",
+        "label": "drones defeated, Aug. 2026"
+       }
+      ],
+      "source": "DVIDS video 1028935; JTF-Southern Border release, Aug. 27, 2026"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Near units on the move: Stinger, from shoulders and from Strykers.",
+     "data": {
+      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
+      "big": "STINGER",
+      "label": "units on the move: shoulder-fired and SGT Stout",
+      "rows": [
+       {
+        "value": "FY2028",
+        "label": "successor (NGSRI) picked"
+       }
+      ],
+      "source": "CRS IF12397, Apr. 2026"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "Drones, cruise missiles and rockets aimed at a base: IFPC.",
+     "data": {
+      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
+      "big": "IFPC",
+      "label": "drones, cruise missiles and rockets aimed at a base",
+      "rows": [
+       {
+        "value": "FY2026",
+        "label": "first battalion (planned)"
+       }
+      ],
+      "source": "CRS IF12421, Nov. 2026"
+     }
+    },
+    {
+     "type": "stat",
+     "narration": "And the biggest, fastest threats: Patriot.",
+     "data": {
+      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
+      "big": "PATRIOT",
+      "label": "the biggest, fastest threats",
+      "rows": [
+       {
+        "value": "15",
+        "label": "active battalions"
+       }
+      ],
+      "source": "CRS IF13299, Nov. 2026"
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/wave30/pool_w30_d3/w30d3_09.mp4",
+     "clip_offset": 3.9,
+     "label": "Stinger team · Balikatan 2026, Philippines · DVIDS 1004582",
+     "narration": "No single layer does it all. The open question is cost: keeping the priciest layer from firing at the cheapest drones.",
+     "source": {
+      "id": "1004582",
+      "url": "https://www.dvidshub.net/video/1004582",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+     }
+    },
+    {
+     "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_05.mp4",
+     "clip_offset": 12.0,
+     "label": "PAC-2 launch site · Tenacious Archer 25, Palau · DVIDS 975010",
+     "narration": "If you ran the budget, which layer would you fund first: laser, Stinger, IFPC or Patriot? Tell me in the comments.",
+     "source": {
+      "id": "dvids:975010",
+      "url": "https://www.dvidshub.net/video/975010",
+      "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+      "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "1025113",
+   "url": "https://www.dvidshub.net/video/1025113",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1006413",
+   "url": "https://www.dvidshub.net/video/1006413",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "dvids:975010",
+   "url": "https://www.dvidshub.net/video/975010",
+   "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+   "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+  },
+  {
+   "id": "426053",
+   "url": "https://www.dvidshub.net/video/426053",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1026151",
+   "url": "https://www.dvidshub.net/video/1026151",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "722412",
+   "url": "https://www.dvidshub.net/video/722412",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1022178",
+   "url": "https://www.dvidshub.net/video/1022178",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "646591",
+   "url": "https://www.dvidshub.net/video/646591",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1000629",
+   "url": "https://www.dvidshub.net/video/1000629",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1006452",
+   "url": "https://www.dvidshub.net/video/1006452",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1006355",
+   "url": "https://www.dvidshub.net/video/1006355",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "1017742",
+   "url": "https://www.dvidshub.net/video/1017742",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "dvids:999679",
+   "url": "https://www.dvidshub.net/video/999679",
+   "credit": "Army Highlights Next-Generation IFPC System During Freedom Shield 26, B-roll — 35th Air Defense Artillery Brigade",
+   "license": "public domain – US gov (DVIDS 999679); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+  },
+  {
+   "id": "1023100",
+   "url": "https://www.dvidshub.net/video/1023100",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "876843",
+   "url": "https://www.dvidshub.net/video/876843",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "782612",
+   "url": "https://www.dvidshub.net/video/782612",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  },
+  {
+   "id": "dvids:902897",
+   "url": "https://www.dvidshub.net/video/902897",
+   "credit": "Patriot Live Fire B-roll — Video by Sgt. Christian Morton, 32nd Army Air and Missile Defense Command",
+   "license": "public domain – US gov (DVIDS 902897); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+  },
+  {
+   "id": "1004582",
+   "url": "https://www.dvidshub.net/video/1004582",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+  }
+ ],
+ "data_sources": [
+  "army.mil, Aug. 31, 2026 (article 294984)",
+  "CRS IF12797, Oct. 2024; Air Force Policy Directive 11-5",
+  "DoDD 3800.01E, via CRS IF12797, Oct. 2024",
+  "CRS IF12397, Apr. 2026; CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026",
+  "CRS IF12397, Apr. 2026; DVIDS video 1028935",
+  "CRS IF12397, Apr. 2026",
+  "JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423)",
+  "Raytheon news release, June 1, 2017 (manufacturer); DOT&E FY2019 Annual Report (Stinger)",
+  "CRS IF12421, Nov. 2026",
+  "CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026",
+  "CRS IF13299, Nov. 2026",
+  "CRS IF13299, Nov. 2026 (citing Janes and MDAA)",
+  "DVIDS video 1028935; JTF-Southern Border release, Aug. 27, 2026"
+ ],
+ "short_spinoffs": [],
+ "thumbnail": {
+  "bg_clip": "assets/wave30/pool_w30_d1/w30d1_06.mp4",
+  "bg_at": 3.0,
+  "kicker": "COUNTER-DRONE",
+  "line1": "4 LAYERS",
+  "line2": "Laser · Stinger · IFPC · Patriot",
+  "badge": ""
+ },
+ "sample": false,
+ "description": "How does the U.S. Army stop drones? Not with one weapon, but with four layers: laser, Stinger, IFPC and Patriot. Each one covers a gap the others leave, and each one costs very differently to fire.\n\nA War Department official told army.mil (Aug. 31, 2026) that directed energy is \"better than us firing a $2 million missile at [an inexpensive] drone.\"\n\nKey facts\n- The 50 kW DE M-SHORAD laser was assessed in FY2023–2024; the Army decided not to buy more or field it to units (CRS IF12397).\n- Aug. 25–26, 2026: JTF-Southern Border used the 20 kW AMP-HEL to engage and defeat three hostile drones (JTF-SB release, DVIDS news 573423).\n- SGT Stout carries eight Stinger missiles, an XM914 30 mm cannon, an M240 machine gun and a radar; the FY2027 request is $712.7 million for 14 systems (CRS IF12397).\n- IFPC Increment 2 is designed to defeat cruise missiles, drones, and rockets, artillery and mortars; the FY2026 request was $831 million for 62 launchers, 148 AIM-9X and 24 magazines (CRS IF12421).\n- Patriot is designed to engage aircraft, UAVs, cruise missiles and short-range ballistic missiles; CRS asks about its use against \"low-cost drones\" (CRS IF13299).\n\nWhich layer would you fund first: LASER, STINGER, IFPC or PATRIOT? Tell us in the comments.\n\n[[CHAPTERS]]\n\nReports cited\n- CRS IF13299, \"U.S. Army's Patriot Air and Missile Defense System,\" updated Nov. 23, 2026: https://www.everycrsreport.com/reports/IF13299.html\n- CRS IF12397, \"U.S. Army's Maneuver Short-Range Air Defense (M-SHORAD) System—SGT Stout,\" updated Apr. 28, 2026: https://www.everycrsreport.com/reports/IF12397.html\n- CRS IF12421, \"The U.S. Army's Indirect Fire Protection Capability System,\" updated Nov. 18, 2026: https://www.everycrsreport.com/reports/IF12421.html\n- CRS IF12797, \"Defense Primer: Categories of Uncrewed Aircraft Systems,\" Oct. 25, 2024: https://www.everycrsreport.com/reports/IF12797.html\n- army.mil, \"Army lasers blast drones, proving directed-energy weapons are future,\" Aug. 31, 2026: https://www.army.mil/article/294984\n- army.mil, \"US Army tests laser weapons, aiming at a future of energy-based air defense,\" June 27, 2025: https://www.army.mil/article/286677\n- JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423); DVIDS video 1028935 caption (AMP-HEL, 20 kW)\n- DOT&E FY2019 Annual Report, Stinger; Raytheon news release, June 1, 2017 (manufacturer)\n\nPatriot launches shown: PAC-2 (Palau, Aug. 2025), one PAC-3 MSE (White Sands, 2020; the source video notes its playback speed was altered for security reasons) and a live-fire exercise in El Paso, Texas, Nov. 2023 (interceptor type not stated). IFPC scenes are from Korea, 2026: a loading drill at Camp Humphreys and Freedom Shield 26. Patriot radar shown: Fort Sill, 2023. Directed-energy test system shown: MFIX, Fort Sill, Nov. 2019.\n\nSources & credits:\n- 1025113 | https://www.dvidshub.net/video/1025113\n- 1006413 | https://www.dvidshub.net/video/1006413\n- B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade | dvids:975010 | https://www.dvidshub.net/video/975010\n- 426053 | https://www.dvidshub.net/video/426053\n- 1026151 | https://www.dvidshub.net/video/1026151\n- 722412 | https://www.dvidshub.net/video/722412\n- 1022178 | https://www.dvidshub.net/video/1022178\n- 646591 | https://www.dvidshub.net/video/646591\n- 1000629 | https://www.dvidshub.net/video/1000629\n- 1006452 | https://www.dvidshub.net/video/1006452\n- 1006355 | https://www.dvidshub.net/video/1006355\n- 1017742 | https://www.dvidshub.net/video/1017742\n- Army Highlights Next-Generation IFPC System During Freedom Shield 26, B-roll — 35th Air Defense Artillery Brigade | dvids:999679 | https://www.dvidshub.net/video/999679\n- 1023100 | https://www.dvidshub.net/video/1023100\n- 876843 | https://www.dvidshub.net/video/876843\n- 782612 | https://www.dvidshub.net/video/782612\n- Patriot Live Fire B-roll — Video by Sgt. Christian Morton, 32nd Army Air and Missile Defense Command | dvids:902897 | https://www.dvidshub.net/video/902897\n- 1004582 | https://www.dvidshub.net/video/1004582\n- Data: army.mil, Aug. 31, 2026 (article 294984)\n- Data: CRS IF12797, Oct. 2024; Air Force Policy Directive 11-5\n- Data: DoDD 3800.01E, via CRS IF12797, Oct. 2024\n- Data: CRS IF12397, Apr. 2026; CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026\n- Data: CRS IF12397, Apr. 2026; DVIDS video 1028935\n- Data: CRS IF12397, Apr. 2026\n- Data: JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423)\n- Data: Raytheon news release, June 1, 2017 (manufacturer); DOT&E FY2019 Annual Report (Stinger)\n- Data: CRS IF12421, Nov. 2026\n- Data: CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026\n- Data: CRS IF13299, Nov. 2026\n- Data: CRS IF13299, Nov. 2026 (citing Janes and MDAA)\n- Data: DVIDS video 1028935; JTF-Southern Border release, Aug. 27, 2026\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement.",
+ "draft": true
+}
