@@ -1,0 +1,208 @@
+{
+  "id": "mil_d33_tomb_guards",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • THE OLD GUARD",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_d33_tomb_guards_bg.jpg",
+    "kicker": "THE OLD GUARD · ARLINGTON",
+    "line1": "GUARDED SINCE 1937",
+    "line2": "21 STEPS, 21 SECONDS",
+    "cta": "COULD YOU STAND WATCH?",
+    "sub": "24 HOURS A DAY • EVERY DAY OF THE YEAR",
+    "bang": "!!"
+  },
+  "title": "How Tomb Guards Never Leave Their Post",
+  "niche": "military",
+  "description": "Since 1937, at Arlington National Cemetery in Virginia, the Tomb of the Unknown Soldier has been guarded 24 hours a day, every day of the year. U.S. Army soldiers first stood guard there in March 1926, and the Army marked that centennial on March 25, 2026. Since April 6, 1948, the duty has belonged to the 3d U.S. Infantry Regiment, \"The Old Guard.\"\nEach Sentinel crosses the mat in exactly 21 steps, then faces the Tomb for 21 seconds, a number that echoes the 21-gun salute, the highest military honor (per The Old Guard). Per Arlington National Cemetery, the guard changes every hour on the hour from Oct. 1 to March 31, and every half hour from April 1 to Sept. 30.\nCould you stand that watch? Comment YES or NO.\n\nSources: U.S. Army, \"The Tomb of the Unknown Soldier\" history (army.mil/tomb); Arlington National Cemetery, \"Changing of the Guard\"; The Old Guard, Tomb of the Unknown Soldier facts (Joint Task Force-National Capital Region); DVIDS video captions 1000880 and 1027151.\nFootage: U.S. Army and Arlington National Cemetery via DVIDS (public domain; use does not imply DoD endorsement). Scenes filmed at the Tomb from 2021 to 2026; the final-walk scenes show Spc. Adam Platt (Sept. 20, 2024) and Sgt. 1st Class Andrew Jay (June 2, 2025).\n\n#tombguard #oldguard #arlington #tomboftheunknownsoldier #usarmy #usmilitary #Shorts",
+  "hashtags": [
+    "#tombguard",
+    "#oldguard",
+    "#arlington",
+    "#tomboftheunknownsoldier",
+    "#usarmy",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARLINGTON, VA • SINCE 1937",
+        "title": "GUARDED AROUND THE CLOCK",
+        "sub": "Shown: Tomb of the Unknown Soldier",
+        "color": "#ffe600"
+      },
+      "narration": "Since 1937, at Arlington, this tomb has been guarded nonstop."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SENTINELS",
+        "title": "TOMB GUARDS",
+        "sub": "Soldiers of the 3d U.S. Infantry Regiment",
+        "color": "#00e5ff"
+      },
+      "narration": "The Tomb Guards are soldiers from The Old Guard."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SINCE APRIL 6, 1948",
+        "title": "THE OLD GUARD",
+        "sub": "The Army's official ceremonial unit",
+        "color": "#00e676"
+      },
+      "narration": "Their regiment has held this duty since 1948."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MARCH 25, 2026",
+        "title": "100 YEARS ON WATCH",
+        "sub": "Army soldiers first guarded the Tomb in 1926",
+        "color": "#ffe600"
+      },
+      "narration": "In 2026, the Army marked 100 years of guarding it."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE WALK",
+        "name": "21 Steps",
+        "fx": "Across the mat, every time • per Arlington National Cemetery",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "Each walk across the mat takes exactly 21 steps."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE PAUSE",
+        "name": "21 Seconds",
+        "fx": "Facing the Tomb • per The Old Guard",
+        "color": "#00e676",
+        "stat_pct": 80
+      },
+      "narration": "Then the guard faces the tomb for 21 seconds."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY 21?",
+        "title": "THE 21-GUN SALUTE",
+        "sub": "The highest military honor • per The Old Guard",
+        "color": "#ff3b30"
+      },
+      "narration": "21 echoes the 21-gun salute, the highest military honor."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_02.mp4",
+      "clip_offset": 3.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OCTOBER TO MARCH",
+        "title": "EVERY HOUR",
+        "sub": "Every half hour April to Sept. • per ANC",
+        "color": "#00e5ff"
+      },
+      "narration": "In winter, the guard changes every hour."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CEREMONY",
+        "title": "CHANGING OF THE GUARD",
+        "sub": "Shown: The Old Guard at the Tomb, 2021",
+        "color": "#ffe600"
+      },
+      "narration": "Each change is a formal ceremony."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_03.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AFTER THE GATES CLOSE",
+        "title": "STILL ON WATCH",
+        "sub": "24 hours a day, every day",
+        "color": "#00e676"
+      },
+      "narration": "Even after the gates close, a guard stays."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_07.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LAST WALK",
+        "title": "A FINAL WALK",
+        "sub": "Shown: Spc. Adam Platt's final walk, Sept. 20, 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "And leaving the post means one final walk."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TURN",
+        "title": "COULD YOU DO IT?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Could you stand that watch? Comment YES or NO?"
+    }
+  ]
+}
