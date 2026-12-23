@@ -1,0 +1,207 @@
+{
+  "id": "mil_d36_abrams_table6",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • ABRAMS GUNNERY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_d36_abrams_table6_bg.jpg",
+    "kicker": "U.S. ARMY · ABRAMS TABLE VI",
+    "line1": "FOUR TARGETS,",
+    "line2": "57 SECONDS!",
+    "cta": "ENOUGH OR TIGHT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Four Targets, 57 Seconds: The Abrams Test",
+  "niche": "military",
+  "description": "Oct. 25, 2026, Fort Riley, Kan.: M1A2 SEPv2 Abrams crews of the 1st Battalion, 16th Infantry Regiment, 1st Infantry Division, ran their Table VI exercise, the culminating live fire to earn gunnery qualification, per DVIDS.\nPer an Army article on the 2025 Abrams gunnery manual (TC 3-20.31-120), one defensive engagement presents four targets: troops at 400 meters, a stationary vehicle at 1,600 meters, a stationary tank at 2,000 meters and a moving tank at 2,200 meters. To pass, crews must defeat all targets in less than 57 seconds from the defense or 59 seconds on the offense; missing any target fails the engagement. Table VI must be completed approximately every six months, per DVIDS (2024).\nEnough or tight? Comment ENOUGH or TIGHT.\n\nSources: U.S. Army (army.mil, 2025, Training Circular 3-20.31-120 Gunnery: Heavy Tank); DVIDS video captions 1028388 and 1027665 (Oct. 25, 2026), 990523 (Nov. 2025) and 940729 (May 20, 2024).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Riley, Kan. (Oct. 2026); 1st Armored Division, Iron Heroes 2025; McGregor Range, Fort Bliss, N.M. (May 2025); Fort Cavazos, Texas (May 2024).\n\n#abrams #usarmy #tank #tankgunnery #army #Shorts",
+  "hashtags": [
+    "#abrams",
+    "#usarmy",
+    "#tank",
+    "#tankgunnery",
+    "#army",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_08.mp4",
+      "clip_offset": 7.8,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT RILEY, KAN. • OCT. 25, 2026",
+        "title": "TABLE VI",
+        "sub": "1-16th Infantry, 1st Infantry Division, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "An Abrams fires, the clock runs: Table VI, Kansas, October 2026."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_07.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE STAKES",
+        "title": "QUALIFY OR FAIL",
+        "sub": "Live-fire qualification • shown: 1st Armored Division, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "Crews must pass this live-fire test to qualify."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_03.mp4",
+      "clip_offset": 5.9,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE DEFENSIVE RUN",
+        "title": "4 TARGETS",
+        "sub": "Per the Army, 2025 gunnery manual • shown: McGregor Range, N.M., 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "In one defensive run: four targets."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_06.mp4",
+      "clip_offset": 4.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TARGET 1",
+        "name": "400 m",
+        "fx": "Troops, per the Army",
+        "color": "#00e676",
+        "stat_pct": 20
+      },
+      "narration": "Troops at 400 meters,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_02.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TARGET 2",
+        "name": "1,600 m",
+        "fx": "Stationary vehicle, per the Army",
+        "color": "#ffe600",
+        "stat_pct": 70
+      },
+      "narration": "a vehicle at 1,600 meters,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_12.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TARGET 3",
+        "name": "2,000 m",
+        "fx": "Stationary tank, per the Army",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "a tank at 2,000 meters,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TARGET 4",
+        "name": "2,200 m",
+        "fx": "Moving tank, per the Army",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "and a moving tank at 2,200 meters."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_10.mp4",
+      "clip_offset": 6.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TO PASS",
+        "title": "UNDER 57 SECONDS",
+        "sub": "All targets, from the defense, per the Army",
+        "color": "#00e676"
+      },
+      "narration": "To pass, the crew must hit all four in under 57 seconds."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_13.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RULE",
+        "title": "MISS ONE = FAIL",
+        "sub": "Per the Army • shown: Fort Riley, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Miss even one target, and they fail."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_02.mp4",
+      "clip_offset": 9.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HOW OFTEN",
+        "title": "ABOUT EVERY 6 MONTHS",
+        "sub": "Per DVIDS (2024) • shown: 1st Armored Division, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "And crews must do it again about every six months."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_05.mp4",
+      "clip_offset": 6.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ENOUGH OR TIGHT?",
+        "color": "#00e5ff"
+      },
+      "narration": "Under a minute for four targets:"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d4/w36d4_09.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "ENOUGH OR TIGHT?",
+        "sub": "Comment ENOUGH or TIGHT",
+        "color": "#00e676"
+      },
+      "narration": "enough, or too tight? Comment ENOUGH or TIGHT."
+    }
+  ]
+}
