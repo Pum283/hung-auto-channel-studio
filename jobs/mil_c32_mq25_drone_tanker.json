@@ -80,7 +80,7 @@
     {
       "source_clip": "assets/wave32/pool_w32_c3/w32c3_04.mp4",
       "clip_offset": 4.6,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
