@@ -35,8 +35,8 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave33/pool_w33_d1/w33d1_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_12.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -63,8 +63,8 @@
       "narration": "The patients? Military working dogs."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_d1/w33d1_01.mp4",
-      "clip_offset": 4.6,
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_13.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
