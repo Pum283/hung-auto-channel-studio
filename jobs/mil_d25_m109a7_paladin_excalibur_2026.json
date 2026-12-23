@@ -18,7 +18,7 @@
   },
   "title": "This Artillery Shell Steers Itself Mid-Flight",
   "niche": "us_army_firepower",
-  "description": "May 5, 2007, Camp Taji, Iraq: soldiers of the 1st Brigade Combat Team, 1st Cavalry Division fired the first-ever operational XM982 Excalibur, a 155mm GPS-guided, extended-range artillery round, from an M109A6 Paladin, per the Army. Excalibur pairs U.S. guidance with a Swedish airframe and comes down at a near-vertical angle, which the Army says lowers collateral damage.\nToday's M109A7 Paladin is operated by a four-soldier crew and is designed to shoot, move and communicate, per the Army.\nSmart shells or drones? Comment SHELLS or DRONES.\n\nSources: 1st Cavalry Division, \"America's First Team first-ever to fire Excalibur precision munition in combat\" (DVIDS news 10486, May 2007); DVIDS video captions 1005278, 1006934 and 991679.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). All scenes show M109A7 Paladin training in 2025 and 2026 at Fort Hood, Texas, Fort Carson, Colorado, and Adazi, Latvia. No footage is from 2007 or shows an Excalibur round.\n\n#artillery #excalibur #paladin #usarmy #howitzer #militarytech #Shorts",
+  "description": "May 5, 2007, Camp Taji, Iraq: soldiers of the 1st Brigade Combat Team, 1st Cavalry Division fired the first-ever operational XM982 Excalibur, a 155mm GPS-guided, extended-range artillery round, from an M109A6 Paladin, per the Army. Excalibur pairs U.S. guidance with a Swedish airframe and comes down at a near-vertical angle, which the Army says lowers collateral damage.\nToday's M109A7 Paladin is operated by a four-soldier crew and is designed to shoot, move and communicate, per the Army.\nSmart shells or drones? Comment SHELLS or DRONES.\n\nSources: 1st Cavalry Division, \"America's First Team first-ever to fire Excalibur precision munition in combat\" (DVIDS news 10486, May 2007); DVIDS video captions 1005278, 1006934, 991679, 902138 and 988369.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). All video scenes show M109A7 Paladin training from 2023 to 2026 at Fort Hood, Texas, Fort Carson, Colorado, Adazi, Latvia, and Pabrade, Lithuania, and in a 2025 gunnery exercise on NATO's eastern flank. The shells shown are standard 155mm rounds. No footage is from 2007 or shows an Excalibur round.\nThumbnail: U.S. Army photo of an M109A7 Paladin during extreme-weather vehicle testing, Dec. 2015 (Sebastian Saarloos; public domain).\n\n#artillery #excalibur #paladin #usarmy #howitzer #militarytech #Shorts",
   "hashtags": [
     "#artillery",
     "#excalibur",
@@ -77,15 +77,15 @@
       "narration": "1st Cavalry Division troopers fired it."
     },
     {
-      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_02.mp4",
-      "clip_offset": 4.7,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_11.mp4",
+      "clip_offset": 0.3,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
         "slot": "THE ROUND",
         "name": "155mm Excalibur",
-        "fx": "GPS-guided, extended range • per the Army",
+        "fx": "GPS-guided, per the Army • shown: standard 155mm shells",
         "color": "#00e676",
         "stat_pct": 85
       },
@@ -106,8 +106,8 @@
       "narration": "It comes down at a near-vertical angle."
     },
     {
-      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_04.mp4",
-      "clip_offset": 19.4,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_10.mp4",
+      "clip_offset": 4.3,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -161,7 +161,7 @@
     },
     {
       "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_04.mp4",
-      "clip_offset": 36.6,
+      "clip_offset": 19.4,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
