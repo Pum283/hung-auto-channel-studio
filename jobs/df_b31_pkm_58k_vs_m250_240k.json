@@ -1,0 +1,225 @@
+{
+  "id": "df_b31_pkm_58k_vs_m250_240k",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SO KÈO RẺ vs ĐẮT • CHUỘT",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/df_b31_pkm_58k_vs_m250_240k_bg.jpg",
+    "kicker": "SÚNG MÁY CHO CHUỘT",
+    "line1": "PKM 58K",
+    "line2": "vs M250 240K",
+    "cta": "PKM HAY M250?",
+    "sub": "SÁT THƯƠNG/GIÂY: 502 vs 504",
+    "bang": "!!"
+  },
+  "title": "PKM 58K vs M250 240K: Rẻ Gấp 4, Chuột Thua Bao Nhiêu?",
+  "niche": "delta_force",
+  "description": "So kèo súng máy cho chuột: PKM giá chợ 58K đấu M250 240K trong Chiến Dịch. Đắt gấp hơn 4 lần, mà sát thương mỗi giây trên giấy chỉ chênh 2.\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn vác súng máy rẻ hay đắt? Comment PKM hoặc M250 nhé!\n\nGiá chợ theo deltaforcetools.gg, đọc lúc 13:25 ngày 23/12/2026 (giờ Việt Nam): PKM 57.753, M250 240.429 (gấp khoảng 4,2 lần, chênh khoảng 183K). Giá chợ đổi theo giờ, xem lại trong game trước khi mua.\nChỉ số Chiến Dịch theo GameWith (cập nhật 22/12/2026 23:10): PKM sát thương 45, sát thương giáp 42, 669 phát/phút, băng 75, tầm hiệu quả 40 m, đạn 7.62×54; M250 sát thương 55, sát thương giáp 53, 550 phát/phút, băng 125, tầm hiệu quả 40 m, đạn 6.8×51. Tiếng súng của cả hai vang 600 m.\nSát thương mỗi giây do kênh tự tính từ sát thương × tốc độ bắn ÷ 60: PKM 502, M250 504; với sát thương giáp: 468 vs 486. Thời gian xả hết băng = băng ÷ tốc độ bắn: PKM khoảng 6,7 giây, M250 khoảng 13,6 giây. Đây là số trên giấy, chưa tính độ giật, rơi sát thương theo tầm hay bắn trúng đầu.\nMột số cảnh nền là hình minh họa quay ở chế độ Chiến Trường; mọi số liệu trong video là của Chiến Dịch.\n\nNguồn: deltaforcetools.gg (giá chợ, 23/12/2026); GameWith (PKM 475879, M250 475870, cập nhật 22/12/2026); ảnh súng: playdeltaforce.com.\n\nNguồn hình (YouTube): Wa77en, OperatorGaming, TopSpeed Gaming, GJ15NILU.\nHình game © TiMi Studio Group / Team Jade.\n\n#pithichlamchuot #GarenaDeltaForceVN #GarenaDeltaForce #PKM #M250 #lamchuotdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#PKM",
+    "#M250",
+    "#deltaforce",
+    "#lamchuotdf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_01.mp4",
+      "clip_offset": 3.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÚNG MÁY CHO CHUỘT",
+        "title": "58K vs 240K",
+        "sub": "PKM vs M250 • giá chợ 23/12",
+        "color": "#ffe600"
+      },
+      "narration": "Năm mươi tám nghìn đấu hai trăm bốn mươi nghìn!"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_05.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHÊNH NHAU",
+        "title": "ĐẮT GẤP HƠN 4 LẦN",
+        "sub": "240.429 vs 57.753 • hình minh họa: Chiến Trường",
+        "color": "#ff3b30"
+      },
+      "narration": "Đắt gấp hơn bốn lần, vậy khẩu rẻ thua bao nhiêu?"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PKM • SÁT THƯƠNG",
+        "name": "45",
+        "fx": "Giáp 42 • 669 phát/phút • GameWith",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "PKM đấm bốn lăm, bắn nhanh."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "M250 • SÁT THƯƠNG",
+        "name": "55",
+        "fx": "Giáp 53 • 550 phát/phút • GameWith",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "M250 đấm năm lăm, bắn chậm hơn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_03.mp4",
+      "clip_offset": 0.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SÁT THƯƠNG MỖI GIÂY",
+        "title": "502 vs 504",
+        "sub": "Sát thương × tốc độ bắn • hình minh họa: Chiến Trường",
+        "color": "#00e676"
+      },
+      "narration": "Mỗi giây: năm trăm lẻ hai với năm trăm lẻ bốn!"
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_06.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TRÊN GIẤY THÔI",
+        "title": "CHƯA TÍNH GIẬT",
+        "sub": "Chưa tính rơi sát thương • hình minh họa: Chiến Trường",
+        "color": "#ffe600"
+      },
+      "narration": "Chênh đúng hai, trên giấy thôi."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_08.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GẶP ĐỊCH CÓ GIÁP",
+        "title": "468 vs 486",
+        "sub": "Sát thương giáp/giây • hình minh họa: Chiến Trường",
+        "color": "#00e5ff"
+      },
+      "narration": "Gặp giáp, M250 nhỉnh hơn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BĂNG ĐẠN",
+        "name": "75 vs 125",
+        "fx": "PKM vs M250 • GameWith",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Băng M250 tận một trăm hai lăm viên."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "XẢ HẾT BĂNG",
+        "name": "6,7s vs 13,6s",
+        "fx": "PKM vs M250 • băng ÷ tốc độ bắn",
+        "color": "#ff3b30",
+        "stat_pct": 50
+      },
+      "narration": "PKM hết băng sau gần bảy giây."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_05.mp4",
+      "clip_offset": 5.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TIẾNG SÚNG VANG",
+        "title": "CẢ HAI: 600 m",
+        "sub": "Cầm khẩu nào cũng lộ • hình minh họa: Chiến Trường",
+        "color": "#ff3b30"
+      },
+      "narration": "Cả hai vang sáu trăm mét, đều dễ lộ."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_02.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẾT LÀ MẤT SÚNG",
+        "title": "PKM: ĐỠ XÓT HƠN",
+        "sub": "Rẻ hơn khoảng 183K • giá chợ 23/12",
+        "color": "#ffe600"
+      },
+      "narration": "Chết mất súng thì PKM đỡ xót hơn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_09.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PI KHUYÊN",
+        "title": "VỐN NHỎ: PKM",
+        "sub": "Dư vốn, sợ hết băng: M250",
+        "color": "#00e676"
+      },
+      "narration": "Pi khuyên: vốn nhỏ cứ vác PKM."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_07.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "PKM HAY M250?",
+        "sub": "Comment PKM hoặc M250",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment PKM hay M250?"
+    }
+  ]
+}
