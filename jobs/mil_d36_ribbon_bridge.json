@@ -1,0 +1,207 @@
+{
+  "id": "mil_d36_ribbon_bridge",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • ENGINEERS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_d36_ribbon_bridge_bg.jpg",
+    "kicker": "U.S. ARMY · ENGINEERS",
+    "line1": "190-METER BRIDGE",
+    "line2": "DROPPED IN!",
+    "cta": "GENIUS OR RISKY?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "190 Meters of Bridge, Dropped Into a River",
+  "niche": "military",
+  "description": "March 20, 2025, Yeoncheon, South Korea: U.S. Army soldiers of the 814th Multi-Role Bridge Company, 11th Engineer Battalion, 2nd Infantry Division, and South Korean engineers built an Improved Ribbon Bridge, letting South Korean K1 tanks cross a 190-meter floating bridge, per the Army.\nFolded bridge bays are lowered into the water by M1977 trucks or dropped by CH-47 helicopters, open up in the water, and are pushed into place by bridge erection boats. On Sept. 20, 2023, an M1A2 SEPv3 Abrams crossed an Improved Ribbon Bridge at Fort Stewart, Ga., the first time that tank crossed a bridged obstacle there, per DVIDS. In 2015, four bridge companies built one spanning 47 bays and 327 meters across the Arkansas River; per the Army, engineers can build one in three hours or less.\nGenius or risky? Comment GENIUS or RISKY.\n\nSources: U.S. Army (army.mil, March 23, 2025, US-ROK wet gap training); U.S. Army (army.mil, Aug. 6, 2015, Operation River Assault); DVIDS video captions 897916 (Sept. 20, 2023) and 1005075 (April 30, 2026).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Yeoncheon, South Korea (March 2025 and March 2026); northern Poland (April 2026); Romania (June 2025); Drawsko, Poland (May 2024); Fort Stewart, Ga. (Sept. 2023).\n\n#armyengineers #usarmy #bridge #engineers #army #Shorts",
+  "hashtags": [
+    "#armyengineers",
+    "#usarmy",
+    "#bridge",
+    "#engineers",
+    "#army",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_01.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "YEONCHEON, KOREA • MARCH 20, 2025",
+        "title": "190-METER FLOATING BRIDGE",
+        "sub": "U.S. + South Korean engineers, per the Army • shown: Poland, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Folded boxes hit the river and become a 190-meter bridge for tanks."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_02.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IT'S CALLED",
+        "title": "IMPROVED RIBBON BRIDGE",
+        "sub": "Shown: Poland, 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the Army's Improved Ribbon Bridge."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_03.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 1",
+        "title": "DROP THE BAY",
+        "sub": "Shown: Romania, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "A truck drops a folded bay into the river."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_04.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 2",
+        "title": "IT UNFOLDS",
+        "sub": "\"The dropped bays opened in the water,\" per the Army • shown: Poland, 2026",
+        "color": "#00e676"
+      },
+      "narration": "When it hits the water, the bay unfolds."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_05.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 3",
+        "title": "BOATS PUSH IT",
+        "sub": "Bridge erection boats • shown: Poland, 2024",
+        "color": "#ffe600"
+      },
+      "narration": "Small boats push the bays together."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_06.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 4",
+        "title": "BAY BY BAY",
+        "sub": "Shown: Romania, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Bay by bay, it stretches across the water."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_07.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OR BY AIR",
+        "title": "BAYS UNDER A CHINOOK",
+        "sub": "CH-47s can carry bays, per the Army • shown: Yeoncheon, Korea, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Bays can also fly in, under a helicopter."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_08.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT STEWART • SEPT. 2023",
+        "title": "M1A2 SEPV3 ABRAMS",
+        "sub": "First on a bridged obstacle there, per DVIDS",
+        "color": "#00e676"
+      },
+      "narration": "In 2023, an Abrams crossed one at Fort Stewart."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IN KOREA",
+        "title": "SOUTH KOREAN K1 TANKS",
+        "sub": "Crossed the 190 m bridge, per the Army • shown: Yeoncheon, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "In Korea, K1 tanks crossed."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_10.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2015 • ARKANSAS RIVER",
+        "name": "327 m",
+        "fx": "47 bays, per the Army • shown: Poland, 2026",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "In 2015, engineers built one 327 meters long."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BUILD TIME",
+        "name": "≤3 hours",
+        "fx": "Per the Army (2015) • shown: Romania, 2025",
+        "color": "#ff3b30",
+        "stat_pct": 60
+      },
+      "narration": "Built in three hours or less, per the Army."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d2/w36d2_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "GENIUS OR RISKY?",
+        "sub": "Comment GENIUS or RISKY",
+        "color": "#00e676"
+      },
+      "narration": "Genius or risky? Comment GENIUS or RISKY."
+    }
+  ]
+}
