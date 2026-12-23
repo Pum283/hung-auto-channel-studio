@@ -35,8 +35,8 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave34/pool_w34_c6/w34c6_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_13.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -149,8 +149,8 @@
       "narration": "In Senegal, a shoot house for boarding drills."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c6/w34c6_04.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_14.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
