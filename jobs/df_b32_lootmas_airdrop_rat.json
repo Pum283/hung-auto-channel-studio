@@ -1,0 +1,206 @@
+{
+  "id": "df_b32_lootmas_airdrop_rat",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "SỰ KIỆN TAJ • HẠN 03/01",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave32/posters/df_b32_lootmas_airdrop_rat_bg.jpg",
+    "kicker": "AIRDROP HỘP QUÀ TAJ",
+    "line1": "TỚI TRƯỚC: LỜI",
+    "line2": "ĐỤNG GIÁP: MẤT!",
+    "cta": "LAO VÀO HAY CHỜ?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "5 Bản Đồ Có Airdrop Taj: Chuột Solo Nên Tranh? Chờ Rồi Nhặt!",
+  "niche": "delta_force",
+  "description": "Sự kiện Taj's Supplies (Chiến Dịch, 18/12/2026 – 03/01/2027): airdrop \"Cozy Winter Package\" rơi ở 5 bản đồ Zero Dam, Layali Grove, AZ3, Brakkesh và Space City. Bắn bóng bay của airdrop để hộp đáp nhanh hơn.\nTrong hộp (theo thông báo chính thức): cơ hội ra Quà của Taj (Taj's Gift); có thể có hộp quà để tặng người chơi khác, Research Token và vật tư chiến thuật giá trị cao.\nRiêng Zero Dam có Merry Lootmas: biểu diễn nhóm ở Cây Thông Mùa Đông để nhận airdrop đặc biệt từ Taj.\nChuột solo: bóng bay giữa trời thì đội khác cũng thấy. Tới trước và rút được thì lời, đụng đội giáp tại chỗ thì mất trắng balo.\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn lao vào ngay hay chờ đội khác đánh xong rồi nhặt? Comment LAO hoặc CHỜ nhé!\n\nNguồn: thông báo sự kiện chính thức Delta Force (18/12/2026).\n\nNguồn hình (YouTube): Dash - Delta Force, AimarBoi, Wa77en, Delta Force Game, DeltaNox.\nẢnh: Garena Delta Force Việt Nam, thông báo cập nhật 18/12/2026 (deltaforce.garena.vn). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\n#pithichlamchuot #GarenaDeltaForceVN #GarenaDeltaForce #airdrop #deltaforce #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#airdrop",
+    "#deltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHIẾN DỊCH • 18/12 – 03/01",
+        "title": "AIRDROP HỘP QUÀ CỦA TAJ",
+        "sub": "Bắn bóng bay → hộp rơi nhanh hơn",
+        "color": "#ffe600"
+      },
+      "narration": "Bắn bóng bay, hộp quà Taj rơi nhanh hơn!"
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_01.mp4",
+      "clip_offset": 2.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SỰ KIỆN TAJ'S SUPPLIES",
+        "title": "5 BẢN ĐỒ • HẠN 03/01",
+        "sub": "Theo thông báo chính thức 18/12",
+        "color": "#00e5ff"
+      },
+      "narration": "Năm bản đồ, hạn ba tháng một."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_02.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "Ở ĐÂU?",
+        "title": "ZERO DAM • LAYALI • AZ3",
+        "sub": "Cùng Brakkesh và Space City",
+        "color": "#00e5ff"
+      },
+      "narration": "Từ Zero Dam tới Space City đều có."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_05.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TRONG HỘP CÓ GÌ?",
+        "name": "Cơ hội ra Quà của Taj",
+        "fx": "Có thể có hộp quà tặng + Research Token",
+        "color": "#00e676",
+        "stat_pct": 80
+      },
+      "narration": "Trong hộp có thể có Quà của Taj và token."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_03.mp4",
+      "clip_offset": 6.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THÊM NỮA",
+        "title": "VẬT TƯ GIÁ TRỊ CAO",
+        "sub": "Vật tư chiến thuật — theo thông báo chính thức",
+        "color": "#00e676"
+      },
+      "narration": "Còn có vật tư chiến thuật giá trị cao."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_07.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RỦI RO",
+        "title": "BÓNG BAY AI CŨNG THẤY",
+        "sub": "Đội giáp xịn cũng chạy tới",
+        "color": "#ff3b30"
+      },
+      "narration": "Đội giáp cũng thấy bóng bay."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_04.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KÈO LỜI",
+        "name": "Hộp + vật tư",
+        "fx": "Nếu tới trước và rút được",
+        "color": "#00e676",
+        "stat_pct": 70
+      },
+      "narration": "Tới trước và rút được thì lời to."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_08.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KÈO LỖ",
+        "name": "Mất trắng balo",
+        "fx": "Nếu đụng đội giáp ngay tại chỗ",
+        "color": "#ff3b30",
+        "stat_pct": 90
+      },
+      "narration": "Đụng đội giáp ngay tại chỗ là mất trắng balo."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_04.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "AIRDROP = MỒI ĐỘI GIÁP?",
+        "color": "#ff3b30"
+      },
+      "narration": "Có khi airdrop là mồi của đội giáp."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_06.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SOLO: ĐỪNG LAO VÀO GIỮA TRẬN",
+        "title": "CHỜ ĐÁNH XONG RỒI NHẶT",
+        "sub": "Núp xa, nghe tiếng súng ngớt rồi vào",
+        "color": "#00e5ff"
+      },
+      "narration": "Chuột solo đừng lao: núp xa, chờ đánh xong rồi nhặt."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RIÊNG ZERO DAM",
+        "title": "MERRY LOOTMAS",
+        "sub": "Biểu diễn nhóm ở Cây Thông → airdrop đặc biệt",
+        "color": "#ffe600"
+      },
+      "narration": "Riêng Zero Dam, diễn nhóm ở cây thông được airdrop riêng."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_b1/w32b1_05.mp4",
+      "clip_offset": 2.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "LAO VÀO HAY CHỜ NHẶT?",
+        "sub": "Comment LAO hoặc CHỜ",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment lao hay chờ?"
+    }
+  ]
+}
