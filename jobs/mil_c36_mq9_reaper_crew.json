@@ -1,0 +1,205 @@
+{
+  "id": "mil_c36_mq9_reaper_crew",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. AIR FORCE • MQ-9 REAPER",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_c36_mq9_reaper_crew_bg.jpg",
+    "kicker": "U.S. AIR FORCE · MQ-9 REAPER",
+    "line1": "66-FOOT WINGS,",
+    "line2": "NO ONE ABOARD!",
+    "cta": "FUTURE OR RISK?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Reaper: A 66-Foot Plane With No One Aboard",
+  "niche": "military",
+  "description": "Feb. 9–10, 2026, Creech Air Force Base, Nev.: airmen of the 25th Aircraft Maintenance Squadron ran preflight operations on an MQ-9 Reaper, with a pilot, a sensor operator and maintainers using a ground control station, per DVIDS.\nPer the Air Force, the MQ-9 is a remotely piloted aircraft with a 66-foot wingspan and a range of 1,150 miles. Its remote crew is two people, a pilot and a sensor operator, and the aircraft can be disassembled and loaded into a single container. With Satellite Launch and Recovery, crews can start, taxi, take off and land the Reaper from a geographically separated location, per DVIDS (Nov. 7, 2024).\nFuture or risk? Comment FUTURE or RISK.\n\nSources: U.S. Air Force fact sheet, MQ-9 Reaper (af.mil, current as of January 2025); DVIDS video captions 1005982 (Feb. 9–10, 2026) and 943622 (Nov. 7, 2024).\nFootage: U.S. Air Force and Air National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Creech Air Force Base, Nev. (2024–2026); Springfield, Ohio (March 2024 and March 2025); Shaw Air Force Base, S.C. (Feb. 2024); Twentynine Palms, Calif. (July 2023).\n\n#mq9 #reaper #airforce #usaf #usmilitary #Shorts",
+  "hashtags": [
+    "#mq9",
+    "#reaper",
+    "#airforce",
+    "#usaf",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_01.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREECH AFB, NEV. • FEB. 2026",
+        "title": "MQ-9 REAPER",
+        "sub": "Preflight, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "No one aboard: an MQ-9 Reaper gets ready to fly in Nevada."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "WINGSPAN",
+        "name": "66 ft",
+        "fx": "Per the Air Force • shown: Creech AFB, 2025",
+        "color": "#00e5ff",
+        "stat_pct": 70
+      },
+      "narration": "This plane's wings span 66 feet, per the Air Force."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CREW?",
+        "title": "ON THE GROUND",
+        "sub": "Shown: Springfield, Ohio, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "But its crew stays on the ground."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_04.mp4",
+      "clip_offset": 0.3,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW OF",
+        "title": "2",
+        "sub": "Per the Air Force • shown: Creech AFB, 2025",
+        "color": "#00e676"
+      },
+      "narration": "Just two people: a pilot,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_05.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AND",
+        "title": "A SENSOR OPERATOR",
+        "sub": "In a ground control station • shown: Creech AFB, 2024",
+        "color": "#ffe600"
+      },
+      "narration": "and a sensor operator, in a ground control station."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_06.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TAKEOFF",
+        "title": "LIKE ANY PLANE",
+        "sub": "Shown: 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "It taxis and takes off like any plane."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_07.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEW TRICK",
+        "title": "SATELLITE LAUNCH + RECOVERY",
+        "sub": "Per DVIDS (2024) • shown: Twentynine Palms, Calif., 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "With Satellite Launch and Recovery, crews launch and land it"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_08.mp4",
+      "clip_offset": 0.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FROM",
+        "title": "SOMEWHERE ELSE",
+        "sub": "A geographically separated location, per DVIDS",
+        "color": "#00e676"
+      },
+      "narration": "from a place far away from the runway."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "RANGE",
+        "name": "1,150 mi",
+        "fx": "Per the Air Force • shown: Springfield, Ohio, 2025",
+        "color": "#ffe600",
+        "stat_pct": 80
+      },
+      "narration": "Its range: 1,150 miles, per the Air Force."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SHIPPING",
+        "title": "ONE CONTAINER",
+        "sub": "Disassembled, per the Air Force • shown: Creech AFB, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Taken apart, it fits in one container."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_08.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "FUTURE OR RISK?",
+        "color": "#ff3b30"
+      },
+      "narration": "A plane flown from the ground: the future, or a risk?"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_06.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "FUTURE OR RISK?",
+        "sub": "Comment FUTURE or RISK",
+        "color": "#00e676"
+      },
+      "narration": "Pick one. Comment FUTURE or RISK?"
+    }
+  ]
+}
