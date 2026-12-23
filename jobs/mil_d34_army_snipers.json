@@ -1,0 +1,206 @@
+{
+  "id": "mil_d34_army_snipers",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • SNIPERS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E676",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_d34_army_snipers_bg.jpg",
+    "kicker": "U.S. ARMY · SNIPERS",
+    "line1": "HOW THE ARMY",
+    "line2": "TRAINS SNIPERS!",
+    "cta": "PATIENCE OR AIM?",
+    "sub": "5 STEEL TARGETS, 300 TO 800 METERS • PER THE ARMY",
+    "bang": "!!"
+  },
+  "title": "How the Army Trains Its Snipers",
+  "niche": "military",
+  "description": "Aug. 27, 2026, Fort Riley, Kansas: sniper candidates with 3rd Battalion, 66th Armor Regiment, 1st Infantry Division, shot the U.S. Army Sniper Course \"Wind Box\" course of fire during sniper selection, per the Army. A sniper engaged five steel targets from 300 to 800 meters while candidates served as spotters, calling range estimates, elevation adjustments and wind holds.\nAt the Army's Sniper School at Fort Benning, Georgia, soldiers prepare ghillie suits, add vegetation for concealment and learn to stalk through the forest. In April 2025, more than 30 teams competed in the International Sniper Competition at Fort Benning, an event that challenges a sniper team's ability to communicate and make decisions under stress and fatigue.\nPatience or aim: which matters more? Comment PATIENCE or AIM.\n\nSources: DVIDS video captions 1021461 (Aug. 27, 2026), 958105, 958260, 958253, 958528, 581282, 581286 and 581290.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Riley, Kansas (Aug. 2026); International Sniper Competition, Fort Benning, Georgia (April 2025); U.S. Army Sniper School, Fort Benning (2018).\nThumbnail: frame from U.S. Army video by Sgt. Nathaniel Duane Phillips, Defense Media Activity (Army Sniper School, Fort Benning, Jan. 25, 2018; DVIDS video 581286, public domain).\n\n#usarmy #sniper #marksmanship #fortbenning #usmilitary #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#sniper",
+    "#marksmanship",
+    "#fortbenning",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_01.mp4",
+      "clip_offset": 1.4,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT RILEY • AUG. 27, 2026",
+        "title": "SNIPER TRYOUT",
+        "sub": "1st Infantry Division candidates, per the Army",
+        "color": "#ffe600"
+      },
+      "narration": "Could you hit steel 800 meters away, in the wind?"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY",
+        "title": "HOW SNIPERS TRAIN",
+        "sub": "Shown: International Sniper Competition, Fort Benning, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Here's how the Army trains its snipers."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_02.mp4",
+      "clip_offset": 0.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TEST",
+        "title": "THE WIND BOX",
+        "sub": "5 steel targets, 300–800 m, per the Army • shown: Fort Benning, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "The wind box: steel targets from 300 to 800 meters."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SPOTTER",
+        "title": "READS THE WIND",
+        "sub": "Calls range, elevation and wind • shown: Fort Benning, 2025",
+        "color": "#00e676"
+      },
+      "narration": "A spotter reads the wind and calls the corrections."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_13.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIELDCRAFT",
+        "title": "GHILLIE SUITS",
+        "sub": "Soaked to get wet and dirty • shown: Army Sniper School, 2018",
+        "color": "#ffe600"
+      },
+      "narration": "They also learn to hide, in ghillie suits."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_14.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CAMOUFLAGE",
+        "title": "REAL PLANTS ADDED",
+        "sub": "Shown: Army Sniper School, Fort Benning, 2018",
+        "color": "#00e5ff"
+      },
+      "narration": "Then they weave in real plants."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_04.mp4",
+      "clip_offset": 7.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE STALK",
+        "title": "CRAWL IN UNSEEN",
+        "sub": "Shown: Army Sniper School, Fort Benning, 2018",
+        "color": "#ff3b30"
+      },
+      "narration": "And they stalk: crawling close without being seen."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_15.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BEST",
+        "title": "COMPETE AT BENNING",
+        "sub": "International Sniper Competition • shown: April 2025",
+        "color": "#00e676"
+      },
+      "narration": "The best compete at Fort Benning."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_02.mp4",
+      "clip_offset": 4.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TEAMS IN 2025",
+        "name": "30+",
+        "fx": "At Fort Benning, per the Army • shown: April 2025",
+        "color": "#ffe600",
+        "stat_pct": 70
+      },
+      "narration": "In 2025, more than 30 teams entered."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_09.mp4",
+      "clip_offset": 4.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IT TESTS",
+        "title": "TALKING UNDER STRESS",
+        "sub": "Per the Army • shown: Fort Benning, April 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "It tests how teams communicate under stress."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_16.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AND",
+        "title": "DECIDING WHEN TIRED",
+        "sub": "Per the Army • shown: Army Sniper School, 2018",
+        "color": "#00e676"
+      },
+      "narration": "And how they decide when they're exhausted."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_17.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "PATIENCE OR AIM?",
+        "sub": "Comment PATIENCE or AIM below",
+        "color": "#ff3b30"
+      },
+      "narration": "Patience or aim? Comment PATIENCE or AIM?"
+    }
+  ]
+}
