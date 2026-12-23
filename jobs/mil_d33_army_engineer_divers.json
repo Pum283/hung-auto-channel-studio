@@ -34,15 +34,15 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave33/pool_w33_d3/w33d3_02.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_04.mp4",
+      "clip_offset": 9.4,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
         "kicker": "U.S. ARMY DIVERS",
         "title": "UNDERWATER HANDOVER",
-        "sub": "Pearl Harbor, Dec. 8, 2017 • shown: Army diver, Pearl Harbor, 2025",
+        "sub": "Pearl Harbor, Dec. 8, 2017 • shown: Army diver, Pearl Harbor, 2024",
         "color": "#ffe600"
       },
       "narration": "Pearl Harbor, December 2017."
@@ -135,7 +135,7 @@
     },
     {
       "source_clip": "assets/wave33/pool_w33_d3/w33d3_04.mp4",
-      "clip_offset": 8.0,
+      "clip_offset": 5.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -176,7 +176,7 @@
       "narration": "In July 2026, they dived with Panama Canal divers."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_d3/w33d3_03.mp4",
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_02.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
