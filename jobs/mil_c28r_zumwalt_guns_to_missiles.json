@@ -18,7 +18,7 @@
   },
   "title": "This Stealth Destroyer Swapped Guns for Hypersonic Missiles",
   "niche": "us_military_naval",
-  "description": "Dec. 19, 2026, San Diego: USS Zumwalt (DDG 1000) returned to Naval Base San Diego after a modernization period at Ingalls Shipbuilding in Pascagoula, Mississippi, that began in August 2023. The Navy says its Advanced Gun Systems were removed and replaced with Large Missile Vertical Launch System modules designed to support Conventional Prompt Strike (CPS), the Navy's hypersonic weapon program (per the Congressional Research Service).\nPer the Navy: 610 feet long, 15,995 metric tons, 80 Peripheral Vertical Launch cells, and an all-electric integrated power system suited to future high-energy weapons. Crew: 25 officers and 175 enlisted. The Navy bought three Zumwalt-class destroyers.\nGuns or missiles, which is better? Comment GUNS or MISSILES.\n\nSources: U.S. Navy, Naval Surface Force Pacific (DVIDS story 581773, Dec. 19, 2026); U.S. Navy fact file \"Destroyers (DDG 1000)\" (updated Jan. 5, 2023); Congressional Research Service R45811 (Hypersonic Weapons).\nFootage: U.S. Navy and DoD via DVIDS (public domain; use does not imply DoD endorsement). Most scenes are 2016–2020 file footage; the hypersonic launch is a March 2020 DoD glide-body test, not from Zumwalt; shipyard scenes are general Ingalls footage; one scene shows sister ship USS Michael Monsoor (DDG 1001).\n\n#usnavy #zumwalt #destroyer #hypersonic #stealthship #usmilitary #Shorts",
+  "description": "Dec. 19, 2026, San Diego: USS Zumwalt (DDG 1000) returned to Naval Base San Diego after a modernization period at Ingalls Shipbuilding in Pascagoula, Mississippi, that began in August 2023. The Navy says its Advanced Gun Systems were removed and replaced with Large Missile Vertical Launch System modules designed to support Conventional Prompt Strike (CPS), the Navy's hypersonic weapon program (per the Congressional Research Service).\nPer the Navy: 610 feet long, 15,995 metric tons, 80 Peripheral Vertical Launch cells, and an all-electric integrated power system suited to future high-energy weapons. Crew: 25 officers and 175 enlisted. The Navy bought three Zumwalt-class destroyers.\nGuns or missiles, which is better? Comment GUNS or MISSILES.\n\nSources: U.S. Navy, Naval Surface Force Pacific (DVIDS story 581773, Dec. 19, 2026); U.S. Navy fact file \"Destroyers (DDG 1000)\" (updated Jan. 5, 2023); Congressional Research Service R45811 (Hypersonic Weapons).\nFootage: U.S. Navy and DoD via DVIDS (public domain; use does not imply DoD endorsement). Other ship scenes are 2016–2022 file footage; shipyard scenes are general Ingalls footage; one scene shows sister ship USS Michael Monsoor (DDG 1001).\n\n#usnavy #zumwalt #destroyer #hypersonic #stealthship #usmilitary #Shorts",
   "hashtags": [
     "#usnavy",
     "#zumwalt",
@@ -120,7 +120,7 @@
       "narration": "In their place: large missile launch tubes."
     },
     {
-      "source_clip": "assets/fix_c28/fc28_11.mp4",
+      "source_clip": "assets/fix_c28/fc28_02.mp4",
       "clip_offset": 1.0,
       "framing": "clean_fill",
       "flash": false,
@@ -128,21 +128,21 @@
       "data": {
         "kicker": "THE WEAPON",
         "title": "CONVENTIONAL PROMPT STRIKE",
-        "sub": "2020 hypersonic test (not from Zumwalt)",
+        "sub": "Shown: USS Zumwalt, San Diego, Dec. 2026",
         "color": "#ffe600"
       },
       "narration": "They're built for the Navy's hypersonic missiles."
     },
     {
-      "source_clip": "assets/fix_c28/fc28_13.mp4",
-      "clip_offset": 9.0,
+      "source_clip": "assets/fix_c28/fc28_05.mp4",
+      "clip_offset": 11.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
         "slot": "STILL ON BOARD",
         "name": "80 Launch Cells",
-        "fx": "Along the hull • shown: 2020 SM-2 test",
+        "fx": "Along the hull • file footage, 2016",
         "color": "#00e5ff",
         "stat_pct": 85
       },
