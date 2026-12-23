@@ -154,7 +154,7 @@
     },
     {
       "source_clip": "assets/wave31/pool_w31_b6/w31b6_09.mp4",
-      "clip_offset": 2.75,
+      "clip_offset": 3.7,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -164,7 +164,7 @@
         "sub": "Màn chỉnh súng • Calibrate",
         "color": "#ffe600"
       },
-      "narration": "Đổi lại, súng đỡ giật và dễ ngắm hơn."
+      "narration": "Bù lại, đỡ giật."
     },
     {
       "source_clip": "assets/wave31/pool_w31_b6/w31b6_06.mp4",
