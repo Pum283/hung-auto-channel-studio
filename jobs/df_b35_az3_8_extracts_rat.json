@@ -49,9 +49,9 @@
       "narration": "AZ3 có tám cửa rút, chỉ bốn cửa không điều kiện!"
     },
     {
-      "source_clip": "assets/wave35/pool_w35_b2/w35b2_01.mp4",
-      "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -119,8 +119,8 @@
       "narration": "Chuột đi phía sạch, né tòa trung tâm."
     },
     {
-      "source_clip": "assets/wave35/pool_w35_b2/w35b2_06.mp4",
-      "clip_offset": 0.8,
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_13.mp4",
+      "clip_offset": 0.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
