@@ -1,0 +1,208 @@
+{
+  "id": "mil_c36_e3_awacs_dome",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. AIR FORCE • E-3 SENTRY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_c36_e3_awacs_dome_bg.jpg",
+    "kicker": "U.S. AIR FORCE · E-3 SENTRY",
+    "line1": "30-FOOT DOME",
+    "line2": "ON ITS BACK!",
+    "cta": "PLANE OR SATELLITE?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "30 Feet Wide: The E-3's Spinning Radar Dome",
+  "niche": "military",
+  "description": "Sept. 21, 2026, Bering Sea: a U.S. Air Force E-3 Sentry flew in formation with F-35A jets during aerial refueling in Operation Tundra Merlin, per DVIDS.\nPer the Air Force, the E-3 is a modified Boeing 707/320 with a rotating radar dome 30 feet in diameter and 6 feet thick, held 11 feet above the fuselage by two struts. Its radar permits surveillance from the Earth's surface up into the stratosphere, over land or water, with a range of more than 200 miles for low-flying targets and farther for aircraft at medium to high altitudes.\nPlane or satellite? Comment PLANE or SATELLITE.\n\nSources: U.S. Air Force fact sheet, E-3 Sentry (AWACS) (af.mil); DVIDS video caption 1024427 (Sept. 21, 2026).\nFootage: U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Bering Sea (Sept. 2026); Alaska (2024–2025); Kadena Air Base, Japan (2023–2024).\n\n#e3sentry #awacs #airforce #usaf #usmilitary #Shorts",
+  "hashtags": [
+    "#e3sentry",
+    "#awacs",
+    "#airforce",
+    "#usaf",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_01.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BERING SEA • SEPT. 21, 2026",
+        "title": "E-3 SENTRY",
+        "sub": "Operation Tundra Merlin, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "A jet with a giant dome on its back: the E-3 Sentry."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_02.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE DOME",
+        "name": "30 ft wide",
+        "fx": "6 ft thick, per the Air Force • shown: Alaska, 2025",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "The dome is 30 feet wide and 6 feet thick."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_03.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ON STILTS",
+        "name": "11 ft up",
+        "fx": "Two struts, per the Air Force • shown: Alaska, 2024",
+        "color": "#ff3b30",
+        "stat_pct": 40
+      },
+      "narration": "Two struts hold it 11 feet above the jet."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_04.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AND IT",
+        "title": "KEEPS SPINNING",
+        "sub": "A rotating radar dome • shown: Kadena, Japan, 2024",
+        "color": "#00e676"
+      },
+      "narration": "And it keeps spinning: it's a rotating radar."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_05.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNDERNEATH",
+        "title": "A BOEING 707",
+        "sub": "Modified 707/320, per the Air Force • shown: Kadena, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "Underneath is a modified Boeing 707."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_06.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY A PLANE?",
+        "title": "HEIGHT = RANGE",
+        "sub": "Shown: Alaska, 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "Why fly a radar? Up high, it sees past the horizon."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_07.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IT WATCHES",
+        "title": "GROUND TO STRATOSPHERE",
+        "sub": "Per the Air Force • shown: Bering Sea, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "It watches from the surface up into the stratosphere,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_08.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALSO",
+        "title": "LAND OR WATER",
+        "sub": "Per the Air Force",
+        "color": "#00e676"
+      },
+      "narration": "over land or water, per the Air Force."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "LOW FLIERS",
+        "name": "200+ mi",
+        "fx": "Radar range, per the Air Force • shown: Bering Sea, 2026",
+        "color": "#ffe600",
+        "stat_pct": 90
+      },
+      "narration": "It can spot low fliers more than 200 miles away,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_10.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HIGHER FLIERS",
+        "title": "EVEN FARTHER",
+        "sub": "Per the Air Force • shown: Kadena, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "and higher fliers even farther."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INSIDE",
+        "title": "THE MISSION CREW",
+        "sub": "Tracks and directs aircraft • shown: Alaska, 2024",
+        "color": "#ff3b30"
+      },
+      "narration": "The crew inside tracks it all and directs friendly jets."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "PLANE OR SATELLITE?",
+        "sub": "Comment PLANE or SATELLITE",
+        "color": "#00e676"
+      },
+      "narration": "Flying radar or satellites? Comment PLANE or SATELLITE?"
+    }
+  ]
+}
