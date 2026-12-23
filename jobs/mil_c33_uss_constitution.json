@@ -1,0 +1,209 @@
+{
+  "id": "mil_c33_uss_constitution",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • OLD IRONSIDES",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_c33_uss_constitution_bg.jpg",
+    "kicker": "USS CONSTITUTION · 1797",
+    "line1": "STILL IN THE NAVY",
+    "line2": "172-FT MAST!",
+    "cta": "WOULD YOU CLIMB IT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "This 1797 Warship Is Still in the Navy",
+  "niche": "us_military_naval",
+  "description": "Oct. 21, 1797, Boston: USS Constitution was launched from Edmund Hartt's shipyard. More than two centuries later it is still a commissioned U.S. Navy warship, the world's oldest commissioned warship afloat, crewed by active-duty sailors who give free public tours, and serving as America's Ship of State.\nPer the Naval History and Heritage Command: the main mast rises 172 feet above the upper deck; in 1812 the ship carried 48 sails, over 44,000 square feet of canvas; and it captured 33 vessels in 57 years of active service. On Aug. 19, 1812, some of HMS Guerriere's shots failed to pierce its thick oak hull, earning the nickname \"Old Ironsides.\" On July 21, 1997, it sailed under its own power for the first time in 116 years.\nWould you climb that mast? Comment YES or NO.\n\nSources: Naval History and Heritage Command, \"USS Constitution Fact Sheet\" (Jan. 2017); U.S. Navy fact file \"USS Constitution\"; DVIDS video captions 1008795 and 1012791.\nFootage: U.S. Navy (USS Constitution, June 29, 2026), U.S. Coast Guard (2026), U.S. Marine Corps (Marine Week Boston 2025) and DoD B-roll, via DVIDS (public domain; use does not imply DoD endorsement). Mast-climbing scenes: sailors aboard USS Constitution, Boston, June 29, 2026. The person in an 1812 uniform is a volunteer of the 1812 Marine Guard. No footage shows the 1812 battle or the 1997 sail.\nThumbnail: U.S. Navy photo by Petty Officer 2nd Class Joshua Samoluk (USS Constitution, Boston, Aug. 12, 2022), via DVIDS.\n\n#ussconstitution #oldironsides #usnavy #tallship #navalhistory #usmilitary #Shorts",
+  "hashtags": [
+    "#ussconstitution",
+    "#oldironsides",
+    "#usnavy",
+    "#tallship",
+    "#navalhistory",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BOSTON • OCT. 21, 1797",
+        "title": "LAUNCHED IN 1797",
+        "sub": "Shown: USS Constitution, Boston Harbor",
+        "color": "#ffe600"
+      },
+      "narration": "Boston, October 1797: this warship launched."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STILL IN THE NAVY",
+        "title": "COMMISSIONED TODAY",
+        "sub": "Oldest commissioned warship afloat, per the Navy • shown: May 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "It's still a commissioned U.S. Navy warship."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CREW",
+        "title": "ACTIVE-DUTY SAILORS",
+        "sub": "Stationed aboard in Boston • per the Navy",
+        "color": "#00e676"
+      },
+      "narration": "Its crew? Active-duty Navy sailors."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BOSTON • JUNE 29, 2026",
+        "title": "MAST-CLIMBING TRAINING",
+        "sub": "Shown: sailors aboard USS Constitution",
+        "color": "#ffe600"
+      },
+      "narration": "And they still train by climbing its masts."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MAIN MAST",
+        "name": "172 Feet",
+        "fx": "From the upper deck to the top • per NHHC",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "The main mast rises 172 feet."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "IN 1812",
+        "name": "48 Sails",
+        "fx": "44,000+ sq ft of canvas, per NHHC • shown: Boston Harbor, not 1812",
+        "color": "#00e676",
+        "stat_pct": 85
+      },
+      "narration": "In 1812, it carried 48 sails."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BATTLE",
+        "title": "VS HMS GUERRIERE",
+        "sub": "Aug. 19, 1812: some shots failed to pierce its hull, per NHHC • shown: 2026 gun salute",
+        "color": "#ff3b30"
+      },
+      "narration": "That August, British shots failed to pierce its oak hull."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_13.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NICKNAME",
+        "title": "OLD IRONSIDES",
+        "sub": "'Her sides are made of iron!' as the story goes • shown: Marine Week Boston, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "So it earned a nickname: Old Ironsides."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ITS RECORD",
+        "name": "33 Ships Captured",
+        "fx": "Vessels taken in 57 years of active service • per NHHC",
+        "color": "#ff3b30",
+        "stat_pct": 80
+      },
+      "narration": "It captured 33 ships in 57 years."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "116 YEARS LATER",
+        "title": "UNDER SAIL AGAIN",
+        "sub": "July 21, 1997, per NHHC • shown: under sail, Boston Harbor",
+        "color": "#00e5ff"
+      },
+      "narration": "1997: its first solo sail in 116 years."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OPEN TO VISITORS",
+        "title": "FREE PUBLIC TOURS",
+        "sub": "Given by its active-duty crew, per the Navy • shown: visitors, Marine Week 2025",
+        "color": "#00e676"
+      },
+      "narration": "Its sailors also give free public tours."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c5/w33c5_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "WOULD YOU CLIMB IT?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Would you climb that mast? Comment YES or NO?"
+    }
+  ]
+}
