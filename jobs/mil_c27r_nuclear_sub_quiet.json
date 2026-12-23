@@ -36,7 +36,7 @@
   "shots": [
     {
       "source_clip": "assets/fix_c27/fc27_01.mp4",
-      "clip_offset": 1.5,
+      "clip_offset": 0.2,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -135,7 +135,7 @@
     },
     {
       "source_clip": "assets/fix_c27/fc27_11.mp4",
-      "clip_offset": 7.5,
+      "clip_offset": 13.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
