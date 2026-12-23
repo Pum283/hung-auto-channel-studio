@@ -667,7 +667,7 @@ def _scene_audio(s: dict, dur: float, tts: dict | None, sfx: dict, out: Path, th
 
 def _concat(parts: list[Path], out: Path, work: Path, extra: list[str]) -> Path:
     lst = work / (out.stem + "_list.txt")
-    lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
+    lst.write_text("".join(f"file '{p.resolve().as_posix()}'\n" for p in parts), encoding="utf-8")
     _run([_ffmpeg(), "-y", "-f", "concat", "-safe", "0", "-i", str(lst)] + extra + [str(out)], f"ghép {out.name}")
     return out
 

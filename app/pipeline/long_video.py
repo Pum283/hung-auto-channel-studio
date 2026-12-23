@@ -1085,7 +1085,9 @@ def render_cloud(vid: str, job: dict, od: Path, n_segs: int, *, draft: bool, dry
             sources[job_rel] = jf
         else:
             sources[job_rel] = job_path(vid)
-        C.sync_files([*inputs, job_rel], label=vid, sources=sources)
+        from app.pipeline import gitpush  # job đẩy từ sources không có bản gốc để lùi contents API → git hỏng thì dừng
+
+        gitpush.push_files([*inputs, job_rel], label=vid, sources=sources)
         run_id, t0 = _trigger_long(job_rel, n_segs, name)
         state = {"run_id": run_id, "triggered_at": t0, "name": name, "job": job_rel, "segments": n_segs, "done": False,
                  "url": f"https://github.com/{config.REPO}/actions/runs/{run_id}"}
