@@ -1,0 +1,209 @@
+{
+  "id": "mil_c32_b52_vs_tu95",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "TWO 1952 BOMBERS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave32/posters/mil_c32_b52_vs_tu95_bg.jpg",
+    "kicker": "BOTH FIRST FLEW 1952",
+    "line1": "8 JET ENGINES",
+    "line2": "VS 8 PROPS!",
+    "cta": "B-52 OR TU-95?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "Both First Flew in 1952. Both Still Fly.",
+  "niche": "military",
+  "description": "April 15, 1952, Seattle: the YB-52 prototype made the B-52's first flight. That November, Russia's Tu-95 first flew too. Both bombers are still flying.\nToday's B-52H flies on eight TF33 jet engines with a 185-foot wingspan; the Tu-95 uses four NK-12 turboprops, each turning two contra-rotating propellers. Guinness lists the Tu-95/142 as the fastest propeller-driven aircraft in standard production form, at 575 mph (925 km/h). On Nov. 30, 2026, the first B-52 test aircraft arrived at Boeing in San Antonio, Texas, to be fitted with Rolls-Royce F130 engines, a new radar and new cockpit displays: the upgrade meant to keep the B-52 flying through the 2050s.\nWhich is better? Comment B-52 or TU-95.\n\nSources: AFLCMC via DVIDS (Apr. 16 and Dec. 3, 2026); U.S. Air Force B-52 fact sheet; Federation of American Scientists; Guinness World Records.\nFootage: U.S. Air Force and U.S. Air National Guard via DVIDS (public domain; use does not imply DoD endorsement); historical U.S. Air Force/DoD photos (1950s, 1987, 1992, 2006) via Wikimedia Commons.\nTu-95 video: Ministry of Defence of the Russian Federation, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), cropped\nTu-95MS photo: Japan Ministry of Defense, CC BY 4.0, cropped\nTu-95 photo: Nick Savchenko from Kyiv, Ukraine, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/), cropped\nThumbnail adapted from Nick Savchenko photo, CC BY-SA 2.0\n\n#b52 #tu95 #bomber #usairforce #aviation #usmilitary #Shorts",
+  "hashtags": [
+    "#b52",
+    "#tu95",
+    "#bomber",
+    "#usairforce",
+    "#aviation",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. AIR FORCE • B-52",
+        "title": "FIRST FLEW IN 1952",
+        "sub": "YB-52, Seattle, April 15, 1952 • shown: B-52H, Alaska, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "Seattle, 1952: the B-52's first flight."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_02.mp4",
+      "clip_offset": 4.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STILL FLYING",
+        "name": "Through the 2050s",
+        "fx": "Official service-life goal",
+        "color": "#00e676",
+        "stat_pct": 90
+      },
+      "narration": "It still flies, planned through the 2050s."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_12.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS RIVAL",
+        "title": "RUSSIA'S TU-95",
+        "sub": "First flew in November 1952 • shown: Russian MoD video, 2021",
+        "color": "#ff3b30"
+      },
+      "narration": "Russia's Tu-95 first flew that November."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "B-52 FIRST FLIGHT",
+        "title": "APRIL 15, 1952",
+        "sub": "Prototype YB-52, Seattle • shown: YB-52 in flight, early 1950s",
+        "color": "#00e5ff"
+      },
+      "narration": "That first one was the YB-52."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "B-52 POWER",
+        "name": "8 Jet Engines",
+        "fx": "TF33 turbofans, per the Air Force • shown: Barksdale AFB, 2020",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "The B-52 flies on eight jet engines."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "B-52 SIZE",
+        "name": "185-Foot Wingspan",
+        "fx": "B-52H — per the Air Force",
+        "color": "#00e5ff",
+        "stat_pct": 92
+      },
+      "narration": "Its wings stretch 185 feet."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_07.mp4",
+      "clip_offset": 2.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TU-95 POWER",
+        "name": "4 Turboprops",
+        "fx": "Two contra-rotating props each • shown: Russian MoD video, 2021",
+        "color": "#ff3b30",
+        "stat_pct": 90
+      },
+      "narration": "The Tu-95 has four turboprops with twin propellers."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TU-95 SPEED",
+        "name": "575 mph",
+        "fx": "Fastest production prop plane, per Guinness • shown: F-15 escorts a Tu-95, 2006",
+        "color": "#ff3b30",
+        "stat_pct": 85
+      },
+      "narration": "Guinness calls it the fastest production propeller plane."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE B-52J",
+        "title": "ROLLS-ROYCE F130 ENGINES",
+        "sub": "Plus new radar and displays • shown: today's B-52H",
+        "color": "#00e676"
+      },
+      "narration": "The B-52J gets Rolls-Royce engines."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AGE",
+        "title": "ABOUT 70 YEARS EACH",
+        "sub": "Both entered service in the mid-1950s • shown: Tu-95MS, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Both first flew in 1952. Both still fly."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "JETS VS PROPELLERS",
+        "color": "#ffe600"
+      },
+      "narration": "Jets versus propellers, still flying."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c2/w32c2_10.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "B-52 OR TU-95?",
+        "sub": "Comment B-52 or TU-95 below • shown: Tu-95 with U.S. jets, 1987",
+        "color": "#ff3b30"
+      },
+      "narration": "Which is better? Comment B-52 or TU-95?"
+    }
+  ]
+}
