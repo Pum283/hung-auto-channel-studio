@@ -49,15 +49,15 @@
       "narration": "This December at Dugway, Utah: the Pentagon's drone gauntlet."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_d1/w30d1_10.mp4",
-      "clip_offset": 6.2,
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_03.mp4",
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE TEST",
         "title": "4 COMPANIES • 4 LASERS",
-        "sub": "Run by JIATF-401 • shown: an earlier drone test",
+        "sub": "Run by JIATF-401 • shown: Army test system, 2019",
         "color": "#00e5ff"
       },
       "narration": "Four companies brought high-energy lasers."
@@ -106,8 +106,8 @@
       "narration": "Targets were small quadcopters and fixed-wing drones."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_d1/w30d1_10.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave30/pool_w30_d1/w30d1_08.mp4",
+      "clip_offset": 2.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
