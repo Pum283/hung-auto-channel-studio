@@ -16,9 +16,9 @@
     "sub": "",
     "bang": "?!"
   },
-  "title": "1 Ngôi Làng Bị Thảm Sát: Saeed Có Phải Kẻ Ác? Chưa Chắc!",
+  "title": "1 Ngôi Làng Bị Xóa Sổ: Saeed Có Phải Kẻ Ác? Chưa Chắc!",
   "niche": "delta_force",
-  "description": "Lore Zero Dam: Saeed Ziaten ('Fiery Owl'), boss canh Zero Dam. Theo bản đồ lore chính thức (https://www.playdeltaforce.com/act/wikimap/), làng của Saeed bị một phe đối địch thảm sát, và phe đó được Haavk hậu thuẫn. Saeed gia nhập Vệ binh Ahsarah, được giao đội riêng canh đập và bị nhồi rằng mọi bi kịch đều do Haavk. Lore cũng ghi Saeed từng thực hiện nhiều vụ ám sát, bắt cóc và đột kích cho Vệ binh. Theo trang chính thức mùa 8 (Morphosis), Saeed nhả kíp nổ để phá đập vì trung thành với Ahsarah; các đặc vụ muốn chiêu mộ Saeed, và G.T.I. đánh giá Saeed qua nhiệm vụ 'Saeed's Book'.\nMùa Aurora: ở Brakkesh 2.0 có nhiệm vụ phe Ahsarah Guard (chiếm lại một tòa tháp) và Haavk Corp (bảo vệ một chuyến hàng). Nhiệm vụ phe không bắt buộc, và có thể đổi phe giữa trận (dev blog 15/11/2026).\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn theo phe nào? Comment AHSARAH hoặc HAAVK nhé!\n\nNguồn: bản đồ lore chính thức Delta Force; trang chính thức mùa Morphosis; bản tin mùa Aurora (07/11/2026); dev blog Brakkesh (15/11/2026).\n\nNguồn hình (YouTube): Wa77en, OperatorGaming.\nẢnh: Delta Force – World of Ahsarah (playdeltaforce.com). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\n#tricklordeltaforce #GarenaDeltaForceVN #GarenaDeltaForce #Saeed #ZeroDam #Shorts",
+  "description": "Lore Zero Dam: Saeed Ziaten ('Fiery Owl'), boss canh Zero Dam. Theo bản đồ lore chính thức (https://www.playdeltaforce.com/act/wikimap/), làng của Saeed bị một phe đối địch tràn vào xóa sổ, và phe đó được Haavk hậu thuẫn. Saeed gia nhập Vệ binh Ahsarah, được giao đội riêng canh đập và bị nhồi rằng mọi bi kịch đều do Haavk. Lore cũng ghi Saeed từng thực hiện nhiều vụ ám sát, bắt cóc và đột kích cho Vệ binh. Theo trang chính thức mùa 8 (Morphosis), Saeed nhả kíp nổ để phá đập vì trung thành với Ahsarah; các đặc vụ muốn chiêu mộ Saeed, và G.T.I. đánh giá Saeed qua nhiệm vụ 'Saeed's Book'.\nMùa Aurora: ở Brakkesh 2.0 có nhiệm vụ phe Ahsarah Guard (chiếm lại một tòa tháp) và Haavk Corp (bảo vệ một chuyến hàng). Nhiệm vụ phe không bắt buộc, và có thể đổi phe giữa trận (dev blog 15/11/2026).\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn theo phe nào? Comment AHSARAH hoặc HAAVK nhé!\n\nNguồn: bản đồ lore chính thức Delta Force; trang chính thức mùa Morphosis; bản tin mùa Aurora (07/11/2026); dev blog Brakkesh (15/11/2026).\n\nNguồn hình (YouTube): Wa77en, OperatorGaming.\nẢnh: Delta Force – World of Ahsarah (playdeltaforce.com). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\n#tricklordeltaforce #GarenaDeltaForceVN #GarenaDeltaForce #Saeed #ZeroDam #Shorts",
   "hashtags": [
     "#tricklordeltaforce",
     "#GarenaDeltaForceVN",
@@ -42,11 +42,11 @@
       "overlay": "card",
       "data": {
         "kicker": "LORE ZERO DAM",
-        "title": "1 NGÔI LÀNG BỊ THẢM SÁT",
+        "title": "1 NGÔI LÀNG BỊ XÓA SỔ",
         "sub": "Theo bản đồ lore chính thức",
         "color": "#ff3b30"
       },
-      "narration": "Một ngôi làng bị thảm sát, và kẻ đứng sau không phải Saeed."
+      "narration": "Một ngôi làng bị xóa sổ, và kẻ đứng sau không phải Saeed."
     },
     {
       "source_clip": "assets/wave31/pool_w31_a3/w31a3_11.mp4",
@@ -71,10 +71,10 @@
       "data": {
         "kicker": "QUÁ KHỨ",
         "title": "LÀNG CỦA SAEED",
-        "sub": "Bị một phe đối địch thảm sát",
+        "sub": "Bị một phe đối địch tràn vào xóa sổ",
         "color": "#ff3b30"
       },
-      "narration": "Theo lore, làng anh bị một phe đối địch tàn sát."
+      "narration": "Theo lore, một phe đối địch tràn vào xóa sổ làng anh."
     },
     {
       "source_clip": "assets/wave31/pool_w31_a3/w31a3_12.mp4",
@@ -85,7 +85,7 @@
       "data": {
         "kicker": "AI HẬU THUẪN?",
         "title": "HAAVK",
-        "sub": "Haavk hậu thuẫn phe đã thảm sát làng",
+        "sub": "Haavk hậu thuẫn phe đã xóa sổ làng",
         "color": "#00e5ff"
       },
       "narration": "Và phe đó được Haavk hậu thuẫn."
@@ -131,8 +131,8 @@
       "narration": "Mùa tám, Saeed nhả kíp nổ để phá đập, vì Ahsarah."
     },
     {
-      "source_clip": "assets/wave31/pool_w31_a3/w31a3_03.mp4",
-      "clip_offset": 7.0,
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_11.mp4",
+      "clip_offset": 3.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
