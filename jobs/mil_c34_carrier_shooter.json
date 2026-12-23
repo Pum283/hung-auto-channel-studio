@@ -1,0 +1,209 @@
+{
+  "id": "mil_c34_carrier_shooter",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • FLIGHT DECK",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFD60A",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_c34_carrier_shooter_bg.jpg",
+    "kicker": "U.S. NAVY · SHOOTER",
+    "line1": "MEET THE",
+    "line2": "JET SHOOTER!",
+    "cta": "WORK THE DECK?",
+    "sub": "48,000-LB JET TO 165 MPH • PER THE NAVY",
+    "bang": "!!"
+  },
+  "title": "The Sailor Who Launches Jets in Two Seconds",
+  "niche": "military",
+  "description": "Dec. 7, 2026, Pacific Ocean: the aircraft carrier USS George Washington (CVN 73) conducted flight operations, per the Navy. The officers who launch the jets are called \"shooters,\" or catapult officers.\nPer the Navy, the four steam catapults on USS Ronald Reagan can launch a 48,000-pound aircraft 300 feet, from zero to 165 mph in two seconds (2016). Shooters inspect the catapult and the jet-blast deflector and calculate the wind to determine how much steam each launch needs, per the Navy. Green-jersey sailors maintain and operate the catapults and arresting gear, and yellow jerseys direct aircraft, per the Navy. Pilots earn carrier qualifications at sea, and crews certify the flight deck before operations.\nWould you work the flight deck? Comment YES or NO.\n\nSources: DVIDS image 2794101 caption (USS Ronald Reagan catapults, 2016); DVIDS news 415784 (USS George Washington catapults, 2022) and 505324 (shooters, USS George Washington, 2014); DVIDS news 255096 (flight deck jersey colors, 2017); DVIDS video captions 1032132, 909637, 899725, 1026073, 972540, 974894 and 1008663.\nFootage: U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS George Washington (Dec. 2026; 2023), USS Nimitz (2023; April 2025), USS George H.W. Bush (Aug. 2025), USS Abraham Lincoln (Sept. 2026) and USS Dwight D. Eisenhower (May 2026). Thumbnail: frame from DVIDS video 909637, U.S. Navy video by Petty Officer 3rd Class Carson Croom (USS Nimitz, 2023).\n\n#usnavy #aircraftcarrier #flightdeck #catapult #navyaviation #usmilitary #Shorts",
+  "hashtags": [
+    "#usnavy",
+    "#aircraftcarrier",
+    "#flightdeck",
+    "#catapult",
+    "#navyaviation",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_09.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC • DEC. 7, 2026",
+        "title": "LAUNCH TIME",
+        "sub": "USS George Washington flight operations, per the Navy",
+        "color": "#ffe600"
+      },
+      "narration": "Who launches each jet off a Navy carrier?"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET THE",
+        "title": "SHOOTER",
+        "sub": "Shown: USS Nimitz, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "The sailor who launches each jet is the shooter."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_03.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OFFICIALLY",
+        "title": "CATAPULT OFFICER",
+        "sub": "Shown: USS George Washington, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "Officially: a catapult officer."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_07.mp4",
+      "clip_offset": 2.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "STEAM CATAPULT",
+        "name": "48,000 lb",
+        "fx": "Reagan's catapults, per the Navy • shown: USS George H.W. Bush, 2025",
+        "color": "#00e676",
+        "stat_pct": 80
+      },
+      "narration": "A steam catapult flings a 48,000-pound jet 300 feet."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ZERO TO 165 MPH",
+        "name": "In 2 Seconds",
+        "fx": "Per the Navy • shown: USS Abraham Lincoln, Sept. 2026",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "From zero to 165 miles an hour in two seconds."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GREEN SHIRTS",
+        "title": "THEY RUN THE CATAPULTS",
+        "sub": "And the arresting gear, per the Navy • shown: USS Nimitz, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Green-shirt sailors run the catapults."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_11.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YELLOW SHIRTS",
+        "title": "THEY DIRECT THE JETS",
+        "sub": "Per the Navy • shown: USS Abraham Lincoln, Sept. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Yellow shirts direct the jets on deck."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_09.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SHOOTER'S MATH",
+        "name": "Wind → Steam",
+        "fx": "Per the Navy • shown: USS George Washington, Dec. 2026",
+        "color": "#00e676",
+        "stat_pct": 60
+      },
+      "narration": "Shooters calculate the wind to set the steam for each launch."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_04.mp4",
+      "clip_offset": 1.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ATLANTIC • AUG. 2025",
+        "title": "CARRIER QUALIFICATIONS",
+        "sub": "Super Hornet pilots, USS George H.W. Bush",
+        "color": "#00e5ff"
+      },
+      "narration": "Pilots qualify for carriers out here."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ATLANTIC • MAY 2026",
+        "title": "DECK CERTIFICATION",
+        "sub": "USS Dwight D. Eisenhower, per the Navy",
+        "color": "#ffe600"
+      },
+      "narration": "Before operations, crews certify the flight deck."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SHOOTER",
+        "title": "LAUNCH AFTER LAUNCH",
+        "sub": "Shown: USS Nimitz, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "That's the shooter's job, launch after launch."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c2/w34c2_05.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "WORK THE FLIGHT DECK?",
+        "sub": "Comment YES or NO below",
+        "color": "#00e676"
+      },
+      "narration": "Would you work the flight deck? Comment YES or NO?"
+    }
+  ]
+}
