@@ -1,0 +1,206 @@
+{
+  "id": "mil_d36_grenade_5m",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • GRENADE SAFETY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_d36_grenade_5m_bg.jpg",
+    "kicker": "U.S. ARMY · GRENADE SAFETY",
+    "line1": "230 METERS:",
+    "line2": "TAKE COVER!",
+    "cta": "M67 OR M111?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "230 Meters: How Far Grenade Fragments Can Fly",
+  "niche": "military",
+  "description": "June 13, 2024, Fort Indiantown Gap, Pa.: soldiers of the 1st Battalion, 110th Infantry Regiment, Pennsylvania Army National Guard, trained with hand grenades, per DVIDS.\nPer the Army, the M67 is deadly within five meters, can wound out to 15 meters, and throws fragments as far as 230 meters. That is why training is built around distance and cover: soldiers first practice with M69 training grenades, then throw from a concrete throwing pit into a sand trap, and shout \"Frag out!\" as a warning. On March 10, 2026, the Army cleared the M111 Offensive Hand Grenade, the first new lethal hand grenade since 1968. It uses blast instead of fragments and, per the Army, gives soldiers a safer option in tight spaces, while the M67 stays for open terrain.\nM67 or M111? Comment M67 or M111.\n\nSources: U.S. Army (army.mil, July 13, 2017, Fort Sill hand grenade training); DVIDS news 559937 (March 10, 2026, M111); DVIDS video captions 928179 (June 13, 2024), 935475 (Aug. 31, 2024) and 957783 (Feb. 2025).\nFootage: U.S. Army, Army Reserve and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Indiantown Gap, Pa. (June 2024); Joint Base McGuire-Dix-Lakehurst, N.J. (Aug. 2024); northern Iraq (Feb. 2025); Florence, Ariz. (Feb. 2024); Grafenwoehr, Germany (March 2025); Fort Benning, Ga. (June 2026). No M111 is shown.\n\n#grenade #usarmy #m67 #armytraining #army #Shorts",
+  "hashtags": [
+    "#grenade",
+    "#usarmy",
+    "#m67",
+    "#armytraining",
+    "#army",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_01.mp4",
+      "clip_offset": 10.2,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT INDIANTOWN GAP, PA. • JUNE 13, 2024",
+        "title": "HAND GRENADE TRAINING",
+        "sub": "1-110th Infantry, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "One throw, then everyone ducks. Pennsylvania, June 2024."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_08.mp4",
+      "clip_offset": 6.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE QUESTION",
+        "title": "HOW FAR IS SAFE?",
+        "sub": "Shown: Fort Benning, Ga., 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "So how far is far enough?"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_03.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAFETY RING 1",
+        "name": "5 m",
+        "fx": "Deadly inside, per the Army • shown: Pennsylvania, 2024",
+        "color": "#ff3b30",
+        "stat_pct": 20
+      },
+      "narration": "Inside 5 meters, an M67 is deadly."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_04.mp4",
+      "clip_offset": 7.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAFETY RING 2",
+        "name": "15 m",
+        "fx": "Can still wound, per the Army • shown: northern Iraq, 2025",
+        "color": "#ffe600",
+        "stat_pct": 45
+      },
+      "narration": "Out to 15 meters, it can still wound."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_05.mp4",
+      "clip_offset": 6.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SAFETY RING 3",
+        "name": "230 m",
+        "fx": "Fragments can fly this far, per the Army • shown: Florence, Ariz., 2024",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "And fragments can fly 230 meters."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_06.mp4",
+      "clip_offset": 1.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO SOLDIERS",
+        "title": "TAKE COVER",
+        "sub": "Throw from a concrete pit, per the Army • shown: Grafenwoehr, Germany, 2025",
+        "color": "#00e676"
+      },
+      "narration": "So soldiers throw from a concrete pit,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_07.mp4",
+      "clip_offset": 1.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRST",
+        "title": "M69 TRAINING GRENADES",
+        "sub": "Practice before live, per the Army • shown: New Jersey, 2024",
+        "color": "#ffe600"
+      },
+      "narration": "and practice with M69 training grenades."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_08.mp4",
+      "clip_offset": 9.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "\"FRAG OUT!\"",
+        "color": "#ff3b30"
+      },
+      "narration": "Everyone shouts the warning: Frag out!"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_02.mp4",
+      "clip_offset": 2.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICATINNY ARSENAL • MARCH 10, 2026",
+        "title": "NEW: THE M111",
+        "sub": "Cleared by the Army, per DVIDS • shown: Pennsylvania, 2024",
+        "color": "#00e676"
+      },
+      "narration": "In 2026, the Army cleared the M111,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_04.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FIRST SINCE",
+        "title": "1968",
+        "sub": "First new lethal hand grenade, per DVIDS • shown: northern Iraq, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "its first new lethal grenade since 1968."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_03.mp4",
+      "clip_offset": 8.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE DIFFERENCE",
+        "title": "BLAST, NOT FRAGMENTS",
+        "sub": "A safer option in tight spaces, per the Army • shown: Pennsylvania, 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "Blast, not fragments: safer nearby."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d3/w36d3_06.mp4",
+      "clip_offset": 5.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "M67 OR M111?",
+        "sub": "Comment M67 or M111",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment M67 or M111?"
+    }
+  ]
+}
