@@ -1,0 +1,220 @@
+{
+  "id": "df_a31_lore_saeed_ahsarah_haavk",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "LORE DELTA FORCE • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave31/posters/df_a31_lore_saeed_ahsarah_haavk_bg.jpg",
+    "kicker": "LORE ZERO DAM",
+    "line1": "SAEED CÚ LỬA",
+    "line2": "PHÁ ĐẬP VÌ AI?!",
+    "cta": "AHSARAH HAY HAAVK?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "1 Ngôi Làng Bị Thảm Sát: Saeed Có Phải Kẻ Ác? Chưa Chắc!",
+  "niche": "delta_force",
+  "description": "Lore Zero Dam: Saeed Ziaten ('Fiery Owl'), boss canh Zero Dam. Theo bản đồ lore chính thức (https://www.playdeltaforce.com/act/wikimap/), làng của Saeed bị một phe đối địch thảm sát, và phe đó được Haavk hậu thuẫn. Saeed gia nhập Vệ binh Ahsarah, được giao đội riêng canh đập và bị nhồi rằng mọi bi kịch đều do Haavk. Lore cũng ghi Saeed từng thực hiện nhiều vụ ám sát, bắt cóc và đột kích cho Vệ binh. Theo trang chính thức mùa 8 (Morphosis), Saeed nhả kíp nổ để phá đập vì trung thành với Ahsarah; các đặc vụ muốn chiêu mộ Saeed, và G.T.I. đánh giá Saeed qua nhiệm vụ 'Saeed's Book'.\nMùa Aurora: ở Brakkesh 2.0 có nhiệm vụ phe Ahsarah Guard (chiếm lại một tòa tháp) và Haavk Corp (bảo vệ một chuyến hàng). Nhiệm vụ phe không bắt buộc, và có thể đổi phe giữa trận (dev blog 15/11/2026).\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn theo phe nào? Comment AHSARAH hoặc HAAVK nhé!\n\nNguồn: bản đồ lore chính thức Delta Force; trang chính thức mùa Morphosis; bản tin mùa Aurora (07/11/2026); dev blog Brakkesh (15/11/2026).\n\nNguồn hình (YouTube): Wa77en, OperatorGaming.\nẢnh: Delta Force – World of Ahsarah (playdeltaforce.com). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\n#tricklordeltaforce #GarenaDeltaForceVN #GarenaDeltaForce #Saeed #ZeroDam #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#Saeed",
+    "#ZeroDam",
+    "#deltaforcelore",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_03.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "LORE ZERO DAM",
+        "title": "1 NGÔI LÀNG BỊ THẢM SÁT",
+        "sub": "Theo bản đồ lore chính thức",
+        "color": "#ff3b30"
+      },
+      "narration": "Một ngôi làng bị thảm sát, và kẻ đứng sau không phải Saeed."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_11.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HỒ SƠ BOSS",
+        "title": "SAEED ZIATEN • 'FIERY OWL'",
+        "sub": "35 tuổi, dùng nỏ — theo trang lore chính thức",
+        "color": "#ffe600"
+      },
+      "narration": "Saeed, biệt danh Cú Lửa, boss canh Zero Dam."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_04.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "QUÁ KHỨ",
+        "title": "LÀNG CỦA SAEED",
+        "sub": "Bị một phe đối địch thảm sát",
+        "color": "#ff3b30"
+      },
+      "narration": "Theo lore, làng anh bị một phe đối địch tàn sát."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AI HẬU THUẪN?",
+        "title": "HAAVK",
+        "sub": "Haavk hậu thuẫn phe đã thảm sát làng",
+        "color": "#00e5ff"
+      },
+      "narration": "Và phe đó được Haavk hậu thuẫn."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_02.mp4",
+      "clip_offset": 0.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAU ĐÓ",
+        "title": "GIA NHẬP VỆ BINH AHSARAH",
+        "sub": "Được giao đội riêng canh Zero Dam",
+        "color": "#00e676"
+      },
+      "narration": "Anh gia nhập Vệ binh Ahsarah, canh đập."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_05.mp4",
+      "clip_offset": 1.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CÁI GÌ CŨNG TẠI HAAVK?",
+        "color": "#ffe600"
+      },
+      "narration": "Saeed bị nhồi rằng mọi bi kịch đều tại Haavk."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MÙA 8 • MORPHOSIS",
+        "title": "SAEED NHẢ KÍP NỔ",
+        "sub": "Phá đập vì trung thành với Ahsarah",
+        "color": "#ff3b30"
+      },
+      "narration": "Mùa tám, Saeed nhả kíp nổ để phá đập, vì Ahsarah."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_03.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐẶC VỤ PHẢN ỨNG",
+        "title": "MUỐN CHIÊU MỘ, KHÔNG PHẢI DIỆT",
+        "sub": "G.T.I. đánh giá qua nhiệm vụ 'Saeed's Book'",
+        "color": "#00e5ff"
+      },
+      "narration": "Đặc vụ lại muốn chiêu mộ Saeed."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MÙA AURORA • BRAKKESH 2.0",
+        "title": "AHSARAH vs HAAVK",
+        "sub": "Nhiệm vụ phe — không bắt buộc",
+        "color": "#ffe600"
+      },
+      "narration": "Mùa Aurora, ở Brakkesh, bạn được làm việc cho một phe."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_01.mp4",
+      "clip_offset": 6.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHE AHSARAH",
+        "name": "Chiếm lại tòa tháp",
+        "fx": "Nhiệm vụ phe Ahsarah Guard",
+        "color": "#00e676",
+        "stat_pct": 60
+      },
+      "narration": "Theo Ahsarah thì đi chiếm lại một tòa tháp."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_05.mp4",
+      "clip_offset": 8.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHE HAAVK",
+        "name": "Bảo vệ chuyến hàng",
+        "fx": "Nhiệm vụ phe Haavk Corp",
+        "color": "#00e5ff",
+        "stat_pct": 60
+      },
+      "narration": "Theo Haavk thì bảo vệ một chuyến hàng."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_07.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỌC KỸ ĐIỀU KHOẢN",
+        "title": "ĐỔI PHE GIỮA TRẬN ĐƯỢC",
+        "sub": "Theo dev blog Brakkesh 15/11/2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Và đổi phe giữa trận vẫn được, theo nhà phát triển."
+    },
+    {
+      "source_clip": "assets/wave31/pool_w31_a3/w31a3_13.mp4",
+      "clip_offset": 4.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "AHSARAH HAY HAAVK?",
+        "sub": "Comment AHSARAH hoặc HAAVK!",
+        "color": "#ffe600"
+      },
+      "narration": "Comment Ahsarah hay Haavk?"
+    }
+  ]
+}
