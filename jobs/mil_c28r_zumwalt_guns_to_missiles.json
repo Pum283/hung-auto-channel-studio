@@ -178,8 +178,8 @@
     },
     {
       "source_clip": "assets/fix_c28/fc28_18.mp4",
-      "clip_offset": 0.3,
-      "framing": "fit_sharp",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
