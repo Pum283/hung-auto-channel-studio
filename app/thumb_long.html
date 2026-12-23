@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<!-- Ảnh bìa video NGANG 1280x720 (app/pipeline/long_video.make_thumb). RIÊNG với poster/thumbnail của Short.
+     API: window.drawThumb({bg, accent, kicker, line1, line2, badge, sample}). Chữ nằm nửa trái, ảnh nền phủ kín,
+     nền tối dần sang trái để chữ đọc được ở cỡ nhỏ (danh sách gợi ý YouTube ~ 168x94). -->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; background: #0b1118; }
+  body { font-family: 'Noto Sans', 'Segoe UI', 'Arial', 'DejaVu Sans', sans-serif; color: #fff; }
+  :root { --accent: #ffc400; }
+  #bg { position: absolute; inset: 0; background-size: cover; background-position: center;
+        filter: contrast(1.08) saturate(1.12); }
+  #shade { position: absolute; inset: 0;
+           background: linear-gradient(90deg, rgba(5,8,12,0.92) 0%, rgba(5,8,12,0.78) 34%, rgba(5,8,12,0.15) 64%, rgba(5,8,12,0) 80%),
+                       linear-gradient(0deg, rgba(5,8,12,0.55) 0%, rgba(5,8,12,0) 30%); }
+  #txt { position: absolute; left: 56px; top: 0; bottom: 0; width: 700px; display: flex; flex-direction: column;
+         justify-content: center; gap: 14px; }
+  #kicker { align-self: flex-start; padding: 8px 18px; border-radius: 8px; background: var(--accent); color: #111;
+            font-size: 34px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; }
+  #l1 { font-size: 96px; font-weight: 900; line-height: 0.98; text-transform: uppercase; text-wrap: balance;
+        text-shadow: 0 6px 24px rgba(0,0,0,0.75); }
+  #l2 { font-size: 60px; font-weight: 900; line-height: 1.02; color: var(--accent); text-transform: uppercase;
+        text-wrap: balance; text-shadow: 0 5px 18px rgba(0,0,0,0.75); }
+  #badge { position: absolute; right: 40px; bottom: 36px; padding: 10px 20px; border-radius: 12px;
+           background: rgba(0,0,0,0.72); border: 3px solid var(--accent); font-size: 38px; font-weight: 900; }
+  #sample { position: absolute; top: 24px; right: 24px; padding: 6px 14px; border-radius: 8px; background: #c62828;
+            font-size: 22px; font-weight: 900; display: none; }
+  .hide { display: none !important; }
+</style>
+</head>
+<body>
+  <div id="bg"></div><div id="shade"></div>
+  <div id="txt"><div id="kicker"></div><div id="l1"></div><div id="l2"></div></div>
+  <div id="badge"></div>
+  <div id="sample">SAMPLE · DỮ LIỆU MẪU</div>
+<script>
+function fit(el, minPx) {           // thu chữ cho vừa khung (tối đa 3 dòng cho l1, 2 dòng cho l2)
+  const maxH = el.id === 'l1' ? 3 * 1.0 : 2 * 1.04;
+  let fs = parseFloat(getComputedStyle(el).fontSize);
+  while (fs > minPx && (el.scrollWidth > el.clientWidth + 1 || el.getBoundingClientRect().height > fs * maxH + 4)) {
+    fs -= 2; el.style.fontSize = fs + 'px';
+  }
+}
+window.drawThumb = function (d) {
+  document.documentElement.style.setProperty('--accent', d.accent || '#ffc400');
+  document.getElementById('bg').style.backgroundImage = `url("${d.bg}")`;
+  const set = (id, v) => { const e = document.getElementById(id); e.textContent = v || ''; e.classList.toggle('hide', !v); };
+  set('kicker', d.kicker); set('l1', d.line1); set('l2', d.line2); set('badge', d.badge);
+  document.getElementById('sample').style.display = d.sample ? 'block' : 'none';
+  fit(document.getElementById('l1'), 54); fit(document.getElementById('l2'), 38);
+  return true;
+};
+</script>
+</body>
+</html>

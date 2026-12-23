@@ -1,0 +1,156 @@
+name: Cloud Long Video Render (16:9, theo đoạn)
+
+# Video ngang 1920x1080@30 (app/renderer_long.py). Mỗi đoạn (≤ ~75 s video) dựng trên 1 máy riêng trong ma trận,
+# rồi 1 job ghép các đoạn + nhạc nền + mốc chương và đưa thành phẩm lên release cloud-renders.
+# Gọi từ máy nhà: python -m app.pipeline.long_video render <wave> --only <id> --cloud   (hoặc gh workflow run …)
+# Đầu vào: job_file = jobs/long_*.json đã có trên repo (clip, ảnh nền map, nhạc nền cũng phải có trên repo).
+on:
+  workflow_dispatch:
+    inputs:
+      job_file:
+        description: "Job video ngang, ví dụ jobs/long_d01_army_counter_drone.json"
+        required: true
+      segments:
+        description: "Mảng JSON số đoạn, đủ mọi đoạn của job, ví dụ [0,1,2,3,4]"
+        required: true
+      name:
+        description: "Tên tệp ra trên release (mặc định = id của job; bản nháp: <id>__nhap)"
+        required: false
+        default: ""
+
+concurrency:
+  group: cloud-long-${{ inputs.job_file }}-${{ inputs.name }}
+  cancel-in-progress: false
+
+jobs:
+  segment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: true
+      max-parallel: 8
+      matrix:
+        seg: ${{ fromJson(inputs.segments) }}
+    steps:
+      - name: Checkout Studio Repository
+        uses: actions/checkout@v4
+
+      - name: Kiểm đầu vào
+        id: meta
+        env:
+          JOB: ${{ inputs.job_file }}
+          SEG: ${{ matrix.seg }}
+        run: |
+          [[ "$JOB" =~ ^jobs/[A-Za-z0-9_./-]+\.json$ && "$JOB" != *..* ]] || { echo "job_file không hợp lệ: $JOB"; exit 1; }
+          [[ "$SEG" =~ ^[0-9]+$ ]] || { echo "số đoạn không hợp lệ: $SEG"; exit 1; }
+          [ -f "$JOB" ] || { echo "chưa có $JOB trên repo"; exit 1; }
+          ID=$(python3 -c "import json,sys,re; i=json.load(open(sys.argv[1],encoding='utf-8'))['id']; assert re.fullmatch(r'long_[A-Za-z0-9_]+', i), i; print(i)" "$JOB")
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install FFmpeg & Vietnamese/English Fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto fonts-dejavu-core
+
+      - name: Install Studio Python Dependencies & Chromium
+        run: |
+          pip install -q -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Dựng đoạn ${{ matrix.seg }}
+        env:
+          JOB: ${{ inputs.job_file }}
+          SEG: ${{ matrix.seg }}
+          ID: ${{ steps.meta.outputs.id }}
+          PYTHONIOENCODING: utf-8
+        run: python -m app.renderer_long "$JOB" --segment "$SEG" --out "out/$ID" --threads 4
+
+      - name: Lưu đoạn làm artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: |
+            out/${{ steps.meta.outputs.id }}/*_seg*.mp4
+            out/${{ steps.meta.outputs.id }}/*_seg*.json
+          if-no-files-found: error
+          retention-days: 1
+
+  assemble:
+    needs: segment
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Studio Repository
+        uses: actions/checkout@v4
+
+      - name: Kiểm đầu vào
+        id: meta
+        env:
+          JOB: ${{ inputs.job_file }}
+          NAME_IN: ${{ inputs.name }}
+        run: |
+          [[ "$JOB" =~ ^jobs/[A-Za-z0-9_./-]+\.json$ && "$JOB" != *..* ]] || { echo "job_file không hợp lệ: $JOB"; exit 1; }
+          ID=$(python3 -c "import json,sys,re; i=json.load(open(sys.argv[1],encoding='utf-8'))['id']; assert re.fullmatch(r'long_[A-Za-z0-9_]+', i), i; print(i)" "$JOB")
+          NAME="${NAME_IN:-$ID}"
+          [[ "$NAME" =~ ^long_[A-Za-z0-9_]+$ ]] || { echo "name không hợp lệ: $NAME"; exit 1; }
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          echo "name=$NAME" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+
+      - name: Lấy các đoạn
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          merge-multiple: true
+          path: out/${{ steps.meta.outputs.id }}
+
+      - name: Ghép đoạn + nhạc nền + mốc chương
+        env:
+          JOB: ${{ inputs.job_file }}
+          ID: ${{ steps.meta.outputs.id }}
+          PYTHONIOENCODING: utf-8
+        run: python -m app.renderer_long "$JOB" --assemble --out "out/$ID" --threads 4
+
+      - name: Đưa thành phẩm lên release cloud-renders
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ID: ${{ steps.meta.outputs.id }}
+          NAME: ${{ steps.meta.outputs.name }}
+        run: |
+          mkdir -p up
+          cp "out/$ID/$ID.mp4" "up/$NAME.mp4"
+          cp "out/$ID/${ID}_render.json" "up/${NAME}_render.json"
+          cp "out/$ID/${ID}_chapters.txt" "up/${NAME}_chapters.txt"
+          for f in out/$ID/${ID}_seg*.json; do cp "$f" "up/${NAME}${f#out/$ID/$ID}"; done
+          ls -l up
+          gh release view cloud-renders >/dev/null 2>&1 || gh release create cloud-renders --title "Cloud Renders" --notes "Rolling cloud rendered Shorts" --prerelease || true
+          gh release upload cloud-renders up/* --clobber
+
+      - name: Lưu thành phẩm làm artifact (dự phòng)
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-${{ steps.meta.outputs.name }}
+          path: up/*
+          retention-days: 1
