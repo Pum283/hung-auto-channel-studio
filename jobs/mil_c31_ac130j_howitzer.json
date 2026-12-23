@@ -137,7 +137,7 @@
     {
       "source_clip": "assets/wave31/pool_w31_c4/w31c4_08.mp4",
       "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -151,7 +151,7 @@
     {
       "source_clip": "assets/wave31/pool_w31_c4/w31c4_03.mp4",
       "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
       "data": {
