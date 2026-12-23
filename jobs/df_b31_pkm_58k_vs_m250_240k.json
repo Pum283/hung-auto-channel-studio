@@ -37,7 +37,7 @@
   "shots": [
     {
       "source_clip": "assets/wave31/pool_w31_b7/w31b7_01.mp4",
-      "clip_offset": 3.1,
+      "clip_offset": 3.4,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -64,7 +64,7 @@
       "narration": "Đắt gấp hơn bốn lần, vậy khẩu rẻ thua bao nhiêu?"
     },
     {
-      "source_clip": "assets/wave31/pool_w31_b7/w31b7_09.mp4",
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_13.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
@@ -79,7 +79,7 @@
       "narration": "PKM đấm bốn lăm, bắn nhanh."
     },
     {
-      "source_clip": "assets/wave31/pool_w31_b7/w31b7_10.mp4",
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_14.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
@@ -136,7 +136,7 @@
       "narration": "Gặp giáp, M250 nhỉnh hơn."
     },
     {
-      "source_clip": "assets/wave31/pool_w31_b7/w31b7_11.mp4",
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_15.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
@@ -151,7 +151,7 @@
       "narration": "Băng M250 tận một trăm hai lăm viên."
     },
     {
-      "source_clip": "assets/wave31/pool_w31_b7/w31b7_12.mp4",
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_16.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
@@ -194,8 +194,8 @@
       "narration": "Chết mất súng thì PKM đỡ xót hơn."
     },
     {
-      "source_clip": "assets/wave31/pool_w31_b7/w31b7_09.mp4",
-      "clip_offset": 6.0,
+      "source_clip": "assets/wave31/pool_w31_b7/w31b7_13.mp4",
+      "clip_offset": 4.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
