@@ -1,0 +1,207 @@
+{
+  "id": "mil_c33_phalanx_ciws",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • CIWS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_c33_phalanx_ciws_bg.jpg",
+    "kicker": "U.S. NAVY · PHALANX CIWS",
+    "line1": "THE LAST LINE",
+    "line2": "OF DEFENSE!",
+    "cta": "GUN OR MISSILE?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "This Navy Gun Shoots Down Incoming Missiles",
+  "niche": "military",
+  "description": "March 9, 2026, Pacific Ocean: sailors aboard the aircraft carrier USS Nimitz fired the Mark 15 Phalanx Close-In Weapon System (CIWS) in a live-fire exercise.\nPer the Navy, Phalanx is a radar-guided 20 mm Gatling gun system that gives ships an inner, last layer of defense against anti-ship missiles, aircraft and littoral threats that get past other defenses. It can search, detect, track and engage targets on its own. The Block 1B upgrade added an electro-optic sensor for small boats, helicopters and drones. It holds 1,550 rounds. Production began in 1978, and the first system went to sea aboard USS Coral Sea in 1980. The Navy also fields SeaRAM, a close-in system that fires missiles instead.\nGun or missile for the last line? Comment GUN or MISSILE.\n\nSources: U.S. Navy fact files, \"MK 15 - Phalanx Close-In Weapon System (CIWS)\" and \"SeaRAM Close-In Weapon System (CIWS)\"; DVIDS video captions 999179, 999801, 995721, 994248, 971779 and 943751.\nFootage: U.S. Navy and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). All scenes are live-fire training: USS Nimitz (Pacific, Nov. 2024 and March 2026), USS George H.W. Bush (Atlantic, Nov. 2025), USS Milius (Indian Ocean, 2025) and USS Ashland (California coast, Jan. 2026).\nThumbnail: U.S. Navy photo by Petty Officer 2nd Class Timothy Dimal (USS Mustin fires its CIWS, Indian Ocean, Sept. 19, 2026), via DVIDS.\n\n#phalanx #ciws #usnavy #navalweapons #warship #usmilitary #Shorts",
+  "hashtags": [
+    "#phalanx",
+    "#ciws",
+    "#usnavy",
+    "#navalweapons",
+    "#warship",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_13.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC OCEAN • MARCH 9, 2026",
+        "title": "USS NIMITZ OPENS FIRE",
+        "sub": "Live-fire exercise • Mark 15 Phalanx",
+        "color": "#ff3b30"
+      },
+      "narration": "USS Nimitz opens fire with its last line of defense."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE GUN",
+        "title": "PHALANX CIWS",
+        "sub": "Mark 15 CIWS, per the Navy • shown: USS Nimitz, Nov. 2024",
+        "color": "#ffe600"
+      },
+      "narration": "It's the Phalanx close-in weapon system."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS JOB",
+        "title": "THE LAST LINE OF DEFENSE",
+        "sub": "Vs. missiles and aircraft, per the Navy • shown: USS George H.W. Bush, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Its job: stop incoming missiles that get past other defenses."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE GUN",
+        "title": "20 MM GATLING",
+        "sub": "M61A1 Gatling gun, per the Navy • shown: USS Nimitz, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "It fires 20-millimeter rounds from a Gatling gun."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NO ONE AIMING",
+        "title": "IT HUNTS ON ITS OWN",
+        "sub": "Search, detect, track, engage, per the Navy • shown: USS Ashland, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "It can search, track and fire on its own."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_14.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BRAIN",
+        "title": "BUILT-IN RADAR",
+        "sub": "Shown: USS Nimitz, March 9, 2026",
+        "color": "#00e676"
+      },
+      "narration": "Its own radar guides every burst."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE UPGRADE",
+        "title": "A CAMERA EYE",
+        "sub": "Block 1B electro-optic sensor, per the Navy • shown: USS Nimitz, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "An upgrade added a camera for small boats and drones."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE MAGAZINE",
+        "name": "1,550 Rounds",
+        "fx": "Per the Navy • shown: USS Nimitz, Nov. 2024",
+        "color": "#ffe600",
+        "stat_pct": 80
+      },
+      "narration": "It holds 1,550 rounds."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SINCE 1980",
+        "title": "FIRST AT SEA",
+        "sub": "First ship: USS Coral Sea • shown: USS George H.W. Bush, 2025",
+        "color": "#00e676"
+      },
+      "narration": "It first went to sea in 1980."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ACROSS THE FLEET",
+        "title": "CARRIERS TO LANDING SHIPS",
+        "sub": "Shown: USS Ashland, California coast, Jan. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Today, it guards carriers, destroyers and landing ships."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "GUN OR MISSILE?",
+        "sub": "Shown: USS Milius, Indian Ocean, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "For the last line: a gun, or a missile?"
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c7/w33c7_08.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "GUN OR MISSILE?",
+        "sub": "Comment GUN or MISSILE below",
+        "color": "#00e676"
+      },
+      "narration": "Gun or missile? Comment GUN or MISSILE?"
+    }
+  ]
+}
