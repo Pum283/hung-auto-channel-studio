@@ -20,6 +20,38 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = PROJECT_ROOT / "output"
 OVERLAY_V9_PATH = Path(__file__).resolve().parent / "overlay_v9_viral.html"
 
+# Câu miễn trừ ở đầu video cho kênh Delta Force (A/B) — Proxima Beta EULA Phụ lục C-1 "Streaming Policy" bắt buộc
+# (Quản lý 23/12; team/research/nguon_hinh_chinh_thuc_df.md mục 2.1). Dòng chữ nhỏ ngay trên vùng giao diện Shorts
+# trong DISCLAIMER_DURATION giây đầu; phụ đề được nâng lên trong lúc đó (overlay_v9_viral.html).
+# Job: "disclaimer": false → tắt; "disclaimer": "<chữ>" → thay chữ (kênh nào cũng hiện); "disclaimer_duration": giây.
+# Kênh khác (C/D) không hiện trừ khi job ghi rõ chữ. Ảnh <id>_thumb.png (chụp ở 0.15s) không có dòng này.
+DISCLAIMER_CHANNELS = {"yt_hunghr6_deltaforce", "yt_truyen_1"}
+DISCLAIMER_TEXT_VI = "Video người hâm mộ, không chính thức. Hình game © Proxima Beta và bên cấp phép."
+DISCLAIMER_DURATION = 2.5
+_DISCLAIMER_OFF = {"off", "false", "0", "no", "tắt", "tat"}
+
+
+def disclaimer_cfg(job: dict[str, Any]) -> dict[str, Any] | None:
+    """{"text", "duration"} của câu miễn trừ cho job, hoặc None (không hiện)."""
+    flag = job.get("disclaimer")
+    if isinstance(flag, str):
+        if flag.strip().lower() in _DISCLAIMER_OFF:
+            return None
+        text = flag.strip() or None
+    elif flag is None or flag is True:
+        text = None
+    else:  # False, 0, ...
+        return None
+    if text is None:
+        if job.get("channel_id") not in DISCLAIMER_CHANNELS:
+            return None
+        text = DISCLAIMER_TEXT_VI
+    try:
+        dur = float(job.get("disclaimer_duration", DISCLAIMER_DURATION))
+    except (TypeError, ValueError):
+        dur = DISCLAIMER_DURATION
+    return {"text": text, "duration": round(max(1.0, min(dur, 6.0)), 3)}
+
 
 def _file_to_data_uri(path: Path) -> str:
     raw = path.read_bytes()
@@ -242,7 +274,7 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
                     "overlay": ov,
                     "data": sh.get("data") or {},
                     "flash": bool(sh.get("flash", idx == 0 or (idx > 0 and idx % 4 == 0))),
-                    "chunks": _build_chunks_for_scene(speech.words, seg_dur),
+                    "chunks": _build_chunks_for_scene(speech.words, seg_dur, narration),
                 }
             )
             cursor_t += seg_dur
@@ -308,6 +340,7 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             "series_badge": job.get("series_badge", "DELTA FORCE"),
             "poster": poster_cfg,
             "shots": timeline_shots,
+            "disclaimer": disclaimer_cfg(job),
         }
 
         ff_err_log = tmp_dir / "ffmpeg_v9_err.log"
@@ -323,8 +356,8 @@ def render_viral_poster_v9(job: dict[str, Any]) -> dict[str, Any]:
             page.goto(OVERLAY_V9_PATH.resolve().as_uri(), wait_until="load")
             page.evaluate("d => window.initVideo(d)", payload)
 
-            # Save high-CTR 9:16 viral poster thumbnail from t=0.15s!
-            page.evaluate("t => window.renderAtTime(t)", 0.15)
+            # Save high-CTR 9:16 viral poster thumbnail from t=0.15s! (không có dòng miễn trừ)
+            page.evaluate("t => window.renderAtTime(t, {thumb: true})", 0.15)
             page.screenshot(path=str(thumb_path), type="png", omit_background=False)
 
             cmd = [
