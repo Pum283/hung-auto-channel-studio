@@ -1,0 +1,209 @@
+{
+  "id": "mil_c33_hurricane_hunters_wc130j",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. AIR FORCE • HURRICANE HUNTERS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_c33_hurricane_hunters_wc130j_bg.jpg",
+    "kicker": "WC-130J HURRICANE HUNTERS",
+    "line1": "INTO THE EYE",
+    "line2": "ON PURPOSE!",
+    "cta": "WOULD YOU FLY IN?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Hurricane Hunters Fly Into the Eye on Purpose",
+  "niche": "military",
+  "description": "Oct. 21, 2025, Curaçao: the Air Force Reserve's 53rd Weather Reconnaissance Squadron, the \"Hurricane Hunters,\" deployed WC-130J Super Hercules aircraft and crews as Hurricane Melissa strengthened into a Category 5 storm. Over seven days they flew 17 missions and 170 flight hours into Melissa.\nPer the Air Force, crews typically fly at about 10,000 feet and pass through a storm's eye two to four times per mission, releasing dropsondes that measure temperature, humidity, wind and pressure all the way down to the ocean surface. The data goes in real time to the National Hurricane Center. The squadron, part of the 403rd Wing at Keesler Air Force Base, Mississippi, is the only Department of Defense unit that flies into tropical systems, and it operates 10 WC-130Js. In 2025 it flew three Category 5 hurricanes: Erin, Humberto and Melissa.\nWould you fly into the eye? Comment YES or NO.\n\nSources: U.S. Air Force, 403rd Wing, \"Hurricane Hunters wrap up 2025 season after flying three Category 5 storms\" (DVIDS news 552681); DVIDS captions 986834, 967419, 967421, 1021096, 1022425, 1025737 and photos 8881527, 9370678.\nFootage: U.S. Air Force Reserve, 53rd Weather Reconnaissance Squadron / 403rd Wing (2025–2026), via DVIDS (public domain; use does not imply DoD endorsement). Storm scenes were filmed by Air Force aircrews inside Hurricane Melissa (Oct. 27, 2025; video and a photo of the eye) and Tropical Storm Isaias (Oct. 2026); ground scenes are from Keesler Air Force Base, Mississippi (June 2025 and Aug. 2026). The dropsonde photo is from a February 2025 atmospheric river mission in California, and the map is a crew's flight app, not a National Hurricane Center screen.\nHurricane Melissa video and photo by Lt. Col. Mark Withee, U.S. Air Force.\nThumbnail: U.S. Air Force photo by Senior Airman Emily Rodriguez (WC-130J, Keesler Air Force Base, Aug. 13, 2025), via DVIDS.\n\n#hurricanehunters #wc130j #usairforce #hurricane #airforcereserve #usmilitary #Shorts",
+  "hashtags": [
+    "#hurricanehunters",
+    "#wc130j",
+    "#usairforce",
+    "#hurricane",
+    "#airforcereserve",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CARIBBEAN • OCT. 27, 2025",
+        "title": "INTO A CATEGORY 5",
+        "sub": "Shown: inside Hurricane Melissa's eye",
+        "color": "#ff3b30"
+      },
+      "narration": "Curaçao, October 2025: this plane flew into a monster storm."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PLANE",
+        "title": "WC-130J SUPER HERCULES",
+        "sub": "Weather recon plane • shown: Keesler AFB, June 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "This WC-130J flies into hurricanes on purpose."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CREW",
+        "title": "HURRICANE HUNTERS",
+        "sub": "53rd Weather Recon Squadron • shown: Keesler AFB, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Its crews: the Hurricane Hunters."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE OF A KIND",
+        "title": "THE ONLY DOD UNIT",
+        "sub": "That flies into tropical storms, per the Air Force • shown: Keesler, 2025",
+        "color": "#00e676"
+      },
+      "narration": "They're the only Defense Department unit that does this."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_06.mp4",
+      "clip_offset": 4.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "IN 7 DAYS",
+        "name": "17 Missions",
+        "fx": "170 flight hours, per the Air Force • shown: Keesler AFB, 2026",
+        "color": "#ff3b30",
+        "stat_pct": 85
+      },
+      "narration": "In seven days, they flew 17 missions into Melissa."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ALTITUDE",
+        "name": "About 10,000 Feet",
+        "fx": "Typical, per the Air Force • shown: Tropical Storm Isaias, 2026",
+        "color": "#00e5ff",
+        "stat_pct": 70
+      },
+      "narration": "They typically fly at about 10,000 feet."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "A TYPICAL MISSION",
+        "title": "2 TO 4 EYE PASSES",
+        "sub": "Straight through the eye • per the Air Force",
+        "color": "#ffe600"
+      },
+      "narration": "A mission usually crosses the eye two to four times."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SENSORS",
+        "title": "DROPSONDES",
+        "sub": "Wind, pressure, temperature, humidity • shown: loading a dropsonde, 2025",
+        "color": "#00e676"
+      },
+      "narration": "They drop sensors that fall to the ocean."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE DATA",
+        "title": "NATIONAL HURRICANE CENTER",
+        "sub": "Sent in real time, per the Air Force • shown: a crew's flight map, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "The data goes straight to the National Hurricane Center."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE FLEET",
+        "name": "10 WC-130Js",
+        "fx": "One squadron, per the Air Force • shown: Keesler AFB, 2025",
+        "color": "#ffe600",
+        "stat_pct": 75
+      },
+      "narration": "The squadron flies 10 of these planes."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2025 SEASON",
+        "title": "THREE CATEGORY 5s",
+        "sub": "Erin, Humberto, Melissa, per the Air Force • shown: Melissa's eye, 2025 photo",
+        "color": "#ff3b30"
+      },
+      "narration": "In 2025, they flew three Category 5s."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_12.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TURN",
+        "title": "WOULD YOU FLY IN?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Would you fly into the eye? Comment YES or NO?"
+    }
+  ]
+}
