@@ -1,0 +1,208 @@
+{
+  "id": "mil_c34_seabees_build_fight",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • SEABEES",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_c34_seabees_build_fight_bg.jpg",
+    "kicker": "U.S. NAVY · SEABEES",
+    "line1": "WE BUILD,",
+    "line2": "WE FIGHT!",
+    "cta": "BUILDER OR FIGHTER?",
+    "sub": "FORMED MARCH 5, 1942 • PER THE NAVY",
+    "bang": "!!"
+  },
+  "title": "Seabees: The Navy Sailors Who Build and Fight",
+  "niche": "military",
+  "description": "April 22, 2026, Douala, Cameroon: U.S. Navy Seabees with Naval Mobile Construction Battalion 1 built a floating dock during exercise Obangame Express 2026, per the Navy.\nThe Seabees take their name from \"CB,\" short for construction battalion, and were formed on March 5, 1942, during World War II. Their motto, given by Adm. Ben Moreell, is \"Construimus, Batuimus\": \"We Build, We Fight.\" By the end of the war, about 325,000 men had joined, skilled in more than 60 trades, and they learned military discipline and light arms as well as construction.\nIn 2026, Seabees built an Arctic hut with Latvian engineers during BALTOPS 2026 and a shoot house for boarding drills in Senegal. In August 2025, they trained with Marines on airfield damage repair at Vandenberg Space Force Base, California. Seabees also build in Antarctica for the National Science Foundation.\nBuilder or fighter? Comment BUILD or FIGHT.\n\nSources: Defense Media Activity – Navy Production, \"Here's to 80 Years of 'Can Do!' Spirit\" (DVIDS news 436032, March 2022); Naval History and Heritage Command, \"The Seabees at 75\" (history.navy.mil); DVIDS video captions 1003542, 1001605, 1010807, 1011550, 1009832, 973936, 985231, 985248, 948593 and 801587.\nFootage: U.S. Navy and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Douala, Cameroon (April 2026); Dakar, Senegal (March 2026); Liepaja and Skrunda, Latvia (June 2026); Vandenberg Space Force Base, California (Aug. 2025); Port Hueneme, California (Oct. 2025); Fort Hunter Liggett, California (Oct. 2025); Camp Shields, Okinawa (2021); Antarctica (Dec. 2024). No World War II footage is shown. Thumbnail: frame from DVIDS video 985231, U.S. Navy video by Petty Officer 2nd Class August Clawson.\n\n#seabees #usnavy #construction #webuildwefight #navy #usmilitary #Shorts",
+  "hashtags": [
+    "#seabees",
+    "#usnavy",
+    "#construction",
+    "#webuildwefight",
+    "#navy",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CAMEROON • APR. 22, 2026",
+        "title": "A FLOATING DOCK",
+        "sub": "For exercise Obangame Express 26, per the Navy",
+        "color": "#ffe600"
+      },
+      "narration": "These Navy sailors build docks, and they train to fight."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET THE",
+        "title": "SEABEES",
+        "sub": "Navy construction battalions • shown: Senegal, March 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "They're Seabees, the Navy's construction battalions."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NAME",
+        "title": "C.B. → SEABEES",
+        "sub": "From \"Construction Battalion\" • shown: welding, Port Hueneme, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "The name comes from C.B.: Construction Battalion."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "FORMED",
+        "name": "March 5, 1942",
+        "fx": "During World War II, per the Navy • shown: Latvia, June 2026",
+        "color": "#ffe600",
+        "stat_pct": 60
+      },
+      "narration": "Formed March 5, 1942, in World War Two."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THEIR MOTTO",
+        "title": "WE BUILD, WE FIGHT",
+        "sub": "\"Construimus, Batuimus\" • shown: Okinawa, 2021",
+        "color": "#00e676"
+      },
+      "narration": "Their motto: We Build, We Fight."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_07.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BY WAR'S END",
+        "name": "About 325,000",
+        "fx": "Skilled in 60+ trades, per the Navy • shown: Latvia, 2026",
+        "color": "#00e5ff",
+        "stat_pct": 85
+      },
+      "narration": "By war's end, about 325,000 had joined."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LATVIA • JUNE 2026",
+        "title": "AN ARCTIC HUT",
+        "sub": "Built with Latvian engineers, per the Navy",
+        "color": "#00e676"
+      },
+      "narration": "In June 2026, they built an Arctic hut in Latvia."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_12.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SENEGAL • MARCH 2026",
+        "title": "A SHOOT HOUSE",
+        "sub": "For boarding drills, per the Navy • shown: Seabees in Dakar",
+        "color": "#ffe600"
+      },
+      "narration": "In Senegal, a shoot house for boarding drills."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CALIFORNIA • AUG. 2025",
+        "title": "RUNWAY REPAIR",
+        "sub": "Training with Marines at Vandenberg, per the Marine Corps",
+        "color": "#ff3b30"
+      },
+      "narration": "In California, they practiced fixing damaged runways."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ANTARCTICA",
+        "title": "BUILDING FOR SCIENCE",
+        "sub": "For the National Science Foundation • shown: Dec. 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "They even build in Antarctica, for scientists."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE \"WE FIGHT\" PART",
+        "title": "TRAINED TO FIGHT",
+        "sub": "In WWII, they learned light arms, per the Navy • shown: weapons range, California, 2025",
+        "color": "#00e676"
+      },
+      "narration": "And from the start, they trained with weapons too."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c6/w34c6_02.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "BUILDER OR FIGHTER?",
+        "sub": "Comment BUILD or FIGHT below",
+        "color": "#ff3b30"
+      },
+      "narration": "Builder or fighter? Comment BUILD or FIGHT?"
+    }
+  ]
+}
