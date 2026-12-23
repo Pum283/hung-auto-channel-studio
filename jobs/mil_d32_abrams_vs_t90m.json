@@ -1,0 +1,214 @@
+{
+  "id": "mil_d32_abrams_vs_t90m",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • ABRAMS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave32/posters/mil_d32_abrams_vs_t90m_bg.jpg",
+    "kicker": "120MM VS 125MM",
+    "line1": "HAND LOADER",
+    "line2": "VS AUTOLOADER!",
+    "cta": "ABRAMS OR T-90M?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "The Abrams Still Loads Its Shells by Hand",
+  "niche": "military",
+  "description": "December 9, 2026, Detroit Arsenal, Michigan. The Army awarded General Dynamics Land Systems a 10-year contract worth up to $5.354 billion to keep building M1A2 SEPv3 Abrams tanks. That figure is a ceiling; the money is paid out order by order.\nThe Abrams still carries four crew: commander, gunner, driver and a loader who loads every shell for its 120mm gun by hand. Russia's T-90M carries three and uses an autoloader for its 125mm gun. The Abrams weighs over 70 tons and runs on a 1,500-horsepower AGT1500 gas turbine. The T-90M weighs about 46–50 tonnes (sources vary) and uses a diesel of about 1,130 hp, per most trade sources.\nWhich is better? Comment ABRAMS or T-90M.\n\nSources: DoD contract announcement (Dec. 9, 2026) via The Defense Post and Army Recognition; Congressional Research Service IF12495; Honeywell (AGT1500); Defense One (Jan. 2026); The Defense Post T-90 guide (Aug. 2026).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement).\nT-90M photo and video: Ministry of Defence of the Russian Federation (mil.ru), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), cropped\nT-90M photo: kremlin.ru, CC BY 4.0, cropped\nT-90M photo: Mike1979 Russia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), cropped\n\n#abrams #t90m #tanks #usarmy #mainbattletank #usmilitary #Shorts",
+  "hashtags": [
+    "#abrams",
+    "#t90m",
+    "#tanks",
+    "#usarmy",
+    "#mainbattletank",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY • ABRAMS",
+        "title": "ABRAMS: UP TO $5.35B",
+        "sub": "10-year deal, Dec. 9, 2026 • shown: SEPv3 tanks, Poland, 2022",
+        "color": "#00e5ff"
+      },
+      "narration": "December 9, Michigan: an Abrams deal topping $5 billion."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ABRAMS CREW",
+        "name": "4 Crew",
+        "fx": "Commander, gunner, driver, loader",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "The Abrams still carries four crew."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LOADER",
+        "title": "EVERY SHELL BY HAND",
+        "sub": "Abrams 120mm main gun",
+        "color": "#ffe600"
+      },
+      "narration": "Its loader still loads the shells by hand."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE OTHER WAY",
+        "title": "RUSSIA'S T-90M",
+        "sub": "Main battle tank • shown: 2021",
+        "color": "#ff3b30"
+      },
+      "narration": "Russia's T-90M has only three crew."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "T-90M CREW",
+        "name": "3 Crew + Autoloader",
+        "fx": "No loader, a machine does it • shown: Army-2022 expo",
+        "color": "#ff3b30",
+        "stat_pct": 85
+      },
+      "narration": "There, a machine loads the gun."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ABRAMS GUN",
+        "name": "120mm Smoothbore",
+        "fx": "M256 main gun",
+        "color": "#00e5ff",
+        "stat_pct": 88
+      },
+      "narration": "Abrams: a 120mm gun."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "T-90M GUN",
+        "name": "125mm Smoothbore",
+        "fx": "Slightly bigger bore • shown: Zapad 2017 exercise",
+        "color": "#ff3b30",
+        "stat_pct": 90
+      },
+      "narration": "T-90M: a 125mm gun."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ABRAMS WEIGHT",
+        "name": "Over 70 Tons",
+        "fx": "M1A2 SEPv3 — sources vary",
+        "color": "#00e5ff",
+        "stat_pct": 95
+      },
+      "narration": "The Abrams weighs over 70 tons."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "T-90M WEIGHT",
+        "name": "About 46–50 Tonnes",
+        "fx": "Sources vary • shown: 2021",
+        "color": "#ff3b30",
+        "stat_pct": 70
+      },
+      "narration": "T-90M: about 46 to 50 tonnes."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ABRAMS ENGINE",
+        "name": "1,500 hp Gas Turbine",
+        "fx": "Honeywell AGT1500",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "Abrams: a 1,500-horsepower turbine."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_02.mp4",
+      "clip_offset": 4.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "T-90M ENGINE",
+        "name": "≈1,130 hp Diesel",
+        "fx": "Per most trade sources • shown: 2021",
+        "color": "#ff3b30",
+        "stat_pct": 80
+      },
+      "narration": "T-90M: a diesel, over 1,100 horsepower."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d1/w32d1_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "ABRAMS OR T-90M?",
+        "sub": "Comment ABRAMS or T-90M below",
+        "color": "#ff3b30"
+      },
+      "narration": "Which is better? Comment ABRAMS or T-90M?"
+    }
+  ]
+}
