@@ -1,0 +1,204 @@
+{
+  "id": "mil_d36_medevac_hoist",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • MEDEVAC",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_d36_medevac_hoist_bg.jpg",
+    "kicker": "U.S. ARMY · MEDEVAC",
+    "line1": "160 FEET",
+    "line2": "ON A CABLE!",
+    "cta": "CABLE OR WAIT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Army Medics Drop 160 Feet on a Cable",
+  "niche": "military",
+  "description": "June 17, 2026, Ajo, Arizona: a U.S. Army HH-60M Black Hawk medical evacuation crew with Joint Task Force–Southern Border hoisted a civilian contractor off a remote mountainside with no landing zones, per DVIDS. The flight medic called it a 160-foot hoist mission.\nCivilian air and ground teams could not reach the patient. On a hoist, the medic goes in with minimal equipment. In 2025, the Army's Yakima DUSTOFF in Washington rescued over 30 soldiers and 26 civilians, and one of its pilots completed two litter recoveries at over 200 feet in near-zero light, per the Army.\nCable or wait? Comment CABLE or WAIT.\n\nSources: DVIDS news 568466 (June 23, 2026); U.S. Army (army.mil, Nov. 13, 2025, Yakima DUSTOFF); DVIDS video captions 985803 (Nov. 2025) and 967546 (June 2025).\nFootage: U.S. Army and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). The Arizona rescue exists in photos only; all scenes are training: Fort Indiantown Gap, Pa. (Nov. 2025); K Hill, Hungary (June 2025); Oregon (July 2025); Camp Bondsteel, Kosovo (Feb. 2026); Vermont (2022); D.C. National Guard at Davison Army Airfield (Nov. 2023).\n\n#medevac #usarmy #blackhawk #dustoff #army #Shorts",
+  "hashtags": [
+    "#medevac",
+    "#usarmy",
+    "#blackhawk",
+    "#dustoff",
+    "#army",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_01.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "AJO, ARIZONA • JUNE 17, 2026",
+        "title": "NOWHERE TO LAND",
+        "sub": "Army hoist rescue, per DVIDS • shown: training, D.C. Guard, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "Nowhere to land, so an Army medic rides a cable down. Arizona, June 2026."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_02.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE HOIST",
+        "name": "160 ft",
+        "fx": "Per the flight medic, DVIDS • shown: training, Hungary, 2025",
+        "color": "#ffe600",
+        "stat_pct": 80
+      },
+      "narration": "The flight medic called it a 160-foot hoist."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_03.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PATIENT",
+        "title": "A REMOTE MOUNTAIN",
+        "sub": "Civilian worker, medical emergency • shown: training, Pennsylvania, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "A worker needed urgent care on a remote mountain."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_04.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PROBLEM",
+        "title": "NO ONE COULD REACH IT",
+        "sub": "Civilian air and ground teams, per DVIDS • shown: training, Kosovo, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Civilian rescuers couldn't reach the patient."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_05.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FIX",
+        "title": "HOVER + HOIST",
+        "sub": "Shown: training, Hungary, 2025",
+        "color": "#00e676"
+      },
+      "narration": "So the Black Hawk hovered and hoisted the patient."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_06.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "THEY TRAIN FOR THIS",
+        "color": "#ffe600"
+      },
+      "narration": "Army crews train for exactly this."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_07.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ON THE CABLE",
+        "title": "MINIMAL GEAR",
+        "sub": "Per the flight medic • shown: training, Pennsylvania, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Medics ride down with minimal gear,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_08.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO",
+        "title": "BACK TO BASICS",
+        "sub": "Care starts with the basics • shown: training, D.C. Guard, 2023",
+        "color": "#00e676"
+      },
+      "narration": "so care starts with the basics they drill."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "YAKIMA DUSTOFF • 2025",
+        "name": "26 civilians",
+        "fx": "Plus 30+ soldiers rescued, per the Army • shown: Hungary, 2025",
+        "color": "#ff3b30",
+        "stat_pct": 70
+      },
+      "narration": "In 2025, one Army unit rescued 26 civilians."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_10.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ONE PILOT",
+        "name": "200+ ft",
+        "fx": "Two litter hoists, near-zero light, per the Army • shown: Vermont, 2022",
+        "color": "#ffe600",
+        "stat_pct": 90
+      },
+      "narration": "One pilot hoisted from over 200 feet, nearly in the dark."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CABLE OR WAIT?",
+        "color": "#ff3b30"
+      },
+      "narration": "Ride the cable down, or wait for a place to land?"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_d1/w36d1_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "CABLE OR WAIT?",
+        "sub": "Comment CABLE or WAIT",
+        "color": "#00e676"
+      },
+      "narration": "What would you do? Comment CABLE or WAIT?"
+    }
+  ]
+}
