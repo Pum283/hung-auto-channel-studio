@@ -1,0 +1,221 @@
+{
+  "id": "df_b30_az3_supercritical_600k_rat",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "KINH TẾ CHUỘT • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/df_b30_az3_supercritical_600k_rat_bg.jpg",
+    "kicker": "MỞ ĐẾN 26/01",
+    "line1": "LIỀU 600K",
+    "line2": "LỜI HAY LỖ?!",
+    "cta": "VÀO HAY NÉ?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "Mang 600K Vào AZ3 Supercritical: Chuột Có Hoàn Vốn? Chỉ Khi Sống Sót!",
+  "niche": "delta_force",
+  "description": "AZ3 Supercritical (bản đồ nhà máy điện hạt nhân AZ3) dự kiến mở từ bản cập nhật 18/12/2026 đến 26/01/2027: cần Chiến Dịch cấp 30 và mang đồ trị giá tối thiểu 600.000 Tekniq Alloy (Entry Value). Theo timesaver.gg, đây là giá trị đồ mang vào chứ không phải phí mất trắng. Chuột liều vào có hoàn vốn không? Phóng xạ lan dần từ một phía, cửa rút đổi theo — sống sót mới là lời.\n\nBạn dám vào không? Comment VÀO hoặc NÉ nhé!\n\nNguồn: thông báo chính thức Delta Force ngày 18/12/2026 (bản cập nhật 17/12), timesaver.gg, bittopup.com (một số chi tiết lấy từ bản Trung Quốc, bản Garena VN có thể khác).\nNguồn hình (YouTube): Delta Force Game (trailer chính thức), FoRMaT, AimarBoi, Delta Force Updates, Wa77en, BAZ GAMING, DeltaNox.\nHình game © TiMi Studio Group / Team Jade.\n\n#pithichlamchuot #GarenaDeltaForceVN #GarenaDeltaForce #AZ3 #Supercritical #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#AZ3",
+    "#Supercritical",
+    "#lamchuotdf",
+    "#deltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_01.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHẾ ĐỘ MỚI • TỪ 18/12",
+        "title": "VÀO CỬA TỐI THIỂU 600K",
+        "sub": "Entry Value 600.000 Tekniq Alloy — đồ mang vào, theo timesaver.gg",
+        "color": "#ff3b30"
+      },
+      "narration": "Sáu trăm nghìn: giá trị đồ tối thiểu để vào AZ3 Supercritical."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_02.mp4",
+      "clip_offset": 7.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CHUỘT CÓ HOÀN VỐN?!",
+        "color": "#ffe600"
+      },
+      "narration": "Chuột liều vào đây có hoàn vốn nổi không?"
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_03.mp4",
+      "clip_offset": 8.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỌC KỸ LUẬT",
+        "title": "600K LÀ ĐỒ MANG VÀO",
+        "sub": "Không phải vé mất trắng — theo timesaver.gg, bittopup",
+        "color": "#00e5ff"
+      },
+      "narration": "Theo Timesaver, sáu trăm nghìn là đồ mang vào, không phải vé."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_04.mp4",
+      "clip_offset": 7.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KỊCH BẢN 1",
+        "name": "Sống sót rút ra",
+        "fx": "Đồ mang vào vẫn là của bạn + đồ nhặt thêm",
+        "color": "#00e676",
+        "stat_pct": 90
+      },
+      "narration": "Sống sót rút ra thì đồ vẫn là của bạn."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_05.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "KỊCH BẢN 2",
+        "name": "Chết giữa đường",
+        "fx": "Bộ đồ 600K nằm lại trên bản đồ",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "Chết giữa đường thì bộ đồ sáu trăm nghìn nằm lại đó."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐIỀU KIỆN THỨ 2",
+        "title": "CHIẾN DỊCH CẤP 30+",
+        "sub": "Theo thông báo chính thức (bản quốc tế)",
+        "color": "#ffe600"
+      },
+      "narration": "Điều kiện thứ hai: Chiến Dịch từ cấp ba mươi trở lên."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_07.mp4",
+      "clip_offset": 0.3,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KẺ THÙ SỐ 1",
+        "title": "PHÓNG XẠ LAN DẦN",
+        "sub": "1 trong 2 nguồn phóng xạ được kích hoạt rồi lan dần",
+        "color": "#ff3b30"
+      },
+      "narration": "Khó nhất là vùng phóng xạ, lan dần từ một phía bản đồ."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_08.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KẺ THÙ SỐ 2",
+        "title": "CỬA RÚT ĐỔI THEO PHÓNG XẠ",
+        "sub": "Theo timesaver.gg & bittopup",
+        "color": "#00e5ff"
+      },
+      "narration": "Cửa rút cũng đổi theo phía phóng xạ, chạy nhầm là kẹt."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_07.mp4",
+      "clip_offset": 9.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN TRUNG QUỐC",
+        "title": "CỬA RÚT: PHÍA NGƯỢC PHÓNG XẠ",
+        "sub": "Theo bittopup — bản Garena VN có thể khác",
+        "color": "#ffe600"
+      },
+      "narration": "Theo bản Trung, cửa rút mở ở phía ngược với phóng xạ."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_06.mp4",
+      "clip_offset": 10.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GIÁO TRÌNH CHUỘT",
+        "title": "PHÓNG XẠ BÊN NÀO — CHUỒN BÊN KIA",
+        "sub": "Nhặt đồ phía xa vùng độc, rút sớm",
+        "color": "#00e676"
+      },
+      "narration": "Nên chuột thấy phóng xạ bên nào là chuồn sang bên kia."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_09.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KẾT LUẬN CỦA VIỆN",
+        "title": "SỐNG LÀ LỜI — CHẾT LÀ LỖ 600K",
+        "sub": "Hoàn vốn = rút ra được, không phải nhặt nhiều",
+        "color": "#ffe600"
+      },
+      "narration": "Kết luận: sống sót là hoàn vốn, chết là để lại sáu trăm nghìn."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_10.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THỜI HẠN",
+        "title": "MỞ ĐẾN 26/01/2027",
+        "sub": "Theo thông báo chính thức ngày 17/12",
+        "color": "#00e5ff"
+      },
+      "narration": "Chế độ mở đến hết ngày hai mươi sáu tháng một."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_02.mp4",
+      "clip_offset": 9.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "VÀO HAY NÉ?!",
+        "sub": "Comment VÀO hoặc NÉ ngay dưới video!",
+        "color": "#ff3b30"
+      },
+      "narration": "Bạn dám vào không? Comment VÀO hoặc NÉ?"
+    }
+  ]
+}
