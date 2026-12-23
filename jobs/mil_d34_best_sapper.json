@@ -1,0 +1,205 @@
+{
+  "id": "mil_d34_best_sapper",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • ENGINEERS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_d34_best_sapper_bg.jpg",
+    "kicker": "U.S. ARMY · BEST SAPPER",
+    "line1": "NEARLY 54 MILES,",
+    "line2": "8 EVENTS!",
+    "cta": "COULD YOU LAST?",
+    "sub": "BEAT 41 OTHER TEAMS • NEARLY 14-MILE RUCK",
+    "bang": "!!"
+  },
+  "title": "Army Engineers Built Rafts Out of Ponchos",
+  "niche": "military",
+  "description": "Dec. 2, 2026, Fort Bliss, Texas: two-Soldier Sapper teams built rafts from ponchos to keep their gear buoyant and dry, then ran a weapons lane across seven weapons systems, during the 1st Armored Division's Iron Heroes Best Sapper Competition, per the Army.\nThe Army-wide Best Sapper Competition is held at Fort Leonard Wood, Missouri, by the U.S. Army Engineer School. In April 2026, the winning team, from the 75th Ranger Regiment, beat 41 other teams over nearly 54 miles and eight events, including a nearly 14-mile ruck march; it was the regiment's second straight win, according to the Army. Competitors are Sapper-qualified; the Sapper Leader Course lasts 28 days, and its first class graduated in June 1985 with 18 service members.\nCould you last nearly 54 miles? Comment YES or NO.\n\nSources: DVIDS video captions 1031610 and 1031515 (Fort Bliss, Dec. 1–2, 2026); DVIDS news 563775 (Fort Leonard Wood, April 2026); DVIDS news 560910 (Sapper Leader Course, March 2026); DVIDS video captions 965112, 920060, 920754, 920758, 920760, 965295 and 1025321.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Bliss, Texas (Dec. 2026); Fort Leonard Wood, Missouri (2024 competition); Wheeler Army Airfield, Hawaii (Sept. 2026). No footage of the April 2026 competition is shown.\n\n#bestsapper #usarmy #combatengineers #sapper #armyengineers #Shorts",
+  "hashtags": [
+    "#bestsapper",
+    "#usarmy",
+    "#combatengineers",
+    "#sapper",
+    "#armyengineers",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT BLISS, TEXAS • DEC. 2, 2026",
+        "title": "PONCHO RAFTS",
+        "sub": "Iron Heroes Best Sapper Competition, per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "These Army engineers are turning ponchos into rafts."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_02.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CONTEST",
+        "title": "BEST SAPPER",
+        "sub": "For Army combat engineers • shown: Fort Leonard Wood, Mo., 2024",
+        "color": "#ffe600"
+      },
+      "narration": "It's a Best Sapper competition for combat engineers."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_03.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TEAMS",
+        "title": "TWO SOLDIERS EACH",
+        "sub": "Per the Army • shown: Fort Bliss, Dec. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Two-soldier teams must waterproof their rucksacks fast."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_04.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE ARMY-WIDE EVENT",
+        "title": "FORT LEONARD WOOD",
+        "sub": "Hosted by the Army Engineer School • shown: 2024",
+        "color": "#00e676"
+      },
+      "narration": "The Army-wide contest is held at Fort Leonard Wood."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_05.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2026 DISTANCE",
+        "name": "Nearly 54 mi",
+        "fx": "Per the Army • shown: Fort Leonard Wood, 2024",
+        "color": "#00e5ff",
+        "stat_pct": 100
+      },
+      "narration": "In 2026, teams covered nearly 54 miles,"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_06.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "EVENTS",
+        "name": "8",
+        "fx": "Running, swimming, rucking and more, per the Army • shown: 2024",
+        "color": "#ffe600",
+        "stat_pct": 80
+      },
+      "narration": "through eight events."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_14.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE EVENT",
+        "title": "NEARLY 14-MILE RUCK",
+        "sub": "Per the Army • shown: Fort Bliss, Dec. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "One ruck march alone was nearly 14 miles."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_08.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2026 FIELD",
+        "title": "41 OTHER TEAMS",
+        "sub": "The winners beat 41 other teams, per the Army • shown: 2024 opening ceremony",
+        "color": "#00e676"
+      },
+      "narration": "The winners beat 41 other teams."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_09.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE 2026 WINNERS",
+        "title": "75TH RANGER REGIMENT",
+        "sub": "Second year in a row, per the Army • shown: Fort Bliss, Dec. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "The 75th Ranger Regiment won for a second straight year."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_10.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO COMPETES",
+        "title": "SAPPER-QUALIFIED",
+        "sub": "Sapper Leader Course: 28 days, per the Army • shown: 2024",
+        "color": "#ffe600"
+      },
+      "narration": "Entrants are Sapper-qualified, after a 28-day course."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_07.mp4",
+      "clip_offset": 0.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "COULD YOU LAST 54 MILES?",
+        "color": "#ff3b30"
+      },
+      "narration": "Could you last nearly 54 miles?"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_01.mp4",
+      "clip_offset": 1.45,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "YES OR NO?",
+        "sub": "Comment YES or NO",
+        "color": "#00e676"
+      },
+      "narration": "Yes or no? Comment YES or NO?"
+    }
+  ]
+}
