@@ -36,8 +36,8 @@
   "bgm_volume": 0.24,
   "shots": [
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_01.mp4",
-      "clip_offset": 1.0,
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_10.mp4",
+      "clip_offset": 2.9,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -62,9 +62,9 @@
       "narration": "Chuột liều vào đây có hoàn vốn nổi không?"
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_03.mp4",
-      "clip_offset": 8.0,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -77,7 +77,7 @@
     },
     {
       "source_clip": "assets/wave30/pool_w30_b1/w30b1_04.mp4",
-      "clip_offset": 7.5,
+      "clip_offset": 8.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -92,7 +92,7 @@
     },
     {
       "source_clip": "assets/wave30/pool_w30_b1/w30b1_05.mp4",
-      "clip_offset": 6.0,
+      "clip_offset": 7.7,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -120,9 +120,9 @@
       "narration": "Điều kiện thứ hai: Chiến Dịch từ cấp ba mươi trở lên."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_07.mp4",
-      "clip_offset": 0.3,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_09.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -135,7 +135,7 @@
     },
     {
       "source_clip": "assets/wave30/pool_w30_b1/w30b1_08.mp4",
-      "clip_offset": 7.0,
+      "clip_offset": 4.7,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -150,7 +150,7 @@
     {
       "source_clip": "assets/wave30/pool_w30_b1/w30b1_07.mp4",
       "clip_offset": 9.5,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -176,8 +176,8 @@
       "narration": "Nên chuột thấy phóng xạ bên nào là chuồn sang bên kia."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_09.mp4",
-      "clip_offset": 5.0,
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_07.mp4",
+      "clip_offset": 1.8,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -190,8 +190,8 @@
       "narration": "Kết luận: sống sót là hoàn vốn, chết là để lại sáu trăm nghìn."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_b1/w30b1_10.mp4",
-      "clip_offset": 5.0,
+      "source_clip": "assets/wave30/pool_w30_b1/w30b1_04.mp4",
+      "clip_offset": 1.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
