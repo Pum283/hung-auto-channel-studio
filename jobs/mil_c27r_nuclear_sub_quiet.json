@@ -1,0 +1,208 @@
+{
+  "id": "mil_c27r_nuclear_sub_quiet",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • SUBMARINE STEALTH",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/fix_c27/posters/mil_c27r_nuclear_sub_quiet_bg.jpg",
+    "kicker": "VIRGINIA CLASS · 377 FT",
+    "line1": "3 TRICKS HIDE",
+    "line2": "7,800 TONS!",
+    "cta": "STAY HIDDEN? YES OR NO?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "How U.S. Nuclear Subs Stay Quiet",
+  "niche": "us_military_physics",
+  "description": "April 25, 2026, Groton, Connecticut. The Navy commissioned USS Idaho (SSN 799), its 26th Virginia-class fast-attack submarine. The Navy says Virginia-class submarines feature \"enhanced stealth.\"\nHow does a 7,800-ton, 377-foot submarine stay quiet? A shrouded propulsor instead of a bare propeller (BAE Systems builds them for the class); a special hull coating (per the Congressional Research Service); and a Large Aperture Bow array for passive listening (per the Navy). CRS says the Navy keeps adding acoustic improvements to the design. Its nuclear reactor will not need refueling during the planned life of the ship. Crew: 145. Speed: 25+ knots.\nCan submarines stay hidden for good? Comment YES or NO.\n\nSources: U.S. Navy (USS Idaho commissioning, Apr. 27, 2026; Attack Submarines fact file, updated Nov. 24, 2025); Congressional Research Service RL32418 (Jan. 26, 2026, and June 18, 2019); BAE Systems.\nFootage: U.S. Navy via DVIDS (USS Missouri, USS Colorado, USS New Jersey, USS Indiana, USS Connecticut, USS Pennsylvania, USS Rhode Island, USS Wyoming). Some scenes show other U.S. submarine classes.\n\n#usnavy #submarine #virginiaclass #nuclearsubmarine #usmilitary #militarytech #Shorts",
+  "hashtags": [
+    "#usnavy",
+    "#submarine",
+    "#virginiaclass",
+    "#nuclearsubmarine",
+    "#usmilitary",
+    "#militarytech",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/fix_c27/fc27_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "GROTON, CONN. • APR 25, 2026",
+        "title": "USS IDAHO JOINS THE FLEET",
+        "sub": "26th Virginia-class sub • shown: USS Missouri, same class",
+        "color": "#00e5ff"
+      },
+      "narration": "April 25, Connecticut: USS Idaho joined the fleet."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_06.mp4",
+      "clip_offset": 4.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NAVY SAYS",
+        "title": "ENHANCED STEALTH",
+        "sub": "Virginia class • shown: USS Pennsylvania",
+        "color": "#ffe600"
+      },
+      "narration": "The U.S. Navy says its class has enhanced stealth."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_01.mp4",
+      "clip_offset": 8.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SIZE",
+        "name": "7,800 Tons",
+        "fx": "377 feet long — per the Navy",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "That's 7,800 tons that must stay quiet."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TRICK 1",
+        "title": "A SHROUDED PROPULSOR",
+        "sub": "Built by BAE Systems • shown: USS Colorado's covered stern",
+        "color": "#00e676"
+      },
+      "narration": "Trick one: a shrouded propulsor, not a bare propeller."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_04.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TRICK 2",
+        "title": "A SPECIAL HULL COATING",
+        "sub": "Used on Virginia-class boats — per CRS",
+        "color": "#00e676"
+      },
+      "narration": "Trick two: a special coating over the hull."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_07.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TRICK 3",
+        "title": "IT LISTENS FIRST",
+        "sub": "Large passive bow array — per the Navy",
+        "color": "#00e676"
+      },
+      "narration": "Trick three: a huge bow array that just listens."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_10.mp4",
+      "clip_offset": 9.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALWAYS IMPROVING",
+        "title": "ACOUSTIC UPGRADES",
+        "sub": "Still being added — per CRS (Jan 2026)",
+        "color": "#00e676"
+      },
+      "narration": "And the Navy keeps adding acoustic upgrades."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_11.mp4",
+      "clip_offset": 7.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "REFUELING",
+        "name": "Never",
+        "fx": "Reactor lasts the ship's planned life • shown: USS Connecticut",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "Its nuclear reactor never needs refueling, the Navy says."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_14.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CREW",
+        "name": "145 Sailors",
+        "fx": "17 officers, 128 enlisted • shown: USS Wyoming",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "A crew of 145 runs it."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_08.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SPEED",
+        "name": "25+ Knots",
+        "fx": "Per the Navy fact file • shown: USS Rhode Island",
+        "color": "#00e5ff",
+        "stat_pct": 85
+      },
+      "narration": "And it can top 25 knots."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_12.mp4",
+      "clip_offset": 13.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "QUIET IS THE WEAPON",
+        "color": "#ffe600"
+      },
+      "narration": "Quiet is the real weapon."
+    },
+    {
+      "source_clip": "assets/fix_c27/fc27_13.mp4",
+      "clip_offset": 9.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "CAN SUBS STAY HIDDEN?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Can subs stay hidden for good? Comment YES or NO?"
+    }
+  ]
+}
