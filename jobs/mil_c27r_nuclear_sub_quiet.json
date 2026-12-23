@@ -63,8 +63,8 @@
       "narration": "The U.S. Navy says its class has enhanced stealth."
     },
     {
-      "source_clip": "assets/fix_c27/fc27_01.mp4",
-      "clip_offset": 8.5,
+      "source_clip": "assets/fix_c27/fc27_01v.mp4",
+      "clip_offset": 0.4,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -78,8 +78,8 @@
       "narration": "That's 7,800 tons that must stay quiet."
     },
     {
-      "source_clip": "assets/fix_c27/fc27_02.mp4",
-      "clip_offset": 2.0,
+      "source_clip": "assets/fix_c27/fc27_02v.mp4",
+      "clip_offset": 0.05,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
