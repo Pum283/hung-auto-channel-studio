@@ -1,0 +1,208 @@
+{
+  "id": "df_b30_brakkesh2_giao_trinh_chuot",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "GIÁO TRÌNH CHUỘT • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/df_b30_brakkesh2_giao_trinh_chuot_bg.jpg",
+    "kicker": "BRAKKESH 2.0",
+    "line1": "BABEL LÀM LẠI",
+    "line2": "NÚP GÓC NÀO?!",
+    "cta": "GÓC 1 HAY GÓC 3?",
+    "sub": "",
+    "bang": "!?"
+  },
+  "title": "Giáo Trình Chuột Brakkesh 2.0: Babel Mới Đi Đâu? 3 Góc Cho Solo!",
+  "niche": "delta_force",
+  "description": "Giáo trình chuột Brakkesh 2.0: khu Babel đã được làm lại hoàn toàn từ mùa Aurora (10/11/2026), bản đồ cũ trong đầu bạn coi như bỏ. Đây là 3 góc cho dân chuột solo ở chế độ Thường: đường vào ít đội, góc núp mới, cửa rút ít bị canh.\n\nBạn chọn góc 1 hay góc 3? Comment 1 hoặc 3 nhé!\n\nNguồn: patch note mùa Aurora (\"Babel has been completely reworked\", qua timesaver.gg), theclick.gg; lịch Brakkesh Khó cuối tuần theo timesaver.gg; vị trí lấy từ gameplay Brakkesh 2.0 sau 10/11/2026.\nHình: trailer chính thức Brakkesh 2.0 của Delta Force; gameplay: Wa77en, TebraDF, DELTA_FiX, ApeGod, Minda999, Smoothment.\n\n#pithichlamchuot #GarenaDeltaForceVN #GarenaDeltaForce #Brakkesh #GiaoTrinhChuot #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#Brakkesh",
+    "#GiaoTrinhChuot",
+    "#lamchuotdf",
+    "#deltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "GIÁO TRÌNH CHUỘT • BRAKKESH 2.0",
+        "title": "3 GÓC CHUỘT Ở BABEL MỚI",
+        "sub": "Khu Babel làm lại từ mùa Aurora (10/11/2026)",
+        "color": "#ff3b30"
+      },
+      "narration": "Ba góc chuột solo ở khu Babel mới của Brakkesh hai chấm không."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_02.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TIN XẤU",
+        "title": "BABEL BỊ LÀM LẠI HOÀN TOÀN",
+        "sub": "Bản đồ cũ trong đầu bạn: hết hạn sử dụng",
+        "color": "#ffe600"
+      },
+      "narration": "Babel đã bị làm lại hoàn toàn, bản đồ cũ trong đầu coi như bỏ."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_03.mp4",
+      "clip_offset": 1.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHẠM VI GIÁO TRÌNH",
+        "title": "BRAKKESH THƯỜNG • SOLO",
+        "sub": "Chế độ mở hằng ngày — hợp chuột vốn nhỏ",
+        "color": "#00e5ff"
+      },
+      "narration": "Giáo trình hôm nay dành cho Brakkesh Thường, đi solo."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GÓC #1: ĐƯỜNG VÀO",
+        "name": "Men rìa ngoài, đừng lao giữa",
+        "fx": "Đội đông thường đổ thẳng vào trung tâm Babel",
+        "color": "#ffe600",
+        "stat_pct": 96
+      },
+      "narration": "Góc một: men theo rìa ngoài, đừng lao thẳng vào giữa."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_05.mp4",
+      "clip_offset": 3.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VÌ SAO?",
+        "title": "ĐỂ ĐỘI ĐÔNG ĐÁNH NHAU TRƯỚC",
+        "sub": "Chuột đến sau, nhặt phần còn lại",
+        "color": "#00e676"
+      },
+      "narration": "Để các đội đông đánh nhau trước, chuột đến sau."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GÓC #2: GÓC NÚP MỚI",
+        "name": "Nhìn được cửa, lưng sát tường",
+        "fx": "Ngồi im, nghe tiếng bước chân trước khi ló ra",
+        "color": "#00e5ff",
+        "stat_pct": 97
+      },
+      "narration": "Góc hai: chỗ núp mới, lưng sát tường, nhìn thẳng ra cửa."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_07.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NGUYÊN TẮC CHUỘT",
+        "title": "NGHE TRƯỚC — BẮN SAU",
+        "sub": "Tiếng bước chân là báo cáo miễn phí",
+        "color": "#ffe600"
+      },
+      "narration": "Ngồi im nghe bước chân, đừng ló đầu khi chưa chắc."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_08.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "GÓC #3: CỬA RÚT",
+        "name": "Chọn cửa xa đám đông",
+        "fx": "Cửa gần trung tâm hay bị canh cuối trận",
+        "color": "#ff3b30",
+        "stat_pct": 98
+      },
+      "narration": "Góc ba: chọn cửa rút xa đám đông, ít bị canh hơn."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_01.mp4",
+      "clip_offset": 4.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THỜI ĐIỂM RÚT",
+        "title": "ĐỦ ĐỒ LÀ RÚT",
+        "sub": "Túi đầy mà còn đi dạo = quà cho đội khác",
+        "color": "#00e676"
+      },
+      "narration": "Túi đã đủ đồ thì rút, đừng đi dạo thêm vòng nữa."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "BẢN ĐỒ MỚI = HỌC LẠI!",
+        "color": "#ffe600"
+      },
+      "narration": "Bản đồ mới, ai học đường trước người đó húp trước."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NHẮC NHẸ",
+        "title": "BRAKKESH KHÓ: CUỐI TUẦN",
+        "sub": "Theo timesaver.gg — giáo trình này cho chế độ Thường",
+        "color": "#00e5ff"
+      },
+      "narration": "Còn Brakkesh Khó, theo trang Timesaver, chỉ mở cuối tuần."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_b2/w30b2_08.mp4",
+      "clip_offset": 9.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "GÓC 1 HAY GÓC 3?!",
+        "sub": "Comment 1 hoặc 3 ngay dưới video!",
+        "color": "#ff3b30"
+      },
+      "narration": "Bạn chọn góc một hay góc ba? Comment một hoặc ba?"
+    }
+  ]
+}
