@@ -1,0 +1,208 @@
+{
+  "id": "df_a30_aks74_vs_an94",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "SO KÈO CÙNG ĐẠN • DF",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/df_a30_aks74_vs_an94_bg.jpg",
+    "kicker": "SO KÈO SÚNG 5.45",
+    "line1": "CÙNG ĐẠN 5.45",
+    "line2": "AI THẮNG?!",
+    "cta": "2 VIÊN ĐẦU SIÊU TỐC",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "AN-94 Mới vs AKS-74 Cũ: Bản Vá 10/12 Đảo Chiều? Chỉ Ở Detonation!",
+  "niche": "delta_force",
+  "description": "So kèo cùng viên đạn 5.45: AN-94, súng mới duy nhất của mùa Aurora, đấu AKS-74 quen thuộc. AN-94 có 2 viên đầu bắn cực nhanh; AKS-74 bắn đều 533 phát/phút. Bản vá 10/12/2026 nerf AN-94 và buff AKS-74, nhưng CHỈ ở chế độ Detonation. Chiến Dịch và Chiến Trường không đổi.\n\nBạn chọn khẩu nào? Comment 1 (AKS-74) hoặc 2 (AN-94) nhé!\n\n📌 CODE AN-94 Chiến Dịch: AN-94 Assault Rifle-Operations (Extraction Mode)-6LTCFRC05E7GMC01NIUGE\n📌 CODE AN-94 Chiến Trường: AN-94 Assault Rifle-Warfare-6LTC9JG05E7GMC01NIUGE\n(code cộng đồng – zilliongamer.com, trang ghi cập nhật 21/12/2026)\n📌 CODE AKS-74 Chiến Dịch: AKS-74 Assault Rifle-Operations (Extraction Mode)-6M2I51O01NFLCIOJPMIHI (code cộng đồng mùa Aurora – deltaforcebuilds.com, LegendaryLynx, đăng 28/11/2026)\n📌 CODE AKS-74 Chiến Trường: AKS-74 Assault Rifle-Warfare-6M2QO6O0C38RT8T2M9C50 (code cộng đồng mùa Aurora – deltaforcebuilds.com, MrFeel12, server Garena, đăng 02/12/2026)\nCode cộng đồng, kênh chưa thử trong game: dán thử ở Tập bắn trước khi vào trận.\n\nNguồn: patch note 10/12/2026 (Detonation: AN-94 hệ số headshot 2.5x → 1.9x; AKS-74 sát thương 34 → 38) theo gamebrief.net, timesaver.gg, bittopup.com. Tốc độ bắn 1800 phát/phút ở 2 viên đầu của AN-94 theo zilliongamer.com; 533 phát/phút của AKS-74 theo zilliongamer.com và deltaforcetools.gg.\nHình gameplay: OperatorGaming, WeaponLabDF, GJ15NILU, MTDelta Raw, MapleNomad Games, TopSpeed Gaming.\n\n#tricklordeltaforce #GarenaDeltaForceVN #GarenaDeltaForce #AN94 #AKS74 #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#AN94",
+    "#AKS74",
+    "#deltaforce",
+    "#sokeosung",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "SO KÈO CÙNG ĐẠN 5.45",
+        "title": "2 VIÊN ĐẦU: 1800 PHÁT/PHÚT",
+        "sub": "Tốc độ bắn 2 viên đầu của AN-94 — theo zilliongamer",
+        "color": "#00e5ff"
+      },
+      "narration": "Hai viên đầu bắn tốc độ một nghìn tám trăm phát mỗi phút!"
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MÙA AURORA • TỪ 10/11",
+        "title": "AN-94: SÚNG MỚI DUY NHẤT",
+        "sub": "Súng mới duy nhất mùa Aurora — theo zilliongamer",
+        "color": "#00e5ff"
+      },
+      "narration": "Đó là AN-94, súng mới duy nhất mùa này."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_03.mp4",
+      "clip_offset": 11.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỐI THỦ QUEN THUỘC",
+        "title": "AKS-74: CÙNG VIÊN 5.45",
+        "sub": "Cùng cỡ đạn 5.45x39mm",
+        "color": "#ffe600"
+      },
+      "narration": "Đối thủ: AKS-74, cùng đạn năm bốn lăm."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_05.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ĐẶC SẢN AN-94",
+        "name": "2 Viên Đầu Siêu Tốc",
+        "fx": "Nhà phát triển: rất nhanh, mấy viên đầu rất chính xác",
+        "color": "#00e5ff",
+        "stat_pct": 97
+      },
+      "narration": "Đặc sản AN-94: hai viên đầu ra gần như cùng lúc."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_04.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "AKS-74",
+        "name": "533 Phát/Phút Đều Tay",
+        "fx": "Theo zilliongamer & deltaforcetools",
+        "color": "#ffe600",
+        "stat_pct": 88
+      },
+      "narration": "AKS-74 thì bắn đều năm trăm ba mươi ba phát mỗi phút."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_07.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN VÁ 10/12",
+        "title": "ĐẢO CHIỀU — CHỈ Ở DETONATION",
+        "sub": "Chiến Dịch và Chiến Trường không đổi",
+        "color": "#ff3b30"
+      },
+      "narration": "Bản vá mười tháng mười hai đảo chiều, nhưng chỉ ở Detonation."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_01.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "AN-94 • DETONATION",
+        "name": "Headshot 2.5x → 1.9x",
+        "fx": "Sát thương tầm 25m/40m cũng giảm",
+        "color": "#ff3b30",
+        "stat_pct": 76
+      },
+      "narration": "Headshot AN-94 giảm từ hai phẩy năm xuống một phẩy chín lần."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "AKS-74 • DETONATION",
+        "name": "Sát thương 34 → 38",
+        "fx": "Theo patch note giữa mùa 10/12/2026",
+        "color": "#00e676",
+        "stat_pct": 92
+      },
+      "narration": "AKS-74 tăng sát thương từ ba mươi tư lên ba mươi tám."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_06.mp4",
+      "clip_offset": 3.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHIẾN DỊCH & CHIẾN TRƯỜNG",
+        "title": "KHÔNG ĐỔI GÌ",
+        "sub": "Đừng tin lời đồn 'AN-94 phế rồi'",
+        "color": "#00e5ff"
+      },
+      "narration": "Chiến Dịch và Chiến Trường thì không đổi gì cả."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_09.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "CODE AN-94 CHIẾN DỊCH • ZILLIONGAMER",
+        "code": "AN-94 Assault Rifle-Operations (Extraction Mode)-6LTCFRC05E7GMC01NIUGE",
+        "hint": "Đủ 4 code (2 khẩu × 2 chế độ) ghim trong mô tả!"
+      },
+      "narration": "Code AN-94 đây, đủ bốn code ghim trong mô tả."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "DETONATION: AKS-74 THẮNG?",
+        "color": "#ffe600"
+      },
+      "narration": "Viện kết luận: Detonation nghiêng về AKS-74."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a1/w30a1_04.mp4",
+      "clip_offset": 9.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "1: AKS-74 — 2: AN-94?!",
+        "sub": "Comment số của bạn ngay dưới video!",
+        "color": "#ff3b30"
+      },
+      "narration": "Bạn chọn khẩu nào? Comment một hoặc hai?"
+    }
+  ]
+}
