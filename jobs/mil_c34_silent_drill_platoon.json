@@ -1,0 +1,206 @@
+{
+  "id": "mil_c34_silent_drill_platoon",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. MARINES • SILENT DRILL",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_c34_silent_drill_platoon_bg.jpg",
+    "kicker": "U.S. MARINES · SINCE 1948",
+    "line1": "NO COMMANDS.",
+    "line2": "NOT ONE WORD!",
+    "cta": "COULD YOU CATCH IT?",
+    "sub": "24 MARINES • 10.5-LB RIFLES • NO COMMANDS",
+    "bang": "!!"
+  },
+  "title": "How Marines Drill Without a Spoken Command",
+  "niche": "military",
+  "description": "Nov. 8, 2026, Kansas City, Missouri: the U.S. Marine Corps Silent Drill Platoon performed during a Salute to Service game, per the Marine Corps.\nThe platoon, established in 1948, performs its drill without verbal commands. According to the Marine Corps, it is a 24-man rifle platoon that drills with hand-polished, 10.5-pound M-1 Garand rifles with fixed bayonets. It is part of Marine Barracks Washington.\nCould you catch a spinning rifle? Comment YES or NO.\n\nSources: DVIDS video captions 1029391 (Nov. 8, 2026), 1030335 (established in 1948), 978535 (without verbal commands) and 963588 (Marine Barracks Washington); Marine Corps Logistics Base Albany, \"Silent Drill Platoon to perform, remember Sept. 11\" (DVIDS news 75137, Aug. 2011: 24-man platoon, 10.5-pound M-1 Garand rifles).\nFootage: U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Scenes: San Diego, California (Sept. 2025); Times Square, New York (May 2025); Lebanon, Tennessee (June 2025); Virginia Military Institute (Nov. 2026). No footage of the Kansas City performance is shown.\n\n#silentdrillplatoon #usmarines #marinecorps #drillteam #usmilitary #Shorts",
+  "hashtags": [
+    "#silentdrillplatoon",
+    "#usmarines",
+    "#marinecorps",
+    "#drillteam",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_07.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "KANSAS CITY, MO. • NOV. 8, 2026",
+        "title": "NOT ONE WORD",
+        "sub": "Marine Corps Silent Drill Platoon • shown: San Diego, Sept. 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Not one spoken command, and the rifles still fly."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_04.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET THE",
+        "title": "SILENT DRILL PLATOON",
+        "sub": "Marine Barracks Washington • shown: San Diego, Sept. 2025",
+        "color": "#ffe600"
+      },
+      "narration": "This is the Marine Corps Silent Drill Platoon."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_15.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RULE",
+        "title": "NO VERBAL COMMANDS",
+        "sub": "Per the Marine Corps • shown: Times Square, New York, May 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "Every move happens without a verbal command."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_13.mp4",
+      "clip_offset": 1.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "FOUNDED",
+        "name": "1948",
+        "fx": "Per the Marine Corps • shown: San Diego, Sept. 2025",
+        "color": "#00e676",
+        "stat_pct": 60
+      },
+      "narration": "The platoon was established in 1948."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_09.mp4",
+      "clip_offset": 1.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE RIFLE",
+        "name": "M-1 Garand",
+        "fx": "10.5 lb, per the Marine Corps • shown: Tennessee, June 2025",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "They spin M-1 Garand rifles, about ten and a half pounds each."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_06.mp4",
+      "clip_offset": 2.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AND",
+        "title": "BAYONETS FIXED",
+        "sub": "Per the Marine Corps • shown: San Diego, Sept. 2025",
+        "color": "#ffe600"
+      },
+      "narration": "With the bayonets fixed."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_17.mp4",
+      "clip_offset": 0.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PLATOON",
+        "name": "24 Marines",
+        "fx": "A 24-man rifle platoon, per the Marine Corps • shown: New York, May 2025",
+        "color": "#ff3b30",
+        "stat_pct": 70
+      },
+      "narration": "It's a 24-man rifle platoon, according to the Marine Corps."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_08.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CATCH",
+        "title": "IN TOTAL SILENCE",
+        "sub": "Shown: San Diego, Sept. 2025",
+        "color": "#00e676"
+      },
+      "narration": "Every spin and toss is timed in silence."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_18.mp4",
+      "clip_offset": 4.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "KANSAS CITY • NOV. 2026",
+        "title": "SALUTE TO SERVICE",
+        "sub": "Per the Marine Corps • shown: Virginia Military Institute, Nov. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "In November, they performed for a stadium crowd."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_05.mp4",
+      "clip_offset": 1.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HOME UNIT",
+        "title": "MARINE BARRACKS WASHINGTON",
+        "sub": "Shown: San Diego, Sept. 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Their home unit: Marine Barracks Washington."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_16.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "COULD YOU CATCH IT?",
+        "color": "#ff3b30"
+      },
+      "narration": "Could you catch a spinning rifle with a bayonet?"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "YES OR NO?",
+        "sub": "Comment YES or NO",
+        "color": "#00e676"
+      },
+      "narration": "Yes or no? Comment YES or NO?"
+    }
+  ]
+}
