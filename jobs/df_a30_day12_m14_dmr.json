@@ -93,9 +93,9 @@
       "narration": "Bản vá ngày mười tháng mười hai, và chỉ ở chế độ Chiến Trường."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_a2/w30a2_05.mp4",
-      "clip_offset": 3.0,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -147,9 +147,9 @@
       "narration": "Code Chiến Dịch cũng có, bấm dừng để chép."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_a2/w30a2_05.mp4",
-      "clip_offset": 7.0,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_02.mp4",
+      "clip_offset": 3.5,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
