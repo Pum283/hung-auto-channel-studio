@@ -122,7 +122,7 @@
     {
       "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_02.mp4",
       "clip_offset": 0.95,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
