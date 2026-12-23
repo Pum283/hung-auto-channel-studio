@@ -183,7 +183,8 @@ html, body {
 .cap-zone {
   position: absolute; bottom: 455px; left: 40px; right: 155px; z-index: 45;
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
-  gap: 10px 20px; min-height: 135px;
+  /* khe ngang nhỏ: mỗi từ được JS giữ chỗ thêm 2 bên đúng bằng phần nở khi phóng (fitKaraoke) */
+  gap: 18px 12px; min-height: 135px;
 }
 .cap-word {
   font-size: 70px; font-weight: 900; text-transform: uppercase; color: #ffffff;
@@ -226,6 +227,23 @@ function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')
 function clamp01(x){ return Math.max(0, Math.min(1, x)); }
 function easeOutBack(x){ const c1=1.70158, c3=c1+1; return 1 + c3*Math.pow(x-1,3) + c1*Math.pow(x-1,2); }
 
+// Karaoke: từ đang đọc phóng to nhưng KHÔNG đè từ bên cạnh (lỗi 22/12: "ANDURIL" đè "SAYS").
+// - Độ phóng mỗi từ = min(1.16, mức để mỗi bên chỉ nở thêm <= CAP_SIDE_MAX px): từ dài phóng ít hơn.
+// - Mọi từ trong câu đều được giữ chỗ 2 bên (margin) đúng bằng phần nở của chính nó, nên khi đổi từ đang đọc
+//   bố cục không nhảy, và từ đang đọc luôn còn khe >= khe ngang của .cap-zone với từ kế bên.
+const CAP_SCALE = 1.16, CAP_ROT_DEG = -2, CAP_SIDE_MAX = 22;
+function fitKaraoke(capEl){
+  const sinR = Math.abs(Math.sin(CAP_ROT_DEG * Math.PI / 180));
+  capEl.querySelectorAll('.cap-word').forEach(el => {
+    const w = el.offsetWidth, h = el.offsetHeight;          // kích thước bố cục, không tính transform
+    const s = Math.max(1, Math.min(CAP_SCALE, 1 + 2 * CAP_SIDE_MAX / Math.max(1, w)));
+    const side = Math.ceil(w * (s - 1) / 2 + sinR * h * s / 2) + 1;
+    el.style.marginLeft = side + 'px';
+    el.style.marginRight = side + 'px';
+    el.style.transform = el.classList.contains('active') ? `scale(${s.toFixed(3)}) rotate(${CAP_ROT_DEG}deg)` : 'none';
+  });
+}
+
 window.initVideo = function(d){
   DATA = d;
   document.documentElement.style.setProperty('--accent', d.accent_color || '#ffe600');
@@ -236,7 +254,11 @@ window.initVideo = function(d){
   document.getElementById('p-kicker').textContent = p.kicker || d.series_badge || 'DELTA FORCE';
   document.getElementById('p-line1').textContent = p.line1 || '';
   document.getElementById('p-line2').textContent = p.line2 || '';
-  document.getElementById('p-cta').textContent = p.cta || 'CÓ CODE THẬT 100%!';
+  // CTA trống (hoặc còn 'TODO') → ẩn hẳn ô CTA; không còn chữ mặc định 'CÓ CODE THẬT 100%!' (sai trên kênh C/D)
+  const ctaText = (p.cta && !/TODO/i.test(p.cta)) ? p.cta : '';
+  const ctaEl = document.getElementById('p-cta');
+  ctaEl.textContent = ctaText;
+  ctaEl.style.display = ctaText ? '' : 'none';
   document.getElementById('p-sub').textContent = p.sub || '';
   document.getElementById('p-bang').textContent = p.bang || '!!';
 };
@@ -324,6 +346,7 @@ window.renderAtTime = function(t){
       const isAct = (localT >= w.start && localT <= w.end + 0.05);
       return `<span class="cap-word${isAct ? ' active' : ''}">${esc(w.text)}</span>`;
     }).join('');
+    fitKaraoke(capEl);
   } else {
     capEl.innerHTML = '';
   }
