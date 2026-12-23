@@ -1,0 +1,208 @@
+{
+  "id": "mil_c33_c5m_41_records",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. AIR FORCE • C-5M",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_c33_c5m_41_records_bg.jpg",
+    "kicker": "U.S. AIR FORCE · C-5M",
+    "line1": "41 WORLD RECORDS",
+    "line2": "IN ONE FLIGHT!",
+    "cta": "C-5 OR C-17?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "One Flight, 41 World Records: The C-5M",
+  "niche": "military",
+  "description": "Sept. 13, 2009, Dover Air Force Base, Delaware: a C-5M Super Galaxy named the Spirit of Normandy set 41 world records in a single flight, per the Air Force. Carrying more than 175,000 pounds, it climbed to 12,000 meters in under 28 minutes, setting altitude, payload and time-to-climb records. One of them had been held since 1989 by a Russian Tu-160. The National Aeronautic Association later certified all 41.\nPer the Air Force fact sheet, the C-5M has a wingspan of 222 feet 9 inches and room for 36 pallets, and the Air Force operates 52 of them. It has hauled two HH-60 Pave Hawk helicopters at once, and even a SBIRS satellite.\nC-5 or C-17: which hauls better? Comment C-5 or C-17.\n\nSources: U.S. Air Force, \"C-5M Super Galaxy unofficially sets 41 world records\" (af.mil); Dover Air Force Base, \"C-5M sets 41 world records\"; Air Mobility Command, \"Air Force C-5M flies into U.S. record books\"; Air Mobility Command C-5 fact sheet (April 2025); DVIDS video captions 972803, 972802, 972800, 970534, 943091, 862679 and 848006.\nFootage: U.S. Air Force and U.S. Space Force via DVIDS (public domain; use does not imply DoD endorsement). No footage is from the 2009 record flight. Scenes: MCAS Miramar, California (Aug. 2025), Joint Base Elmendorf-Richardson, Alaska (July 2025), Pittsburgh (Nov. 2024), Southwest Asia (Oct. 2022) and Moffett Federal Airfield, California (May 2022).\nThumbnail: U.S. Air Force photo by Tech. Sgt. Luther Mitchell (C-5M, Exercise Swamp Devil, July 27, 2020), via DVIDS.\n\n#c5galaxy #c5m #usairforce #militaryaviation #cargoplane #usmilitary #Shorts",
+  "hashtags": [
+    "#c5galaxy",
+    "#c5m",
+    "#usairforce",
+    "#militaryaviation",
+    "#cargoplane",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. AIR FORCE • C-5M",
+        "title": "41 RECORDS, ONE FLIGHT",
+        "sub": "Dover AFB, Sept. 13, 2009 • shown: Miramar, Calif., 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Dover, 2009: this plane set 41 world records."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_13.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PLANE",
+        "title": "C-5M SUPER GALAXY",
+        "sub": "Shown: MCAS Miramar, Calif., Aug. 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "All in one flight, by a C-5M Super Galaxy."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE LOAD",
+        "name": "175,000+ Pounds",
+        "fx": "On the 2009 flight, per the Air Force • shown: Miramar, 2025",
+        "color": "#ff3b30",
+        "stat_pct": 85
+      },
+      "narration": "It carried more than 175,000 pounds."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CLIMB",
+        "title": "12,000 METERS",
+        "sub": "In under 28 minutes, per the Air Force • shown: Miramar, 2025",
+        "color": "#00e676"
+      },
+      "narration": "It climbed to 12,000 meters in under 28 minutes."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_10.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE RECORD",
+        "title": "HELD SINCE 1989",
+        "sub": "Set by a Russian Tu-160, per the Air Force • shown: a C-5M, Southwest Asia, 2022",
+        "color": "#ff3b30"
+      },
+      "narration": "It even broke a Russian record from 1989."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SIZE",
+        "title": "222 FT 9 IN WINGSPAN",
+        "sub": "Per the Air Force fact sheet",
+        "color": "#ffe600"
+      },
+      "narration": "Its wings span more than 222 feet."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CARGO BAY",
+        "title": "36 PALLET SPOTS",
+        "sub": "Per the Air Force • shown: JBER, Alaska, July 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "Inside, there's room for 36 cargo pallets."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BIG LOADS",
+        "title": "TWO HELICOPTERS",
+        "sub": "Two HH-60 Pave Hawks unloaded • shown: Southwest Asia, Oct. 2022",
+        "color": "#00e676"
+      },
+      "narration": "It can carry two helicopters at once."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "EVEN THIS",
+        "title": "A SATELLITE",
+        "sub": "SBIRS GEO-6 loaded • Moffett Field, Calif., May 2022",
+        "color": "#ffe600"
+      },
+      "narration": "It even hauled a satellite."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE FLEET",
+        "name": "52 C-5Ms",
+        "fx": "Per the Air Force, April 2025",
+        "color": "#00e5ff",
+        "stat_pct": 70
+      },
+      "narration": "The Air Force flies 52 of them."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "C-5 OR C-17?",
+        "sub": "Shown: loading in Pittsburgh, Nov. 2024",
+        "color": "#ff3b30"
+      },
+      "narration": "So which hauls better, this or the C-17?"
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c6/w33c6_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "C-5 OR C-17?",
+        "sub": "Comment C-5 or C-17 below",
+        "color": "#00e676"
+      },
+      "narration": "Comment C-5 or C-17?"
+    }
+  ]
+}
