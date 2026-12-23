@@ -1,0 +1,204 @@
+{
+  "id": "df_a30_day12_m14_dmr",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "series_badge": "NGÀY 12/100 • SÚNG ĐỘC LẠ",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave30/posters/df_a30_day12_m14_dmr_bg.jpg",
+    "kicker": "NGÀY 12/100",
+    "line1": "BẮN 40 MÉT",
+    "line2": "ĐAU HƠN!",
+    "cta": "CẦM HAY BỎ?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Ngày 12/100 Súng Độc Lạ: M14 Vừa Buff Có Đáng? Đáng, Có Code!",
+  "niche": "delta_force",
+  "description": "Ngày 12/100 seri 100 cây súng độc lạ trong Delta Force: M14, súng trường thiện xạ đạn 7.62x51mm, vừa được bản vá 10/12/2026 tăng sát thương tầm xa ở chế độ Chiến Trường (27m: 80% → 85% sát thương, 40m: 70% → 75%; 60m và 80m giữ nguyên). Chiến Dịch không có thay đổi này.\n\nBạn có cầm M14 đi Chiến Trường không? Comment CẦM hoặc BỎ nhé!\n\n📌 CODE Chiến Trường: M14 Marksman Rifle-Warfare-6LTBMLC0637L6FN3DT06F (code cộng đồng mùa Aurora – deltaforcebuilds.com, N1GHTM4RE, đăng 12/11/2026, trước bản vá 10/12)\n📌 CODE Chiến Dịch: M14 Marksman Rifle-Operations (Extraction Mode)-6M0LB08073PLE34HMHENR (code cộng đồng mùa Aurora – deltaforcebuilds.com, MacroGaming, đăng 22/11/2026)\nKênh chưa thử code trong game: dán thử ở Tập bắn trước khi vào trận.\n\nNguồn bản vá 10/12/2026: patch note chính thức, gamebrief.net, timesaver.gg.\nHình gameplay: MTDelta, AuxOwl, Razor, Dream Universe, AZAZEL19, Delta Force Clips, DragonAK.\n\n#tricklordeltaforce #GarenaDeltaForceVN #GarenaDeltaForce #M14 #100ngaybuildsung #Shorts",
+  "hashtags": [
+    "#tricklordeltaforce",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#M14",
+    "#100ngaybuildsung",
+    "#deltaforce",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "BẢN VÁ 10/12 • CHIẾN TRƯỜNG",
+        "title": "M14 ĐƯỢC BUFF TẦM XA",
+        "sub": "Tầm 27m và 40m • súng trường thiện xạ đạn 7.62x51mm",
+        "color": "#ffe600"
+      },
+      "narration": "Hai mươi bảy và bốn mươi mét: M14 vừa được buff sát thương!"
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_02.mp4",
+      "clip_offset": 0.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "27 MÉT",
+        "name": "80% → 85% sát thương",
+        "fx": "Hệ số sát thương theo cự ly: 0.80x → 0.85x",
+        "color": "#00e676",
+        "stat_pct": 85
+      },
+      "narration": "Hai mươi bảy mét: từ tám mươi lên tám lăm phần trăm."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_03.mp4",
+      "clip_offset": 7.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "40 MÉT",
+        "name": "70% → 75% sát thương",
+        "fx": "0.70x → 0.75x • 60m và 80m giữ nguyên",
+        "color": "#00e5ff",
+        "stat_pct": 75
+      },
+      "narration": "Bốn mươi mét: từ bảy mươi lên bảy lăm phần trăm."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_04.mp4",
+      "clip_offset": 1.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ĐỌC KỸ ĐIỀU KHOẢN",
+        "title": "CHỈ BUFF Ở CHIẾN TRƯỜNG",
+        "sub": "Chiến Dịch không có thay đổi này",
+        "color": "#ff3b30"
+      },
+      "narration": "Bản vá ngày mười tháng mười hai, và chỉ ở chế độ Chiến Trường."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_05.mp4",
+      "clip_offset": 3.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HỒ SƠ KHẨU SÚNG",
+        "title": "M14 • ĐẠN 7.62",
+        "sub": "Súng trường thiện xạ — sinh ra để bắn xa",
+        "color": "#ffe600"
+      },
+      "narration": "M14 là súng trường thiện xạ dùng đạn bảy phẩy sáu hai ly."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_09.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MẸO BẮN NHỊP",
+        "title": "NHẤP TỪNG PHÁT — ĐỪNG GIỮ CÒ",
+        "sub": "Tầm xa: chờ tâm về chỗ rồi mới bắn phát tiếp",
+        "color": "#00e676"
+      },
+      "narration": "Mẹo: tầm xa thì nhấp từng phát, chờ tâm về."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_10.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "CODE M14 CHIẾN TRƯỜNG • DELTAFORCEBUILDS 12/11",
+        "code": "M14 Marksman Rifle-Warfare-6LTBMLC0637L6FN3DT06F",
+        "hint": "Code cộng đồng mùa Aurora — thử ở Tập bắn trước!"
+      },
+      "narration": "Code Chiến Trường mùa này, theo trang Delta Force Builds."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_06.mp4",
+      "clip_offset": 8.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "code_box",
+      "data": {
+        "label": "CODE M14 CHIẾN DỊCH • DELTAFORCEBUILDS 22/11",
+        "code": "M14 Marksman Rifle-Operations (Extraction Mode)-6M0LB08073PLE34HMHENR",
+        "hint": "Mã đầy đủ đã ghim dưới phần mô tả!"
+      },
+      "narration": "Code Chiến Dịch cũng có, bấm dừng để chép."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_05.mp4",
+      "clip_offset": 7.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CÁCH NHẬP CODE",
+        "title": "SỬA SÚNG → NHẬP MÃ → DÁN",
+        "sub": "Mã đầy đủ ghim ngay dưới mô tả",
+        "color": "#00e5ff"
+      },
+      "narration": "Vào sửa súng, chọn nhập mã rồi dán vào là xong."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_07.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NHẮC NHẸ",
+        "title": "CODE CỘNG ĐỒNG — CHƯA THỬ",
+        "sub": "Dán ở Tập bắn trước khi mang vào trận",
+        "color": "#ff3b30"
+      },
+      "narration": "Code cộng đồng đăng tháng mười một, nhớ thử ở tập bắn trước."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_09.mp4",
+      "clip_offset": 9.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "TẦM XA: M14 ĐÁNG CẦM!",
+        "color": "#ffe600"
+      },
+      "narration": "Viện kết luận: tầm xa Chiến Trường, M14 đáng thử."
+    },
+    {
+      "source_clip": "assets/wave30/pool_w30_a2/w30a2_08.mp4",
+      "clip_offset": 1.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "CẦM HAY BỎ?!",
+        "sub": "Comment CẦM hoặc BỎ ngay dưới video!",
+        "color": "#ff3b30"
+      },
+      "narration": "Bạn cầm hay bỏ? Comment CẦM hoặc BỎ?"
+    }
+  ]
+}
