@@ -35,9 +35,9 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave30/pool_w30_d2/w30d2_01.mp4",
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_02.mp4",
       "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
@@ -49,14 +49,14 @@
       "narration": "SIG Sauer says units at Fort Bragg get a new rifle this December."
     },
     {
-      "source_clip": "assets/wave30/pool_w30_d2/w30d2_02.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_05.mp4",
+      "clip_offset": 6.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "WHAT IT IS",
-        "title": "A CARBINE VERSION OF THE M7",
+        "title": "THE SHORTER M7",
         "sub": "Built by SIG Sauer",
         "color": "#00e5ff"
       },
@@ -80,7 +80,7 @@
     {
       "source_clip": "assets/wave30/pool_w30_d2/w30d2_04.mp4",
       "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
@@ -188,9 +188,9 @@
       "narration": "Light and short, or full-size?"
     },
     {
-      "source_clip": "assets/wave30/pool_w30_d2/w30d2_07.mp4",
-      "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave30/pool_w30_d2/w30d2_01.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
