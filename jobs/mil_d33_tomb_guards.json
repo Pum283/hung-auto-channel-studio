@@ -36,7 +36,7 @@
   "shots": [
     {
       "source_clip": "assets/wave33/pool_w33_d2/w33d2_03.mp4",
-      "clip_offset": 2.7,
+      "clip_offset": 3.9,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -163,36 +163,36 @@
       "narration": "Each change is a formal ceremony."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_d2/w33d2_03.mp4",
-      "clip_offset": 6.0,
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_07.mp4",
+      "clip_offset": 2.2,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "AFTER THE GATES CLOSE",
         "title": "STILL ON WATCH",
-        "sub": "24 hours a day, every day",
+        "sub": "24 hours a day, every day • shown: Sept. 2024",
         "color": "#00e676"
       },
       "narration": "Even after the gates close, a guard stays."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_d2/w33d2_07.mp4",
-      "clip_offset": 1.5,
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_08.mp4",
+      "clip_offset": 6.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE LAST WALK",
         "title": "A FINAL WALK",
-        "sub": "Shown: Spc. Adam Platt's final walk, Sept. 20, 2024",
+        "sub": "Shown: Sgt. 1st Class Andrew Jay's final walk, June 2, 2025",
         "color": "#00e5ff"
       },
       "narration": "And leaving the post means one final walk."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_d2/w33d2_08.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave33/pool_w33_d2/w33d2_04.mp4",
+      "clip_offset": 6.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
