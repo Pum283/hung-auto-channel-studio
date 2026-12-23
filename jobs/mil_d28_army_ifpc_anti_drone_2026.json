@@ -8,22 +8,24 @@
   "accent_color": "#00E676",
   "poster_duration": 0.45,
   "poster": {
-    "image": "assets/wave28/posters/mil_d28_army_ifpc_anti_drone_2026_bg.jpg",
+    "image": "assets/wave28/posters/mil_d28_army_ifpc_anti_drone_2026_bg_v2.jpg",
     "kicker": "U.S. ARMY AIR DEFENSE • 2026",
     "line1": "U.S. ARMY IFPC:",
     "line2": "DRONE-SWARM WALL!",
     "cta": "18 AIM-9X MISSILES PER TRUCK!",
-    "sub": "360° CRUISE MISSILE SHIELD • 60 FPS!",
+    "sub": "",
     "bang": "!!"
   },
-  "title": "U.S. Army Iron Dome & IFPC: Stopping Drone Swarms and Cruise Missiles!",
+  "title": "How the Army Plans to Stop Drone Swarms",
   "niche": "us_army_future_tech",
-  "description": "To close the gap between Patriot missiles and Stingers, the U.S. Army built the IFPC Enduring Shield — a mobile truck launching 18 AIM-9X Sidewinders 360 degrees against cruise missiles and drone swarms! Missiles (1) or Lasers (2) for anti-drone defense? Comment below!\n\n#usarmy #airdefense #ifpc #antidrone #militarytech #Shorts",
+  "description": "March 16, 2026, Camp Humphreys, South Korea: soldiers of the 35th Air Defense Artillery Brigade showed the Army's Indirect Fire Protection Capability (IFPC) during Freedom Shield 26. IFPC is part of the Army's Integrated Battle Command System (IBCS) network.\nPer the Congressional Research Service: IFPC Increment 2 is a mobile, ground-based system meant to defeat cruise missiles, drones, and rocket, artillery and mortar threats, filling the gap between short-range air defense and Patriot/THAAD. Each launcher holds 18 interceptors, and the current interceptor is the AIM-9X. The Army is also testing high-energy lasers and high-power microwave weapons.\nMissiles or lasers: which stops drones better? Comment MISSILES or LASERS.\n\nSources: Congressional Research Service IF12421, \"The U.S. Army's Indirect Fire Protection Capability (IFPC) System\" (updated April 16, 2026); DVIDS video captions 999679, 975010, 1023100 and 659677.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). IFPC scenes: Camp Humphreys, March 2026. Missile launches show Patriot (Palau, Aug. 2025), not IFPC. Laser scenes: White Sands test truck, 2018. Microwave scenes: Philippines, April 2025.\n\n#antidrone #airdefense #usarmy #ifpc #dronewarfare #militarytech #Shorts",
   "hashtags": [
-    "#usarmy",
-    "#airdefense",
-    "#ifpc",
     "#antidrone",
+    "#airdefense",
+    "#usarmy",
+    "#ifpc",
+    "#dronewarfare",
+    "#militarytech",
     "#Shorts"
   ],
   "format": "vertical_9x16",
@@ -33,170 +35,171 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_07.mp4",
+      "clip_offset": 5.5,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
-        "kicker": "U.S. ARMY AIR DEFENSE • 2026",
-        "title": "THE U.S. ARMY'S NEW SKY SHIELD!",
-        "sub": "Built to shred low-flying cruise missiles and massive drone swarms!",
-        "color": "#00e676"
+        "kicker": "SOUTH KOREA • MARCH 16, 2026",
+        "title": "MEET IFPC",
+        "sub": "Indirect Fire Protection Capability • 35th ADA Brigade",
+        "color": "#ffe600"
       },
-      "narration": "The U.S. Army built a brand-new mobile shield to stop drone swarms."
+      "narration": "March 2026, South Korea: the Army showed off IFPC."
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_02.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_05.mp4",
+      "clip_offset": 4.5,
       "framing": "clean_fill",
       "flash": false,
-      "overlay": "attachment",
+      "overlay": "card",
       "data": {
-        "slot": "THE GAP IT CLOSES",
-        "name": "Between Patriot ($4M) and Stinger ($100K)",
-        "fx": "Stop wasting $4 million Patriot missiles on cheap $20,000 drones!",
-        "color": "#ffe600",
-        "stat_pct": 99
+        "kicker": "ITS JOB",
+        "title": "CRUISE MISSILES + DRONES",
+        "sub": "Also rockets, artillery, mortars • per CRS • shown: Patriot, 2025",
+        "color": "#ff3b30"
       },
-      "narration": "It fills the critical gap between expensive Patriots and short-range Stingers."
+      "narration": "It's built to stop cruise missiles and drones."
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_03.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_06.mp4",
+      "clip_offset": 12.1,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "attachment",
       "data": {
         "slot": "THE LAUNCHER",
-        "name": "IFPC Enduring Shield — 18 AIM-9X Cells!",
-        "fx": "Fires F-22 Sidewinder missiles vertically from a single Army truck!",
+        "name": "18 Interceptors",
+        "fx": "Per launcher • per the Congressional Research Service",
         "color": "#00e5ff",
-        "stat_pct": 100
+        "stat_pct": 85
       },
-      "narration": "One IFPC truck fires eighteen AIM-9X Sidewinder missiles in every direction."
+      "narration": "Each launcher holds 18 interceptors."
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_04.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_01.mp4",
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "360° PROTECTION",
-        "title": "LOCKS ON AFTER LAUNCH!",
-        "sub": "Missiles bend mid-air to hunt low-skimming cruise missiles behind hills!",
-        "color": "#ff3b30"
-      },
-      "narration": "Infrared seekers lock on after launch to hunt low-flying cruise missiles."
-    },
-    {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_05.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "SHARED BRAIN",
-        "title": "LINKED TO IBCS RADAR NETWORK!",
-        "sub": "Any F-35, Sentinel radar, or Patriot feeds live targets straight to IFPC!",
-        "color": "#00e676"
-      },
-      "narration": "Linked by the IBCS network, any radar or jet can guide its missiles."
-    },
-    {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_06.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "NEXT LAYER: LASERS",
-        "title": "300-KILOWATT IFPC HIGH-ENERGY LASER!",
-        "sub": "Pairs kinetic missiles with $1 laser shots to bankrupt enemy swarms!",
+        "kicker": "WHAT IT FIRES",
+        "title": "INTERCEPTOR MISSILES",
+        "sub": "IFPC uses AIM-9X • per CRS • shown: Patriot, Palau, 2025",
         "color": "#ffe600"
       },
-      "narration": "Next, three hundred kilowatt Army lasers will burn drones for pennies."
+      "narration": "Today, it fires AIM-9X Sidewinders."
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_07.mp4",
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_08.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NETWORK",
+        "title": "LINKED TO IBCS",
+        "sub": "The Army's air defense battle network",
+        "color": "#00e676"
+      },
+      "narration": "It plugs into the Army's IBCS network."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_02.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "MICROWAVE SWARM KILLER",
-        "title": "HIGH-POWER MICROWAVE FRIES 50 DRONES!",
-        "sub": "One invisible pulse wipes out an entire drone swarm simultaneously!",
+        "kicker": "ANOTHER OPTION",
+        "title": "HIGH-ENERGY LASERS",
+        "sub": "Shown: Army laser test truck, White Sands, 2018",
         "color": "#00e5ff"
       },
-      "narration": "High-power microwave cannons can fry an entire drone swarm in one pulse."
+      "narration": "The Army is also testing lasers."
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_08.mp4",
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_04.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AND ANOTHER",
+        "title": "HIGH-POWER MICROWAVE",
+        "sub": "Shown: Army HPM weapon, Philippines, April 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "And high-power microwave weapons."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
+      "clip_offset": 3.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE GAP",
+        "title": "BELOW PATRIOT",
+        "sub": "IFPC fills the gap above short-range defenses • per CRS",
+        "color": "#ffe600"
+      },
+      "narration": "IFPC fills the gap below Patriot."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "LAYERED DEFENSE",
+        "color": "#00e676"
+      },
+      "narration": "That's layered air defense."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_07.mp4",
       "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "LAYERED FORTRESS",
-        "title": "PATRIOT + IFPC + LASER STRYKER!",
-        "sub": "Three interlocking layers protect forward bases from every altitude!",
-        "color": "#ff3b30"
+        "kicker": "ON THE MOVE",
+        "title": "TRUCK-MOUNTED",
+        "sub": "Shown: IFPC unit, Camp Humphreys, March 2026",
+        "color": "#00e5ff"
       },
-      "narration": "Together, Patriot, IFPC, and laser Strykers build a three-layer sky fortress."
+      "narration": "And it rides on trucks, so it can move."
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_02.mp4",
-      "clip_offset": 4.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "stamp",
-      "data": {
-        "text": "360° DRONE-SWARM WALL!",
-        "color": "#00e676"
-      },
-      "narration": "Layered defense finally solves the math problem of cheap drone swarms."
-    },
-    {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_04.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_02.mp4",
+      "clip_offset": 11.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "FAST DEPLOYMENT",
-        "title": "C-17 AIRLIFTABLE ANYWHERE IN 24 HOURS!",
-        "sub": "Protects Indo-Pacific airfields and NATO bases overnight!",
-        "color": "#ffe600"
+        "kicker": "THE BIG QUESTION",
+        "title": "MISSILES OR LASERS?",
+        "sub": "Shown: Army laser test truck, 2018",
+        "color": "#ff3b30"
       },
-      "narration": "Every launcher fits inside a C-17 for rapid worldwide deployment."
+      "narration": "So which layer stops drone swarms best?"
     },
     {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_06.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
+      "clip_offset": 26.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "YOUR VERDICT!",
-        "title": "MISSILES (1) OR LASERS (2)?!",
-        "sub": "What beats drone swarms best by 2030? Comment 1 or 2 below!",
-        "color": "#ff3b30"
-      },
-      "narration": "Missiles or lasers — what stops drone swarms best? Comment one or two!"
-    },
-    {
-      "source_clip": "assets/wave28/pool_w28_d/w28d_08.mp4",
-      "clip_offset": 4.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "stamp",
-      "data": {
-        "text": "SUBSCRIBE TO US ARMY!",
+        "kicker": "YOUR VERDICT",
+        "title": "MISSILES OR LASERS?",
+        "sub": "Comment MISSILES or LASERS below",
         "color": "#00e676"
       },
-      "narration": "Subscribe to US Army for daily sixty FPS air-defense breakdowns!"
+      "narration": "Missiles or lasers? Comment MISSILES or LASERS?"
     }
   ]
 }
