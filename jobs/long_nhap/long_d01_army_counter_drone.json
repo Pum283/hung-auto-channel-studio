@@ -25,11 +25,25 @@
    "scenes": [
     {
      "type": "clip",
+     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
+     "clip_offset": 3.2,
+     "label": "PAC-2 launch · Tenacious Archer 25, Palau · DVIDS 975010",
+     "narration": "Four weapons against drones.",
+     "note": "Biên kịch 24/12 (Quản lý giao: mở bằng cảnh mạnh, câu đầu ≤ 3 s). Trước là c0.3 @2,0. Offset 3,2 theo manifest d28 (good 3,2–7,3; 0–3,5 gần đứng hình; phóng ~4,0; tên lửa bay 4,3–5,0). Ước lời ~2,0 s + 0,6 → 3,2–5,8. Lần 2 của clip vẫn là c5.1 @16,9 (đoạn khác). QA 2 chốt giây.",
+     "source": {
+      "id": "dvids:975010",
+      "url": "https://www.dvidshub.net/video/975010",
+      "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+      "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+     }
+    },
+    {
+     "type": "clip",
      "source_clip": "assets/wave30/pool_w30_d1/w30d1_01.mp4",
      "clip_offset": 5.4,
      "label": "Scarlet Dragon 26.3 · Fort Bragg, Sept. 2026 · DVIDS 1025113",
-     "narration": "Why fire \"a $2 million missile\" at a cheap drone? One War Department official says a laser does it better.",
-     "note": "Biên kịch 23/12 tối (Quản lý giao): offset 6,9 → 5,4 để khỏi chạy quá cuối clip 14,0 s. Thời lượng cảnh thật = giọng + 0,6 s: 6,60 + 0,6 = 7,2 s → 5,4–12,6 s; khuôn ước 8,3 s → 5,4–13,7. Clip chỉ có bầy drone trên trời, không cảnh cắt. Chồng khoảng 1,3 s với đoạn Short laser d30 (4,5–6,7), trong giới hạn L10.",
+     "narration": "Why fire \"a $2 million missile\" at a cheap drone?",
+     "note": "Biên kịch 24/12: câu cũ (6,6 s) tách đôi; vế 'a laser does it better' sang thẻ $2M. Ước lời ~3,3 s + 0,6 → 5,4–9,3 (clip 14,0 s). Biên kịch 23/12 tối (Quản lý giao): offset 6,9 → 5,4 để khỏi chạy quá cuối clip 14,0 s. Thời lượng cảnh thật = giọng + 0,6 s: 6,60 + 0,6 = 7,2 s → 5,4–12,6 s; khuôn ước 8,3 s → 5,4–13,7. Clip chỉ có bầy drone trên trời, không cảnh cắt. Chồng khoảng 1,3 s với đoạn Short laser d30 (4,5–6,7), trong giới hạn L10.",
      "zoom": 1.4,
      "anchor": [
       0.52,
@@ -44,7 +58,7 @@
     },
     {
      "type": "stat",
-     "narration": "That's the official's own figure, for one missile fired at an inexpensive drone.",
+     "narration": "That's a War Department official's own figure. The official says a laser does it better.",
      "data": {
       "kicker": "WAR DEPARTMENT OFFICIAL",
       "big": "$2M",
@@ -68,15 +82,16 @@
     },
     {
      "type": "clip",
-     "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
-     "clip_offset": 2.0,
-     "label": "PAC-2 launch · Tenacious Archer 25, Palau · DVIDS 975010",
-     "narration": "So why does the Army still need four different weapons to stop them? Short answer: layers.",
+     "source_clip": "assets/wave30/pool_w30_d3/w30d3_01.mp4",
+     "clip_offset": 7.9,
+     "label": "Stinger live fire · KMEP 26.1, South Korea · DVIDS 1000629",
+     "narration": "So why four? Short answer: layers.",
+     "note": "Biên kịch 24/12: lần 2 của clip (c3.1 @0,4 dùng khoảng 0,4–6,4). Đoạn PHÓNG 9–13 theo manifest w30d3; không quá giây 13 (sau đó băng rôn tiếng Hàn). Ước lời ~2,8 s + 0,6 → 9,4–12,8. Lính thủy đánh bộ: lời không nói Army. QA 2 chốt giây.",
      "source": {
-      "id": "dvids:975010",
-      "url": "https://www.dvidshub.net/video/975010",
-      "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
-      "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+      "id": "1000629",
+      "url": "https://www.dvidshub.net/video/1000629",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
      }
     }
    ]
@@ -139,15 +154,34 @@
      }
     },
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "So the Army doesn't bet on one weapon. It stacks four layers: laser, Stinger, IFPC and Patriot.",
      "data": {
       "kicker": "THE ARMY'S ANSWER",
-      "big": "4 LAYERS",
-      "label": "Laser • Stinger • IFPC • Patriot",
-      "rows": [],
+      "title": "4 LAYERS",
+      "center": "TROOPS",
+      "layers": [
+       {
+        "name": "LASER",
+        "range": "closest ring"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "bases"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "outer ring"
+       }
+      ],
+      "on": "all",
       "source": "CRS IF12397, Apr. 2026; CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -168,15 +202,33 @@
    "title": "Can a laser really stop a drone?",
    "scenes": [
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Layer one, the closest ring. Can a laser really stop a drone?",
      "data": {
-      "kicker": "LAYER 1 OF 4",
-      "big": "LASER",
-      "label": "the closest ring",
-      "rows": [],
+      "title": "LASER: THE CLOSEST RING",
+      "center": "TROOPS",
+      "layers": [
+       {
+        "name": "LASER",
+        "range": "closest ring"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "bases"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "outer ring"
+       }
+      ],
+      "on": 1,
       "source": "CRS IF12397, Apr. 2026; DVIDS video 1028935"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -303,15 +355,33 @@
    "title": "What protects soldiers on the move?",
    "scenes": [
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Layer two. Troops don't sit still. So what protects soldiers on the move?",
      "data": {
-      "kicker": "LAYER 2 OF 4",
-      "big": "STINGER",
-      "label": "protects units on the move",
-      "rows": [],
+      "title": "STINGER: UNITS ON THE MOVE",
+      "center": "TROOPS",
+      "layers": [
+       {
+        "name": "LASER",
+        "range": "closest ring"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "bases"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "outer ring"
+       }
+      ],
+      "on": 2,
       "source": "CRS IF12397, Apr. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -447,15 +517,33 @@
    "title": "Who guards the bases?",
    "scenes": [
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Layer three. Who guards the bases? Meet IFPC, the Indirect Fire Protection Capability.",
      "data": {
-      "kicker": "LAYER 3 OF 4",
-      "big": "IFPC",
-      "label": "Indirect Fire Protection Capability",
-      "rows": [],
+      "title": "IFPC: INDIRECT FIRE PROTECTION CAPABILITY",
+      "center": "TROOPS",
+      "layers": [
+       {
+        "name": "LASER",
+        "range": "closest ring"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "bases"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "outer ring"
+       }
+      ],
+      "on": 3,
       "source": "CRS IF12421, Nov. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -528,7 +616,8 @@
      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_08.mp4",
      "clip_offset": 2.2,
      "label": "IFPC launcher controls · Freedom Shield 26 · DVIDS 999679",
-     "narration": "First up: a battalion at Joint Base Lewis-McChord, planned for fiscal 2026, per CRS.",
+     "narration": "First planned: a Lewis-McChord battalion, fiscal 2026, per CRS.",
+     "note": "Biên kịch 24/12 (Quản lý đo nháp: 6,53 s, clip còn 6,01 s): rút lời. Đo edge-tts so với câu cũ: 4,64/5,60 → ước 4,9 s + 0,6 = 5,5 s.",
      "source": {
       "id": "dvids:999679",
       "url": "https://www.dvidshub.net/video/999679",
@@ -625,15 +714,33 @@
    "title": "Can Patriot shoot down drones?",
    "scenes": [
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Layer four, the outer ring. Can Patriot shoot down drones?",
      "data": {
-      "kicker": "LAYER 4 OF 4",
-      "big": "PATRIOT",
-      "label": "the outer ring",
-      "rows": [],
+      "title": "PATRIOT: THE OUTER RING",
+      "center": "TROOPS",
+      "layers": [
+       {
+        "name": "LASER",
+        "range": "closest ring"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "bases"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "outer ring"
+       }
+      ],
+      "on": 4,
       "source": "CRS IF13299, Nov. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -649,28 +756,100 @@
      }
     },
     {
-     "type": "stat",
+     "type": "flight",
      "narration": "A Patriot unit's radar can track more than 100 targets, and its launchers hold 4 to 16 missiles.",
      "data": {
-      "kicker": "A PATRIOT UNIT",
-      "big": "100+",
-      "label": "targets the radar can track",
-      "rows": [
+      "title": "A PATRIOT UNIT",
+      "ground": 80,
+      "source": "CRS IF13299, Nov. 2026 (citing Janes and MDAA)",
+      "nodes": [
        {
-        "value": "3",
-        "label": "operators, typical"
+        "id": "crew",
+        "kind": "squad",
+        "label": "Crew",
+        "sub": "3 operators, typical",
+        "x": 12,
+        "y": "ground",
+        "size": 100
        },
        {
-        "value": "4–16",
-        "label": "interceptors per launcher"
+        "id": "radar",
+        "kind": "station",
+        "label": "Radar",
+        "sub": "tracks 100+ targets",
+        "x": 31,
+        "y": "ground",
+        "size": 120,
+        "cue": "radar"
        },
        {
-        "value": "<9 s",
-        "label": "launcher ready to fire"
+        "id": "launch",
+        "kind": "launcher",
+        "label": "Launcher",
+        "sub": "4–16 missiles · ready <9 s",
+        "x": 52,
+        "y": "ground",
+        "size": 120,
+        "cue": "launchers"
+       },
+       {
+        "id": "t1",
+        "kind": "aircraft",
+        "label": "",
+        "x": 86,
+        "y": 24,
+        "size": 100,
+        "flip": true
+       },
+       {
+        "id": "t2",
+        "kind": "drone",
+        "label": "",
+        "x": 72,
+        "y": 36,
+        "size": 90
+       },
+       {
+        "id": "t3",
+        "kind": "drone",
+        "label": "",
+        "x": 88,
+        "y": 52,
+        "size": 90
        }
       ],
-      "source": "CRS IF13299, Nov. 2026 (citing Janes and MDAA)"
-     }
+      "paths": [
+       {
+        "from": "radar",
+        "to": "t1",
+        "shape": "straight",
+        "dash": true,
+        "arrow": false,
+        "tone": "blue",
+        "label": "100+ tracked",
+        "cue": "track"
+       },
+       {
+        "from": "radar",
+        "to": "t3",
+        "shape": "straight",
+        "dash": true,
+        "arrow": false,
+        "tone": "blue",
+        "cue": "targets"
+       },
+       {
+        "from": "launch",
+        "to": "t2",
+        "shape": "arc",
+        "lift": 10,
+        "tone": "accent",
+        "label": "Interceptor",
+        "cue": "missiles"
+       }
+      ]
+     },
+     "note": "Cảnh vẽ flight (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -748,68 +927,124 @@
    "title": "So which layer stops which drone?",
    "scenes": [
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Time to put the layers together. Small drones near the troops: the 20-kilowatt laser.",
      "data": {
-      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
-      "big": "LASER",
-      "label": "small drones near the troops (AMP-HEL, 20 kW)",
-      "rows": [
+      "title": "WHICH LAYER STOPS WHICH DRONE?",
+      "kicker": "LASER (20 KW) · 3 DRONES DEFEATED, AUG. 2026",
+      "center": "TROOPS",
+      "layers": [
        {
-        "value": "3",
-        "label": "drones defeated, Aug. 2026"
+        "name": "LASER",
+        "range": "small drones near troops"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "drones, missiles at a base"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "biggest, fastest threats"
        }
       ],
+      "on": 1,
       "source": "DVIDS video 1028935; JTF-Southern Border release, Aug. 27, 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Near units on the move: Stinger, from shoulders and from Strykers.",
      "data": {
-      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
-      "big": "STINGER",
-      "label": "units on the move: shoulder-fired and SGT Stout",
-      "rows": [
+      "title": "WHICH LAYER STOPS WHICH DRONE?",
+      "kicker": "STINGER · SUCCESSOR (NGSRI) PICK: FY2028",
+      "center": "TROOPS",
+      "layers": [
        {
-        "value": "FY2028",
-        "label": "successor (NGSRI) picked"
+        "name": "LASER",
+        "range": "small drones near troops"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "drones, missiles at a base"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "biggest, fastest threats"
        }
       ],
+      "on": 2,
       "source": "CRS IF12397, Apr. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "Drones, cruise missiles and rockets aimed at a base: IFPC.",
      "data": {
-      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
-      "big": "IFPC",
-      "label": "drones, cruise missiles and rockets aimed at a base",
-      "rows": [
+      "title": "WHICH LAYER STOPS WHICH DRONE?",
+      "kicker": "IFPC · FIRST BATTALION (PLANNED): FY2026",
+      "center": "TROOPS",
+      "layers": [
        {
-        "value": "FY2026",
-        "label": "first battalion (planned)"
+        "name": "LASER",
+        "range": "small drones near troops"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "drones, missiles at a base"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "biggest, fastest threats"
        }
       ],
+      "on": 3,
       "source": "CRS IF12421, Nov. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
-     "type": "stat",
+     "type": "layers",
      "narration": "And the biggest, fastest threats: Patriot.",
      "data": {
-      "kicker": "WHICH LAYER STOPS WHICH DRONE?",
-      "big": "PATRIOT",
-      "label": "the biggest, fastest threats",
-      "rows": [
+      "title": "WHICH LAYER STOPS WHICH DRONE?",
+      "kicker": "PATRIOT · 15 ACTIVE BATTALIONS",
+      "center": "TROOPS",
+      "layers": [
        {
-        "value": "15",
-        "label": "active battalions"
+        "name": "LASER",
+        "range": "small drones near troops"
+       },
+       {
+        "name": "STINGER",
+        "range": "units on the move"
+       },
+       {
+        "name": "IFPC",
+        "range": "drones, missiles at a base"
+       },
+       {
+        "name": "PATRIOT",
+        "range": "biggest, fastest threats"
        }
       ],
+      "on": 4,
       "source": "CRS IF13299, Nov. 2026"
-     }
+     },
+     "note": "Cảnh vẽ layers (Kỹ sư 24/12, Quản lý giao: thay thẻ số trơn) thay thẻ số; lời giữ nguyên."
     },
     {
      "type": "clip",
@@ -842,6 +1077,12 @@
  ],
  "sources": [
   {
+   "id": "dvids:975010",
+   "url": "https://www.dvidshub.net/video/975010",
+   "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
+   "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+  },
+  {
    "id": "1025113",
    "url": "https://www.dvidshub.net/video/1025113",
    "credit": "",
@@ -854,10 +1095,10 @@
    "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
   },
   {
-   "id": "dvids:975010",
-   "url": "https://www.dvidshub.net/video/975010",
-   "credit": "B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade",
-   "license": "public domain – US gov (DVIDS 975010); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+   "id": "1000629",
+   "url": "https://www.dvidshub.net/video/1000629",
+   "credit": "",
+   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
   },
   {
    "id": "426053",
@@ -886,12 +1127,6 @@
   {
    "id": "646591",
    "url": "https://www.dvidshub.net/video/646591",
-   "credit": "",
-   "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-  },
-  {
-   "id": "1000629",
-   "url": "https://www.dvidshub.net/video/1000629",
    "credit": "",
    "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
   },
@@ -975,6 +1210,6 @@
   "badge": ""
  },
  "sample": false,
- "description": "How does the U.S. Army stop drones? Not with one weapon, but with four layers: laser, Stinger, IFPC and Patriot. Each one covers a gap the others leave, and each one costs very differently to fire.\n\nA War Department official told army.mil (Aug. 31, 2026) that directed energy is \"better than us firing a $2 million missile at [an inexpensive] drone.\"\n\nKey facts\n- The 50 kW DE M-SHORAD laser was assessed in FY2023–2024; the Army decided not to buy more or field it to units (CRS IF12397).\n- Aug. 25–26, 2026: JTF-Southern Border used the 20 kW AMP-HEL to engage and defeat three hostile drones (JTF-SB release, DVIDS news 573423).\n- SGT Stout carries eight Stinger missiles, an XM914 30 mm cannon, an M240 machine gun and a radar; the FY2027 request is $712.7 million for 14 systems (CRS IF12397).\n- IFPC Increment 2 is designed to defeat cruise missiles, drones, and rockets, artillery and mortars; the FY2026 request was $831 million for 62 launchers, 148 AIM-9X and 24 magazines (CRS IF12421).\n- Patriot is designed to engage aircraft, UAVs, cruise missiles and short-range ballistic missiles; CRS asks about its use against \"low-cost drones\" (CRS IF13299).\n\nWhich layer would you fund first: LASER, STINGER, IFPC or PATRIOT? Tell us in the comments.\n\n[[CHAPTERS]]\n\nReports cited\n- CRS IF13299, \"U.S. Army's Patriot Air and Missile Defense System,\" updated Nov. 23, 2026: https://www.everycrsreport.com/reports/IF13299.html\n- CRS IF12397, \"U.S. Army's Maneuver Short-Range Air Defense (M-SHORAD) System—SGT Stout,\" updated Apr. 28, 2026: https://www.everycrsreport.com/reports/IF12397.html\n- CRS IF12421, \"The U.S. Army's Indirect Fire Protection Capability System,\" updated Nov. 18, 2026: https://www.everycrsreport.com/reports/IF12421.html\n- CRS IF12797, \"Defense Primer: Categories of Uncrewed Aircraft Systems,\" Oct. 25, 2024: https://www.everycrsreport.com/reports/IF12797.html\n- army.mil, \"Army lasers blast drones, proving directed-energy weapons are future,\" Aug. 31, 2026: https://www.army.mil/article/294984\n- army.mil, \"US Army tests laser weapons, aiming at a future of energy-based air defense,\" June 27, 2025: https://www.army.mil/article/286677\n- JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423); DVIDS video 1028935 caption (AMP-HEL, 20 kW)\n- DOT&E FY2019 Annual Report, Stinger; Raytheon news release, June 1, 2017 (manufacturer)\n\nPatriot launches shown: PAC-2 (Palau, Aug. 2025), one PAC-3 MSE (White Sands, 2020; the source video notes its playback speed was altered for security reasons) and a live-fire exercise in El Paso, Texas, Nov. 2023 (interceptor type not stated). IFPC scenes are from Korea, 2026: a loading drill at Camp Humphreys and Freedom Shield 26. Patriot radar shown: Fort Sill, 2023. Directed-energy test system shown: MFIX, Fort Sill, Nov. 2019.\n\nSources & credits:\n- 1025113 | https://www.dvidshub.net/video/1025113\n- 1006413 | https://www.dvidshub.net/video/1006413\n- B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade | dvids:975010 | https://www.dvidshub.net/video/975010\n- 426053 | https://www.dvidshub.net/video/426053\n- 1026151 | https://www.dvidshub.net/video/1026151\n- 722412 | https://www.dvidshub.net/video/722412\n- 1022178 | https://www.dvidshub.net/video/1022178\n- 646591 | https://www.dvidshub.net/video/646591\n- 1000629 | https://www.dvidshub.net/video/1000629\n- 1006452 | https://www.dvidshub.net/video/1006452\n- 1006355 | https://www.dvidshub.net/video/1006355\n- 1017742 | https://www.dvidshub.net/video/1017742\n- Army Highlights Next-Generation IFPC System During Freedom Shield 26, B-roll — 35th Air Defense Artillery Brigade | dvids:999679 | https://www.dvidshub.net/video/999679\n- 1023100 | https://www.dvidshub.net/video/1023100\n- 876843 | https://www.dvidshub.net/video/876843\n- 782612 | https://www.dvidshub.net/video/782612\n- Patriot Live Fire B-roll — Video by Sgt. Christian Morton, 32nd Army Air and Missile Defense Command | dvids:902897 | https://www.dvidshub.net/video/902897\n- 1004582 | https://www.dvidshub.net/video/1004582\n- Data: army.mil, Aug. 31, 2026 (article 294984)\n- Data: CRS IF12797, Oct. 2024; Air Force Policy Directive 11-5\n- Data: DoDD 3800.01E, via CRS IF12797, Oct. 2024\n- Data: CRS IF12397, Apr. 2026; CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026\n- Data: CRS IF12397, Apr. 2026; DVIDS video 1028935\n- Data: CRS IF12397, Apr. 2026\n- Data: JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423)\n- Data: Raytheon news release, June 1, 2017 (manufacturer); DOT&E FY2019 Annual Report (Stinger)\n- Data: CRS IF12421, Nov. 2026\n- Data: CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026\n- Data: CRS IF13299, Nov. 2026\n- Data: CRS IF13299, Nov. 2026 (citing Janes and MDAA)\n- Data: DVIDS video 1028935; JTF-Southern Border release, Aug. 27, 2026\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement.",
+ "description": "How does the U.S. Army stop drones? Not with one weapon, but with four layers: laser, Stinger, IFPC and Patriot. Each one covers a gap the others leave, and each one costs very differently to fire.\n\nA War Department official told army.mil (Aug. 31, 2026) that directed energy is \"better than us firing a $2 million missile at [an inexpensive] drone.\"\n\nKey facts\n- The 50 kW DE M-SHORAD laser was assessed in FY2023–2024; the Army decided not to buy more or field it to units (CRS IF12397).\n- Aug. 25–26, 2026: JTF-Southern Border used the 20 kW AMP-HEL to engage and defeat three hostile drones (JTF-SB release, DVIDS news 573423).\n- SGT Stout carries eight Stinger missiles, an XM914 30 mm cannon, an M240 machine gun and a radar; the FY2027 request is $712.7 million for 14 systems (CRS IF12397).\n- IFPC Increment 2 is designed to defeat cruise missiles, drones, and rockets, artillery and mortars; the FY2026 request was $831 million for 62 launchers, 148 AIM-9X and 24 magazines (CRS IF12421).\n- Patriot is designed to engage aircraft, UAVs, cruise missiles and short-range ballistic missiles; CRS asks about its use against \"low-cost drones\" (CRS IF13299).\n\nWhich layer would you fund first: LASER, STINGER, IFPC or PATRIOT? Tell us in the comments.\n\n[[CHAPTERS]]\n\nReports cited\n- CRS IF13299, \"U.S. Army's Patriot Air and Missile Defense System,\" updated Nov. 23, 2026: https://www.everycrsreport.com/reports/IF13299.html\n- CRS IF12397, \"U.S. Army's Maneuver Short-Range Air Defense (M-SHORAD) System—SGT Stout,\" updated Apr. 28, 2026: https://www.everycrsreport.com/reports/IF12397.html\n- CRS IF12421, \"The U.S. Army's Indirect Fire Protection Capability System,\" updated Nov. 18, 2026: https://www.everycrsreport.com/reports/IF12421.html\n- CRS IF12797, \"Defense Primer: Categories of Uncrewed Aircraft Systems,\" Oct. 25, 2024: https://www.everycrsreport.com/reports/IF12797.html\n- army.mil, \"Army lasers blast drones, proving directed-energy weapons are future,\" Aug. 31, 2026: https://www.army.mil/article/294984\n- army.mil, \"US Army tests laser weapons, aiming at a future of energy-based air defense,\" June 27, 2025: https://www.army.mil/article/286677\n- JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423); DVIDS video 1028935 caption (AMP-HEL, 20 kW)\n- DOT&E FY2019 Annual Report, Stinger; Raytheon news release, June 1, 2017 (manufacturer)\n\nPatriot launches shown: PAC-2 (Palau, Aug. 2025), one PAC-3 MSE (White Sands, 2020; the source video notes its playback speed was altered for security reasons) and a live-fire exercise in El Paso, Texas, Nov. 2023 (interceptor type not stated). IFPC scenes are from Korea, 2026: a loading drill at Camp Humphreys and Freedom Shield 26. Patriot radar shown: Fort Sill, 2023. Directed-energy test system shown: MFIX, Fort Sill, Nov. 2019.\n\nSources & credits:\n- B-Roll: Tenacious Archer 25 Patriot Live Fire Exercise Day Two — 38th Air Defense Artillery Brigade | dvids:975010 | https://www.dvidshub.net/video/975010\n- 1025113 | https://www.dvidshub.net/video/1025113\n- 1006413 | https://www.dvidshub.net/video/1006413\n- 1000629 | https://www.dvidshub.net/video/1000629\n- 426053 | https://www.dvidshub.net/video/426053\n- 1026151 | https://www.dvidshub.net/video/1026151\n- 722412 | https://www.dvidshub.net/video/722412\n- 1022178 | https://www.dvidshub.net/video/1022178\n- 646591 | https://www.dvidshub.net/video/646591\n- 1006452 | https://www.dvidshub.net/video/1006452\n- 1006355 | https://www.dvidshub.net/video/1006355\n- 1017742 | https://www.dvidshub.net/video/1017742\n- Army Highlights Next-Generation IFPC System During Freedom Shield 26, B-roll — 35th Air Defense Artillery Brigade | dvids:999679 | https://www.dvidshub.net/video/999679\n- 1023100 | https://www.dvidshub.net/video/1023100\n- 876843 | https://www.dvidshub.net/video/876843\n- 782612 | https://www.dvidshub.net/video/782612\n- Patriot Live Fire B-roll — Video by Sgt. Christian Morton, 32nd Army Air and Missile Defense Command | dvids:902897 | https://www.dvidshub.net/video/902897\n- 1004582 | https://www.dvidshub.net/video/1004582\n- Data: army.mil, Aug. 31, 2026 (article 294984)\n- Data: CRS IF12797, Oct. 2024; Air Force Policy Directive 11-5\n- Data: DoDD 3800.01E, via CRS IF12797, Oct. 2024\n- Data: CRS IF12397, Apr. 2026; CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026\n- Data: CRS IF12397, Apr. 2026; DVIDS video 1028935\n- Data: CRS IF12397, Apr. 2026\n- Data: JTF-Southern Border release, Aug. 27, 2026 (DVIDS news 573423)\n- Data: Raytheon news release, June 1, 2017 (manufacturer); DOT&E FY2019 Annual Report (Stinger)\n- Data: CRS IF12421, Nov. 2026\n- Data: CRS IF12421, Nov. 2026; CRS IF13299, Nov. 2026\n- Data: CRS IF13299, Nov. 2026\n- Data: CRS IF13299, Nov. 2026 (citing Janes and MDAA)\n- Data: DVIDS video 1028935; JTF-Southern Border release, Aug. 27, 2026\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement.",
  "draft": true
 }
