@@ -18,7 +18,7 @@
   },
   "title": "Silo vs Truck: Minuteman III vs Russia's Yars",
   "niche": "us_military_showdown",
-  "description": "November 17, 2026, 11:01 p.m. Pacific, Vandenberg Space Force Base, California. An unarmed Minuteman III from the 91st Missile Wing (Minot AFB) launched in test GT-257 and flew about 4,200 miles to Kwajalein: the third Minuteman III test of 2026.\nAmerica keeps about 400 Minuteman IIIs on duty in underground silos; the missile was fielded in 1970, and the Air Force is targeting 2027 for the first flight of its successor, Sentinel. Russia's Yars entered service in 2010 in road-mobile and silo versions, and the mobile launcher rides on 16 wheels. On Aug. 28, 2026, Russia tested a mobile ICBM, reportedly a Yars; Russia's defense ministry did not name it.\nSilo or truck? Comment SILO or TRUCK.\n\nSources: 91st Missile Wing via DVIDS (Dec. 17, 2026); Air & Space Forces Magazine (Nov. 18, 2026); U.S. Air Force fact sheet; GAO; CSIS Missile Threat; MZKT; The Moscow Times (Aug. 28, 2026); russianforces.org.\nFootage: U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). The launch scene is from test GT-256 (May 2026) and the night-flight scene from test GT-255 (March 2026), both at Vandenberg; the launch-facility scene is from Malmstrom AFB (Sept. 2025); silo, launch-control and maintenance scenes are from Minot AFB (2017). No footage is from GT-257 or Russia's August test.\nYars photos: Presidential Press and Information Office (kremlin.ru), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — cropped, zoomed\n\n#minutemaniii #yars #usairforce #usmilitary #usvsrussia #icbm #Shorts",
+  "description": "November 17, 2026, 11:01 p.m. Pacific, Vandenberg Space Force Base, California. An unarmed Minuteman III from the 91st Missile Wing (Minot AFB) launched in test GT-257 and flew about 4,200 miles to Kwajalein: the third Minuteman III test of 2026.\nAmerica keeps about 400 Minuteman IIIs on duty in underground silos; the missile was fielded in 1970, and the Air Force is targeting 2027 for the first flight of its successor, Sentinel. Russia's Yars entered service in 2010 in road-mobile and silo versions, and the mobile launcher rides on 16 wheels. On Aug. 28, 2026, Russia tested a mobile ICBM, reportedly a Yars; Russia's defense ministry did not name it.\nSilo or truck? Comment SILO or TRUCK.\n\nSources: 91st Missile Wing via DVIDS (Dec. 17, 2026); Air & Space Forces Magazine (Nov. 18, 2026); U.S. Air Force fact sheet; GAO; CSIS Missile Threat; MZKT; The Moscow Times (Aug. 28, 2026); russianforces.org.\nFootage: U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). The launch scenes are from test GT-256 (May 2026) at Vandenberg; the launch-facility scene is from Malmstrom AFB (Sept. 2025); silo, launch-control and maintenance scenes are from Minot AFB (2017). No footage is from GT-257 or Russia's August test.\nYars photos: Presidential Press and Information Office (kremlin.ru), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — cropped, zoomed\n\n#minutemaniii #yars #usairforce #usmilitary #usvsrussia #icbm #Shorts",
   "hashtags": [
     "#minutemaniii",
     "#yars",
@@ -161,15 +161,15 @@
       "narration": "The Air Force targets 2027 for Sentinel's first flight."
     },
     {
-      "source_clip": "assets/wave31/pool_w31_c3/w31c3_02.mp4",
-      "clip_offset": 2.6,
+      "source_clip": "assets/wave31/pool_w31_c3/w31c3_01v.mp4",
+      "clip_offset": 2.85,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "UNTIL THEN",
         "title": "3 TESTS IN 2026",
-        "sub": "GT-257 was the third • shown: test GT-255, March 2026",
+        "sub": "GT-257 was the third • shown: test GT-256, May 2026",
         "color": "#00e676"
       },
       "narration": "Until then, it keeps testing: three launches in 2026."
