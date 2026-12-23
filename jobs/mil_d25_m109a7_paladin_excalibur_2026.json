@@ -13,17 +13,19 @@
     "line1": "M109A7 PALADIN",
     "line2": "+ EXCALIBUR!",
     "cta": "SNIPER PRECISION AT 40 KM!",
-    "sub": "155MM SMART ARTILLERY • 60 FPS!",
+    "sub": "",
     "bang": "!!"
   },
-  "title": "U.S. Army M109A7 Paladin + Excalibur: Hitting a Car From 40 Kilometers Away!",
+  "title": "This Artillery Shell Steers Itself Mid-Flight",
   "niche": "us_army_firepower",
-  "description": "Inside the U.S. Army's M109A7 Paladin self-propelled howitzer and the GPS-guided M982 Excalibur 155mm shell — landing within 2 meters from 40 kilometers away and scooting before enemy radar replies! Smart shells (1) or Drones (2)? Comment below!\n\n#usarmy #paladin #m109a7 #artillery #militarytech #Shorts",
+  "description": "May 5, 2007, Camp Taji, Iraq: soldiers of the 1st Brigade Combat Team, 1st Cavalry Division fired the first-ever operational XM982 Excalibur, a 155mm GPS-guided, extended-range artillery round, from an M109A6 Paladin, per the Army. Excalibur pairs U.S. guidance with a Swedish airframe and comes down at a near-vertical angle, which the Army says lowers collateral damage.\nToday's M109A7 Paladin is operated by a four-soldier crew and is designed to shoot, move and communicate, per the Army.\nSmart shells or drones? Comment SHELLS or DRONES.\n\nSources: 1st Cavalry Division, \"America's First Team first-ever to fire Excalibur precision munition in combat\" (DVIDS news 10486, May 2007); DVIDS video captions 1005278, 1006934 and 991679.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). All scenes show M109A7 Paladin training in 2025 and 2026 at Fort Hood, Texas, Fort Carson, Colorado, and Adazi, Latvia. No footage is from 2007 or shows an Excalibur round.\n\n#artillery #excalibur #paladin #usarmy #howitzer #militarytech #Shorts",
   "hashtags": [
-    "#usarmy",
-    "#paladin",
-    "#m109a7",
     "#artillery",
+    "#excalibur",
+    "#paladin",
+    "#usarmy",
+    "#howitzer",
+    "#militarytech",
     "#Shorts"
   ],
   "format": "vertical_9x16",
@@ -33,170 +35,171 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_07.mp4",
+      "clip_offset": 1.9,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
-        "kicker": "HEAVY FIREPOWER • U.S. ARMY",
-        "title": "M109A7 PALADIN: 40KM SNIPER!",
-        "sub": "A 38-ton armored howitzer that hits a single car from 25 miles away!",
+        "kicker": "U.S. ARMY ARTILLERY",
+        "title": "A SHELL THAT STEERS",
+        "sub": "Shown: M109A7 Paladin, Adazi, Latvia, Dec. 2025",
         "color": "#ffe600"
       },
-      "narration": "This thirty eight ton Army howitzer snipes targets forty kilometers away."
+      "narration": "May 2007, Iraq: the Army fired a shell that steers itself."
     },
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_02.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_01.mp4",
+      "clip_offset": 12.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRST IN COMBAT",
+        "title": "XM982 EXCALIBUR",
+        "sub": "First operational firing • per the Army • shown: Fort Hood, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "It was the first Excalibur ever fired in combat."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_03.mp4",
+      "clip_offset": 4.7,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO FIRED IT",
+        "title": "1ST CAVALRY DIVISION",
+        "sub": "Fired from an M109A6 • shown: M109A7, Fort Carson, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "1st Cavalry Division troopers fired it."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_02.mp4",
+      "clip_offset": 4.7,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE SMART SHELL",
-        "name": "M982 Excalibur 155mm GPS-Guided",
-        "fx": "Base-bleed glider fins steer straight onto a 2-meter target circle!",
+        "slot": "THE ROUND",
+        "name": "155mm Excalibur",
+        "fx": "GPS-guided, extended range • per the Army",
         "color": "#00e676",
-        "stat_pct": 99
+        "stat_pct": 85
       },
-      "narration": "Firing GPS-guided Excalibur shells, glide fins steer within two meters."
+      "narration": "It's a 155-millimeter round guided by GPS."
     },
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_03.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": true,
-      "overlay": "attachment",
-      "data": {
-        "slot": "SHOOT AND SCOOT",
-        "name": "Fire 4 Rounds — Move in 60 Seconds!",
-        "fx": "Gone before enemy counter-battery radar can even return fire!",
-        "color": "#ff3b30",
-        "stat_pct": 98
-      },
-      "narration": "Paladin fires four rounds per minute and relocates before radar responds."
-    },
-    {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_04.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_05.mp4",
+      "clip_offset": 2.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "DIGITAL UPGRADE",
-        "title": "SHARED CHASSIS WITH BRADLEY!",
-        "sub": "New 600-volt electric turret drive replaces slow hydraulic lines!",
-        "color": "#00e5ff"
-      },
-      "narration": "The A7 upgrades to a Bradley chassis with an electric turret drive."
-    },
-    {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_05.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "DANGER CLOSE SUPPORT",
-        "title": "ONE SHELL REPLACES TEN DUMB ROUNDS!",
-        "sub": "Safe enough to strike enemy armor just 75 meters from friendly troops!",
+        "kicker": "HOW IT LANDS",
+        "title": "NEAR-VERTICAL DIVE",
+        "sub": "Lower collateral damage • per the Army",
         "color": "#ffe600"
       },
-      "narration": "Precision guidance lets one Excalibur shell replace ten unguided rounds."
+      "narration": "It comes down at a near-vertical angle."
     },
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_06.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_04.mp4",
+      "clip_offset": 19.4,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "ALL-WEATHER KING",
-        "title": "ZERO CLOUD OR WIND INTERFERENCE!",
-        "sub": "Unlike small drones, 155mm steel punches through storms and jammers!",
-        "color": "#00e676"
-      },
-      "narration": "Unlike small drones, heavy artillery punches right through storms and fog."
-    },
-    {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_07.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "THE NEW THREAT",
-        "title": "GPS JAMMING & FPV DRONES!",
-        "sub": "New M109A7 shells add inertial backup so jamming cannot stop them!",
-        "color": "#ff3b30"
-      },
-      "narration": "To beat electronic jamming, newer shells pair GPS with inertial backup."
-    },
-    {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_08.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "FUTURE RANGE",
-        "title": "RAMJET 155MM REACHING 100+ KM!",
-        "sub": "Next-gen Army shells will double Paladin's lethal reach overnight!",
+        "kicker": "HOW IT'S BUILT",
+        "title": "U.S. + SWEDISH",
+        "sub": "U.S. guidance, Swedish airframe • per the Army",
         "color": "#00e5ff"
       },
-      "narration": "Future ramjet shells could push Paladin's lethal reach past one hundred kilometers."
+      "narration": "It pairs U.S. guidance with a Swedish airframe."
     },
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_02.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_02.mp4",
+      "clip_offset": 0.95,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TODAY'S GUN",
+        "title": "M109A7 PALADIN",
+        "sub": "Four-soldier crew • per the Army • Fort Hood, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Today's M109A7 needs a crew of four."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS DESIGN",
+        "title": "SHOOT, MOVE, COMMUNICATE",
+        "sub": "Per the Army • shown: Fort Carson, Colo., 2026",
+        "color": "#00e676"
+      },
+      "narration": "It's built to shoot, move and communicate."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_01.mp4",
+      "clip_offset": 4.3,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
       "data": {
-        "text": "KING OF BATTLE!",
+        "text": "KING OF BATTLE",
         "color": "#ffe600"
       },
-      "narration": "Even in the drone age, 155 millimeter steel remains king of battle."
+      "narration": "Artillery is still the King of Battle."
     },
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_04.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_04.mp4",
+      "clip_offset": 36.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "BRUTAL MATH",
-        "title": "45-KILOGRAM SHELL AT MACH 2.5!",
-        "sub": "No bunker roof survives a top-down Excalibur airburst strike!",
-        "color": "#ff3b30"
-      },
-      "narration": "A forty five kilogram shell at Mach two crushes any bunker roof."
-    },
-    {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_06.mp4",
-      "clip_offset": 4.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "YOUR VERDICT!",
-        "title": "SMART SHELLS (1) OR DRONES (2)?!",
-        "sub": "What is the real king of modern artillery? Comment 1 or 2!",
+        "kicker": "ADAZI, LATVIA • DEC. 18, 2025",
+        "title": "1ST CAV STILL FIRES",
+        "sub": "2-82 Field Artillery qualifications",
         "color": "#00e5ff"
       },
-      "narration": "Smart shells or drones — what rules modern artillery? Comment one or two!"
+      "narration": "In Latvia, 1st Cav gunners still train on Paladins."
     },
     {
-      "source_clip": "assets/wave25/pool_w25_d/w25d_08.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_06.mp4",
+      "clip_offset": 17.9,
       "framing": "clean_fill",
       "flash": false,
-      "overlay": "stamp",
+      "overlay": "card",
       "data": {
-        "text": "SUBSCRIBE TO US ARMY!",
+        "kicker": "THE NEW RIVAL",
+        "title": "DRONES",
+        "sub": "Shown: M109A7 Paladins, Fort Carson, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "But now, drones can strike from above, too."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_09.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "SHELLS OR DRONES?",
+        "sub": "Comment SHELLS or DRONES below",
         "color": "#00e676"
       },
-      "narration": "Subscribe to US Army for daily sixty FPS firepower breakdowns!"
+      "narration": "Smart shells or drones? Comment SHELLS or DRONES?"
     }
   ]
 }
