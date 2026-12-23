@@ -49,8 +49,8 @@
       "narration": "Joint Base Andrews, November 2026: a new helicopter arrives."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c5/w34c5_06.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_13.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -164,8 +164,8 @@
       "narration": "In Alaska, they practice remote landings."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c5/w34c5_04.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_14.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -178,9 +178,9 @@
       "narration": "Off Okinawa, they train over water at dusk."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c5/w34c5_05.mp4",
-      "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_15.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
