@@ -18,7 +18,7 @@
   },
   "title": "How the Army Plans to Stop Drone Swarms",
   "niche": "us_army_future_tech",
-  "description": "March 16, 2026, Camp Humphreys, South Korea: soldiers of the 35th Air Defense Artillery Brigade showed the Army's Indirect Fire Protection Capability (IFPC) during Freedom Shield 26. IFPC is part of the Army's Integrated Battle Command System (IBCS) network.\nPer the Congressional Research Service: IFPC Increment 2 is a mobile, ground-based system meant to defeat cruise missiles, drones, and rocket, artillery and mortar threats, filling the gap between short-range air defense and Patriot/THAAD. Each launcher holds 18 interceptors, and the current interceptor is the AIM-9X. The Army is also testing high-energy lasers and high-power microwave weapons.\nMissiles or lasers: which stops drones better? Comment MISSILES or LASERS.\n\nSources: Congressional Research Service IF12421, \"The U.S. Army's Indirect Fire Protection Capability (IFPC) System\" (updated April 16, 2026); DVIDS video captions 999679, 975010, 1023100 and 659677.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). IFPC scenes: Camp Humphreys, March 2026. Missile launches show Patriot (Palau, Aug. 2025), not IFPC. Laser scenes: White Sands test truck, 2018. Microwave scenes: Philippines, April 2025.\n\n#antidrone #airdefense #usarmy #ifpc #dronewarfare #militarytech #Shorts",
+  "description": "March 16, 2026, Camp Humphreys, South Korea: soldiers of the 35th Air Defense Artillery Brigade showed the Army's Indirect Fire Protection Capability (IFPC) during Freedom Shield 26. IFPC is part of the Army's Integrated Battle Command System (IBCS) network.\nPer the Congressional Research Service: IFPC Increment 2 is a mobile, ground-based system meant to defeat cruise missiles, drones, and rocket, artillery and mortar threats, filling the gap between short-range air defense and Patriot/THAAD. Each launcher holds 18 interceptors, and the current interceptor is the AIM-9X. The Army is also testing high-energy lasers and high-power microwave weapons.\nMissiles or lasers: which stops drones better? Comment MISSILES or LASERS.\n\nSources: Congressional Research Service IF12421, \"The U.S. Army's Indirect Fire Protection Capability (IFPC) System\" (updated April 16, 2026); DVIDS video captions 999679, 975010, 1023100, 659677 and 902897.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). IFPC scenes: Camp Humphreys, March 2026. Missile launches show Patriot (Palau, Aug. 2025; El Paso, Texas, Nov. 2023), not IFPC. Laser scenes: White Sands test truck, 2018. Microwave scenes: Philippines, April 2025.\n\n#antidrone #airdefense #usarmy #ifpc #dronewarfare #militarytech #Shorts",
   "hashtags": [
     "#antidrone",
     "#airdefense",
@@ -134,15 +134,15 @@
       "narration": "And high-power microwave weapons."
     },
     {
-      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_03.mp4",
-      "clip_offset": 3.2,
-      "framing": "clean_fill",
+      "source_clip": "assets/fix_d/mil_d28_army_ifpc_anti_drone_2026/fix_09.mp4",
+      "clip_offset": 0.4,
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE GAP",
         "title": "BELOW PATRIOT",
-        "sub": "IFPC fills the gap above short-range defenses • per CRS",
+        "sub": "Above short-range defenses • per CRS • shown: Patriot, 2023",
         "color": "#ffe600"
       },
       "narration": "IFPC fills the gap below Patriot."
