@@ -861,7 +861,7 @@ def assemble(job: dict, out_dir: Path, *, threads: int = 2) -> dict:
     work = out_dir / f"_work_{vid}"
     work.mkdir(parents=True, exist_ok=True)
     lst = work / "segments.txt"
-    lst.write_text("".join(f"file '{Path(m['path']).as_posix()}'\n" for m in metas), encoding="utf-8")
+    lst.write_text("".join(f"file '{Path(m['path']).resolve().as_posix()}'\n" for m in metas), encoding="utf-8")
     bgm = Path(job.get("bgm") or (BGM_DIR / DEFAULT_BGM))
     if not bgm.is_absolute():
         bgm = _root() / bgm
