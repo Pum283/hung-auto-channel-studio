@@ -134,7 +134,7 @@
     },
     {
       "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_06.mp4",
-      "clip_offset": 0.85,
+      "clip_offset": 2.05,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
