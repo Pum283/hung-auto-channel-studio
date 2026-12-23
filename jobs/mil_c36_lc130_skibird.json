@@ -97,7 +97,7 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "A WORLD FIRST",
+        "kicker": "IN THE WORLD",
         "title": "LARGEST PLANE ON SKIS",
         "sub": "Per DVIDS • shown: Alaska, 2020",
         "color": "#ffe600"
@@ -105,7 +105,7 @@
       "narration": "It's the world's largest plane that lands on skis."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c3/w36c3_06.mp4",
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_08.mp4",
       "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
@@ -113,13 +113,13 @@
       "data": {
         "kicker": "WHO FLIES IT",
         "title": "109TH AIRLIFT WING",
-        "sub": "New York Air National Guard • shown: Alaska, 2020",
+        "sub": "New York Air National Guard • shown: 2023",
         "color": "#00e5ff"
       },
       "narration": "New York's 109th Airlift Wing flies them,"
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c3/w36c3_07.mp4",
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_06.mp4",
       "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
@@ -133,7 +133,7 @@
       "narration": "to Greenland and Antarctica every year."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c3/w36c3_08.mp4",
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_07.mp4",
       "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
@@ -141,7 +141,7 @@
       "data": {
         "slot": "2025–26 SEASON",
         "name": "63 missions",
-        "fx": "To the South Pole station, per DVIDS • shown: 2023",
+        "fx": "To the South Pole station, per DVIDS • shown: Alaska, 2020",
         "color": "#00e676",
         "stat_pct": 80
       },
