@@ -35,29 +35,29 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave33/pool_w33_c3/w33c3_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_13.mp4",
+      "clip_offset": 0.2,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
         "kicker": "CARIBBEAN • OCT. 27, 2025",
         "title": "INTO A CATEGORY 5",
-        "sub": "Shown: inside Hurricane Melissa's eye",
+        "sub": "Shown: WC-130J takeoff, Keesler AFB, June 2025",
         "color": "#ff3b30"
       },
       "narration": "Curaçao, October 2025: this plane flew into a monster storm."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_c3/w33c3_03.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_14.mp4",
+      "clip_offset": 0.2,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE PLANE",
         "title": "WC-130J SUPER HERCULES",
-        "sub": "Weather recon plane • shown: Keesler AFB, June 2025",
+        "sub": "Weather recon plane • shown: Tropical Storm Isaias, 2026",
         "color": "#00e5ff"
       },
       "narration": "This WC-130J flies into hurricanes on purpose."
@@ -129,7 +129,7 @@
       "data": {
         "kicker": "A TYPICAL MISSION",
         "title": "2 TO 4 EYE PASSES",
-        "sub": "Straight through the eye • per the Air Force",
+        "sub": "Per the Air Force • shown: Hurricane Melissa's eye, 2025",
         "color": "#ffe600"
       },
       "narration": "A mission usually crosses the eye two to four times."
@@ -163,8 +163,8 @@
       "narration": "The data goes straight to the National Hurricane Center."
     },
     {
-      "source_clip": "assets/wave33/pool_w33_c3/w33c3_04.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave33/pool_w33_c3/w33c3_03.mp4",
+      "clip_offset": 4.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -193,7 +193,7 @@
     },
     {
       "source_clip": "assets/wave33/pool_w33_c3/w33c3_12.mp4",
-      "clip_offset": 5.0,
+      "clip_offset": 2.8,
       "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
