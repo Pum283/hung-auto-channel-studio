@@ -1,0 +1,206 @@
+{
+  "id": "mil_d32_assault_bridge",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • GAP CROSSING",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave32/posters/mil_d32_assault_bridge_bg.jpg",
+    "kicker": "JOINT ASSAULT BRIDGE",
+    "line1": "UNFOLDS LIKE",
+    "line2": "SCISSORS!",
+    "cta": "DRIVE FIRST? YES OR NO?",
+    "sub": "",
+    "bang": "?!"
+  },
+  "title": "This Tank Carries Its Own Bridge",
+  "niche": "military",
+  "description": "March 31, 2026: a Pentagon contract notice listed a $44,978,691 order to DRS Sustainment Systems for 20 more Joint Assault Bridges and spares, with work in West Plains, Missouri, due by March 2027.\nThe Joint Assault Bridge puts the Heavy Assault Scissor Bridge on an M1A1 Abrams hull with M1A2 suspension. According to the Army, the bridge spans 18-plus meters and is rated Military Load Class 115 (124 with caution), so heavy armor can cross gaps, ditches and trenches.\nWould you drive across first? Comment YES or NO.\n\nSources: U.S. Army (army.mil, Dec. 2020); U.S. Department of Defense contract announcements (Mar. 31, 2026).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Joint Assault Bridge scenes: Fort Stewart, Ga. and Fort Bliss, Tex. (2022); National Training Center, Calif. (2025); Hohenfels, Germany (Oct. 2026).\n\n#jointassaultbridge #abrams #usarmy #combatengineers #tanks #usmilitary #Shorts",
+  "hashtags": [
+    "#jointassaultbridge",
+    "#abrams",
+    "#usarmy",
+    "#combatengineers",
+    "#tanks",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_01.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY • JOINT ASSAULT BRIDGE",
+        "title": "A TANK THAT BRINGS A BRIDGE",
+        "sub": "Shown: Fort Stewart, Ga., 2022",
+        "color": "#ffe600"
+      },
+      "narration": "This Abrams carries a bridge, and lays it down for other tanks."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IS IT?",
+        "title": "JOINT ASSAULT BRIDGE",
+        "sub": "Built on an Abrams hull (JAB) • shown: Fort Stewart, Ga., 2022",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the Army's Joint Assault Bridge."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_03.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BODY",
+        "title": "ABRAMS HULL",
+        "sub": "M1A1 hull, M1A2 suspension, per Army • shown: NTC, Calif., 2025",
+        "color": "#00e676"
+      },
+      "narration": "It's built on an M1A1 hull with newer suspension."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BRIDGE",
+        "title": "IT UNFOLDS LIKE SCISSORS",
+        "sub": "Heavy Assault Scissor Bridge • shown: Fort Stewart, Ga., 2022",
+        "color": "#ffe600"
+      },
+      "narration": "On top: a bridge that unfolds like scissors."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SPAN",
+        "name": "18+ Meters",
+        "fx": "About 60 feet, per the Army • shown: Fort Stewart, 2022",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "It spans more than 18 meters."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "LOAD CLASS",
+        "name": "MLC 115",
+        "fx": "Normal; 124 with caution • shown: Fort Bliss, Tex., 2022",
+        "color": "#ff3b30",
+        "stat_pct": 95
+      },
+      "narration": "It's rated for load class 115, enough for tanks."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE JOB",
+        "title": "CROSS THE GAP",
+        "sub": "Ditches, streams and trenches • shown: NTC, Calif., 2025",
+        "color": "#00e676"
+      },
+      "narration": "Its job: get armor across gaps, ditches and trenches."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY AN ABRAMS?",
+        "title": "KEEPS UP WITH TANKS",
+        "sub": "Same family as the tanks it supports • shown: Fort Bliss, Tex., 2022",
+        "color": "#00e5ff"
+      },
+      "narration": "On an Abrams body, it can keep up with the tanks."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEW ORDER • MARCH 2026",
+        "title": "20 MORE • $44.98 MILLION",
+        "sub": "20 bridges + spares, per DoD notice • shown: Fort Stewart, Ga., 2022",
+        "color": "#ffe600"
+      },
+      "narration": "In March, the Army ordered 20 more, for about 45 million dollars."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO BUILDS IT",
+        "title": "DRS • WEST PLAINS, MO",
+        "sub": "Work due by March 2027 • shown: Germany, Oct. 2026",
+        "color": "#00e676"
+      },
+      "narration": "DRS builds them in West Plains, Missouri."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "THE TANK BRINGS THE BRIDGE",
+        "color": "#ffe600"
+      },
+      "narration": "No bridge? The tank brings one."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d3/w32d3_04.mp4",
+      "clip_offset": 4.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "WOULD YOU CROSS FIRST?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Would you drive across first? Comment YES or NO?"
+    }
+  ]
+}
