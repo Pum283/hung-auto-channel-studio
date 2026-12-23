@@ -1,0 +1,209 @@
+{
+  "id": "df_b35_az3_8_extracts_rat",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_truyen_1",
+  "series_badge": "GIÁO TRÌNH CHUỘT • AZ3",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave35/posters/df_b35_az3_8_extracts_rat_bg.jpg",
+    "kicker": "GIÁO TRÌNH CHUỘT · AZ3",
+    "line1": "8 CỬA RÚT",
+    "line2": "4 CỬA KHÔNG ĐIỀU KIỆN!",
+    "cta": "BRAKKESH HAY SPACE?",
+    "sub": "NHIỄM XẠ TỪ PHÚT 5 • GAMEWITH 18/12",
+    "bang": "!!"
+  },
+  "title": "AZ3 8 Cửa Rút: Chuột Rút Cửa Nào? 4 Cửa Không Điều Kiện!",
+  "niche": "delta_force",
+  "description": "Giáo trình chuột AZ3 (chế độ thường): tuyến rút cho người chơi solo.\nTheo GameWith (trang AZ3 cập nhật 18/12/2026): AZ3 có 8 cửa rút; 1 cửa bắt trả 10.000, 2 cửa bắt bỏ balo, 1 cửa phải tắt lò phản ứng, còn 4 cửa không điều kiện. Nhiễm xạ lan từ phút 5, nặng nhất ở phút 10; nhiễm cấp 4 mất 40 máu tối đa và không tự hồi; phòng khử độc hồi chiêu 30 giây. GameWith ghi bài làm từ máy chủ thử, nên điều kiện cửa rút có thể khác; kiểm lại trong trận.\nTuyến gợi ý: phút đầu xem phía nào nhiễm xạ, đi phía sạch, né tòa trung tâm, rút ở Brakkesh Passage hoặc Space Avenue.\nAZ3 - Supercritical mở tới 26/01/2027, vé vào 600.000 (thông báo chính thức Delta Force 18/12/2026).\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nBạn rút cửa nào? Comment BRAKKESH hoặc SPACE nhé!\n\nNguồn: GameWith (AZ3, cập nhật 18/12/2026); thông báo chính thức Delta Force (Garena S9D5WV, 18/12/2026).\n\nNguồn hình (YouTube): Delta Force Game (trailer chính thức AZ3), AimarBoi, DeltaNox, Delta Force Updates, Wa77en.\nHình game © TiMi Studio Group / Team Jade.\n\n#pithichlamchuot #GarenaDeltaForceVN #GarenaDeltaForce #AZ3 #lamchuotdf #Shorts",
+  "hashtags": [
+    "#pithichlamchuot",
+    "#GarenaDeltaForceVN",
+    "#GarenaDeltaForce",
+    "#AZ3",
+    "#deltaforce",
+    "#lamchuotdf",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+46%",
+  "bgm_volume": 0.24,
+  "shots": [
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_07.mp4",
+      "clip_offset": 2.6,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "AZ3 • THEO GAMEWITH",
+        "title": "8 CỬA RÚT",
+        "sub": "Chỉ 4 cửa không điều kiện",
+        "color": "#ffe600"
+      },
+      "narration": "AZ3 có tám cửa rút, chỉ bốn cửa không điều kiện!"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CỬA CÓ ĐIỀU KIỆN",
+        "title": "1 CỬA TRẢ 10.000",
+        "sub": "Theo GameWith",
+        "color": "#ff3b30"
+      },
+      "narration": "Một cửa bắt trả mười nghìn."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_09.mp4",
+      "clip_offset": 1.44,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CỬA CÓ ĐIỀU KIỆN",
+        "title": "2 CỬA BỎ BALO",
+        "sub": "Theo GameWith",
+        "color": "#ff3b30"
+      },
+      "narration": "Hai cửa bắt bỏ balo."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CỬA CÓ ĐIỀU KIỆN",
+        "title": "1 CỬA TẮT LÒ",
+        "sub": "Phải tắt lò phản ứng • theo GameWith",
+        "color": "#ff3b30"
+      },
+      "narration": "Một cửa phải tắt lò phản ứng."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_04.mp4",
+      "clip_offset": 1.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHÚT ĐẦU TRẬN",
+        "title": "XEM PHÍA NHIỄM XẠ",
+        "sub": "Game báo phía Đông hoặc Tây",
+        "color": "#ffe600"
+      },
+      "narration": "Phút đầu, xem phía nào nhiễm xạ."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_08.mp4",
+      "clip_offset": 1.95,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TUYẾN CHO CHUỘT",
+        "title": "ĐI PHÍA SẠCH",
+        "sub": "Né tòa trung tâm đông người",
+        "color": "#00e676"
+      },
+      "narration": "Chuột đi phía sạch, né tòa trung tâm."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_06.mp4",
+      "clip_offset": 0.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RÚT Ở ĐÂU?",
+        "title": "BRAKKESH PASSAGE",
+        "sub": "Hoặc Space Avenue • dễ ẩn nấp",
+        "color": "#00e676"
+      },
+      "narration": "Rút ở Brakkesh Passage hoặc Space Avenue."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_10.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "NHIỄM XẠ LAN",
+        "name": "Từ phút 5",
+        "fx": "Nặng nhất ở phút 10 • theo GameWith",
+        "color": "#ff3b30",
+        "stat_pct": 50
+      },
+      "narration": "Nhiễm xạ lan từ phút năm, nặng nhất phút mười."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "NHIỄM CẤP 4",
+        "name": "−40 máu tối đa",
+        "fx": "Không tự hồi • theo GameWith",
+        "color": "#ff3b30",
+        "stat_pct": 40
+      },
+      "narration": "Nhiễm cấp bốn mất bốn mươi máu tối đa."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_08.mp4",
+      "clip_offset": 4.05,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PHÒNG KHỬ ĐỘC",
+        "name": "Hồi chiêu 30 giây",
+        "fx": "Theo GameWith",
+        "color": "#00e5ff",
+        "stat_pct": 30
+      },
+      "narration": "Phòng khử độc hồi chiêu ba mươi giây."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_05.mp4",
+      "clip_offset": 2.45,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NHẮC NHANH",
+        "title": "AZ3 SUPERCRITICAL",
+        "sub": "Mở tới 26/01/2027 • vé 600.000",
+        "color": "#ffe600"
+      },
+      "narration": "AZ3 Supercritical còn mở tới hai mươi sáu tháng một."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_b2/w35b2_11.mp4",
+      "clip_offset": 0.05,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CHỌN PHE NGAY",
+        "title": "BẠN RÚT CỬA NÀO?",
+        "sub": "Comment BRAKKESH hoặc SPACE",
+        "color": "#ff3b30"
+      },
+      "narration": "Bạn rút cửa nào? Comment Brakkesh hay Space?"
+    }
+  ]
+}
