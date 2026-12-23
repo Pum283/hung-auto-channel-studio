@@ -1,0 +1,209 @@
+{
+  "id": "mil_c34_hh60w_jolly_green",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. AIR FORCE • HH-60W",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_c34_hh60w_jolly_green_bg.jpg",
+    "kicker": "U.S. AIR FORCE · HH-60W",
+    "line1": "SENT IN TO",
+    "line2": "BRING THEM HOME!",
+    "cta": "HELO OR TILTROTOR?",
+    "sub": "UP TO 176 MPH • ABOUT 690-MILE RANGE",
+    "bang": "!!"
+  },
+  "title": "The Air Force Helicopter That Rescues Pilots",
+  "niche": "military",
+  "description": "Nov. 2, 2026, Joint Base Andrews, Maryland: the first HH-60W Jolly Green II arrived for the 5th Helicopter Squadron, per the Air Force; it will replace the Vietnam-era UH-1N Huey there. At Andrews, it will provide priority airlift for senior leaders in the National Capital Region, per the Joint Base Andrews fact sheet. The Air Force says it provides nearly three times the airlift capability of the UH-1N.\nThe HH-60W, which replaces the HH-60G Pave Hawk in rescue squadrons, is built for combat search and rescue: recovering isolated personnel, such as downed aircrew. Per Air Force fact sheets, it flies up to 176 mph, has a range of about 690 miles, and carries two 7.62 mm miniguns or two .50-caliber machine guns.\nCrews train for remote landings in Alaska, flights over water at dusk off Okinawa, and joint rescue exercises in South Korea.\nHelicopter or tiltrotor for rescues? Comment HELO or TILT.\n\nSources: U.S. Air Force, \"First HH-60W arrives at JB Andrews, marking new era for Air Force rotary-wing operations\" (af.mil, Nov. 2026); HH-60W Jolly Green II fact sheets (Joint Base Andrews, Davis-Monthan AFB, 920th Rescue Wing); U.S. Air Force article on the HH-60W rescue mission (af.mil 2096008, Feb. 2020); DVIDS video captions 1028411 (Nov. 2, 2026), 1026279, 993397, 1001977, 1006976, 959533, 991266 and 989895.\nFootage: U.S. Air Force, Alaska National Guard and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Arizona (Oct. 2026); Okinawa, Japan (2026); Alaska (2026); South Korea (2025); California (2025); Joint Base Andrews, Maryland (Nov. 2, 2026). Thumbnail: DVIDS image 10065876, U.S. Air Force photo by Senior Airman Alexis Redin.\n\n#usairforce #hh60w #jollygreen #helicopter #searchandrescue #usmilitary #Shorts",
+  "hashtags": [
+    "#usairforce",
+    "#hh60w",
+    "#jollygreen",
+    "#helicopter",
+    "#searchandrescue",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. AIR FORCE",
+        "title": "A NEW ARRIVAL",
+        "sub": "At Joint Base Andrews, Nov. 2, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Joint Base Andrews, November 2026: a new helicopter arrives."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET THE",
+        "title": "HH-60W JOLLY GREEN II",
+        "sub": "Replacing the Vietnam-era UH-1N there • shown: California, Dec. 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the HH-60W, replacing the Vietnam-era Huey."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "AIRLIFT VS. THE HUEY",
+        "name": "Nearly 3x",
+        "fx": "Per the Air Force • shown: Joint Base Andrews, Nov. 2026",
+        "color": "#00e676",
+        "stat_pct": 75
+      },
+      "narration": "It lifts nearly three times as much, per the Air Force."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BUILT FOR",
+        "title": "COMBAT SEARCH + RESCUE",
+        "sub": "Shown: 33rd Rescue Squadron, Okinawa, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "It was built for combat search and rescue."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE MISSION",
+        "title": "BRING THEM HOME",
+        "sub": "Isolated troops, like downed pilots • shown: rescue training, Arizona, Oct. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "It rescues isolated troops, like downed pilots."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TOP SPEED",
+        "name": "176 mph",
+        "fx": "Per the Air Force • shown: California, Dec. 2025",
+        "color": "#00e5ff",
+        "stat_pct": 70
+      },
+      "narration": "Top speed: 176 miles an hour."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "RANGE",
+        "name": "About 690 mi",
+        "fx": "Per the Air Force • shown: Joint Base Andrews, Nov. 2026",
+        "color": "#00e676",
+        "stat_pct": 80
+      },
+      "narration": "Range: about 690 miles."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS GUNS",
+        "title": "MINIGUNS OR .50s",
+        "sub": "Per the Air Force • shown: weapons training, Okinawa, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Its gunners train with miniguns or fifty-cals."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALASKA",
+        "title": "REMOTE LANDINGS",
+        "sub": "210th Rescue Squadron, Alaska Air National Guard",
+        "color": "#ffe600"
+      },
+      "narration": "In Alaska, they practice remote landings."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OKINAWA • MAY 2026",
+        "title": "AT DUSK, OVER WATER",
+        "sub": "33rd Rescue Squadron, per the Air Force",
+        "color": "#00e5ff"
+      },
+      "narration": "Off Okinawa, they train over water at dusk."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SOUTH KOREA • APRIL 2025",
+        "title": "RESCUE DRILLS",
+        "sub": "Joint exercise CSARTE 25-2 at Osan",
+        "color": "#00e676"
+      },
+      "narration": "In Korea, they drill with other forces."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c5/w34c5_12.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "HELO OR TILTROTOR?",
+        "sub": "Comment HELO or TILT below",
+        "color": "#ff3b30"
+      },
+      "narration": "Helo or tiltrotor? Comment HELO or TILT?"
+    }
+  ]
+}
