@@ -13,17 +13,19 @@
     "line1": "AH-64E APACHE:",
     "line2": "DRONE COMMANDER!",
     "cta": "16 HELLFIRES + DRONE SWARM LINK!",
-    "sub": "MUM-T COCKPIT TECH • 60 FPS!",
+    "sub": "",
     "bang": "!!"
   },
-  "title": "U.S. Army AH-64E Apache Guardian: Controlling Killer Drones From the Cockpit!",
+  "title": "How Apache Pilots Fight Without Being Seen",
   "niche": "us_army_firepower",
-  "description": "The U.S. Army's AH-64E Apache Guardian isn't just an attack helicopter — its MUM-T datalink lets pilots steer armed drones ahead, launch 35 km Spike NLOS missiles, and track 128 targets in seconds! Attack helicopters (1) or Drone Swarms (2)? Comment below!\n\n#usarmy #apachehelicopter #ah64e #hellfire #militarytech #Shorts",
+  "description": "Oct. 14, 2025, Fort Drum, New York: the 10th Combat Aviation Brigade received the AH-64Ev6 Apache. Per the Army, its manned-unmanned teaming lets pilots receive drone video feeds and control unmanned aircraft, so the Apache can scout for threats from a standoff distance while staying in a covered position. The new model also has more powerful engines and composite rotor blades.\nOn Sept. 23, 2024, during Red Sands, Apaches fired Hellfire missiles at a small drone, in what the Army called the first documented footage of an Apache air-to-air engagement against a small drone.\nApache or drones? Comment APACHE or DRONES.\n\nSources: 10th Combat Aviation Brigade, \"10th Mountain's New Apaches - See, Strike, Move, and Extend\" (DVIDS news 550142, Oct. 14, 2025); DVIDS video captions 941608, 871530, 1028635, 1019898 and 1029477.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Apache scenes are from Joint Base Lewis-McChord (Aug. 2026), Fort Bliss (Oct. 2026), Yakima Training Center (Jan. 2023) and Red Sands (Sept. 2024); the drone shown is an MQ-1C Gray Eagle in Hawaii (Nov. 2026). All scenes are training or testing, not combat.\n\n#apache #ah64 #usarmy #helicopter #drones #militaryaviation #Shorts",
   "hashtags": [
+    "#apache",
+    "#ah64",
     "#usarmy",
-    "#apachehelicopter",
-    "#ah64e",
-    "#hellfire",
+    "#helicopter",
+    "#drones",
+    "#militaryaviation",
     "#Shorts"
   ],
   "format": "vertical_9x16",
@@ -33,170 +35,172 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_01.mp4",
+      "clip_offset": 3.0,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
-        "kicker": "U.S. ARMY AVIATION • 2026",
-        "title": "AH-64E APACHE: DRONE COMMANDER!",
-        "sub": "Pilots now steer scout and strike drones straight from the cockpit!",
-        "color": "#00e676"
-      },
-      "narration": "The U.S. Army's AH-64E Apache now commands killer drones straight from its cockpit."
-    },
-    {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_02.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "attachment",
-      "data": {
-        "slot": "MUM-T DATALINK",
-        "name": "Manned-Unmanned Teaming (Level 4)",
-        "fx": "Apache hides behind hills while its drone spots & lasers enemy tanks!",
-        "color": "#ffe600",
-        "stat_pct": 100
-      },
-      "narration": "Manned-unmanned teaming lets pilots hide behind ridges while drones scout ahead."
-    },
-    {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_03.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": true,
-      "overlay": "attachment",
-      "data": {
-        "slot": "LONGBOW RADAR",
-        "name": "Tracks 128 Targets in 30 Seconds!",
-        "fx": "Prioritizes the 16 deadliest air defenses and tanks automatically!",
-        "color": "#00e5ff",
-        "stat_pct": 99
-      },
-      "narration": "Its mast-mounted Longbow radar tracks one hundred twenty eight targets in seconds."
-    },
-    {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_04.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "STANDOFF PUNCH",
-        "title": "16 HELLFIRES + 35 KM SPIKE NLOS!",
-        "sub": "Strikes enemy radar batteries from way beyond MANPADS range!",
-        "color": "#ff3b30"
-      },
-      "narration": "Armed with sixteen Hellfires and Spike missiles, Apache strikes from thirty five kilometers."
-    },
-    {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_05.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "EYE-TRACKED CANNON",
-        "title": "M230 30MM FOLLOWS THE GUNNER'S EYES!",
-        "sub": "Turn your helmet left — the 625-RPM chain gun locks instantly!",
+        "kicker": "U.S. ARMY ATTACK HELICOPTER",
+        "title": "AH-64 APACHE",
+        "sub": "Shown: Joint Base Lewis-McChord, Wash., Aug. 2026",
         "color": "#ffe600"
       },
-      "narration": "Up close, a thirty millimeter chain gun aims wherever the gunner looks."
+      "narration": "October 2025, Fort Drum: the newest Apaches arrived."
     },
     {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_06.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_02.mp4",
+      "clip_offset": 0.4,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "NIGHT PREDATOR",
-        "title": "DUAL THERMAL & NIGHT-VISION EYES!",
-        "sub": "Hunts armor in pitch darkness, sandstorms, and thick smoke!",
-        "color": "#00e676"
-      },
-      "narration": "Dual thermal sensors turn pitch black nights into clear hunting grounds."
-    },
-    {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_07.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "card",
-      "data": {
-        "kicker": "SURVIVABILITY",
-        "title": "ARMORED AGAINST 23MM CANNON FIRE!",
-        "sub": "Self-sealing fuel tanks & missile jammers keep the crew alive!",
+        "kicker": "THE TRICK",
+        "title": "DRONE TEAMMATES",
+        "sub": "Manned-unmanned teaming • shown: MQ-1C Gray Eagle, Hawaii",
         "color": "#00e5ff"
       },
-      "narration": "Armored cabins, self-sealing fuel tanks, and infrared jammers protect the crew."
+      "narration": "Their trick? Teaming up with drones."
     },
     {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_08.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_03.mp4",
+      "clip_offset": 1.2,
       "framing": "clean_fill",
-      "flash": false,
+      "flash": true,
       "overlay": "card",
       "data": {
-        "kicker": "NEW ROLE IN 2026",
-        "title": "LAUNCHING AIR-LAUNCHED EFFECTS!",
-        "sub": "Apache drops loitering kamikaze drones to clear enemy air defenses!",
-        "color": "#ff3b30"
-      },
-      "narration": "Now Apaches even launch loitering drones to hunt enemy air defenses first."
-    },
-    {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_02.mp4",
-      "clip_offset": 4.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "stamp",
-      "data": {
-        "text": "TANK KILLER EVOLVED!",
+        "kicker": "IN THE COCKPIT",
+        "title": "LIVE DRONE VIDEO",
+        "sub": "Pilots can also control the drone • per the Army",
         "color": "#00e676"
       },
-      "narration": "By teaming with drones, the Apache stays lethal on modern battlefields."
+      "narration": "Pilots get drone video and can control the drone."
     },
     {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_04.mp4",
-      "clip_offset": 4.5,
-      "framing": "clean_fill",
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_08.mp4",
+      "clip_offset": 0.2,
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE DEBATE",
-        "title": "ARE ATTACK HELICOPTERS OBSOLETE?!",
-        "sub": "With 35 km missiles and drone wingmen, Guardian fights back!",
+        "kicker": "THE RESULT",
+        "title": "SCOUT FROM COVER",
+        "sub": "From a standoff distance • per the Army",
         "color": "#ffe600"
       },
-      "narration": "With thirty five kilometer missiles, attack helicopters are adapting fast."
+      "narration": "So the Apache can scout without being seen."
     },
     {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_06.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_05.mp4",
+      "clip_offset": 4.2,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "YOUR VERDICT!",
-        "title": "APACHE (1) OR DRONE SWARMS (2)?!",
-        "sub": "What owns close air support? Comment 1 or 2 below!",
-        "color": "#ff3b30"
+        "kicker": "UP CLOSE",
+        "title": "NOSE SENSORS + GUN",
+        "sub": "Shown: AH-64 Apache, JBLM, Aug. 2026",
+        "color": "#00e5ff"
       },
-      "narration": "Apache Guardian or drone swarms — who owns close air support? Comment one or two!"
+      "narration": "Its nose holds sensors and a chain gun."
     },
     {
-      "source_clip": "assets/wave26/pool_w26_d/w26d_08.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_09.mp4",
+      "clip_offset": 0.3,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PUNCH",
+        "title": "HELLFIRE MISSILES",
+        "sub": "Shown: AH-64E launch, Yakima, Wash., Jan. 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "From cover, it can fire Hellfire missiles."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_04.mp4",
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": false,
-      "overlay": "stamp",
+      "overlay": "card",
       "data": {
-        "text": "SUBSCRIBE TO US ARMY!",
+        "kicker": "THE CREW",
+        "title": "TWO PILOTS",
+        "sub": "Shown: AH-64E gunnery, Fort Bliss, Oct. 2026",
         "color": "#00e676"
       },
-      "narration": "Subscribe to US Army for daily sixty FPS aviation breakdowns!"
+      "narration": "Two pilots fly and fight together."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_06.mp4",
+      "clip_offset": 0.85,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STANDOFF",
+        "title": "STRIKE FROM A DISTANCE",
+        "sub": "Shown: Hellfire launch, Yakima, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "Hellfires let it strike from a distance."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_07.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RED SANDS • SEPT. 23, 2024",
+        "title": "HELLFIRE VS. DRONE",
+        "sub": "First documented footage of Apache vs. small drone • per Army",
+        "color": "#ff3b30"
+      },
+      "narration": "In 2024, Apaches even shot down a drone with Hellfires."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_09.mp4",
+      "clip_offset": 6.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE UPGRADE",
+        "title": "MORE POWER",
+        "sub": "Upgrades per the Army • shown: AH-64E, Yakima, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "The new model adds stronger engines and new blades."
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_03.mp4",
+      "clip_offset": 5.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "APACHE OR DRONES?",
+        "sub": "Shown: AH-64E, Fort Bliss, Oct. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Still, could drones replace it?"
+    },
+    {
+      "source_clip": "assets/fix_d/mil_d26_apache_ah64e_hellfire_2026/fix_01.mp4",
+      "clip_offset": 20.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "APACHE OR DRONES?",
+        "sub": "Comment APACHE or DRONES below",
+        "color": "#00e676"
+      },
+      "narration": "Apache or drones? Comment APACHE or DRONES?"
     }
   ]
 }
