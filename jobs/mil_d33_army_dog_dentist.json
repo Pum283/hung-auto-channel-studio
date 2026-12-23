@@ -1,0 +1,206 @@
+{
+  "id": "mil_d33_army_dog_dentist",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • WORKING DOGS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_d33_army_dog_dentist_bg.jpg",
+    "kicker": "U.S. ARMY · WORKING DOGS",
+    "line1": "ARMY DOGS GET",
+    "line2": "THEIR OWN DENTIST!",
+    "cta": "SEND THE DOG IN FIRST?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "This Army Dog Has Its Own Dentist",
+  "niche": "military",
+  "description": "Nov. 18, 2026, Wiesbaden, Germany: the Army formally opened newly renovated surgical and dental suites at the Wiesbaden Veterinary Treatment Facility. They serve military working dogs and more than 4,000 privately owned pets in the community. Before, working dogs often had to travel more than an hour for treatment, according to the clinic's veterinarian.\nArmy dogs get dental care at other bases too: on Aug. 18, 2026, soldiers of the 106th Medical Detachment cleaned and examined a military working dog's teeth at Camp Humphreys, South Korea. These dogs train to clear rooms beside soldiers, work at night with handlers using night vision, and build trust with their handlers.\nWould you send the dog in first? Comment YES or NO.\n\nSources: U.S. Army Garrison Wiesbaden, Army news story on the veterinary surgical and dental suites (army.mil article 297036, Nov. 24, 2026); DVIDS video captions 1022176, 1005817, 1000974, 996834, 994093, 1005855 and 1017909.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). No footage was filmed inside the new Wiesbaden suites; the dental scenes are from Camp Humphreys, South Korea (Aug. 2026), and the training scenes are from Fort Stewart, Georgia, and Army bases in Germany and South Korea (2026).\nThumbnail: U.S. Army photos by Staff Sgt. Brian Argamaso, 8th Army (DVIDS images 9920150 and 9920145, Aug. 18, 2026; public domain).\n\n#militaryworkingdog #k9 #usarmy #armydogs #workingdog #usmilitary #Shorts",
+  "hashtags": [
+    "#militaryworkingdog",
+    "#k9",
+    "#usarmy",
+    "#armydogs",
+    "#workingdog",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "WIESBADEN • NOV. 18, 2026",
+        "title": "A NEW DENTAL SUITE",
+        "sub": "Shown: Army dog dental exam, South Korea, Aug. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "The Army opened a new dental suite. Guess the patients."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PATIENTS",
+        "title": "MILITARY WORKING DOGS",
+        "sub": "Plus more than 4,000 local pets • per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "The patients? Military working dogs."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_01.mp4",
+      "clip_offset": 4.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE UPGRADE",
+        "title": "SURGERY + DENTAL",
+        "sub": "Took just over a year • shown: South Korea, 2026",
+        "color": "#00e676"
+      },
+      "narration": "Yes, Army dogs get their own dentist, plus surgery."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_07.mp4",
+      "clip_offset": 4.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BEFORE",
+        "title": "OVER AN HOUR AWAY",
+        "sub": "Dogs often traveled that far for treatment • per the Army",
+        "color": "#ff3b30"
+      },
+      "narration": "Before, dogs often traveled over an hour for treatment."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_08.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CAMP HUMPHREYS • AUG. 18, 2026",
+        "title": "A DENTAL CHECKUP",
+        "sub": "106th Medical Detachment • South Korea",
+        "color": "#ffe600"
+      },
+      "narration": "In South Korea, soldiers clean a working dog's teeth."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY TEETH MATTER",
+        "title": "READY TO WORK",
+        "sub": "Dental care supports readiness • per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "Healthy teeth keep a working dog ready."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_09.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE JOB",
+        "title": "CLEARING ROOMS",
+        "sub": "93rd MWD Detachment • Fort Stewart, Ga., May 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Because these dogs clear rooms beside soldiers."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_10.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT STEWART, GA.",
+        "title": "SHOOT HOUSE DRILLS",
+        "sub": "Room-clearing training with handlers",
+        "color": "#00e676"
+      },
+      "narration": "They train in shoot houses with their handlers."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_05.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GERMANY • MARCH 25, 2026",
+        "title": "NIGHT TRAINING",
+        "sub": "Handlers use night vision to clear roads",
+        "color": "#00e5ff"
+      },
+      "narration": "At night, handlers train with them under night vision."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_06.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BOND",
+        "title": "DOG + HANDLER",
+        "sub": "Socialization training • Wiesbaden, Jan. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Training builds trust between dog and handler."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CAMP WALKER, KOREA",
+        "title": "VET CLINIC DRILLS",
+        "sub": "First aid practice on a training mannequin • Aug. 2026",
+        "color": "#00e676"
+      },
+      "narration": "Army medics train alongside them, too."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d1/w33d1_09.mp4",
+      "clip_offset": 3.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TURN",
+        "title": "SEND THE DOG IN FIRST?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Would you send the dog in first? Comment YES or NO?"
+    }
+  ]
+}
