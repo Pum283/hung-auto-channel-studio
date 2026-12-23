@@ -35,9 +35,9 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave31/pool_w31_c3/w31c3_01.mp4",
-      "clip_offset": 0.5,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave31/pool_w31_c3/w31c3_01v.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
