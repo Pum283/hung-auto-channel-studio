@@ -1,0 +1,208 @@
+{
+  "id": "mil_d33_army_engineer_divers",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • DIVERS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_d33_army_engineer_divers_bg.jpg",
+    "kicker": "U.S. ARMY DIVERS · PEARL HARBOR",
+    "line1": "NEW COMMANDER,",
+    "line2": "UNDERWATER!",
+    "cta": "ARMY OR NAVY?",
+    "sub": "DEC. 8, 2017 • SCOTT POOL, PER THE ARMY",
+    "bang": "!!"
+  },
+  "title": "Army Divers Changed Commanders Underwater",
+  "niche": "military",
+  "description": "Dec. 8, 2017, Joint Base Pearl Harbor-Hickam, Hawaii: an Army dive detachment changed commanders at the bottom of Scott Pool, with its Soldiers at parade rest underwater, per the Army.\nAccording to Defense One (Dec. 18, 2026), the Army has five dive detachments, two in Hawaii and three at Fort Eustis, Virginia, and the service has hundreds of vessels. Army divers survey harbors with side-scan sonar and hydrographic surveys, and now use underwater drones; per Defense One, autonomous systems could cut a five-day survey to about two days.\nArmy divers train in salvage at Ford Island, Pearl Harbor. In July 2023, they pulled derelict fishing nets from Puget Sound near Blaine, Washington. On July 27, 2026, they trained with divers of the Panama Canal Authority in Panama.\nArmy divers or Navy divers? Comment ARMY or NAVY.\n\nSources: U.S. Army, army.mil article 198167 (Dec. 13, 2017); Defense One, \"Army's divers are putting underwater robots to work\" (Dec. 18, 2026); DVIDS video captions 571730, 1017240, 986219, 916334, 913955, 891557 and 786945.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Scott Pool, Joint Base Pearl Harbor-Hickam, Hawaii (Dec. 2017); Ford Island, Pearl Harbor (2024, 2025); Puget Sound, Washington (2023); Panama (2026); Kuwait (2021). No robots are shown.\nThumbnail: frame from U.S. Army video by Pfc. Geordan Tyquiengco, 8th Theater Sustainment Command (DVIDS video 571730, Dec. 8, 2017; public domain).\n\n#usarmy #armydivers #diving #salvage #usmilitary #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#armydivers",
+    "#diving",
+    "#salvage",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY DIVERS",
+        "title": "UNDERWATER HANDOVER",
+        "sub": "Pearl Harbor, Dec. 8, 2017 • shown: Army diver, Pearl Harbor, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Pearl Harbor, December 2017."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_09.mp4",
+      "clip_offset": 7.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AT THE BOTTOM",
+        "title": "OF A POOL",
+        "sub": "New commander took over underwater, per the Army • shown: the Dec. 8, 2017 ceremony",
+        "color": "#00e5ff"
+      },
+      "narration": "An Army unit changed commanders at the bottom of a pool."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_11.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WAIT, WHAT?",
+        "title": "THE ARMY HAS DIVERS",
+        "sub": "Not just the Navy • shown: Puget Sound, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "So why does the Army have its own divers?"
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_03.mp4",
+      "clip_offset": 6.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "DIVE DETACHMENTS",
+        "name": "Just 5",
+        "fx": "Per Defense One, Dec. 2026 • shown: Ford Island, 2024",
+        "color": "#ffe600",
+        "stat_pct": 25
+      },
+      "narration": "According to Defense One, it has just five dive detachments."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHERE THEY ARE",
+        "title": "HAWAII + VIRGINIA",
+        "sub": "2 in Hawaii, 3 at Fort Eustis, per Defense One • shown: Kuwait, 2021",
+        "color": "#00e676"
+      },
+      "narration": "Two in Hawaii, three in Virginia."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_07.mp4",
+      "clip_offset": 3.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ARMY-RUN VESSELS",
+        "name": "Hundreds",
+        "fx": "Per Defense One • shown: Army divers, Panama, 2026",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "The reason: the Army has hundreds of its own vessels."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THEIR JOB",
+        "title": "SURVEY THE HARBORS",
+        "sub": "Sonar maps for ship planners, per Defense One • shown: Puget Sound, 2023",
+        "color": "#00e676"
+      },
+      "narration": "They survey the harbors those ships need."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_04.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SALVAGE DRILLS",
+        "title": "PEARL HARBOR",
+        "sub": "Shown: Ford Island salvage rodeo, Feb. 2024",
+        "color": "#ffe600"
+      },
+      "narration": "They train in salvage, like here at Pearl Harbor."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_12.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PUGET SOUND • JULY 2023",
+        "title": "LOST FISHING NETS",
+        "sub": "Pulled from deep water, per the Army",
+        "color": "#ff3b30"
+      },
+      "narration": "In 2023, they pulled lost nets from Puget Sound."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_01.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PANAMA • JULY 27, 2026",
+        "title": "WITH CANAL DIVERS",
+        "sub": "Dive and rescue training, per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "In July 2026, they dived with Panama Canal divers."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "SURVEY TIME",
+        "name": "5 Days → 2",
+        "fx": "With robots, per Defense One • robots not shown",
+        "color": "#00e676",
+        "stat_pct": 40
+      },
+      "narration": "Robots could cut a five-day survey to two days, per Defense One."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d3/w33d3_10.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "ARMY OR NAVY DIVERS?",
+        "sub": "Comment ARMY or NAVY below",
+        "color": "#ff3b30"
+      },
+      "narration": "Army divers or Navy divers? Comment ARMY or NAVY?"
+    }
+  ]
+}
