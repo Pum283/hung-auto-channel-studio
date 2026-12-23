@@ -1,0 +1,207 @@
+{
+  "id": "mil_c36_lc130_skibird",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "AIR NATIONAL GUARD • LC-130",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_c36_lc130_skibird_bg.jpg",
+    "kicker": "AIR NATIONAL GUARD · LC-130",
+    "line1": "25-FOOT SKIS",
+    "line2": "AND WHEELS!",
+    "cta": "SKIS OR WHEELS?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Skis and Wheels: The LC-130 Skibird",
+  "niche": "military",
+  "description": "Aug. 31, 2026, Raven Camp, Greenland: an LC-130H of the New York Air National Guard's 109th Airlift Wing flew takeoffs and landings on a training flight, per DVIDS. The LC-130s are the largest aircraft in the world capable of landing on snow and ice using skis.\nThe LC-130 is designed with skis and wheels, so it can land on snow, ice or a runway, per the National Guard (July 29, 2020).\nPer the National Guard (Jan. 8, 2020), the skis are 25 feet long, weigh 3,000 pounds, and are used to land 75,800-pound LC-130 cargo airplanes on ice and snow; the wing flies missions to Greenland and Antarctica each year. In the 2025–2026 Operation Deep Freeze season, the wing flew 63 missions to Amundsen-Scott South Pole Station, transported 1,086 passengers and moved 2.6 million pounds of cargo, per DVIDS.\nSkis or wheels? Comment SKIS or WHEELS.\n\nSources: DVIDS video caption 1027198 (Aug. 31, 2026); National Guard (nationalguard.mil, Jan. 8, 2020, 25-foot-long skis; July 29, 2020, skis and wheels); DVIDS news 560615 (March 2026, Operation Deep Freeze 2025–2026).\nFootage: Air National Guard and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Raven Camp, Greenland (Aug. 2026); near Cornwallis Island, Nunavut (March 2023); Greenland (2021); Alaska (Feb. 2020); Polar Camp Skiway Team training (March 2023). No Antarctica footage is shown.\n\n#lc130 #skibird #airnationalguard #airforce #usmilitary #Shorts",
+  "hashtags": [
+    "#lc130",
+    "#skibird",
+    "#airnationalguard",
+    "#airforce",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_01.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "RAVEN CAMP, GREENLAND • AUG. 31, 2026",
+        "title": "LC-130 ON SKIS",
+        "sub": "109th Airlift Wing, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "Skis and wheels: an Air Force LC-130 lands on Greenland's snow."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_02.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS NICKNAME",
+        "title": "THE SKIBIRD",
+        "sub": "Shown: Nunavut, Canada, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "Its nickname: the Skibird."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_03.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE SKIS",
+        "name": "25 ft",
+        "fx": "They weigh 3,000 lb, per the National Guard (2020) • shown: Greenland, 2021",
+        "color": "#ff3b30",
+        "stat_pct": 70
+      },
+      "narration": "The skis are 25 feet long and weigh 3,000 pounds."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_04.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RUNWAY?",
+        "title": "GROOMED SNOW",
+        "sub": "Shown: 2023",
+        "color": "#00e676"
+      },
+      "narration": "No paved runway, just a groomed snow skiway."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_05.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "A WORLD FIRST",
+        "title": "LARGEST PLANE ON SKIS",
+        "sub": "Per DVIDS • shown: Alaska, 2020",
+        "color": "#ffe600"
+      },
+      "narration": "It's the largest plane in the world that lands on snow and ice with skis."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_06.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO FLIES IT",
+        "title": "109TH AIRLIFT WING",
+        "sub": "New York Air National Guard • shown: Alaska, 2020",
+        "color": "#00e5ff"
+      },
+      "narration": "The New York Air National Guard's 109th Airlift Wing flies them,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_07.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHERE",
+        "title": "GREENLAND + ANTARCTICA",
+        "sub": "Each year, per the National Guard (2020) • shown: Alaska, 2020",
+        "color": "#ff3b30"
+      },
+      "narration": "to Greenland and Antarctica every year."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_08.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2025–26 SEASON",
+        "name": "63 missions",
+        "fx": "To the South Pole station, per DVIDS • shown: 2023",
+        "color": "#00e676",
+        "stat_pct": 80
+      },
+      "narration": "In the 2025–26 Antarctic season, they flew 63 missions to the South Pole,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "PASSENGERS",
+        "name": "1,086",
+        "fx": "2025–26 season, per DVIDS • shown: Greenland, 2026",
+        "color": "#ffe600",
+        "stat_pct": 70
+      },
+      "narration": "carried 1,086 passengers,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_10.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CARGO",
+        "name": "2.6M lb",
+        "fx": "2025–26 season, per DVIDS • shown: Nunavut, 2023",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "and moved 2.6 million pounds of cargo."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "SKIS OR WHEELS?",
+        "color": "#ff3b30"
+      },
+      "narration": "Skis or wheels: which would you trust on the ice?"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c3/w36c3_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "SKIS OR WHEELS?",
+        "sub": "Comment SKIS or WHEELS",
+        "color": "#00e676"
+      },
+      "narration": "Comment SKIS or WHEELS?"
+    }
+  ]
+}
