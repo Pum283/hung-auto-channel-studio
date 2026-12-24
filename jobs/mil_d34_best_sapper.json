@@ -48,8 +48,8 @@
       "narration": "These Army engineers are turning ponchos into rafts."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d5/w34d5_02.mp4",
-      "clip_offset": 0.3,
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_17.mp4",
+      "clip_offset": 3.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -64,7 +64,7 @@
     {
       "source_clip": "assets/wave34/pool_w34_d5/w34d5_03.mp4",
       "clip_offset": 0.3,
-      "framing": "clean_fill",
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -76,7 +76,7 @@
       "narration": "Two-soldier teams must waterproof their rucksacks fast."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d5/w34d5_04.mp4",
+      "source_clip": "assets/wave34/pool_w34_d5/w34d5_22.mp4",
       "clip_offset": 0.3,
       "framing": "clean_fill",
       "flash": false,
@@ -149,14 +149,14 @@
     },
     {
       "source_clip": "assets/wave34/pool_w34_d5/w34d5_09.mp4",
-      "clip_offset": 0.3,
-      "framing": "clean_fill",
+      "clip_offset": 2.2,
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE 2026 WINNERS",
         "title": "75TH RANGER REGIMENT",
-        "sub": "Second year in a row, per the Army • shown: Fort Bliss, Dec. 2026",
+        "sub": "Per the Army • shown: Fort Bliss, Dec. 2026",
         "color": "#00e5ff"
       },
       "narration": "The 75th Ranger Regiment won for a second straight year."
