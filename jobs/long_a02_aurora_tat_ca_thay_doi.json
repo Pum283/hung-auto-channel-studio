@@ -24,6 +24,8 @@
     {
       "title": "K416 mạnh lên hay yếu đi?",
       "card": false,
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch1.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "stat",
@@ -85,6 +87,8 @@
     },
     {
       "title": "Aurora mang gì về?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch2.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "clip",
@@ -252,6 +256,8 @@
     },
     {
       "title": "Năm viên đạn mới khác nhau chỗ nào?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch3.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -399,6 +405,8 @@
     },
     {
       "title": "Súng nào mạnh lên ở Chiến Dịch?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch4.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -800,6 +808,8 @@
     },
     {
       "title": "Súng nào bị cắt?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch5.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -941,6 +951,8 @@
     },
     {
       "title": "Đặc vụ nào đổi số?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch6.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -1161,6 +1173,8 @@
     },
     {
       "title": "Polaris và Chiến Dịch có gì mới?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch7.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -1457,6 +1471,8 @@
     },
     {
       "title": "Lịch sự kiện tới cuối tháng 1",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch8.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "timeline",
@@ -1509,6 +1525,8 @@
     },
     {
       "title": "Vậy khẩu của bạn có bị đổi số?",
+      "nen": "assets/long_nen_chuong/long_a02/long_a02_ch9.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -1722,6 +1740,7 @@
     "Bản vá S12 Aurora (Garena, áp dụng 10/11/2026)",
     "tự tính từ bản vá S12: sát thương × hệ số theo tầm (31 × 0,85 → 32 × 0,7)",
     "Garena: S12 (10/11); cập nhật 12/11, 20/11, 26/11, 03/12, 10/12, 18/12, 23/12/2026",
+    "Delta Force (Garena / Proxima Beta)",
     "Bản vá S12 Aurora (Garena, áp dụng 10/11/2026) • Ảnh: Garena",
     "Bản vá S12 Aurora (Garena, áp dụng 10/11/2026); Cập nhật 18/12/2026 (Garena) • Ảnh: Garena",
     "Bản vá S12 Aurora (Garena, áp dụng 10/11/2026); Cập nhật 18/12/2026 (Garena)",
@@ -1754,5 +1773,6 @@
     "note": "Thumbnail 24/12 (sửa theo Quản lý): nền dựng sẵn = K416 (Official Wiki) trên tranh bản vá S12 (Garena), có in sẵn chip xanh '0–27 M 31 → 32' và chip đỏ '40–54 M 26,35 → 22,4' (xem _bg.source.json). line1 dùng dấu cách không ngắt (\\u00a0) để giữ một dòng; text_scale 1.1 để chữ không chạm súng. Số trên bìa đều có trong mô tả."
   },
   "sample": false,
+  "can_giua": true,
   "description": "Mùa Aurora (S12) đổi gì? Những thay đổi lớn ở Chiến Dịch, Chiến Trường, đặc vụ và Polaris, từ bản vá S12 và 7 bản cập nhật (10/11–24/12/2026; đổi số nhiều nhất ở bản 10/12). Video không nói chế độ Kích Nổ.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\n- K416 (bản vá S12): sát thương 31 → 32; mốc giảm 27/54 m (×0,85/×0,7) → 27/40 m (×0,9/×0,7). Mỗi viên theo tầm do kênh TỰ TÍNH (sát thương × hệ số): 0–27 m 31 → 32; 27–40 m 26,35 → 28,8; 40–54 m 26,35 → 22,4; trên 54 m 21,7 → 22,4. GameWith 22/12 vẫn ghi 31.\n- Mới: Martelo, Brakkesh 2.0, Zenith Port, AN-94 (5.45×39), AZ3 Supercritical (Khó, cấp 30, vốn vào tối thiểu 600.000 Tekniq Alloy, tới cuối tháng 1).\n- Đạn: .300BLK TIV (cấp 4), TTV (cấp 5) ×0,95/×1, nổ; 5.56 CINDER cấp 4 ×1/×1, cháy, giật hơn; 9×19 7N30 cấp 5 ×0,9/×0,85, giật hơn; 5.45 SPALL cấp 4 ×1/×1, địch sửa giáp lâu hơn.\n- Mạnh lên: AR-57 xuyên giáp 31 → 32; AUG băng 45 thao tác −8 → −5; MCX LT tiếng súng 500 → 350 m, nòng Fierce bụng ×0,9 → ×1. Bản 10/12: PSG-1 cò chính xác ổn định −8 → −4; SVCH băng mở rộng 20 → 25; RM277 chính xác 44 → 50; mũ DICH-1 (cấp 5) nghe +40% → +50%.\n- Yếu đi: AKM nòng Performance mốc giảm 42/74 m → 30/45 m (tự tính, gốc 40 theo GameWith: 30–42 m 40 → 34, 45–74 m 34 → 28); Thompson khung Advanced nấc 1 ×0,85 → ×0,8.\n- Chiến Trường: Thompson đầu ×1,9 → ×1,6; cung Compound 30 → 16 mũi; CINDER cháy mỗi 1 s → 1,5 s, cộng dồn 5 → 4.\n- Đặc vụ: N-Two bình băng 10 → 7 s, vùng 4 → 7 máu mỗi 0,5 s, hồi chiêu 55 → 45 s, lựu choáng 45 → 40 s; Rover: Clover nghe tiếng động, đạn cấp 6+ ×2 lên Clover; Nox: 1 Nox chiêu 25 s, đội 2–3 Nox 15 s. Bản 10/12: Martelo nhảy đập 4 → 6 m, góc lao 90° → 120°, Guerreira dưới 80 máu; Toxik Dragonfly 5 → 6,5 m; N-Two lựu băng ngòi 1,5 → 1,3 s, đóng băng tan chậm hơn (10 → 7 mỗi giây).\n- Polaris: xe Desmoulins theo cấp đạn 0–1 ×0,2 → ×0,9; 2 ×0,5 → ×1; 3 ×0,9 → ×1; 4 ×1 → ×1,1; 5 ×1,2; 6 ×1,4 → ×2; 7 ×2 → ×3. Tầm điều khiển 150 → 120 m; xe bom 15 → 10 s; sốc điện 60 → 20. Polaris đóng cuối tháng 1.\n- Chiến Dịch: cấp 30 AZ3 Supercritical, 33 Trung Tâm Lặn, 35 Kế Hoạch Nạp Đạn; hạng Chroma; Đỏ có 3 món (Plasma Cutter, Neutron Detector, Queen Piece 1×2 ô), Vàng 1 món, Tím 1 món. Thành tựu Chuột Thiên Tài: đồ đỏ từ 24 ô.\n- Lịch: 03/01 hết loạt sự kiện đông; 09/01 hết Silent Beginning; cuối tháng 1 Polaris đóng, hết AZ3.\n- 9 khẩu đổi số ở Chiến Dịch: K416, AR-57, MCX LT, AUG, SVCH, RM277, PSG-1, AKM, Thompson.\n\nKhẩu bạn hay cầm mạnh lên hay yếu đi?\n[[CHAPTERS]]\n\nNguồn: Garena, bản vá S12 (GWPGVY); cập nhật 10/12 (EJ4VP3), 18/12 (S9D5WV), 23/12 (KVBPQE); GameWith 22/12/2026.\nẢnh: Garena / Proxima Beta; ảnh súng: Delta Force Official Wiki.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Ảnh: Garena / Proxima Beta | garena_news_GWPGVY | https://deltaforce.garena.com/en/news/announcement/GWPGVY\n- Ảnh: Garena / Proxima Beta | garena_news_S9D5WV | https://deltaforce.garena.com/en/news/announcement/S9D5WV\n- Ảnh súng: Delta Force Official Wiki | df_wiki:18010000013 | https://www.playdeltaforce.com/act/officialwiki/en/#/weapon/all/18010000013\n- Số liệu: cập nhật 12/11, 20/11, 26/11, 03/12, 10/12, 18/12, 23/12/2026; Cập nhật 10/12/2026 (Garena) (PSG-1, SVCH, RM277; SVCH và RM277 áp dụng mọi chế độ); Bản vá S12 Aurora (Garena, áp dụng 10/11/2026) • Ảnh: Delta Force Official Wiki; tự tính từ bản vá S12: 31 × (1 / 0,85 / 0,7) → 32 × (1 / 0,9 / 0,7); GameWith Chiến Dịch, cập nhật 22/12/2026 vẫn ghi 31; Cập nhật 10/12/2026 (Garena) (CINDER); Bản vá S12 Aurora (Garena, áp dụng 10/11/2026) (Chiến Dịch; Cập nhật 10/12/2026 (Garena) (Martelo, Toxik, ngòi lựu băng: mọi chế độ; Bản vá S12 Aurora (Garena, áp dụng 10/11/2026) (hệ số sát thương lên giáp xe Phương Tiện Điều Khiển Thần Kinh); Bản vá S12 Aurora (Garena, áp dụng 10/11/2026) (mục Operations); Cập nhật 10/12/2026 (Garena) (Queen Piece); thành tựu: đồ đỏ từ thùng chưa mở, rút thành công; số K416, AKM tự tính từ bản vá S12 (gốc AKM 40: GameWith); đếm từ Bản vá S12 Aurora (Garena, áp dụng 10/11/2026) và Cập nhật 10/12/2026 (Garena)"
 }
