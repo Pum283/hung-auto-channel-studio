@@ -121,14 +121,14 @@
     },
     {
       "source_clip": "assets/wave34/pool_w34_c4/w34c4_07.mp4",
-      "clip_offset": 0.5,
+      "clip_offset": 5.7,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
         "slot": "CREW",
         "name": "Up to 1,200",
-        "fx": "Navy medical & communications personnel, per the Navy • shown: Mercy drills, 2021",
+        "fx": "Navy personnel, per the Navy • shown: Mercy, 2021",
         "color": "#ff3b30",
         "stat_pct": 90
       },
