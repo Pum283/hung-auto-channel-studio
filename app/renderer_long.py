@@ -142,9 +142,39 @@ def plan_segments(scenes: list[dict], segment_sec: float = DEFAULT_SEGMENT_SEC) 
 
 # ---------------------------------------------------------------- giọng đọc + phụ đề
 TTS_WAITS = (3, 8, 15, 30, 45, 60)     # giây nghỉ giữa các lần thử edge-tts (chập chờn 23/12: lỗi 3 lần liền trong 30 s)
+# Giọng nạp sẵn đi cùng job lên cloud (Quản lý 24/12): assets/tts_long/<id>/tts_<khóa>.mp3 + tts_<khóa>.json; json ghi TÊN
+# tệp mp3, đường dẫn tính theo vị trí json. Bài tiếng Việt trên GitHub Actions CHỈ dùng giọng nạp sẵn (thiếu → dừng).
+TTS_SEED_DIR = "assets/tts_long"
+TTS_SEED_ONLY_LANGS = ("vi",)
 
 
-def _tts(text: str, voice: str, rate: str, cache: Path) -> dict:
+def tts_key(text: str, voice: str, rate: str) -> str:
+    return hashlib.sha1(f"{voice}|{rate}|{text}".encode("utf-8")).hexdigest()[:16]
+
+
+def tts_seed_dir(vid: str) -> Path:
+    return _root() / TTS_SEED_DIR / vid
+
+
+def _seed_tts(key: str, seed: Path | None) -> dict | None:
+    """Câu nạp sẵn trong thư mục seed; None = không có hoặc không dùng được (không phải edge-tts / không phải mp3)."""
+    if seed is None:
+        return None
+    meta = seed / f"tts_{key}.json"
+    if not meta.is_file():
+        return None
+    try:
+        d = json.loads(meta.read_text(encoding="utf-8"))
+        dur = float(d.get("duration") or 0)
+    except (OSError, ValueError, TypeError):
+        return None
+    mp3 = seed / Path(str(d.get("audio") or "").replace("\\", "/")).name
+    if d.get("engine") != "edge" or mp3.suffix.lower() != ".mp3" or not mp3.is_file() or dur <= 0.05:
+        return None
+    return {**d, "audio": str(mp3), "duration": dur}
+
+
+def _tts(text: str, voice: str, rate: str, cache: Path, seed: Path | None = None, seed_only: bool = False) -> dict:
     """edge-tts, lưu đệm theo nội dung để dựng lại không đọc lại. KHÔNG BAO GIỜ đọc bằng giọng SAPI của Windows
     (app.audio.synthesize_speech tự chuyển sang SAPI khi edge-tts lỗi 5 lần — sai giọng mà không ai biết, Biên kịch báo
     23/12): gọi thẳng edge-tts, thử lại 7 lần với thời gian nghỉ tăng dần (~2,7 phút), vẫn lỗi thì DỪNG dựng và báo."""
@@ -153,12 +183,18 @@ def _tts(text: str, voice: str, rate: str, cache: Path) -> dict:
 
     from app.audio import _synthesize_edge_async, probe_duration_ffmpeg
 
-    key = hashlib.sha1(f"{voice}|{rate}|{text}".encode("utf-8")).hexdigest()[:16]
+    key = tts_key(text, voice, rate)
     meta = cache / f"tts_{key}.json"
     if meta.exists():
         d = json.loads(meta.read_text(encoding="utf-8"))
         if Path(d["audio"]).exists() and Path(d["audio"]).suffix.lower() == ".mp3" and d.get("engine") == "edge":
             return d
+    sd = _seed_tts(key, seed)
+    if sd is not None:
+        return sd
+    if seed_only:
+        raise RuntimeError(f"thiếu giọng nạp sẵn {TTS_SEED_DIR}/<id>/tts_{key}.json — bài này không tự đọc trên cloud, "
+                           f"dừng dựng; câu: {text[:60]!r}")
     cache.mkdir(parents=True, exist_ok=True)
     mp3 = cache / f"tts_{key}.mp3"
     err: Exception | None = None
@@ -715,6 +751,11 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
     cache = out_dir / f"_work_{vid}" / "tts"
     voice = job.get("voice") or ""
     rate = job.get("rate") or DEFAULT_RATE
+    import os
+
+    seed = tts_seed_dir(vid)
+    seed = seed if seed.is_dir() else None
+    seed_only = str(job.get("language") or "") in TTS_SEED_ONLY_LANGS and os.environ.get("GITHUB_ACTIONS") == "true"
     ofps = int(overlay_fps or job.get("overlay_fps") or FPS)
     sfx = ensure_default_audio_assets()
 
@@ -729,7 +770,7 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
             if not draft:
                 raise ValueError(f"cảnh {idx}: THIẾU clip — chỉ dựng được ở bản nháp (--draft)")
             s = {**s, "missing": True}
-        tts = _tts(s["narration"], voice, rate, cache) if str(s.get("narration") or "").strip() else None
+        tts = _tts(s["narration"], voice, rate, cache, seed, seed_only) if str(s.get("narration") or "").strip() else None
         dur = float(s.get("dur") or 0) or max(MIN_DUR.get(s["type"], 3.0),
                                               LEAD + (tts["duration"] if tts else 0.0) + TAIL)
         if s["type"] in DIAGRAM_TYPES and not s.get("dur"):     # sơ đồ vẽ: chờ nét cuối vẽ xong + 0,5 s
