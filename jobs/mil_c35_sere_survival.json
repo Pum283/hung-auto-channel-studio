@@ -1,0 +1,205 @@
+{
+  "id": "mil_c35_sere_survival",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. AIR FORCE • SERE",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave35/posters/mil_c35_sere_survival_bg.jpg",
+    "kicker": "U.S. AIR FORCE · SERE",
+    "line1": "SURVIVE. EVADE.",
+    "line2": "ESCAPE!",
+    "cta": "TRAINING OR BEACON?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "How Air Force Crews Train to Evade Capture",
+  "niche": "military",
+  "description": "Jan. 27–30, 2026, Northern California: Survival, Evasion, Resistance and Escape (SERE) specialists from the 60th Air Mobility Wing at Travis Air Force Base led airmen of the 22nd Combat Air Base Squadron through four days of classroom and field training, per DVIDS.\nPer the Air Force, SERE specialists train aircrew and personnel to survive in any environment, evade capture, resist exploitation and escape if necessary. SERE specialist students complete 11 phases of training over about five months to earn the sage beret; phase one includes building shelters and a fire circle. Water survival training covers underwater aircraft egress and life rafts; on Jan. 10, 2025, aircrew in Pittsburgh trained on both, per DVIDS.\nTraining or beacon? Comment TRAINING or BEACON.\n\nSources: DVIDS video captions 999190 (Jan. 27–30, 2026), 968196 (June 2025), 935334 (July 2024), 992793 (Jan. 10, 2025), 1023951 (Nov. 4, 2023), 931619 (July 23, 2024), 937370 (Sept. 8, 2024) and 771015 (Aug. 2020).\nFootage: U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Northern California (Jan. 2026); Little Rock Air Force Base, Ark. (June 2025); Fairchild Air Force Base, Wash. (July 2024); Pittsburgh, Pa. (Jan. 2025); Offutt Air Force Base, Neb. (Nov. 2023); Misawa Air Base, Japan (July 2024); Grissom Air Reserve Base, Ind. (Sept. 2024); Alaska (Aug. 2020).\n\n#sere #airforce #survival #usaf #usmilitary #Shorts",
+  "hashtags": [
+    "#sere",
+    "#airforce",
+    "#survival",
+    "#usaf",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_02.mp4",
+      "clip_offset": 8.4,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "AIR FORCE SURVIVAL TRAINING",
+        "title": "INTO THE RAFT",
+        "sub": "shown: Pittsburgh, Pa., Jan. 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Airmen haul themselves onto a life raft in survival training."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_13.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "N. CALIFORNIA • JAN. 27–30, 2026",
+        "title": "SERE TRAINING",
+        "sub": "Travis SERE team trains 22nd CABS airmen, per DVIDS",
+        "color": "#00e5ff"
+      },
+      "narration": "It's called SERE; in January, a Travis team ran it in California."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_03.mp4",
+      "clip_offset": 2.95,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TEACHERS",
+        "title": "SERE SPECIALISTS",
+        "sub": "Per the Air Force • shown: Little Rock AFB, Ark., 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "SERE specialists teach aircrews to survive anywhere,"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_04.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THEY TEACH",
+        "title": "EVADE • RESIST • ESCAPE",
+        "sub": "Shown: Offutt AFB, Neb., 2023",
+        "color": "#00e676"
+      },
+      "narration": "evade capture, resist if caught, and escape."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_05.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "TO BECOME ONE",
+        "name": "11 phases",
+        "fx": "Per the Air Force • shown: Fairchild AFB, Wash., 2024",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "To become one, students pass 11 phases,"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "HOW LONG",
+        "name": "~5 months",
+        "fx": "Per the Air Force (2024) • shown: Alaska, 2020",
+        "color": "#ffe600",
+        "stat_pct": 70
+      },
+      "narration": "over about five months, per the Air Force."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REWARD",
+        "title": "THE SAGE BERET",
+        "sub": "Per the Air Force • shown: SERE instructor, Grissom ARB, Ind., 2024",
+        "color": "#ff3b30"
+      },
+      "narration": "Their reward: the sage beret."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_10.mp4",
+      "clip_offset": 0.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHASE ONE",
+        "title": "SHELTER + FIRE",
+        "sub": "Per the Air Force • shown: Misawa AB, Japan, 2024",
+        "color": "#00e676"
+      },
+      "narration": "Phase one: build a shelter and a fire circle."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_01.mp4",
+      "clip_offset": 6.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TRAVIS COURSE",
+        "title": "4 DAYS",
+        "sub": "Classroom + field, per DVIDS • shown: Northern California, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "The Travis course: four days."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_02.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IN THE WATER",
+        "title": "UNDERWATER ESCAPE",
+        "sub": "Underwater aircraft egress, per DVIDS • shown: Pittsburgh, Pa., 2025",
+        "color": "#ffe600"
+      },
+      "narration": "They also learn to escape an aircraft underwater."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_03.mp4",
+      "clip_offset": 0.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "TRAINING OR BEACON?",
+        "color": "#ff3b30"
+      },
+      "narration": "Tough training, or just carry a rescue beacon?"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c9/w35c9_06.mp4",
+      "clip_offset": 4.2,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "TRAINING OR BEACON?",
+        "sub": "Comment TRAINING or BEACON",
+        "color": "#00e676"
+      },
+      "narration": "Which saves crews? Comment TRAINING or BEACON?"
+    }
+  ]
+}
