@@ -35,7 +35,21 @@ jobs:
         seg: ${{ fromJson(inputs.segments) }}
     steps:
       - name: Checkout Studio Repository
+        # 24/12: repo ~9,2 GB (assets/ chiếm gần hết) → checkout đủ mất 5–9 phút MỖI đoạn (run 51612279124).
+        # Lấy thưa: chỉ tệp gốc + app/ jobs/ config/ scripts/ .github/, blob tải khi cần; assets lấy theo job ở bước sau.
+        timeout-minutes: 8
         uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            /.github/
+            /app/
+            /config/
+            /jobs/
+            /scripts/
 
       - name: Kiểm đầu vào
         id: meta
@@ -48,6 +62,110 @@ jobs:
           [ -f "$JOB" ] || { echo "chưa có $JOB trên repo"; exit 1; }
           ID=$(python3 -c "import json,sys,re; i=json.load(open(sys.argv[1],encoding='utf-8'))['id']; assert re.fullmatch(r'long_[A-Za-z0-9_]+', i), i; print(i)" "$JOB")
           echo "id=$ID" >> "$GITHUB_OUTPUT"
+
+      - name: Lấy tệp đoạn ${{ matrix.seg }} cần (clip, ảnh nền, giọng nạp sẵn) + kiểm đủ
+        timeout-minutes: 12
+        env:
+          JOB: ${{ inputs.job_file }}
+          SEG: ${{ matrix.seg }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          cat > "$RUNNER_TEMP/tep_job.py" <<'PY'
+          # Tệp dữ liệu một đoạn (hoặc bước ghép) của job video ngang cần trên GitHub — tính bằng chính app/renderer_long
+          # (flatten, plan_segments, _seed_tts) nên khớp đúng cái renderer sẽ đọc. Chỉ dùng thư viện chuẩn (chạy trước pip).
+          #   list  <job> <đoạn|ghep>  → mẫu sparse-checkout (không-cone) cho assets cần, mỗi dòng một mẫu
+          #   check <job> <đoạn|ghep>  → kiểm đủ tệp; thiếu thì in tên từng tệp và thoát 1
+          import json, os, re, sys
+          sys.path.insert(0, os.getcwd())
+          from app import renderer_long as R
+
+          mode, jp, seg = sys.argv[1], sys.argv[2], sys.argv[3]
+          job = json.load(open(jp, encoding="utf-8"))
+          vid = str(job["id"])
+          files, dirs, seeds, bad = [], [], [], []
+
+          def rel(p, what):
+              p = str(p or "").strip().replace("\\", "/")
+              if not p:
+                  return None
+              if p.startswith("/") or re.match(r"^[A-Za-z]:", p) or ".." in p.split("/") or "\n" in p:
+                  bad.append(f"{what}: đường dẫn không hợp lệ {p!r}")
+                  return None
+              return p.lstrip("./") if p.startswith("./") else p
+
+          if seg == "ghep":
+              b = rel(job.get("bgm") or f"assets/bgm/{R.DEFAULT_BGM}", "nhạc nền")
+              if b:
+                  files.append(("nhạc nền", b))
+          else:
+              scenes = R.flatten(job)
+              segs = R.plan_segments(scenes, float(job.get("segment_sec") or R.DEFAULT_SEGMENT_SEC))
+              k = int(seg)
+              if not 0 <= k < len(segs):
+                  sys.exit(f"đoạn {k} không có (job có {len(segs)} đoạn)")
+              voice, rate = job.get("voice") or "", job.get("rate") or R.DEFAULT_RATE
+              for i in segs[k]:
+                  s = scenes[i]
+                  if s["type"] == "clip" and not s.get("missing"):
+                      c = rel(s.get("source_clip"), f"cảnh {i} clip")
+                      if c:
+                          files.append((f"cảnh {i} clip", c))
+                  if s["type"] in ("map", "geo"):
+                      b = rel((s.get("data") or {}).get("bg"), f"cảnh {i} ảnh nền")
+                      if b:
+                          files.append((f"cảnh {i} ảnh nền", b))
+                  if str(s.get("narration") or "").strip():
+                      seeds.append((i, R.tts_key(s["narration"], voice, rate), s["narration"]))
+              if seeds:
+                  dirs.append(f"{R.TTS_SEED_DIR}/{vid}")
+
+          def esc(p):
+              p = re.sub(r"([\\*?\[])", r"\\\1", p)
+              return p[:-1] + "\\ " if p.endswith(" ") else p
+
+          if mode == "list":
+              if bad:
+                  sys.exit("\n".join(bad))
+              for _, f in dict.fromkeys(files):
+                  print("/" + esc(f))
+              for d in dict.fromkeys(dirs):
+                  print("/" + esc(d) + "/")
+              sys.exit(0)
+
+          miss = list(bad)
+          for what, f in dict.fromkeys(files):
+              if not os.path.isfile(f):
+                  miss.append(f"{what}: thiếu {f}")
+          need_seed = str(job.get("language") or "") in R.TTS_SEED_ONLY_LANGS
+          sd = R.tts_seed_dir(vid)
+          ok_seed = 0
+          for i, key, text in seeds:
+              if R._seed_tts(key, sd if sd.is_dir() else None) is not None:
+                  ok_seed += 1
+              elif need_seed:
+                  miss.append(f"cảnh {i} giọng: thiếu {R.TTS_SEED_DIR}/{vid}/tts_{key}.json/.mp3 (câu: {text[:50]!r})")
+          uniq = len(dict.fromkeys(f for _, f in files))
+          print(f"{vid} {'bước ghép' if seg == 'ghep' else 'đoạn ' + seg}: {uniq} tệp dữ liệu, giọng nạp sẵn {ok_seed}/{len(seeds)} câu"
+                + (" (bắt buộc)" if need_seed else ""))
+          if miss:
+              for m in miss:
+                  print(f"::error::{m}")
+              print(f"THIẾU {len(miss)} tệp — dừng trước khi cài đặt/dựng")
+              sys.exit(1)
+          print("ĐỦ mọi tệp")
+          PY
+          python3 "$RUNNER_TEMP/tep_job.py" list "$JOB" "$SEG" > "$RUNNER_TEMP/mau.txt"
+          echo "mẫu tệp cần:"; cat "$RUNNER_TEMP/mau.txt"
+          ok=0
+          for i in 1 2 3; do
+            if timeout -k 10 300 git sparse-checkout add --stdin < "$RUNNER_TEMP/mau.txt"; then ok=1; break; fi
+            echo "::warning::lấy tệp lượt $i hỏng hoặc quá 300 s — thử lại"
+            rm -f .git/index.lock
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::không lấy được tệp sau 3 lượt"; exit 1; }
+          du -sh assets 2>/dev/null || true
+          python3 "$RUNNER_TEMP/tep_job.py" check "$JOB" "$SEG"
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -104,7 +222,21 @@ jobs:
       contents: write
     steps:
       - name: Checkout Studio Repository
+        # 24/12: repo ~9,2 GB (assets/ chiếm gần hết) → checkout đủ mất 5–9 phút MỖI đoạn (run 51612279124).
+        # Lấy thưa: chỉ tệp gốc + app/ jobs/ config/ scripts/ .github/, blob tải khi cần; assets lấy theo job ở bước sau.
+        timeout-minutes: 8
         uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            /.github/
+            /app/
+            /config/
+            /jobs/
+            /scripts/
 
       - name: Kiểm đầu vào
         id: meta
@@ -118,6 +250,25 @@ jobs:
           [[ "$NAME" =~ ^long_[A-Za-z0-9_]+$ ]] || { echo "name không hợp lệ: $NAME"; exit 1; }
           echo "id=$ID" >> "$GITHUB_OUTPUT"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
+
+      - name: Lấy nhạc nền + kiểm đủ
+        timeout-minutes: 8
+        env:
+          JOB: ${{ inputs.job_file }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          B=$(python3 -c "import json,sys; sys.path.insert(0,'.'); from app import renderer_long as R; j=json.load(open(sys.argv[1],encoding='utf-8')); print(str(j.get('bgm') or 'assets/bgm/'+R.DEFAULT_BGM).replace(chr(92),'/'))" "$JOB")
+          [[ "$B" =~ ^[A-Za-z0-9_./-]+$ && "$B" != *..* && "$B" != /* ]] || { echo "::error::nhạc nền không hợp lệ: $B"; exit 1; }
+          ok=0
+          for i in 1 2 3; do
+            if printf '/%s\n' "$B" | timeout -k 10 300 git sparse-checkout add --stdin; then ok=1; break; fi
+            echo "::warning::lấy nhạc nền lượt $i hỏng hoặc quá 300 s — thử lại"
+            rm -f .git/index.lock
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "::error::không lấy được nhạc nền sau 3 lượt"; exit 1; }
+          [ -f "$B" ] || { echo "::error::thiếu nhạc nền $B"; exit 1; }
+          echo "ĐỦ: $B ($(stat -c %s "$B") byte)"
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
