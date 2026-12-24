@@ -18,7 +18,7 @@
   },
   "title": "How a Navy Jet Listens for Submarines",
   "niche": "military",
-  "description": "July 7, 2026, Naval Air Station Whidbey Island, Wash.: sailors of Patrol Squadron 40 (VP-40) ran preflight checks on a P-8A Poseidon and took off, per DVIDS.\nThe P-8A hunts submarines. Per a 2021 story on DVIDS (VP-1 at Northern Edge 2021), a P-8 crew is nine sailors, and its main capability is dropping sonobuoys. Used passively, a sonobuoy picks up sound and sends it up to the aircraft; an active sonobuoy sends out a ping that bounces off the contact and comes back. Two acoustic operators detect, classify and track subsurface contacts. The P-8 can deploy Mark 54 torpedoes and launch AGM-84 Harpoon anti-ship missiles with a range of more than 67 nautical miles, carried in a weapons bay, on four wing pylons and on two centerline pylons.\nJets or subs? Comment JETS or SUBS.\n\nSources: DVIDS news 396256 (Pacific Air Forces, May 12, 2021); DVIDS video captions 1014988 (July 7, 2026), 962846 (May 12, 2025), 809931 (Aug. 12, 2021), 985606 and 985607 (Oct. 2025) and 910649 (Jan. 15, 2024).\nFootage: U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: NAS Whidbey Island, Wash. (July 2026); off Iceland (May 2025); Kinston, N.C. (Aug. 2021); NAS Sigonella, Italy (Jan. 2024 and Oct. 2025).\n\n#navy #p8poseidon #antisubmarine #usmilitary #Shorts",
+  "description": "July 7, 2026, Naval Air Station Whidbey Island, Wash.: sailors of Patrol Squadron 40 (VP-40) ran preflight checks on a P-8A Poseidon and took off, per DVIDS.\nThe P-8A hunts submarines. Per a 2021 story on DVIDS (VP-1 at Northern Edge 2021), a P-8 crew is nine sailors, and its main capability is dropping sonobuoys. Used passively, a sonobuoy picks up sound and sends it up to the aircraft; an active sonobuoy sends out a ping that bounces off the contact and comes back. Two acoustic operators detect, classify and track subsurface contacts. The P-8 can deploy Mark 54 torpedoes and launch AGM-84 Harpoon anti-ship missiles with a range of more than 67 nautical miles, carried in a weapons bay, on four wing pylons and on two centerline pylons.\nJets or subs? Comment JETS or SUBS.\n\nSources: DVIDS news 396256 (Pacific Air Forces, May 12, 2021); DVIDS video captions 1014988 (July 7, 2026), 962846 (May 12, 2025), 809931 (Aug. 12, 2021), 985606 and 985607 (Oct. 2025) and 910649 (Jan. 15, 2024).\nFootage: U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: NAS Whidbey Island, Wash. (July 2026); VP-46 on the ground and aboard a P-8A off Iceland (May 2025); Kinston, N.C. (Aug. 2021); NAS Sigonella, Italy (Jan. 2024 and Oct. 2025).\n\n#navy #p8poseidon #antisubmarine #usmilitary #Shorts",
   "hashtags": [
     "#navy",
     "#p8poseidon",
@@ -47,15 +47,15 @@
       "narration": "A Navy sub hunter takes off. Whidbey Island, July 2026."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c8/w34c8_02.mp4",
-      "clip_offset": 0.3,
-      "framing": "clean_fill",
+      "source_clip": "assets/wave34/pool_w34_c8/w34c8_14.mp4",
+      "clip_offset": 0.2,
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "MEET THE",
         "title": "P-8A POSEIDON",
-        "sub": "Crew of nine, per DVIDS (2021) • shown: VP-46, off Iceland, 2025",
+        "sub": "Crew of nine, per DVIDS (2021) • shown: VP-46, 2025",
         "color": "#00e5ff"
       },
       "narration": "The P-8A Poseidon. Its crew: nine sailors."
@@ -103,7 +103,7 @@
       "narration": "Another kind pings, and the echo comes back."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c8/w34c8_06.mp4",
+      "source_clip": "assets/wave34/pool_w34_c8/w34c8_02.mp4",
       "clip_offset": 0.3,
       "framing": "clean_fill",
       "flash": false,
@@ -111,7 +111,7 @@
       "data": {
         "kicker": "INSIDE THE JET",
         "title": "2 ACOUSTIC OPERATORS",
-        "sub": "Per DVIDS (2021) • shown: VP-46 crew training, off Iceland, 2025",
+        "sub": "Per DVIDS (2021) • shown: VP-46, off Iceland, 2025",
         "color": "#00e5ff"
       },
       "narration": "Two acoustic operators track the contact."
