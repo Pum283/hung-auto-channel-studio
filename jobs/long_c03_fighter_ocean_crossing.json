@@ -1,0 +1,2116 @@
+{
+  "id": "long_c03_fighter_ocean_crossing",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c03",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Why a Fighter Jet Can't Cross an Ocean Alone",
+  "hashtags": [
+    "aerialrefueling",
+    "usairforce",
+    "f35"
+  ],
+  "description_intro": "Why can't a fighter jet cross an ocean on its own? Its tank isn't big enough. So it flies with tankers, on a mission the Air Force calls a Coronet. We follow the trip in six stages: the jet's own tank, the escort, a refueling area that moves, one jet at a time on the boom, a divert base always in reach, and the handoff between tankers.\n\nKey facts\n- F-35A: more than 1,350 miles on internal fuel, \"unlimited with aerial refueling\" (U.S. Air Force fact sheet, current as of April 2014).\n- A Coronet is a mission in which a tanker refuels and escorts fighters as they deploy between bases, so the fighters don't have to land at various locations for fuel (157th Air Refueling Wing, 2009). Air Combat Command's Air Operations Squadron has planned these moves for over 30 years, with fighter units, tanker units, air traffic control and foreign nations (Air Combat Command, 2025).\n- On a Coronet, the refueling airspace moves with the group, and planes must be at precise coordinates and altitudes at the exact time (U.S. Air Force, 2010).\n- The boom, a telescoping tube, has been the Air Force standard since the 1950s and refuels one aircraft at a time (U.S. Air Force, 2015). Nearly all of a KC-135's internal fuel can be pumped through it (KC-135 fact sheet). Coronet fighters must top off several times (U.S. Air Force, 2010).\n- Sept. 2020: two tankers completed 16 refuelings for five F/A-18s (National Guard, 2020). That's about 3 per jet (our math: 16 ÷ 5).\n- Fighters must always have enough fuel to reach a predetermined divert base; maintenance, mission requirements and weather affect which bases are available (U.S. Air Force, 2010).\n- Nov. 2009: a 157th Air Refueling Wing KC-135 refueled six F-22s twice, off New Jersey and a few hundred miles out to sea, then headed home; two other wings, the 121st (Ohio) and the 305th (New Jersey), continued the refueling to Morón, Spain (157th ARW, 2009). On one F-22 trip, a tanker crew stopped overnight in Iceland to refuel and rest (U.S. Air Force, 2010).\n- April 2017: tankers from four bases offloaded more than 400,000 pounds of fuel on a \"tanker bridge\" from the U.S. to Europe, and C-17s and C-5s moved equipment and people (USAFE, 2017).\n- June 17–22, 2023: four Marine F-35Cs of VMFA-314 flew from MCAS Miramar, California, to RAAF Base Williamtown, Australia, about 7,800 miles with four stopovers. KC-135s of the 171st (Pennsylvania) and 108th (New Jersey) Air Refueling Wings refueled them; Marine KC-130Js of VMGR-352 carried cargo and people (3rd Marine Aircraft Wing, 2023).\n\nWhich of the six stages surprised you most? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- USAF fact sheet, F-35A: https://www.af.mil/About-Us/Fact-Sheets/Display/Article/478441/f-35a-lightning-ii/\n- USAF fact sheet, KC-135: https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1529736/kc-135-stratotanker/\n- U.S. Air Force, Coronet missions (2010): https://www.af.mil/News/Article-Display/Article/115966/coronet-mission-helps-fighters-cross-atlantic-other-long-distances/\n- U.S. Air Force, refueling boom (2015): https://www.af.mil/News/Article-Display/Article/622714/\n- 157th Air Refueling Wing (2009): https://www.157arw.ang.af.mil/News/Article/446681/157th-arw-supports-f-22-fighter-jets-on-first-coronet-east-flight\n- National Guard (2020): https://www.nationalguard.mil/News/Article/2348001/pease-airmen-first-to-execute-coronets-with-kc-46a-pegasus/\n- Air Combat Command (2025): https://www.acc.af.mil/News/Article-Display/Article/4353937/\n- USAFE (2017): https://www.usafe.af.mil/News/Article-Display/Article/1153203/\n- 3rd Marine Aircraft Wing (2023): https://www.3rdmaw.marines.mil/Media-Room/Stories/News-Article-Display/Article/3437752/\n\nFootage: U.S. Air Force and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Some scenes show other aircraft or other trips, labeled \"Shown\" on screen. Maps and diagrams are illustrations, not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Why can't a fighter cross alone?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_01.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35C (VMFA-314) under a Pennsylvania Guard KC-135 · Pacific, June 2023 · DVIDS 887839",
+          "narration": "Four Marine F-35Cs had to fly from California to Australia.",
+          "source": {
+            "id": "dvids:887839",
+            "url": "https://www.dvidshub.net/video/887839",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_01.mp4 = DVIDS 887839 giây 61.0–66.52, offset 0.3. Hình: F-35C ngay dưới cần KC-135 (chữ PA ANG trên cánh cần), máy bay có ngay từ khung đầu, cần đang chuyển động. Dàn ý cũ: Dàn ý: 60–65 s, đoạn liền tới 82.88 s. F-35C nằm ngay dưới cần (chữ \"PA ANG\" trên cánh cần), thấy máy bay ngay khung đầu, cần đang chuyển động. Y136, D0."
+        },
+        {
+          "type": "geo",
+          "narration": "That's about 7,800 miles, with four stops on the way. And no fighter carries that much fuel.",
+          "data": {
+            "title": "HOW DO THEY GET THERE?",
+            "kicker": "MIRAMAR → WILLIAMTOWN, JUNE 2023",
+            "source": "3rd Marine Aircraft Wing, 2023",
+            "base": "none",
+            "places": [
+              {
+                "name": "Miramar",
+                "sub": "California",
+                "x": 14,
+                "y": 26,
+                "kind": "base",
+                "pos": "up"
+              },
+              {
+                "name": "Williamtown",
+                "sub": "Australia",
+                "x": 84,
+                "y": 74,
+                "kind": "base",
+                "pos": "down"
+              }
+            ],
+            "links": [
+              {
+                "from": "Miramar",
+                "to": "Williamtown",
+                "label": "≈7,800 miles · 4 stopovers",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "7,800"
+              }
+            ],
+            "note": "Illustrative, not to scale · stopovers not shown"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_02.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: F-35As crossing the Atlantic · June 2016 · DVIDS 476384",
+          "narration": "So how did they get there? Why can't a fighter jet cross an ocean alone?",
+          "source": {
+            "id": "dvids:476384",
+            "url": "https://www.dvidshub.net/video/476384",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_02.mp4 = DVIDS 476384 giây 47.5–52.42, offset 0.3. Hình: Hai F-35A trên biển mây, góc rộng. Tấm chữ giới thiệu ở 0–4 s nằm ngoài cửa sổ.. Dàn ý cũ: Dàn ý: 47.5–51.5 s, đoạn liền tới 56.76 s. Hai F-35A trên biển mây, góc rộng. Tấm chữ giới thiệu ở 0–4 s nằm ngoài cửa sổ. Y161, D1."
+        }
+      ]
+    },
+    {
+      "title": "How far can a fighter fly on its own fuel?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Let's follow the trip in six stages. Stage one: the jet's own tank.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "STAGE 1 OF 6",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+            "focus": 1
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_03.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35A taxiing · RAF Lakenheath, England, April 2022 · DVIDS 840342",
+          "narration": "Take the Air Force's F-35A. Its official fact sheet lists how far it flies on its own fuel.",
+          "source": {
+            "id": "dvids:840342",
+            "url": "https://www.dvidshub.net/video/840342",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_03.mp4 = DVIDS 840342 giây 51.44–58.33, offset 0.3. Hình: F-35A đỗ trên sân, một người và tổ mặt đất đứng cạnh. Dàn ý cũ: Dàn ý: 51.5–57 s, đoạn liền tới 58.48 s. F-35A lăn bánh, tổ mặt đất đứng cạnh (4K). Y100, D13."
+        },
+        {
+          "type": "geo",
+          "narration": "More than 1,350 miles on internal fuel, per that 2014 fact sheet. That's far out over the Atlantic, but well short of Europe.",
+          "data": {
+            "title": "ON INTERNAL FUEL",
+            "kicker": "F-35A RANGE",
+            "source": "USAF fact sheet, F-35A, 2014",
+            "base": "none",
+            "places": [
+              {
+                "name": "U.S. East Coast",
+                "x": 20,
+                "y": 52,
+                "kind": "base",
+                "pos": "down"
+              },
+              {
+                "name": "Europe",
+                "x": 88,
+                "y": 42,
+                "kind": "dot",
+                "pos": "up",
+                "cue": "Europe"
+              }
+            ],
+            "rings": [
+              {
+                "at": "U.S. East Coast",
+                "r": 46,
+                "label": "More than 1,350 miles",
+                "note": "F-35A on internal fuel",
+                "tone": "accent",
+                "cue": "1,350"
+              }
+            ],
+            "note": "Illustration, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_04.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: F-35As arriving in England · RAF Lakenheath, Dec. 2021 · DVIDS 825776",
+          "narration": "But the same fact sheet adds four more words: unlimited with aerial refueling.",
+          "source": {
+            "id": "dvids:825776",
+            "url": "https://www.dvidshub.net/video/825776",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_04.mp4 = DVIDS 825776 giây 0.0–5.38, offset 0.05. Hình: Bốn F-35A bay đội hình trên trời mây trắng, rồi bay dần ra khỏi khung. Dàn ý cũ: Dàn ý: 0.5–6.5 s, đoạn liền tới 8.48 s. Bốn F-35A bay đội hình khi vừa tới. Y197, D0.",
+          "caption": {
+            "text": "Unlimited",
+            "sub": "with aerial refueling",
+            "source": "USAF fact sheet, F-35A, 2014",
+            "cue": "unlimited"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "On its own fuel, the line ends somewhere past 1,350 miles. With a tanker, it keeps going.",
+          "data": {
+            "title": "ON ITS OWN, OR WITH A TANKER",
+            "kicker": "F-35A, PER THE AIR FORCE",
+            "source": "USAF fact sheet, F-35A, 2014",
+            "nodes": [
+              {
+                "id": "j1",
+                "kind": "aircraft",
+                "label": "On its own",
+                "x": 8,
+                "y": 32,
+                "size": 90,
+                "pos": "up"
+              },
+              {
+                "id": "tk",
+                "kind": "aircraft",
+                "label": "Tanker",
+                "x": 10,
+                "y": 62,
+                "size": 90,
+                "pos": "up",
+                "cue": "tanker"
+              },
+              {
+                "id": "j2",
+                "kind": "aircraft",
+                "label": "",
+                "x": 17,
+                "y": 72,
+                "size": 70
+              }
+            ],
+            "paths": [
+              {
+                "from": "j1",
+                "to": [
+                  46,
+                  32
+                ],
+                "shape": "straight",
+                "tone": "grey",
+                "label": "More than 1,350 miles",
+                "cue": "own fuel",
+                "dash": true,
+                "arrow": false
+              },
+              {
+                "from": "j2",
+                "to": [
+                  96,
+                  72
+                ],
+                "shape": "straight",
+                "tone": "accent",
+                "label": "Unlimited",
+                "cue": "keeps going",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_05.mp4",
+          "clip_offset": 0.3,
+          "label": "A-10 on the boom · over the Pacific, Feb. 2023 · DVIDS 875108",
+          "narration": "A New Hampshire Air Guard captain put it this way: a fighter's gas tank is so small, it can't get from A to B without landing or refueling midair.",
+          "source": {
+            "id": "dvids:875108",
+            "url": "https://www.dvidshub.net/video/875108",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_05.mp4 = DVIDS 875108 giây 1.0–9.9, offset 0.3. Hình: A-10 trên cần, bên dưới đảo và rạn san hô. Lời dài hơn cửa sổ dàn ý: QA nới trong đoạn liền 0–24,99.. Dàn ý cũ: Dàn ý: 1–7 s, đoạn liền tới 24.99 s. A-10 trên cần, bên dưới đảo và rạn san hô. Lời dài hơn cửa sổ dàn ý: QA nới trong đoạn liền 0–24,99. Y143, D5.",
+          "caption": {
+            "text": "\"A small gas tank\"",
+            "sub": "Capt. Josh Stewart, N.H. Air National Guard",
+            "source": "National Guard, 2020",
+            "cue": "small"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_06.mp4",
+          "clip_offset": 0.3,
+          "label": "F-16 beside a KC-46 · Pacific, June 2025 · DVIDS 966625",
+          "narration": "So on its own, a fighter only goes so far. To cross an ocean, it needs company.",
+          "source": {
+            "id": "dvids:966625",
+            "url": "https://www.dvidshub.net/video/966625",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_06.mp4 = DVIDS 966625 giây 34.8–40.82, offset 0.3. Hình: F-16 bay sát cánh KC-46, thấy mép cánh tanker (4K).. Dàn ý cũ: Dàn ý: 34.8–41 s, đoạn liền tới 41.64 s. F-16 bay sát cánh KC-46, thấy mép cánh tanker (4K). Y165, D0."
+        }
+      ]
+    },
+    {
+      "title": "What is a Coronet?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Stage two: the escort. The Air Force calls these trips Coronets.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "STAGE 2 OF 6",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+            "focus": 2
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_07.mp4",
+          "clip_offset": 0.3,
+          "label": "KC-135, 92nd and 141st Air Refueling Wings · March 2023 · DVIDS 877556",
+          "narration": "A Coronet is a mission where a tanker refuels and escorts fighters as they move between bases.",
+          "source": {
+            "id": "dvids:877556",
+            "url": "https://www.dvidshub.net/video/877556",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_07.mp4 = DVIDS 877556 giây 61.4–67.69, offset 0.3. Hình: Mũi KC-135 trên sân đỗ. Clip là chuyến Coronet cho F/A-18 của VMFA-312.. Dàn ý cũ: Dàn ý: 61.4–67.9 s, đoạn liền tới 68.67 s. Mũi KC-135 trên sân đỗ. Clip là chuyến Coronet cho F/A-18 của VMFA-312. Y97, D8.",
+          "caption": {
+            "text": "Coronet",
+            "sub": "a tanker refuels and escorts fighters",
+            "source": "157th Air Refueling Wing, 2009",
+            "cue": "Coronet"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "The tanker refuels them along the way, so the fighters don't have to land at several bases just to get fuel.",
+          "data": {
+            "title": "TWO WAYS TO MOVE FIGHTERS",
+            "kicker": "WITHOUT A TANKER · WITH A CORONET",
+            "source": "157th Air Refueling Wing, 2009",
+            "nodes": [
+              {
+                "id": "a1",
+                "kind": "base",
+                "label": "Without a tanker",
+                "x": 8,
+                "y": 30,
+                "size": 70,
+                "pos": "up"
+              },
+              {
+                "id": "a2",
+                "kind": "base",
+                "label": "",
+                "x": 38,
+                "y": 30,
+                "size": 70
+              },
+              {
+                "id": "a3",
+                "kind": "base",
+                "label": "",
+                "x": 68,
+                "y": 30,
+                "size": 70
+              },
+              {
+                "id": "a4",
+                "kind": "base",
+                "label": "",
+                "x": 94,
+                "y": 30,
+                "size": 70
+              },
+              {
+                "id": "tk",
+                "kind": "aircraft",
+                "label": "Coronet",
+                "x": 26,
+                "y": 66,
+                "sub": "tanker + fighters",
+                "size": 90,
+                "pos": "up",
+                "cue": "along the way"
+              },
+              {
+                "id": "ft",
+                "kind": "aircraft",
+                "label": "",
+                "x": 33,
+                "y": 76,
+                "size": 60
+              }
+            ],
+            "paths": [
+              {
+                "from": "a1",
+                "to": "a2",
+                "shape": "arc",
+                "tone": "grey",
+                "label": "Land for fuel",
+                "cue": "land",
+                "dash": true,
+                "lift": 14
+              },
+              {
+                "from": "a2",
+                "to": "a3",
+                "shape": "arc",
+                "tone": "grey",
+                "dash": true,
+                "lift": 14
+              },
+              {
+                "from": "a3",
+                "to": "a4",
+                "shape": "arc",
+                "tone": "grey",
+                "dash": true,
+                "lift": 14
+              },
+              {
+                "from": [
+                  8,
+                  72
+                ],
+                "to": [
+                  96,
+                  72
+                ],
+                "shape": "straight",
+                "tone": "accent",
+                "label": "Refueled en route",
+                "cue": "refuels",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_08.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35A off a KC-135's wingtip · Sept. 2025 · DVIDS 983383",
+          "narration": "Airmen even have a word for it: the fighters get \"dragged\" across, escorted and refueled all the way.",
+          "source": {
+            "id": "dvids:983383",
+            "url": "https://www.dvidshub.net/video/983383",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_08.mp4 = DVIDS 983383 giây 5.0–12.03, offset 0.3. Hình: F-35A bay sát đầu cánh KC-135, nhìn từ trong tanker ra (4K).. Dàn ý cũ: Dàn ý: 5–11 s, đoạn liền tới 14.91 s. F-35A bay sát đầu cánh KC-135, nhìn từ trong tanker ra (4K). Y83, D3."
+        },
+        {
+          "type": "flight",
+          "narration": "The planners: Air Combat Command's Air Operations Squadron. They coordinate fighter units, tanker units, air traffic control and foreign nations.",
+          "data": {
+            "title": "WHO PLANS A CORONET",
+            "kicker": "PLANNING FIGHTER MOVES FOR OVER 30 YEARS",
+            "source": "Air Combat Command, 2025",
+            "nodes": [
+              {
+                "id": "aos",
+                "kind": "station",
+                "label": "AOS",
+                "x": 50,
+                "y": 50,
+                "sub": "Air Combat Command",
+                "size": 110,
+                "pos": "down",
+                "cue": "Operations Squadron"
+              },
+              {
+                "id": "f",
+                "kind": "aircraft",
+                "label": "Fighter units",
+                "x": 14,
+                "y": 22,
+                "size": 80,
+                "pos": "down",
+                "cue": "fighter units"
+              },
+              {
+                "id": "t",
+                "kind": "aircraft",
+                "label": "Tanker units",
+                "x": 86,
+                "y": 22,
+                "size": 80,
+                "pos": "down",
+                "cue": "tanker units"
+              },
+              {
+                "id": "atc",
+                "kind": "station",
+                "label": "Air traffic control",
+                "x": 14,
+                "y": 78,
+                "size": 80,
+                "pos": "up",
+                "cue": "air traffic"
+              },
+              {
+                "id": "fn",
+                "kind": "base",
+                "label": "Foreign nations",
+                "x": 86,
+                "y": 78,
+                "size": 80,
+                "pos": "up",
+                "cue": "foreign"
+              }
+            ],
+            "paths": [
+              {
+                "from": "aos",
+                "to": "f",
+                "shape": "straight",
+                "tone": "grey",
+                "cue": "fighter units",
+                "arrow": false
+              },
+              {
+                "from": "aos",
+                "to": "t",
+                "shape": "straight",
+                "tone": "grey",
+                "cue": "tanker units",
+                "arrow": false
+              },
+              {
+                "from": "aos",
+                "to": "atc",
+                "shape": "straight",
+                "tone": "grey",
+                "cue": "air traffic",
+                "arrow": false
+              },
+              {
+                "from": "aos",
+                "to": "fn",
+                "shape": "straight",
+                "tone": "grey",
+                "cue": "foreign",
+                "arrow": false
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_09.mp4",
+          "clip_offset": 0.3,
+          "label": "KC-10 crew · over the Atlantic, Sept. 2018 · DVIDS 632352",
+          "narration": "The goal: get fighters safely across long distances and oceans.",
+          "source": {
+            "id": "dvids:632352",
+            "url": "https://www.dvidshub.net/video/632352",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_09.mp4 = DVIDS 632352 giây 6.0–10.99, offset 0.3. Hình: Tổ lái KC-10 trong buồng lái, sau tấm chữ giới thiệu 0–4 s.. Dàn ý cũ: Dàn ý: 6–12 s, đoạn liền tới 12 s. Tổ lái KC-10 trong buồng lái, sau tấm chữ giới thiệu 0–4 s. Y67, D30. Hết đoạn liền chưa ghi trong dàn ý: QA xem lưới khung nếu cần nới."
+        },
+        {
+          "type": "geo",
+          "narration": "Each one is named for where the flight starts and ends, like the Coronet East of 2009.",
+          "data": {
+            "title": "EAST OR WEST?",
+            "kicker": "NAMED BY WHERE THE FLIGHT STARTS AND ENDS",
+            "source": "157th Air Refueling Wing, 2009",
+            "base": "us",
+            "places": [
+              {
+                "name": "U.S.",
+                "lat": 39.0,
+                "lon": -97.0,
+                "kind": "dot",
+                "pos": "down"
+              },
+              {
+                "name": "Coronet East",
+                "sub": "eastbound, 2009",
+                "lat": 37.5,
+                "lon": -69.5,
+                "kind": "aircraft",
+                "pos": "down",
+                "cue": "Coronet East"
+              },
+              {
+                "name": "Coronet West",
+                "lat": 37.0,
+                "lon": -123.0,
+                "kind": "aircraft",
+                "pos": "down"
+              }
+            ],
+            "links": [
+              {
+                "from": "U.S.",
+                "to": "Coronet East",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "Coronet East"
+              },
+              {
+                "from": "U.S.",
+                "to": "Coronet West",
+                "tone": "blue",
+                "arrow": true,
+                "cue": "starts"
+              }
+            ],
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": "Why doesn't the tanker wait in one place?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Stage three: a gas station that moves.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "STAGE 3 OF 6",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+            "focus": 3
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_10.mp4",
+          "clip_offset": 0.3,
+          "label": "KC-135 boom over the ocean · April 2025 · DVIDS 957986",
+          "narration": "On a normal refueling flight, the tanker circles in a block of sky set aside for it.",
+          "source": {
+            "id": "dvids:957986",
+            "url": "https://www.dvidshub.net/video/957986",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_10.mp4 = DVIDS 957986 giây 12.0–17.66, offset 0.3. Hình: Nhìn từ buồng đuôi: cần KC-135 trên biển, F-22 còn ở xa góc phải. Clip là một cảnh liền, không điểm cắt.. Dàn ý cũ: Dàn ý: 12–18 s, đoạn liền tới 99 s. Nhìn từ buồng đuôi: cần KC-135 trên biển, F-22 còn ở xa góc phải. Clip là một cảnh liền, không điểm cắt. Y145, D1."
+        },
+        {
+          "type": "flight",
+          "narration": "The fighters know where it is, and fly to it. On a Coronet, it's the other way around: the refueling airspace moves with the whole group.",
+          "data": {
+            "title": "TWO WAYS TO REFUEL",
+            "kicker": "STANDARD · CORONET",
+            "source": "U.S. Air Force, 2010",
+            "nodes": [
+              {
+                "id": "tk1",
+                "kind": "aircraft",
+                "label": "Standard",
+                "x": 24,
+                "y": 40,
+                "sub": "tanker circles in place",
+                "size": 90,
+                "pos": "up",
+                "cue": "know where"
+              },
+              {
+                "id": "f1",
+                "kind": "aircraft",
+                "label": "",
+                "x": 8,
+                "y": 74,
+                "size": 60
+              },
+              {
+                "id": "f2",
+                "kind": "aircraft",
+                "label": "",
+                "x": 40,
+                "y": 76,
+                "size": 60,
+                "flip": true
+              },
+              {
+                "id": "tk2",
+                "kind": "aircraft",
+                "label": "Coronet",
+                "x": 66,
+                "y": 42,
+                "sub": "airspace moves with the group",
+                "size": 90,
+                "pos": "up",
+                "cue": "other way around"
+              },
+              {
+                "id": "f3",
+                "kind": "aircraft",
+                "label": "",
+                "x": 73,
+                "y": 54,
+                "size": 60
+              }
+            ],
+            "paths": [
+              {
+                "from": "f1",
+                "to": "tk1",
+                "shape": "curve",
+                "tone": "grey",
+                "label": "Fighters fly to it",
+                "cue": "fly to it",
+                "arrow": true
+              },
+              {
+                "from": "f2",
+                "to": "tk1",
+                "shape": "curve",
+                "tone": "grey",
+                "arrow": true
+              },
+              {
+                "from": [
+                  58,
+                  50
+                ],
+                "to": [
+                  96,
+                  50
+                ],
+                "shape": "straight",
+                "tone": "accent",
+                "label": "Refueling airspace moves",
+                "cue": "moves",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_11.mp4",
+          "clip_offset": 0.3,
+          "label": "KC-10 refueling from another KC-10 · Dec. 2018 · DVIDS 647891",
+          "narration": "That takes more coordination, the Air Force says, to avoid mishaps.",
+          "source": {
+            "id": "dvids:647891",
+            "url": "https://www.dvidshub.net/video/647891",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_11.mp4 = DVIDS 647891 giây 8.0–13.09, offset 0.3. Hình: Từ buồng lái KC-10 đang nhận dầu nhìn lên KC-10 phía trên; tấm chữ giới thiệu 0–4,97 s nằm ngoài.. Dàn ý cũ: Dàn ý: 8–14 s, đoạn liền tới 60 s. Từ buồng lái KC-10 đang nhận dầu nhìn lên KC-10 phía trên; tấm chữ giới thiệu 0–4,97 s nằm ngoài. Y76, D19."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_12.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35A on the boom · over the Atlantic, June 2016 · DVIDS 476384",
+          "narration": "Every plane must be at precise coordinates and altitudes, at the exact time scheduled.",
+          "source": {
+            "id": "dvids:476384",
+            "url": "https://www.dvidshub.net/video/476384",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_12.mp4 = DVIDS 476384 giây 23.0–28.74, offset 0.3. Hình: F-35A dưới cần, nền mây trắng. Đoạn KHÁC cảnh 0.3.. Dàn ý cũ: Dàn ý: 23–29 s, đoạn liền tới 34.9 s. F-35A dưới cần, nền mây trắng. Đoạn KHÁC cảnh 0.3. Y115, D14."
+        },
+        {
+          "type": "flight",
+          "narration": "Think of it as a meeting in the sky: the right place, the right altitude and the right time.",
+          "data": {
+            "title": "THE MEETING POINT",
+            "kicker": "PRECISE COORDINATES · ALTITUDE · EXACT TIME",
+            "source": "U.S. Air Force, 2010",
+            "nodes": [
+              {
+                "id": "tk",
+                "kind": "aircraft",
+                "label": "Tanker",
+                "x": 22,
+                "y": 30,
+                "size": 90,
+                "pos": "up"
+              },
+              {
+                "id": "ft",
+                "kind": "aircraft",
+                "label": "Fighters",
+                "x": 22,
+                "y": 72,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "mp",
+                "kind": "dot",
+                "label": "Meeting point",
+                "x": 62,
+                "y": 50,
+                "sub": "position · altitude · time",
+                "size": 70,
+                "pos": "up",
+                "cue": "meeting"
+              }
+            ],
+            "paths": [
+              {
+                "from": "tk",
+                "to": "mp",
+                "shape": "curve",
+                "tone": "blue",
+                "cue": "place",
+                "arrow": true
+              },
+              {
+                "from": "ft",
+                "to": "mp",
+                "shape": "curve",
+                "tone": "accent",
+                "cue": "altitude",
+                "arrow": true
+              },
+              {
+                "from": "mp",
+                "to": [
+                  96,
+                  50
+                ],
+                "shape": "straight",
+                "tone": "grey",
+                "label": "Together from here",
+                "cue": "time",
+                "dash": true,
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_13.mp4",
+          "clip_offset": 0.3,
+          "label": "F-22 on the boom · April 2025 · DVIDS 957986",
+          "narration": "So the tanker doesn't wait in one place. It travels with the fighters.",
+          "source": {
+            "id": "dvids:957986",
+            "url": "https://www.dvidshub.net/video/957986",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_13.mp4 = DVIDS 957986 giây 75.0–79.94, offset 0.3. Hình: F-22 đã nối cần (cùng cảnh liền với cảnh 3.2, đoạn sau).. Dàn ý cũ: Dàn ý: 75–81 s, đoạn liền tới 99 s. F-22 đã nối cần (cùng cảnh liền với cảnh 3.2, đoạn sau). Y142, D1."
+        }
+      ]
+    },
+    {
+      "title": "How does the fuel get across?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Stage four: one jet at a time.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "STAGE 4 OF 6",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+            "focus": 4
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_14.mp4",
+          "clip_offset": 0.3,
+          "label": "Boom operator · KC-135, March 2023 · DVIDS 877556",
+          "narration": "In the back of a KC-135 sits the boom operator, who controls the refueling boom.",
+          "source": {
+            "id": "dvids:877556",
+            "url": "https://www.dvidshub.net/video/877556",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_14.mp4 = DVIDS 877556 giây 100.0–106.53, offset 0.3. Hình: Người điều khiển cần trong buồng đuôi, nhìn ra ô kính. Đoạn KHÁC cảnh 2.2.. Dàn ý cũ: Dàn ý: 100–106.5 s, đoạn liền tới 107.04 s. Người điều khiển cần trong buồng đuôi, nhìn ra ô kính. Đoạn KHÁC cảnh 2.2. Y64, D22."
+        },
+        {
+          "type": "flight",
+          "narration": "The boom is a telescoping tube. The operator extends it into a receptacle on the fighter. It's been the Air Force standard since the 1950s.",
+          "data": {
+            "title": "THE FLYING BOOM",
+            "kicker": "AIR FORCE STANDARD SINCE THE 1950s",
+            "source": "USAF fact sheet, KC-135; U.S. Air Force, 2015",
+            "nodes": [
+              {
+                "id": "tk",
+                "kind": "aircraft",
+                "label": "Tanker",
+                "x": 26,
+                "y": 28,
+                "sub": "boom operator in the back",
+                "size": 150,
+                "pos": "up",
+                "cue": "operator"
+              },
+              {
+                "id": "ft",
+                "kind": "aircraft",
+                "label": "Fighter",
+                "x": 64,
+                "y": 66,
+                "sub": "receptacle on top",
+                "size": 110,
+                "pos": "down",
+                "cue": "receptacle"
+              }
+            ],
+            "paths": [
+              {
+                "from": "tk",
+                "to": "ft",
+                "shape": "straight",
+                "tone": "accent",
+                "label": "Telescoping tube",
+                "cue": "telescoping",
+                "arrow": false
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_15.mp4",
+          "clip_offset": 0.3,
+          "label": "F-16 on the boom · Jan. 2026 · DVIDS 994906",
+          "narration": "Nearly all of a KC-135's own fuel can be pumped through that boom.",
+          "source": {
+            "id": "dvids:994906",
+            "url": "https://www.dvidshub.net/video/994906",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_15.mp4 = DVIDS 994906 giây 38.0–43.57, offset 0.3. Hình: F-16 trên cần, nhìn qua ô kính buồng đuôi.. Dàn ý cũ: Dàn ý: 38–44 s, đoạn liền tới 51.89 s. F-16 trên cần, nhìn qua ô kính buồng đuôi. Y126, D20.",
+          "caption": {
+            "text": "Nearly all its fuel",
+            "sub": "can go through the boom",
+            "source": "USAF fact sheet, KC-135",
+            "cue": "Nearly"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_16.mp4",
+          "clip_offset": 0.3,
+          "label": "Boom operator and F-22 · June 2024 · DVIDS 927104",
+          "narration": "But a boom can refuel only one aircraft at a time.",
+          "source": {
+            "id": "dvids:927104",
+            "url": "https://www.dvidshub.net/video/927104",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_16.mp4 = DVIDS 927104 giây 96.0–99.98, offset 0.3. Hình: Người điều khiển cần (quay lưng), qua ô kính thấy F-22.. Dàn ý cũ: Dàn ý: 96–102 s, đoạn liền tới 118.85 s. Người điều khiển cần (quay lưng), qua ô kính thấy F-22. Y52, D45: hơi tối nhưng dưới ngưỡng QA.",
+          "caption": {
+            "text": "One at a time",
+            "sub": "on the boom",
+            "source": "U.S. Air Force, 2015",
+            "cue": "one aircraft"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_17.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35A on the same boom · Jan. 2026 · DVIDS 994906",
+          "narration": "So the jets take turns. When one is full, the next one moves in.",
+          "source": {
+            "id": "dvids:994906",
+            "url": "https://www.dvidshub.net/video/994906",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_17.mp4 = DVIDS 994906 giây 77.0–82.02, offset 0.3. Hình: Chiếc tiếp theo: F-35A vào cùng cần. Cố ý cùng góc với cảnh 4.4 để thấy \"lần lượt\".. Dàn ý cũ: Dàn ý: 77–83 s, đoạn liền tới 94.84 s. Chiếc tiếp theo: F-35A vào cùng cần. Cố ý cùng góc với cảnh 4.4 để thấy \"lần lượt\". Y150, D6."
+        },
+        {
+          "type": "cycle",
+          "narration": "Wait on the wing, move in behind the boom, connect and fill up, then back out to the wing. Then the next jet.",
+          "data": {
+            "title": "TAKING TURNS ON ONE BOOM",
+            "kicker": "ONE JET ON THE BOOM AT A TIME",
+            "source": "U.S. Air Force, 2010; U.S. Air Force, 2015",
+            "note": "Illustration",
+            "axis": false,
+            "phases": [
+              {
+                "name": "Wait on the wing",
+                "value": 1,
+                "label": "WAIT",
+                "cue": "Wait"
+              },
+              {
+                "name": "Behind the boom",
+                "value": 1,
+                "label": "MOVE IN",
+                "cue": "move in"
+              },
+              {
+                "name": "Connect and fill",
+                "value": 1,
+                "label": "FILL",
+                "cue": "connect"
+              },
+              {
+                "name": "Back to the wing",
+                "value": 1,
+                "label": "OUT",
+                "cue": "back out"
+              }
+            ],
+            "repeat": 2,
+            "alternate": {
+              "on": 3,
+              "items": [
+                {
+                  "name": "Jet 1",
+                  "color": "accent"
+                },
+                {
+                  "name": "Jet 2",
+                  "color": "gold"
+                }
+              ],
+              "cue": "next jet"
+            },
+            "loop_label": "Then the next jet"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_18.mp4",
+          "clip_offset": 0.3,
+          "label": "F-22 sliding into position · June 2024 · DVIDS 927104",
+          "narration": "And Coronet fighters must top off several times during the flight, the Air Force says.",
+          "source": {
+            "id": "dvids:927104",
+            "url": "https://www.dvidshub.net/video/927104",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_18.mp4 = DVIDS 927104 giây 60.0–65.57, offset 0.3. Hình: F-22 từ xa trượt vào vị trí nối cần. Đoạn KHÁC cảnh 4.5.. Dàn ý cũ: Dàn ý: 60–66 s, đoạn liền tới 94.53 s. F-22 từ xa trượt vào vị trí nối cần. Đoạn KHÁC cảnh 4.5. Y145, D0.",
+          "caption": {
+            "text": "Several top-offs",
+            "sub": "per Coronet flight",
+            "source": "U.S. Air Force, 2010",
+            "cue": "several"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "On one Coronet in September 2020, two tankers made 16 refuelings for five F/A-18s. That's about three each.",
+          "data": {
+            "title": "16 REFUELINGS",
+            "kicker": "ONE CORONET, SEPT. 2020",
+            "source": "National Guard, 2020",
+            "nodes": [
+              {
+                "id": "t1",
+                "kind": "aircraft",
+                "label": "Tanker",
+                "x": 20,
+                "y": 28,
+                "size": 100,
+                "pos": "up",
+                "cue": "two tankers"
+              },
+              {
+                "id": "t2",
+                "kind": "aircraft",
+                "label": "Tanker",
+                "x": 20,
+                "y": 66,
+                "size": 100,
+                "pos": "down",
+                "cue": "two tankers"
+              },
+              {
+                "id": "f1",
+                "kind": "aircraft",
+                "label": "",
+                "x": 58,
+                "y": 18,
+                "size": 60,
+                "cue": "five"
+              },
+              {
+                "id": "f2",
+                "kind": "aircraft",
+                "label": "",
+                "x": 74,
+                "y": 32,
+                "size": 60,
+                "cue": "five"
+              },
+              {
+                "id": "f3",
+                "kind": "aircraft",
+                "label": "5 F/A-18s",
+                "x": 58,
+                "y": 46,
+                "size": 60,
+                "pos": "right",
+                "cue": "five"
+              },
+              {
+                "id": "f4",
+                "kind": "aircraft",
+                "label": "",
+                "x": 74,
+                "y": 60,
+                "size": 60,
+                "cue": "five"
+              },
+              {
+                "id": "f5",
+                "kind": "aircraft",
+                "label": "",
+                "x": 58,
+                "y": 74,
+                "size": 60,
+                "cue": "five"
+              }
+            ],
+            "paths": [],
+            "note": "≈3 top-offs per jet (16 ÷ 5) · Illustrative"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What if a fighter has to land mid-ocean?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Stage five: always a way down.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "STAGE 5 OF 6",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+            "focus": 5
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_19.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35A seen from a KC-135 · Sept. 2025 · DVIDS 983383",
+          "narration": "What if a fighter has a problem far out over the ocean, and has to leave the tanker?",
+          "source": {
+            "id": "dvids:983383",
+            "url": "https://www.dvidshub.net/video/983383",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_19.mp4 = DVIDS 983383 giây 24.5–29.83, offset 0.3. Hình: F-35A trên biển mây, nhìn qua cửa KC-135. Đoạn KHÁC cảnh 2.4.. Dàn ý cũ: Dàn ý: 24.5–30.5 s, đoạn liền tới 33.47 s. F-35A trên biển mây, nhìn qua cửa KC-135. Đoạn KHÁC cảnh 2.4. Y119, D6."
+        },
+        {
+          "type": "flight",
+          "narration": "The plan covers that. A fighter must always have enough fuel to reach a divert base, picked in advance.",
+          "data": {
+            "title": "ALWAYS A WAY DOWN",
+            "kicker": "PREDETERMINED DIVERT BASES",
+            "source": "U.S. Air Force, 2010",
+            "nodes": [
+              {
+                "id": "s",
+                "kind": "base",
+                "label": "Departure",
+                "x": 6,
+                "y": 46,
+                "size": 70,
+                "pos": "down"
+              },
+              {
+                "id": "e",
+                "kind": "base",
+                "label": "Arrival",
+                "x": 94,
+                "y": 46,
+                "size": 70,
+                "pos": "down"
+              },
+              {
+                "id": "d1",
+                "kind": "base",
+                "label": "Divert base",
+                "x": 30,
+                "y": 80,
+                "size": 60,
+                "pos": "down"
+              },
+              {
+                "id": "d2",
+                "kind": "base",
+                "label": "Divert base",
+                "x": 52,
+                "y": 14,
+                "size": 60,
+                "pos": "up",
+                "cue": "divert base"
+              },
+              {
+                "id": "d3",
+                "kind": "base",
+                "label": "Divert base",
+                "x": 76,
+                "y": 80,
+                "size": 60,
+                "pos": "down"
+              },
+              {
+                "id": "j",
+                "kind": "aircraft",
+                "label": "",
+                "x": 42,
+                "y": 46,
+                "size": 70
+              }
+            ],
+            "paths": [
+              {
+                "from": "s",
+                "to": "e",
+                "shape": "straight",
+                "tone": "accent",
+                "label": "Planned route",
+                "cue": "plan",
+                "arrow": true
+              },
+              {
+                "from": "j",
+                "to": "d2",
+                "shape": "straight",
+                "tone": "gold",
+                "label": "Enough fuel to get here",
+                "cue": "enough fuel",
+                "dash": true,
+                "arrow": true
+              },
+              {
+                "from": [
+                  24,
+                  46
+                ],
+                "to": "d1",
+                "shape": "straight",
+                "tone": "grey",
+                "dash": true,
+                "arrow": true
+              },
+              {
+                "from": [
+                  68,
+                  46
+                ],
+                "to": "d3",
+                "shape": "straight",
+                "tone": "grey",
+                "dash": true,
+                "arrow": true
+              }
+            ],
+            "note": "Illustration, not a real route"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_20.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: F-35B landing · May 2025 · DVIDS 962065",
+          "narration": "A safe place to land, if it ever needs one.",
+          "source": {
+            "id": "dvids:962065",
+            "url": "https://www.dvidshub.net/video/962065",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_20.mp4 = DVIDS 962065 giây 8.0–11.72, offset 0.3. Hình: F-35B hạ thẳng đứng xuống đường băng, núi phía sau. Dàn ý cũ: Dàn ý: 7–12.4 s, đoạn liền tới 12.51 s. F-35B hạ thẳng đứng xuống đường băng. Đoạn liền chỉ tới 12,51 s. Y126, D0."
+        },
+        {
+          "type": "flight",
+          "narration": "But which bases are open can change, with maintenance, the mission and the weather.",
+          "data": {
+            "title": "WHY THE PLAN CHANGES",
+            "kicker": "WHICH DIVERT BASES ARE OPEN",
+            "source": "U.S. Air Force, 2010; Air Combat Command, 2025",
+            "nodes": [
+              {
+                "id": "m",
+                "kind": "dot",
+                "label": "Maintenance",
+                "x": 12,
+                "y": 20,
+                "size": 50,
+                "pos": "right",
+                "cue": "maintenance"
+              },
+              {
+                "id": "mi",
+                "kind": "dot",
+                "label": "Mission",
+                "x": 12,
+                "y": 50,
+                "size": 50,
+                "pos": "right",
+                "cue": "mission"
+              },
+              {
+                "id": "w",
+                "kind": "dot",
+                "label": "Weather",
+                "x": 12,
+                "y": 80,
+                "size": 50,
+                "pos": "right",
+                "cue": "weather"
+              },
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Open divert bases",
+                "x": 54,
+                "y": 50,
+                "size": 90,
+                "pos": "down",
+                "cue": "open"
+              },
+              {
+                "id": "f",
+                "kind": "dot",
+                "label": "Fuel needed",
+                "x": 88,
+                "y": 50,
+                "sub": "at each point",
+                "size": 60,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "m",
+                "to": "b",
+                "shape": "curve",
+                "tone": "grey",
+                "cue": "maintenance",
+                "arrow": true
+              },
+              {
+                "from": "mi",
+                "to": "b",
+                "shape": "straight",
+                "tone": "grey",
+                "cue": "mission",
+                "arrow": true
+              },
+              {
+                "from": "w",
+                "to": "b",
+                "shape": "curve",
+                "tone": "grey",
+                "cue": "weather",
+                "arrow": true
+              },
+              {
+                "from": "b",
+                "to": "f",
+                "shape": "straight",
+                "tone": "accent",
+                "cue": "change",
+                "arrow": true
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_21.mp4",
+          "clip_offset": 0.3,
+          "label": "F-16 maintainers after arrival · Kadena, Jan. 2023 · DVIDS 870925",
+          "narration": "So the timing must be precise, to give each fighter the right fuel at key points.",
+          "source": {
+            "id": "dvids:870925",
+            "url": "https://www.dvidshub.net/video/870925",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_21.mp4 = DVIDS 870925 giây 30.4–35.82, offset 0.3. Hình: Thợ máy trên mũi F-16 ngay sau khi tới (Spangdahlem → Kadena).. Dàn ý cũ: Dàn ý: 30.4–36.4 s, đoạn liền tới 36.9 s. Thợ máy trên mũi F-16 ngay sau khi tới (Spangdahlem → Kadena). Y136, D10."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_22.mp4",
+          "clip_offset": 0.3,
+          "label": "KC-10 refueling from another KC-10 · Dec. 2018 · DVIDS 647891",
+          "narration": "Planners run those numbers ahead of time, for each refueling and each possible divert base.",
+          "source": {
+            "id": "dvids:647891",
+            "url": "https://www.dvidshub.net/video/647891",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_22.mp4 = DVIDS 647891 giây 30.0–36.19, offset 0.3. Hình: Đoạn KHÁC cảnh 3.4.. Dàn ý cũ: Dàn ý: 30–36 s, đoạn liền tới 60 s. Đoạn KHÁC cảnh 3.4. Y81, D21."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_23.mp4",
+          "clip_offset": 0.05,
+          "label": "A-10 over the Pacific, seen from a tanker · Feb. 2023 · DVIDS 875115",
+          "narration": "And they expect changes: one Guard planner says Coronets \"very seldom\" go as planned.",
+          "source": {
+            "id": "dvids:875115",
+            "url": "https://www.dvidshub.net/video/875115",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_23.mp4 = DVIDS 875115 giây 0.0–6.2, offset 0.05. Hình: A-10 bay trên mặt biển xanh ngọc, nhìn từ trên xuống; cuối cảnh A-10 ra khỏi khung bên trái. Dàn ý cũ: Dàn ý: 0.4–4.4 s, đoạn liền tới 6.93 s. A-10 trên mặt biển xanh ngọc. CHỈ dùng 0–6,93 s (từ 6,93 s clip là hình dọc viền đen). Y114, D1.",
+          "caption": {
+            "text": "\"Very seldom\"",
+            "sub": "go as planned · Maj. Wiley Semrau, N.H. Guard",
+            "source": "National Guard, 2020",
+            "cue": "very seldom"
+          }
+        }
+      ]
+    },
+    {
+      "title": "How do tankers hand fighters over?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Stage six: the handoff.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "STAGE 6 OF 6",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+            "focus": 6
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_24.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35A on the boom · July 2025 · DVIDS 971439",
+          "narration": "A tanker doesn't always go all the way. It can take the fighters to a certain point,",
+          "source": {
+            "id": "dvids:971439",
+            "url": "https://www.dvidshub.net/video/971439",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_24.mp4 = DVIDS 971439 giây 33.0–38.78, offset 0.3. Hình: F-35A nối cần, cận cảnh, nền mây sáng (4K). Tránh tay cầm cần 16–33 s (D60–65).. Dàn ý cũ: Dàn ý: 33–39 s, đoạn liền tới 47.26 s. F-35A nối cần, cận cảnh, nền mây sáng (4K). Tránh tay cầm cần 16–33 s (D60–65). Y191, D0."
+        },
+        {
+          "type": "geo",
+          "narration": "then hand them to another tanker. In November 2009, a New Hampshire tanker refueled six F-22s twice, off New Jersey and out at sea. Then it turned home, and two other wings took them on to Morón, Spain.",
+          "data": {
+            "title": "CORONET EAST, NOV. 2009",
+            "kicker": "SIX F-22s · FOUR TANKERS",
+            "source": "157th Air Refueling Wing, 2009",
+            "base": "none",
+            "places": [
+              {
+                "name": "Pease",
+                "sub": "157th ARW, N.H.",
+                "x": 20,
+                "y": 18,
+                "kind": "base",
+                "pos": "up",
+                "cue": "New Hampshire"
+              },
+              {
+                "name": "Rickenbacker",
+                "sub": "121st ARW, Ohio",
+                "x": 7,
+                "y": 34,
+                "kind": "base",
+                "pos": "up"
+              },
+              {
+                "name": "McGuire",
+                "sub": "KC-10s, N.J.",
+                "x": 13,
+                "y": 50,
+                "kind": "base",
+                "pos": "down"
+              },
+              {
+                "name": "Refuel 1",
+                "sub": "off New Jersey",
+                "x": 25,
+                "y": 62,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "New Jersey"
+              },
+              {
+                "name": "Refuel 2",
+                "sub": "a few hundred miles out",
+                "x": 42,
+                "y": 62,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "out at sea"
+              },
+              {
+                "name": "Morón",
+                "sub": "Spain",
+                "x": 90,
+                "y": 66,
+                "kind": "base",
+                "pos": "down",
+                "cue": "Morón"
+              }
+            ],
+            "links": [
+              {
+                "from": "Pease",
+                "to": "Refuel 1",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "refueled"
+              },
+              {
+                "from": "Refuel 1",
+                "to": "Refuel 2",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "out at sea"
+              },
+              {
+                "from": "Refuel 2",
+                "to": "Pease",
+                "tone": "grey",
+                "dash": true,
+                "arrow": true,
+                "label": "157th heads home",
+                "cue": "turned home"
+              },
+              {
+                "from": "Refuel 2",
+                "to": "Morón",
+                "tone": "gold",
+                "arrow": true,
+                "label": "Two other wings continue",
+                "cue": "two other wings"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_25.mp4",
+          "clip_offset": 0.15,
+          "label": "KC-135 aircrew · Scotland, Sept. 2026 · DVIDS 1024746",
+          "narration": "On one F-22 trip, the tanker crew stopped overnight in Iceland to refuel and rest.",
+          "source": {
+            "id": "dvids:1024746",
+            "url": "https://www.dvidshub.net/video/1024746",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_25.mp4 = DVIDS 1024746 giây 18.5–24.57, offset 0.15. Hình: Tổ bay KC-135 đi ra máy bay (ý \"tổ nhận ca\"). Clip quay ở Scotland, KHÔNG phải chuyến vượt biển; nhãn ghi rõ.. Dàn ý cũ: Dàn ý: 18.5–24.5 s, đoạn liền tới 24.72 s. Tổ bay KC-135 đi ra máy bay (ý \"tổ nhận ca\"). Clip quay ở Scotland, KHÔNG phải chuyến vượt biển; nhãn ghi rõ. Y136, D1."
+        },
+        {
+          "type": "geo",
+          "narration": "In April 2017, F-35As crossed the Atlantic on a \"tanker bridge\": tankers from four bases offloaded more than 400,000 pounds of fuel.",
+          "data": {
+            "title": "THE TANKER BRIDGE, APRIL 2017",
+            "kicker": "MORE THAN 400,000 LB OF FUEL",
+            "source": "USAFE, 2017",
+            "base": "none",
+            "places": [
+              {
+                "name": "United States",
+                "x": 14,
+                "y": 52,
+                "kind": "base",
+                "pos": "down"
+              },
+              {
+                "name": "Lakenheath",
+                "sub": "England",
+                "x": 86,
+                "y": 42,
+                "kind": "base",
+                "pos": "down"
+              },
+              {
+                "name": "Tankers",
+                "sub": "from 4 bases",
+                "x": 50,
+                "y": 20,
+                "kind": "aircraft",
+                "pos": "up",
+                "cue": "four bases"
+              },
+              {
+                "name": "C-17 + C-5",
+                "sub": "carried gear and people",
+                "x": 50,
+                "y": 82,
+                "kind": "aircraft",
+                "pos": "down"
+              }
+            ],
+            "links": [
+              {
+                "from": "United States",
+                "to": "Lakenheath",
+                "label": "Tanker bridge",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "tanker bridge"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_26.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: F-35A landing · RAF Lakenheath, April 2022 · DVIDS 840342",
+          "narration": "Their destination: RAF Lakenheath, England.",
+          "source": {
+            "id": "dvids:840342",
+            "url": "https://www.dvidshub.net/video/840342",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_26.mp4 = DVIDS 840342 giây 17.6–21.65, offset 0.0. Hình: F-35A hạ cánh. Đoạn KHÁC cảnh 1.2. Đoạn liền chỉ tới 21,69 s.. Dàn ý cũ: Dàn ý: 17.4–21.6 s, đoạn liền tới 21.69 s. F-35A hạ cánh. Đoạn KHÁC cảnh 1.2. Đoạn liền chỉ tới 21,69 s. Y141, D8."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_27.mp4",
+          "clip_offset": 0.3,
+          "label": "F-22 after crossing the Atlantic · RAF Lakenheath, Oct. 2018 · DVIDS 635080",
+          "narration": "So tankers work in relays, and pass the fighters along.",
+          "source": {
+            "id": "dvids:635080",
+            "url": "https://www.dvidshub.net/video/635080",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_27.mp4 = DVIDS 635080 giây 8.6–13.14, offset 0.3. Hình: F-22 lăn bánh. Loại \"Package\": QA soát chữ và logo trong đoạn này. Đoạn liền chỉ tới 13,72 s.. Dàn ý cũ: Dàn ý: 8.6–13.6 s, đoạn liền tới 13.72 s. F-22 lăn bánh. Loại \"Package\": QA soát chữ và logo trong đoạn này. Đoạn liền chỉ tới 13,72 s. Y150, D0."
+        }
+      ]
+    },
+    {
+      "title": "One real trip: 7,800 miles",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Back to those four Marine F-35Cs. They left Miramar, California, on June 17, 2023, made four stops, and reached Williamtown, Australia, on June 22.",
+          "data": {
+            "title": "FOUR MARINE F-35Cs, 2023",
+            "kicker": "≈7,800 MILES",
+            "source": "3rd Marine Aircraft Wing, 2023",
+            "items": [
+              {
+                "when": "June 17",
+                "text": "MCAS Miramar, California",
+                "cue": "June 17"
+              },
+              {
+                "when": "En route",
+                "text": "4 stopovers",
+                "cue": "four stops"
+              },
+              {
+                "when": "June 22",
+                "text": "RAAF Base Williamtown, Australia",
+                "cue": "June 22"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_28.mp4",
+          "clip_offset": 0.3,
+          "label": "F-35C (VMFA-314) refueling · Pacific, June 2023 · DVIDS 887839",
+          "narration": "Air National Guard KC-135s from Pennsylvania and New Jersey refueled them along the way.",
+          "source": {
+            "id": "dvids:887839",
+            "url": "https://www.dvidshub.net/video/887839",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_28.mp4 = DVIDS 887839 giây 106.5–113.32, offset 0.3. Hình: F-35C nạp dầu ngay trong chuyến 2023. Đoạn KHÁC cảnh 0.1.. Dàn ý cũ: Dàn ý: 106.5–112.5 s, đoạn liền tới 118.52 s. F-35C nạp dầu ngay trong chuyến 2023. Đoạn KHÁC cảnh 0.1. Y163, D1.",
+          "caption": {
+            "text": "171st + 108th ARWs",
+            "sub": "KC-135s, Pennsylvania and New Jersey",
+            "source": "3rd Marine Aircraft Wing, 2023",
+            "cue": "Pennsylvania"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_29.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: F-35A at Hickam, Hawaii, en route to Kadena · Oct. 2017 · DVIDS 563236",
+          "narration": "Stops are part of these trips, like this 2017 stop in Hawaii.",
+          "source": {
+            "id": "dvids:563236",
+            "url": "https://www.dvidshub.net/video/563236",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_29.mp4 = DVIDS 563236 giây 18.0–23.34, offset 0.3. Hình: F-35A lăn bánh ở Hickam. Chuyến KHÁC (2017); lời không nói là chuyến 2023. Đoạn liền chỉ tới 23,49 s.. Dàn ý cũ: Dàn ý: 18–23.4 s, đoạn liền tới 23.49 s. F-35A lăn bánh ở Hickam. Chuyến KHÁC (2017); lời không nói là chuyến 2023. Đoạn liền chỉ tới 23,49 s. Y162, D0."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_30.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: C-130J · Tsuiki, Japan, Oct. 2026 · DVIDS 1027720",
+          "narration": "A Marine KC-130J squadron flew the cargo and people.",
+          "source": {
+            "id": "dvids:1027720",
+            "url": "https://www.dvidshub.net/video/1027720",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_30.mp4 = DVIDS 1027720 giây 49.0–54.38, offset 0.3. Hình: C-130J lăn vào sân đỗ. KHÔNG phải KC-130J của chuyến 2023; nhãn ghi \"Shown\".. Dàn ý cũ: Dàn ý: 49–55 s, đoạn liền tới 61.56 s. C-130J lăn vào sân đỗ. KHÔNG phải KC-130J của chuyến 2023; nhãn ghi \"Shown\". Y189, D0.",
+          "caption": {
+            "text": "VMGR-352",
+            "sub": "Marine KC-130Js: cargo and people",
+            "source": "3rd Marine Aircraft Wing, 2023",
+            "cue": "KC-130J"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_31.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: four F-35Bs arriving · Iwakuni, March 2025 · DVIDS 954666",
+          "narration": "Five days, about 7,800 miles, with tankers along the way.",
+          "source": {
+            "id": "dvids:954666",
+            "url": "https://www.dvidshub.net/video/954666",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_31.mp4 = DVIDS 954666 giây 0.3–5.6, offset 0.3. Hình: Bốn F-35B bay đội hình. Đoạn liền chỉ tới 6,07 s.. Dàn ý cũ: Dàn ý: 0.3–6 s, đoạn liền tới 6.07 s. Bốn F-35B bay đội hình. Đoạn liền chỉ tới 6,07 s. Y178, D0.",
+          "caption": {
+            "text": "≈7,800 miles",
+            "sub": "June 17–22, 2023",
+            "source": "3rd Marine Aircraft Wing, 2023",
+            "cue": "7,800"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c/long_c03_fighter_ocean_crossing/fix_32.mp4",
+          "clip_offset": 0.3,
+          "label": "F-22 after an ocean crossing · Kadena, Nov. 2022 · DVIDS 863530",
+          "narration": "A fighter can cross an ocean. It just can't do it alone.",
+          "source": {
+            "id": "dvids:863530",
+            "url": "https://www.dvidshub.net/video/863530",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CẮT 2026-12-24 (Nghiên cứu): fix_32.mp4 = DVIDS 863530 giây 109.5–113.94, offset 0.3. Hình: F-22 lăn vào nhà chứa ở Kadena sau chuyến vượt biển.. Dàn ý cũ: Dàn ý: 109.5–115.5 s, đoạn liền tới 121.67 s. F-22 lăn vào nhà chứa ở Kadena sau chuyến vượt biển. Y118, D1."
+        },
+        {
+          "type": "timeline",
+          "narration": "An F-35A: more than 1,350 miles alone, unlimited with a tanker. Which of the six stages surprised you most? Tell me in the comments.",
+          "data": {
+            "title": "CROSSING AN OCEAN",
+            "kicker": "F-35A: 1,350+ MILES ALONE · UNLIMITED WITH A TANKER",
+            "items": [
+              {
+                "when": "1",
+                "text": "Its own tank"
+              },
+              {
+                "when": "2",
+                "text": "The escort"
+              },
+              {
+                "when": "3",
+                "text": "A moving gas station"
+              },
+              {
+                "when": "4",
+                "text": "One jet at a time"
+              },
+              {
+                "when": "5",
+                "text": "Always a way down"
+              },
+              {
+                "when": "6",
+                "text": "The handoff"
+              }
+            ],
+            "reveal": "all",
+            "source": "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:887839",
+      "url": "https://www.dvidshub.net/video/887839",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:476384",
+      "url": "https://www.dvidshub.net/video/476384",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:840342",
+      "url": "https://www.dvidshub.net/video/840342",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:825776",
+      "url": "https://www.dvidshub.net/video/825776",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:875108",
+      "url": "https://www.dvidshub.net/video/875108",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:966625",
+      "url": "https://www.dvidshub.net/video/966625",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:877556",
+      "url": "https://www.dvidshub.net/video/877556",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:983383",
+      "url": "https://www.dvidshub.net/video/983383",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:632352",
+      "url": "https://www.dvidshub.net/video/632352",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:957986",
+      "url": "https://www.dvidshub.net/video/957986",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:647891",
+      "url": "https://www.dvidshub.net/video/647891",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:994906",
+      "url": "https://www.dvidshub.net/video/994906",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:927104",
+      "url": "https://www.dvidshub.net/video/927104",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:962065",
+      "url": "https://www.dvidshub.net/video/962065",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:870925",
+      "url": "https://www.dvidshub.net/video/870925",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:875115",
+      "url": "https://www.dvidshub.net/video/875115",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:971439",
+      "url": "https://www.dvidshub.net/video/971439",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1024746",
+      "url": "https://www.dvidshub.net/video/1024746",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:635080",
+      "url": "https://www.dvidshub.net/video/635080",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:563236",
+      "url": "https://www.dvidshub.net/video/563236",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1027720",
+      "url": "https://www.dvidshub.net/video/1027720",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:954666",
+      "url": "https://www.dvidshub.net/video/954666",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:863530",
+      "url": "https://www.dvidshub.net/video/863530",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "3rd Marine Aircraft Wing, 2023",
+    "U.S. Air Force, 2010; 157th Air Refueling Wing, 2009",
+    "USAF fact sheet, F-35A, 2014",
+    "National Guard, 2020",
+    "157th Air Refueling Wing, 2009",
+    "Air Combat Command, 2025",
+    "U.S. Air Force, 2010",
+    "USAF fact sheet, KC-135; U.S. Air Force, 2015",
+    "USAF fact sheet, KC-135",
+    "U.S. Air Force, 2015",
+    "U.S. Air Force, 2010; U.S. Air Force, 2015",
+    "U.S. Air Force, 2010; Air Combat Command, 2025",
+    "USAFE, 2017"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_c03_fighter_ocean_crossing_A_bg.jpg",
+    "kicker": "U.S. MARINES",
+    "line1": "7,800 MI",
+    "line2": "NEVER ALONE",
+    "badge": "",
+    "text_scale": 1.25,
+    "note": "Thumbnail 24/12: bản Quản lý duyệt (mẫu A). Nền = DVIDS 887839 (VMFA-314 dưới KC-135 PA ANG, 06/2023) fix_01 @3 s; nguồn ở assets/long_thumbs/long_c03_fighter_ocean_crossing_A_bg.source.json. 7,800 miles có trong mô tả (3rd MAW, 2023)."
+  },
+  "sample": false,
+  "description": "Why can't a fighter jet cross an ocean on its own? Its tank isn't big enough. So it flies with tankers, on a mission the Air Force calls a Coronet. We follow the trip in six stages: the jet's own tank, the escort, a refueling area that moves, one jet at a time on the boom, a divert base always in reach, and the handoff between tankers.\n\nKey facts\n- F-35A: more than 1,350 miles on internal fuel, \"unlimited with aerial refueling\" (U.S. Air Force fact sheet, current as of April 2014).\n- A Coronet is a mission in which a tanker refuels and escorts fighters as they deploy between bases, so the fighters don't have to land at various locations for fuel (157th Air Refueling Wing, 2009). Air Combat Command's Air Operations Squadron has planned these moves for over 30 years, with fighter units, tanker units, air traffic control and foreign nations (Air Combat Command, 2025).\n- On a Coronet, the refueling airspace moves with the group, and planes must be at precise coordinates and altitudes at the exact time (U.S. Air Force, 2010).\n- The boom, a telescoping tube, has been the Air Force standard since the 1950s and refuels one aircraft at a time (U.S. Air Force, 2015). Nearly all of a KC-135's internal fuel can be pumped through it (KC-135 fact sheet). Coronet fighters must top off several times (U.S. Air Force, 2010).\n- Sept. 2020: two tankers completed 16 refuelings for five F/A-18s (National Guard, 2020). That's about 3 per jet (our math: 16 ÷ 5).\n- Fighters must always have enough fuel to reach a predetermined divert base; maintenance, mission requirements and weather affect which bases are available (U.S. Air Force, 2010).\n- Nov. 2009: a 157th Air Refueling Wing KC-135 refueled six F-22s twice, off New Jersey and a few hundred miles out to sea, then headed home; two other wings, the 121st (Ohio) and the 305th (New Jersey), continued the refueling to Morón, Spain (157th ARW, 2009). On one F-22 trip, a tanker crew stopped overnight in Iceland to refuel and rest (U.S. Air Force, 2010).\n- April 2017: tankers from four bases offloaded more than 400,000 pounds of fuel on a \"tanker bridge\" from the U.S. to Europe, and C-17s and C-5s moved equipment and people (USAFE, 2017).\n- June 17–22, 2023: four Marine F-35Cs of VMFA-314 flew from MCAS Miramar, California, to RAAF Base Williamtown, Australia, about 7,800 miles with four stopovers. KC-135s of the 171st (Pennsylvania) and 108th (New Jersey) Air Refueling Wings refueled them; Marine KC-130Js of VMGR-352 carried cargo and people (3rd Marine Aircraft Wing, 2023).\n\nWhich of the six stages surprised you most? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- USAF fact sheet, F-35A: https://www.af.mil/About-Us/Fact-Sheets/Display/Article/478441/f-35a-lightning-ii/\n- USAF fact sheet, KC-135: https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1529736/kc-135-stratotanker/\n- U.S. Air Force, Coronet missions (2010): https://www.af.mil/News/Article-Display/Article/115966/coronet-mission-helps-fighters-cross-atlantic-other-long-distances/\n- U.S. Air Force, refueling boom (2015): https://www.af.mil/News/Article-Display/Article/622714/\n- 157th Air Refueling Wing (2009): https://www.157arw.ang.af.mil/News/Article/446681/157th-arw-supports-f-22-fighter-jets-on-first-coronet-east-flight\n- National Guard (2020): https://www.nationalguard.mil/News/Article/2348001/pease-airmen-first-to-execute-coronets-with-kc-46a-pegasus/\n- Air Combat Command (2025): https://www.acc.af.mil/News/Article-Display/Article/4353937/\n- USAFE (2017): https://www.usafe.af.mil/News/Article-Display/Article/1153203/\n- 3rd Marine Aircraft Wing (2023): https://www.3rdmaw.marines.mil/Media-Room/Stories/News-Article-Display/Article/3437752/\n\nFootage: U.S. Air Force and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Some scenes show other aircraft or other trips, labeled \"Shown\" on screen. Maps and diagrams are illustrations, not to scale.\n\nSources & credits:\n- dvids:887839 | https://www.dvidshub.net/video/887839\n- dvids:476384 | https://www.dvidshub.net/video/476384\n- dvids:840342 | https://www.dvidshub.net/video/840342\n- dvids:825776 | https://www.dvidshub.net/video/825776\n- dvids:875108 | https://www.dvidshub.net/video/875108\n- dvids:966625 | https://www.dvidshub.net/video/966625\n- dvids:877556 | https://www.dvidshub.net/video/877556\n- dvids:983383 | https://www.dvidshub.net/video/983383\n- dvids:632352 | https://www.dvidshub.net/video/632352\n- dvids:957986 | https://www.dvidshub.net/video/957986\n- dvids:647891 | https://www.dvidshub.net/video/647891\n- dvids:994906 | https://www.dvidshub.net/video/994906\n- dvids:927104 | https://www.dvidshub.net/video/927104\n- dvids:962065 | https://www.dvidshub.net/video/962065\n- dvids:870925 | https://www.dvidshub.net/video/870925\n- dvids:875115 | https://www.dvidshub.net/video/875115\n- dvids:971439 | https://www.dvidshub.net/video/971439\n- dvids:1024746 | https://www.dvidshub.net/video/1024746\n- dvids:635080 | https://www.dvidshub.net/video/635080\n- dvids:563236 | https://www.dvidshub.net/video/563236\n- dvids:1027720 | https://www.dvidshub.net/video/1027720\n- dvids:954666 | https://www.dvidshub.net/video/954666\n- dvids:863530 | https://www.dvidshub.net/video/863530\n- Data: 3rd Marine Aircraft Wing, 2023\n- Data: U.S. Air Force, 2010; 157th Air Refueling Wing, 2009\n- Data: USAF fact sheet, F-35A, 2014\n- Data: National Guard, 2020\n- Data: 157th Air Refueling Wing, 2009\n- Data: Air Combat Command, 2025\n- Data: U.S. Air Force, 2010\n- Data: USAF fact sheet, KC-135; U.S. Air Force, 2015\n- Data: USAF fact sheet, KC-135\n- Data: U.S. Air Force, 2015\n- Data: U.S. Air Force, 2010; U.S. Air Force, 2015\n- Data: U.S. Air Force, 2010; Air Combat Command, 2025\n- Data: USAFE, 2017\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
