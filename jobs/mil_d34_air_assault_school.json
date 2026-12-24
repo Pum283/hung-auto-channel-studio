@@ -62,15 +62,15 @@
       "narration": "It's part of the Army's 10-day Air Assault School."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d6/w34d6_04.mp4",
-      "clip_offset": 0.3,
-      "framing": "fit_sharp",
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_13.mp4",
+      "clip_offset": 4.6,
+      "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE NICKNAME",
         "title": "THE 10 TOUGHEST DAYS",
-        "sub": "Per the Army • shown: graduation, Fort Campbell, Aug. 2026",
+        "sub": "Per the Army • shown: Bulgaria, 2025",
         "color": "#ff3b30"
       },
       "narration": "The Army calls them its 10 toughest days."
