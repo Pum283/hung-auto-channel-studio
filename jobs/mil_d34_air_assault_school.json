@@ -64,7 +64,7 @@
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_04.mp4",
       "clip_offset": 0.3,
-      "framing": "clean_fill",
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -119,7 +119,7 @@
     },
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_09.mp4",
-      "clip_offset": 0.5,
+      "clip_offset": 3.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -161,7 +161,7 @@
     },
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_11.mp4",
-      "clip_offset": 0.3,
+      "clip_offset": 1.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -177,7 +177,7 @@
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_05.mp4",
       "clip_offset": 1.3,
-      "framing": "clean_fill",
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
@@ -189,8 +189,8 @@
       "narration": "Those who pass earn their air assault wings."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d6/w34d6_01.mp4",
-      "clip_offset": 0.3,
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_02.mp4",
+      "clip_offset": 0.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
