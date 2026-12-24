@@ -49,7 +49,7 @@
     },
     {
       "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
-      "clip_offset": 3.5,
+      "clip_offset": 1.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -134,7 +134,7 @@
     },
     {
       "source_clip": "assets/wave36/pool_w36_c4/w36c4_05.mp4",
-      "clip_offset": 11.75,
+      "clip_offset": 7.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -177,7 +177,7 @@
     },
     {
       "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
-      "clip_offset": 7.0,
+      "clip_offset": 5.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
