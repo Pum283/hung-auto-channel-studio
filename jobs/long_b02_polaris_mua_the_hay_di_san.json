@@ -25,6 +25,8 @@
     {
       "title": "Làm Desmoulins hay săn Desmoulins?",
       "card": false,
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch1.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "stat",
@@ -74,20 +76,22 @@
     },
     {
       "title": "Tuần Tra Polaris là gì?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch2.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "clip",
           "source_clip": "assets/long_troi/long_b02/b02_polaris_tuan_tra.mp4",
           "clip_offset": 0.0,
-          "label": "Tuần Tra Polaris · ảnh Garena (15/10/2026)",
-          "narration": "Tuần Tra Polaris là gì? Đây là chế độ nhỏ trong Chiến Dịch, mở từ mười sáu tháng mười.",
+          "label": "Tuần Tra Polaris · ảnh Garena (10/12/2026)",
+          "narration": "Tuần Tra Polaris là gì? Đây là chế độ nhỏ trong Chiến Dịch.",
           "source": {
-            "id": "garena_news_NDXE4K",
-            "url": "https://deltaforce.garena.com/en/news/announcement/NDXE4K",
+            "id": "garena_news_EJ4VP3",
+            "url": "https://deltaforce.garena.com/en/news/announcement/EJ4VP3",
             "credit": "Ảnh: Garena / Proxima Beta",
             "license": "Ảnh nhúng trong bài tin chính thức Garena Delta Force; dùng theo Proxima Beta EULA Phụ lục C-1; Giám đốc duyệt tải 24/12/2026 (NGUON.md)"
           },
-          "note": "ĐÃ DỰNG 2026-12-24 (Dev web): b02_polaris_tuan_tra.mp4 = ảnh assets/df_garena_tin/20261014_polaris_2.png trôi chậm 16:9 (lia trái → phải qua cả nhóm), 12 s, 1920x1080@30, phủ kín khung, offset 0. Quản lý duyệt tờ khung 24/12. Nguồn/giấy phép: assets/long_troi/long_b02/manifest_troi.json. Nguồn cũ (đường dẫn ảnh): web.df.garena.com/03_news/news_banner/SMP/20261014_update/image2.png. Ghi chú cũ: THIẾU: ảnh tĩnh web.df.garena.com/03_news/news_banner/SMP/20261014_update/image2.png → mp4 16:9 trôi chậm (phủ kín khung, không viền mờ). 3168×1782.",
+          "note": "ĐÃ DỰNG LẠI 2026-12-24 23:26 (Dev web, Quản lý giao): b02_polaris_tuan_tra.mp4 = ảnh assets/df_garena_tin/20261210_final_call.png (cùng tranh với polaris_2, bản sạch 3840x2160; polaris_2 bỏ vì hình mờ tên người '王飞' in lặp) lia ngang trái → phải toàn nhóm, đều tốc từ khung đầu, 12 s, 1920x1080@30, phủ kín khung, offset 0; khác c2.7 (đẩy gần vào mặt). Mặt lính trái luôn ở trên vùng thẻ chữ. Bản cũ (polaris_2): _backups/2026-12-24_truoc_lam_lai_b02_polaris_tuan_tra/assets/long_troi/long_b02/b02_polaris_tuan_tra.mp4. Nguồn/giấy phép: assets/long_troi/long_b02/manifest_troi.json.",
           "caption": {
             "text": "TUẦN TRA POLARIS",
             "sub": "chế độ nhỏ trong Chiến Dịch, mở từ 16/10/2026",
@@ -238,7 +242,7 @@
           "source_clip": "assets/long_troi/long_b02/b02_final_call.mp4",
           "clip_offset": 0.0,
           "label": "Polaris Patrol: Final Call · ảnh Garena (10/12/2026)",
-          "narration": "Bài cập nhật mười tháng mười hai gọi đây là lần gọi cuối: vào làm Desmoulins trận cuối, nhận thưởng trước khi quá muộn.",
+          "narration": "Bài cập nhật mười tháng mười hai gọi đây là lần gọi cuối cho Desmoulins.",
           "source": {
             "id": "garena_news_EJ4VP3",
             "url": "https://deltaforce.garena.com/en/news/announcement/EJ4VP3",
@@ -257,6 +261,8 @@
     },
     {
       "title": "Cần gì mới được làm Desmoulins?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch3.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "stat",
@@ -411,6 +417,8 @@
     },
     {
       "title": "Một trận Desmoulins tốn bao nhiêu?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch4.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -604,6 +612,8 @@
     },
     {
       "title": "Desmoulins mạnh lên hay yếu đi?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch5.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -813,6 +823,8 @@
     },
     {
       "title": "Thẻ 250K đổi được gì?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch6.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "stat",
@@ -871,7 +883,7 @@
           "source_clip": "assets/long_troi/long_b02/b02_hop_haavk.mp4",
           "clip_offset": 0.0,
           "label": "Ảnh sự kiện Quý Bà Nhỏ Cuồng Loạn (Garena 15/10/2026)",
-          "narration": "Hai món đó là Quý Bà Nhỏ và Mô Hình Cá Mập. Ghép đủ hai món thì mang vào trận được, trong Bộ Công Cụ EDC.",
+          "narration": "Hai món đó là Quý Bà Nhỏ và Mô Hình Cá Mập.",
           "source": {
             "id": "garena_news_NDXE4K",
             "url": "https://deltaforce.garena.com/en/news/announcement/NDXE4K",
@@ -884,6 +896,17 @@
             "sub": "Quý Bà Nhỏ • Mô Hình Cá Mập • ghép đủ 2 món: để trong EDC",
             "source": "Garena 15/10/2026: Tuần Tra Polaris ra mắt • Ảnh: Garena",
             "cue": "Quý Bà Nhỏ"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Ghép đủ hai món thì mang vào trận được, trong Bộ Công Cụ EDC.",
+          "data": {
+            "kicker": "GHÉP ĐỦ 2 MÓN",
+            "big": "EDC",
+            "label": "Bộ Công Cụ EDC: để đủ Quý Bà Nhỏ + Mô Hình Cá Mập, mang vào trận được",
+            "rows": [],
+            "source": "Garena 15/10/2026: Tuần Tra Polaris ra mắt"
           }
         },
         {
@@ -943,7 +966,7 @@
           "source_clip": "assets/long_troi/long_b02/b02_phu_kien_hvk.mp4",
           "clip_offset": 0.0,
           "label": "Phụ kiện HVK · ảnh Garena (15/10/2026)",
-          "narration": "Rồi phụ kiện riêng cho M700: Chốt Chặn Khí Thuốc Nâng Cao Lốc Xoáy HVK, chế được từ giai đoạn Thợ Săn, tối đa mười cái mỗi tuần.",
+          "narration": "Rồi phụ kiện riêng cho M700: Chốt Chặn Khí Thuốc Nâng Cao Lốc Xoáy HVK.",
           "source": {
             "id": "garena_news_NDXE4K",
             "url": "https://deltaforce.garena.com/en/news/announcement/NDXE4K",
@@ -956,6 +979,17 @@
             "sub": "chế từ giai đoạn Thợ Săn • tối đa 10 mỗi tuần",
             "source": "Garena 15/10/2026: Tuần Tra Polaris ra mắt • Ảnh: Garena",
             "cue": "phụ kiện"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Chế được từ giai đoạn Thợ Săn, tối đa mười cái mỗi tuần.",
+          "data": {
+            "kicker": "PHỤ KIỆN HVK • RIÊNG M700",
+            "big": "10 CÁI / TUẦN",
+            "label": "chế được từ giai đoạn Thợ Săn",
+            "rows": [],
+            "source": "Garena 15/10/2026: Tuần Tra Polaris ra mắt"
           }
         },
         {
@@ -1046,6 +1080,8 @@
     },
     {
       "title": "Đi săn Desmoulins được gì?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch7.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -1174,6 +1210,8 @@
     },
     {
       "title": "Chuột nên làm gì trước khi Polaris đóng?",
+      "nen": "assets/long_nen_chuong/long_b02/long_b02_ch8.jpg",
+      "nen_credit": "Delta Force (Garena / Proxima Beta)",
       "scenes": [
         {
           "type": "table",
@@ -1425,8 +1463,8 @@
           "narration": "Pi tóm lại: thiếu vốn thì đi săn. Muốn skin M700 thì sang Chiến Trường. Dư vốn, muốn điểm đều thì mua thẻ.",
           "data": {
             "kicker": "PI TÓM LẠI",
-            "big": "THIẾU VỐN: ĐI SĂN",
-            "label": "muốn skin M700: Chiến Trường • dư vốn, kiếm điểm đều: mua thẻ",
+            "big": "ĐI SĂN",
+            "label": "thiếu vốn: đi săn • muốn skin M700: Chiến Trường • dư vốn, kiếm điểm đều: mua thẻ",
             "rows": [],
             "source": "ý của kênh, suy từ Garena 15/10/2026: Tuần Tra Polaris ra mắt"
           }
@@ -1447,14 +1485,14 @@
   ],
   "sources": [
     {
-      "id": "garena_news_NDXE4K",
-      "url": "https://deltaforce.garena.com/en/news/announcement/NDXE4K",
+      "id": "garena_news_EJ4VP3",
+      "url": "https://deltaforce.garena.com/en/news/announcement/EJ4VP3",
       "credit": "Ảnh: Garena / Proxima Beta",
       "license": "Ảnh nhúng trong bài tin chính thức Garena Delta Force; dùng theo Proxima Beta EULA Phụ lục C-1; Giám đốc duyệt tải 24/12/2026 (NGUON.md)"
     },
     {
-      "id": "garena_news_EJ4VP3",
-      "url": "https://deltaforce.garena.com/en/news/announcement/EJ4VP3",
+      "id": "garena_news_NDXE4K",
+      "url": "https://deltaforce.garena.com/en/news/announcement/NDXE4K",
       "credit": "Ảnh: Garena / Proxima Beta",
       "license": "Ảnh nhúng trong bài tin chính thức Garena Delta Force; dùng theo Proxima Beta EULA Phụ lục C-1; Giám đốc duyệt tải 24/12/2026 (NGUON.md)"
     }
@@ -1463,6 +1501,7 @@
     "Garena 15/10/2026: Tuần Tra Polaris ra mắt",
     "Cập nhật 10/12/2026 (Garena); Garena 15/10/2026: Tuần Tra Polaris ra mắt",
     "—",
+    "Delta Force (Garena / Proxima Beta)",
     "Garena 15/10/2026: Tuần Tra Polaris ra mắt • Ảnh: Garena",
     "Garena 15/10/2026: Tuần Tra Polaris ra mắt; Bản vá S12 Aurora (Garena, 10/11/2026); Cập nhật 10/12/2026 (Garena)",
     "Cập nhật 10/12/2026 (Garena) • Ảnh: Garena",
@@ -1490,5 +1529,6 @@
     "note": "Thumbnail 24/12 (sửa theo Quản lý): nền = key art Polaris assets/df_garena_tin/20261014_polaris_2.png (3168×1782, Garena 15/10/2026; Giám đốc duyệt tải 24/12, NGUON.md; Quản lý chọn làm nền bìa 24/12), cắt sẵn để Desmoulins sang phải (xem _bg.source.json). line1 một dòng nhờ dấu cách không ngắt (\\u00a0); text_scale 1.1 để chữ không đè người. Ghi công 'Ảnh: Delta Force (Garena / Proxima Beta)' đã có trong mô tả. Số 250K có trong mô tả."
   },
   "sample": false,
-  "description": "Tuần Tra Polaris (Polaris Patrol) đóng cửa cuối tháng 1/2027. Mỗi trận làm Desmoulins tốn một Thẻ Làm Việc của Giám Đốc An Ninh. Chuột nên mua thẻ, hay đi săn Desmoulins?\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (theo Garena)\n- Chế độ mở 16/10/2026; Trạm Không Gian Haavk (Space City) Thường, Khó; AZ3 Thường. Bài 10/12/2026 báo chế độ đóng cửa cuối tháng 1.\n- Điều kiện: cấp Chiến Dịch 33 mở Hồ Sơ Desmoulins (chọn làm 3 trong 5 nhánh); xong Hồ Sơ mới mở danh tính Desmoulins. Sĩ quan Tùy tùng (Vệ Binh Hạng Nặng, Liên Lạc Vệ Binh) mở sẵn, không tốn thẻ, đội phải có 1 Desmoulins.\n- Thẻ Làm Việc: 250.000 Xu Tekniq (250K) ở Trạm Tiếp Tế, mỗi trận Desmoulins 1 thẻ; lúc đầu mua được 4, hồi 1 suất mỗi 21 giờ, tối đa 8 suất.\n- Tự tính: 168 giờ ÷ 21 = 8 suất mỗi tuần; mua đủ 8 thẻ = 2.000.000 Xu Tekniq.\n- AZ3 Supercritical: vốn vào tối thiểu 600.000 Tekniq Alloy (bản vá S12), là đồ mang vào, không mất như thẻ.\n- Bản vá S12 (10/11/2026): tầm điều khiển xe 150 → 120 m; thời gian tồn tại của xe bom tự dò 15 → 10 s; đạn cấp 0–1 lên giáp xe ×0,2 → ×0,9; pháo sáng Liên Lạc Vệ Binh: máu 50 → 1 (dễ bị bắn rơi), phát hiện 40 → 45 m.\n- Cập nhật 10/12/2026: sốc điện khi xe bị phá 60 → 20; sát thương lựu choáng (vũ khí phụ của xe) 10 → 18; Vệ Binh Hạng Nặng ném bom 22 → 27 m/s, hồi 50 → 45 s; pháo sáng 45 → 50 m, hồi 75 → 65 s.\n- Thưởng Hạng Hiệu Suất: Hòm Phần Thưởng Desmoulins (có cơ hội ra Quý Bà Nhỏ hoặc Mô Hình Cá Mập, đồ sưu tầm đỏ giới hạn; ghép đủ 2 món để trong Bộ Công Cụ EDC); skin [M700 Sniper Rifle] – Yên Bình; Chốt Chặn Khí Thuốc Nâng Cao Lốc Xoáy HVK (riêng M700, chế từ giai đoạn Thợ Săn, tối đa 10 mỗi tuần); ảnh đại diện, sơn phun, thẻ quân nhân, cử chỉ.\n- Skin cùng tên M700 Sniper Rifle – Yên Bình còn là thưởng Thử Thách Mùa Giải của Chiến Trường Toàn Diện (thời gian sự kiện 10/11/2026 – 25/01/2027, bài mùa mới 10/11/2026), không cần Thẻ Làm Việc.\n- Điểm Hiệu Suất: Desmoulins và Sĩ quan Tùy tùng nhận theo kết quả trận và nhiệm vụ; đặc vụ G.T.I. nhận khi hạ được Tiểu Đội Desmoulins. Garena không nói G.T.I. có nhận đủ thưởng theo hạng hay không.\n- Hạ Desmoulins do người chơi điều khiển: lục Tầng Lửng, có cơ hội ra Quý Bà Nhỏ hoặc Mô Hình Cá Mập; nhặt Thẻ Mở Khóa đi thang máy điều hành tới điểm rút quân độc quyền ở vườn Trạm Không Gian Haavk.\n- Garena chỉ ghi \"có cơ hội\", không công bố tỉ lệ rơi, và chưa nói thẻ còn dùng được sau khi chế độ đóng. Lời khuyên cuối video là ý của kênh.\n\nBạn làm Desmoulins hay đi săn Desmoulins? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: Garena, \"Tuần Tra Polaris: Chế Độ Nhỏ Mới Đã Ra Mắt\" 15/10/2026 (deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-15-10-2026; bản EN deltaforce.garena.com/en/news/announcement/NDXE4K); bản vá S12 (GWPGVY); mùa mới 10/11/2026 (deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-10-11-2026; bản EN STZAUY, mục Thử Thách Mùa Giải); cập nhật 10/12/2026 (EJ4VP3).\nẢnh: Delta Force (Garena / Proxima Beta). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Ảnh: Garena / Proxima Beta | garena_news_NDXE4K | https://deltaforce.garena.com/en/news/announcement/NDXE4K\n- Ảnh: Garena / Proxima Beta | garena_news_EJ4VP3 | https://deltaforce.garena.com/en/news/announcement/EJ4VP3\n- Số liệu: Garena 15/10/2026: Tuần Tra Polaris ra mắt (thẻ chỉ dùng cho vai Desmoulins); Bản vá S12 Aurora (Garena, 10/11/2026) (Entry Value 600.000 Tekniq Alloys); Bản vá S12 Aurora (Garena, 10/11/2026) (tầm xe, xe bom, pháo sáng: máu, 40 → 45 m); Cập nhật 10/12/2026 (Garena) (còn lại, pháo sáng 45 → 50 m); Garena 15/10/2026: Tuần Tra Polaris ra mắt (chỉ khi hạ Desmoulins do người chơi điều khiển); ý của kênh, suy từ Garena 15/10/2026: Tuần Tra Polaris ra mắt"
+  "can_giua": true,
+  "description": "Tuần Tra Polaris (Polaris Patrol) đóng cửa cuối tháng 1/2027. Mỗi trận làm Desmoulins tốn một Thẻ Làm Việc của Giám Đốc An Ninh. Chuột nên mua thẻ, hay đi săn Desmoulins?\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (theo Garena)\n- Chế độ mở 16/10/2026; Trạm Không Gian Haavk (Space City) Thường, Khó; AZ3 Thường. Bài 10/12/2026 báo chế độ đóng cửa cuối tháng 1.\n- Điều kiện: cấp Chiến Dịch 33 mở Hồ Sơ Desmoulins (chọn làm 3 trong 5 nhánh); xong Hồ Sơ mới mở danh tính Desmoulins. Sĩ quan Tùy tùng (Vệ Binh Hạng Nặng, Liên Lạc Vệ Binh) mở sẵn, không tốn thẻ, đội phải có 1 Desmoulins.\n- Thẻ Làm Việc: 250.000 Xu Tekniq (250K) ở Trạm Tiếp Tế, mỗi trận Desmoulins 1 thẻ; lúc đầu mua được 4, hồi 1 suất mỗi 21 giờ, tối đa 8 suất.\n- Tự tính: 168 giờ ÷ 21 = 8 suất mỗi tuần; mua đủ 8 thẻ = 2.000.000 Xu Tekniq.\n- AZ3 Supercritical: vốn vào tối thiểu 600.000 Tekniq Alloy (bản vá S12), là đồ mang vào, không mất như thẻ.\n- Bản vá S12 (10/11/2026): tầm điều khiển xe 150 → 120 m; thời gian tồn tại của xe bom tự dò 15 → 10 s; đạn cấp 0–1 lên giáp xe ×0,2 → ×0,9; pháo sáng Liên Lạc Vệ Binh: máu 50 → 1 (dễ bị bắn rơi), phát hiện 40 → 45 m.\n- Cập nhật 10/12/2026: sốc điện khi xe bị phá 60 → 20; sát thương lựu choáng (vũ khí phụ của xe) 10 → 18; Vệ Binh Hạng Nặng ném bom 22 → 27 m/s, hồi 50 → 45 s; pháo sáng 45 → 50 m, hồi 75 → 65 s.\n- Thưởng Hạng Hiệu Suất: Hòm Phần Thưởng Desmoulins (có cơ hội ra Quý Bà Nhỏ hoặc Mô Hình Cá Mập, đồ sưu tầm đỏ giới hạn; ghép đủ 2 món để trong Bộ Công Cụ EDC); skin [M700 Sniper Rifle] – Yên Bình; Chốt Chặn Khí Thuốc Nâng Cao Lốc Xoáy HVK (riêng M700, chế từ giai đoạn Thợ Săn, tối đa 10 mỗi tuần); ảnh đại diện, sơn phun, thẻ quân nhân, cử chỉ.\n- Skin cùng tên M700 Sniper Rifle – Yên Bình còn là thưởng Thử Thách Mùa Giải của Chiến Trường Toàn Diện (thời gian sự kiện 10/11/2026 – 25/01/2027, bài mùa mới 10/11/2026), không cần Thẻ Làm Việc.\n- Điểm Hiệu Suất: Desmoulins và Sĩ quan Tùy tùng nhận theo kết quả trận và nhiệm vụ; đặc vụ G.T.I. nhận khi hạ được Tiểu Đội Desmoulins. Garena không nói G.T.I. có nhận đủ thưởng theo hạng hay không.\n- Hạ Desmoulins do người chơi điều khiển: lục Tầng Lửng, có cơ hội ra Quý Bà Nhỏ hoặc Mô Hình Cá Mập; nhặt Thẻ Mở Khóa đi thang máy điều hành tới điểm rút quân độc quyền ở vườn Trạm Không Gian Haavk.\n- Garena chỉ ghi \"có cơ hội\", không công bố tỉ lệ rơi, và chưa nói thẻ còn dùng được sau khi chế độ đóng. Lời khuyên cuối video là ý của kênh.\n\nBạn làm Desmoulins hay đi săn Desmoulins? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: Garena, \"Tuần Tra Polaris: Chế Độ Nhỏ Mới Đã Ra Mắt\" 15/10/2026 (deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-15-10-2026; bản EN deltaforce.garena.com/en/news/announcement/NDXE4K); bản vá S12 (GWPGVY); mùa mới 10/11/2026 (deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-10-11-2026; bản EN STZAUY, mục Thử Thách Mùa Giải); cập nhật 10/12/2026 (EJ4VP3).\nẢnh: Delta Force (Garena / Proxima Beta). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Ảnh: Garena / Proxima Beta | garena_news_EJ4VP3 | https://deltaforce.garena.com/en/news/announcement/EJ4VP3\n- Ảnh: Garena / Proxima Beta | garena_news_NDXE4K | https://deltaforce.garena.com/en/news/announcement/NDXE4K\n- Số liệu: Garena 15/10/2026: Tuần Tra Polaris ra mắt (thẻ chỉ dùng cho vai Desmoulins); Bản vá S12 Aurora (Garena, 10/11/2026) (Entry Value 600.000 Tekniq Alloys); Bản vá S12 Aurora (Garena, 10/11/2026) (tầm xe, xe bom, pháo sáng: máu, 40 → 45 m); Cập nhật 10/12/2026 (Garena) (còn lại, pháo sáng 45 → 50 m); Garena 15/10/2026: Tuần Tra Polaris ra mắt (chỉ khi hạ Desmoulins do người chơi điều khiển); ý của kênh, suy từ Garena 15/10/2026: Tuần Tra Polaris ra mắt"
 }
