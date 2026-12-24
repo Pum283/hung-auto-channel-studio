@@ -18,7 +18,7 @@
   },
   "title": "21 Minutes to Build an Army Kitchen",
   "niche": "military",
-  "description": "August 2026, Joint Base Lewis-McChord, Washington: culinary specialists with the 564th Quartermaster Company set up their entire field kitchen during the Philip A. Connelly competition, per the Army.\nAccording to the Army, the team was given nearly 30 minutes to set up its Mobile Kitchen Trailer and finished in 21 minutes; one trailer can prepare meals for up to 300 Soldiers at a time. Judges grade culinary skill along with tactical movement, site security, equipment maintenance, subsistence accountability and field sanitation. The 564th won at the I Corps and U.S. Army Pacific levels and advances to the Department of the Army level. The Connelly program has helped raise the standard of Soldiers' meals since 1968.\nKitchen or MRE? Comment KITCHEN or MRE.\n\nSources: DVIDS news 581746 (Dec. 17, 2026); DVIDS video captions 1021057 (Aug. 24–25, 2026), 972047 (since 1968), 926163, 1007375, 951056, 1011582, 913989 and 972048.\nFootage: U.S. Army, Army Reserve and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Joint Base Lewis-McChord, Washington (Aug. 2026); Camp Humphreys, South Korea (May 2026); Camp Shelby, Mississippi (June 2026); Encino, Texas (July 2025); Phoenix, Arizona (Feb. 2025); Fort McCoy, Wisconsin (May 2024).\n\n#fieldkitchen #usarmy #armycooks #militaryfood #soldiers #Shorts",
+  "description": "August 2026, Joint Base Lewis-McChord, Washington: culinary specialists with the 564th Quartermaster Company set up their entire field kitchen during the Philip A. Connelly competition, per the Army.\nAccording to the Army, the team was given nearly 30 minutes to set up its Mobile Kitchen Trailer and finished in 21 minutes; one trailer can prepare meals for up to 300 Soldiers at a time. Judges grade culinary skill along with tactical movement, site security, equipment maintenance, subsistence accountability and field sanitation. The 564th won at the I Corps and U.S. Army Pacific levels and advances to the Department of the Army level. The Connelly program has helped raise the standard of Soldiers' meals since 1968.\nKitchen or MRE? Comment KITCHEN or MRE.\n\nSources: DVIDS news 581746 (Dec. 17, 2026); DVIDS video captions 1021057 (Aug. 24–25, 2026), 972047 (since 1968), 926163, 1007375, 951056, 1011582, 913989 and 972048.\nFootage: U.S. Army, Army Reserve and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Camp Humphreys, South Korea (May 2026); Camp Shelby, Mississippi (June 2026); Encino, Texas (July 2025); Phoenix, Arizona (Feb. 2025); Fort McCoy, Wisconsin (May 2024).\n\n#fieldkitchen #usarmy #armycooks #militaryfood #soldiers #Shorts",
   "hashtags": [
     "#fieldkitchen",
     "#usarmy",
@@ -64,7 +64,7 @@
     {
       "source_clip": "assets/wave34/pool_w34_d4/w34d4_03.mp4",
       "clip_offset": 0.3,
-      "framing": "clean_fill",
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "attachment",
       "data": {
@@ -77,15 +77,15 @@
       "narration": "One trailer can cook for up to 300 soldiers at a time."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d4/w34d4_01.mp4",
-      "clip_offset": 1.0,
+      "source_clip": "assets/wave34/pool_w34_d4/w34d4_23.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE CLOCK",
         "title": "NEARLY 30 MINUTES",
-        "sub": "To set up the trailer, per the Army • shown: JBLM, Aug. 2026",
+        "sub": "To set up the trailer, per the Army • shown: Mississippi, 2026",
         "color": "#00e676"
       },
       "narration": "The team had nearly 30 minutes to set it up."
@@ -134,7 +134,7 @@
       "narration": "The contest: the Philip A. Connelly program."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d4/w34d4_11.mp4",
+      "source_clip": "assets/wave34/pool_w34_d4/w34d4_24.mp4",
       "clip_offset": 0.3,
       "framing": "clean_fill",
       "flash": false,
@@ -148,15 +148,15 @@
       "narration": "Judges grade the food, and site security and sanitation."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d4/w34d4_09.mp4",
+      "source_clip": "assets/wave34/pool_w34_d4/w34d4_10.mp4",
       "clip_offset": 0.3,
-      "framing": "clean_fill",
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE RESULT",
         "title": "U.S. ARMY PACIFIC WINNER",
-        "sub": "Won I Corps and USARPAC levels, per the Army • shown: JBLM, Aug. 2026",
+        "sub": "Won I Corps and USARPAC levels, per the Army • shown: South Korea, 2026",
         "color": "#00e5ff"
       },
       "narration": "The 564th won at the U.S. Army Pacific level."
