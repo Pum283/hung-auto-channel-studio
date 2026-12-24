@@ -34,15 +34,15 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave34/pool_w34_d4/w34d4_04.mp4",
-      "clip_offset": 0.3,
+      "source_clip": "assets/wave34/pool_w34_d4/w34d4_20.mp4",
+      "clip_offset": 0.5,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
         "kicker": "JBLM, WASH. • AUG. 2026",
         "title": "BUILD A KITCHEN. FAST.",
-        "sub": "564th Quartermaster Company, per the Army • shown: South Korea, 2026",
+        "sub": "564th QM Co., per the Army • shown: Texas, 2025",
         "color": "#00e5ff"
       },
       "narration": "August 2026, Washington: Army cooks race to build a kitchen."
@@ -188,8 +188,8 @@
       "narration": "In the field, would you want a hot meal or an MRE?"
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d4/w34d4_18.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave34/pool_w34_d4/w34d4_13.mp4",
+      "clip_offset": 0.2,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
