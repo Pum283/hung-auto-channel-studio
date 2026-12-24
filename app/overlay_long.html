@@ -24,6 +24,9 @@
       linear-gradient(180deg, #0d1520 0%, #070b10 100%);
   }
   .gbg::after { content: ''; position: absolute; inset: 0; box-shadow: inset 0 0 260px rgba(0,0,0,0.85); }
+  /* ảnh nền chương (chapters[].nen): ảnh đã mờ + tối sẵn trôi chậm ở nền video (renderer_long.nen_still);
+     lớp đồ họa trong suốt, chỉ giữ quầng sáng nhẹ + viền tối (::after) */
+  .gbg.nen { background: radial-gradient(ellipse at 50% 38%, rgba(40, 70, 110, 0.30) 0%, rgba(11, 17, 24, 0) 62%); }
 
   /* ---------- thẻ chương ---------- */
   #chapter .num { position: absolute; top: 330px; width: 100%; text-align: center; font-size: 46px; font-weight: 800;
@@ -127,6 +130,17 @@
   #table .c { flex: var(--w, 1) 1 0; min-width: 0; padding-right: 26px; }
   #table .tr .c { font-size: var(--tc, 32px); font-weight: 600; line-height: 1.15; color: #e8eef5; }
   #table .tr .c:first-child { font-size: var(--tc1, 40px); font-weight: 900; color: #fff; }
+  #table .tr .ci + .c { font-size: var(--tc1, 40px); font-weight: 900; color: #fff; }
+  /* ảnh nhỏ đầu hàng (rows[].img, vd. ảnh súng): cột riêng bề rộng cố định */
+  #table .c.ci { flex: 0 0 var(--ciw, 220px); padding-right: 0; margin-right: 22px; display: flex; align-items: center;
+                 justify-content: center; height: calc(var(--trh, 112px) - 14px); border-radius: 10px;
+                 background: radial-gradient(ellipse at 50% 55%, rgba(205,220,240,0.26) 0%, rgba(205,220,240,0.08) 60%,
+                                             rgba(205,220,240,0) 100%); }
+  #table .hd .c.ci, #table .c.ci:empty { background: none; }
+  #table .hd .c.ci { height: auto; }
+  /* ảnh súng wiki đen / xám: viền sáng 1 px + quầng nhẹ để nổi trên nền tối */
+  #table .c.ci img { display: block; max-width: calc(100% - 16px); max-height: calc(var(--trh, 112px) - 30px); object-fit: contain;
+                     filter: drop-shadow(0 0 1px rgba(255,255,255,0.75)) drop-shadow(0 0 8px rgba(170,200,240,0.35)); }
   #table .tr.cur { background: rgba(255,255,255,0.07); }
   #table .tr.cur::before { content: ''; position: absolute; left: 0; top: 10px; bottom: 10px; width: 8px; border-radius: 4px;
                            background: var(--accent); }
@@ -401,7 +415,7 @@ window.initLong = function (payload) {
     ? '▨ thanh quá ngắn được vẽ dài tối thiểu, xem số' : '▨ very short bars drawn at a minimum length — read the numbers');
   CUR = -1;
   // ảnh nền sơ đồ map: nạp sẵn trước khi chụp khung đầu (renderer chờ Promise này)
-  const urls = [...new Set((P.scenes || []).map(s => s.bg_uri).filter(Boolean))];
+  const urls = [...new Set((P.scenes || []).flatMap(s => [s.bg_uri, ...(s.row_imgs || [])]).filter(Boolean))];
   if (!urls.length) return true;
   window._preload = urls.map(u => { const im = new Image(); im.src = u; return im; });
   return Promise.all(window._preload.map(im => im.decode().catch(() => null))).then(() => true);
@@ -992,7 +1006,7 @@ function fitScene(s) {
   // thẻ chữ trên cảnh quay hiện khi câu miễn trừ còn: đặt trên câu miễn trừ
   if (s.type === 'clip' && s.card && s.card.text && discOn(s) && s.t0 + (+s.card.at || 0) < P.disclaimer.until)
     card.style.bottom = Math.round(1080 - discRect().top + FIT_GAP) + 'px';
-  if (s.type === 'stat') fitStat(s);
+  if (s.type === 'stat') { fitStat(s); if (P.center) centerStat(s); }
   else if (s.type === 'table') fitTable(s);
   else if (s.type === 'compare') fitCompare(s);
   else if (s.type === 'timeline') fitTimeline(s);
@@ -1062,14 +1076,16 @@ function fitTable(s) {
   // cột đầu xuống dòng (b02 "Tầm điều khiển xe tối đa") mà bảng không tự đặt độ rộng: thử nới cột đầu và chia cột theo bề rộng
   // chữ thật; giữ cách ít ô xuống dòng nhất (ô cột số liệu xuống dòng phạt 3, cột đầu 1). Cột đầu không xuống dòng: như cũ.
   if (!(s.data || {}).widths) {
-    const nc = $('.hd', L).children.length;
-    const cellsOf = j => [...L.querySelectorAll('.hd, .tr')].map(r => r.children[j]).filter(Boolean);
-    const wrapped = () => [...L.querySelectorAll('.tr')].reduce((t, r) => t + [...r.children]
+    const D = r => [...r.children].filter(c => !c.classList.contains('ci'));       // ô chữ (bỏ ô ảnh đầu hàng)
+    const nc = D($('.hd', L)).length;
+    const cellsOf = j => [...L.querySelectorAll('.hd, .tr')].map(r => D(r)[j]).filter(Boolean);
+    const wrapped = () => [...L.querySelectorAll('.tr')].reduce((t, r) => t + D(r)
       .reduce((u, c, j) => u + (c.textContent.trim() && lineTops(c) > 1 ? (j ? 3 : 1) : 0), 0), 0);
     if (cellsOf(0).some(c => c.textContent.trim() && lineTops(c) > 1)) {
       const setW = ws => ws.forEach((w, j) => cellsOf(j).forEach(c => c.style.setProperty('--w', w)));
-      const orig = [...$('.hd', L).children].map(c => parseFloat(c.style.getPropertyValue('--w')) || 1);
-      const avail = $('.hd', L).clientWidth - 48;
+      const orig = D($('.hd', L)).map(c => parseFloat(c.style.getPropertyValue('--w')) || 1);
+      const ciw = $('.hd .ci', L) ? $('.hd .ci', L).getBoundingClientRect().width : 0;
+      const avail = $('.hd', L).clientWidth - 48 - ciw;
       const nat = orig.map((_, j) => Math.max(1, ...cellsOf(j).map(c => textW(c))) + 32);
       const tot = nat.reduce((x, y) => x + y, 0);
       const cands = [orig, ...[1.0, 1.2, 1.4].map(w => orig.map((v, j) => j ? v : w)),
@@ -1094,11 +1110,24 @@ function fitTable(s) {
     }
   }
   // chữ trong ô cao hơn hàng (b02 tên 2 dòng trong hàng thấp): thu chữ cả bảng
-  const tall = () => rows.some(r => [...r.children].some(c => c.getBoundingClientRect().height > r.clientHeight - 6));
+  const tall = () => rows.some(r => [...r.children].some(c => !c.classList.contains('ci') &&
+                                                              c.getBoundingClientRect().height > r.clientHeight - 6));
   for (const [a, b] of [[36, 30], [33, 28], [30, 26], [28, 24]]) {
     if (!tall()) break;
     L.style.setProperty('--tc1', a + 'px'); L.style.setProperty('--tc', b + 'px');
   }
+  if (P.center) {     // job khai "can_giua": bảng ít hàng căn giữa khoảng trống dưới tiêu đề, trên vùng nguồn (theo đủ hàng)
+    const top0 = minTop, h = rows[n - 1].getBoundingClientRect().bottom - grid.getBoundingClientRect().top, free = lim - top0;
+    if (free - h > 60) grid.style.top = Math.round(top0 + (free - h) / 2) + 'px';
+  }
+}
+function centerStat(s) {     // job khai "can_giua": cả khối bảng số (dòng nhỏ → thẻ) căn giữa dưới nhãn chương, trên vùng nguồn
+  const L = $('#stat'), els = ['.kicker', '.big', '.label', '.rows'].map(c => $(c, L));
+  const bx = els.map(e => e.classList.contains('rows') ? (e.children.length ? e.getBoundingClientRect() : null) : inkBox(e)).filter(Boolean);
+  if (!bx.length) return;
+  const top = Math.min(...bx.map(b => b.top)), bot = Math.max(...bx.map(b => b.bottom));
+  const dy = Math.round((120 + zoneTop(s)) / 2 - (top + bot) / 2);
+  if (Math.abs(dy) >= 20) els.forEach(e => { e.style.top = (parseFloat(getComputedStyle(e).top) + dy) + 'px'; });
 }
 function fitCompare(s) {     // tên dài xuống dòng đè dòng ghi chú (b02 "Vốn vào AZ3 Supercritical"): nới tên sang trái, thu chữ cả cột
   const L = $('#compare'), names = [...L.querySelectorAll('.name')];
@@ -1184,6 +1213,7 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
   CUR = i;
   const s = P.scenes[i], d = s.data || {};
   for (const id of GRAPH.concat(['chapter', 'miss'])) $('#' + id).classList.remove('show');
+  for (const id of GRAPH.concat(['chapter'])) $('#' + id).classList.toggle('nen', !!s.nen && id === s.type);
   if (s.missing) { $('#miss').classList.add('show'); $('#miss .n').textContent = s.note || ''; }
   s._win = [];                                     // các khoảng [a, b) (giây trong cảnh) có chuyển động
   const vi = String(P.lang || '').startsWith('vi');
@@ -1281,8 +1311,10 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     const trh = Math.min(112, Math.floor(570 / Math.max(1, rows.length)));
     L.style.setProperty('--trh', trh + 'px');
     const cell = (v, j) => `<div class="c" style="--w:${wid[j] || 1}">${withIcons(nob(v), j === 0 ? 42 : 36)}</div>`;
-    $('.grid', L).innerHTML = `<div class="hd">${cols.map(cell).join('')}</div>` +
-      rows.map((r, k) => `<div class="tr" data-k="${k}">${cols.map((_, j) => cell(r[j] ?? '', j)).join('')}</div>`).join('');
+    const imgs = s.row_imgs || [], ci = imgs.some(Boolean);         // ảnh đầu hàng: thêm cột ảnh trước cột tên
+    const icell = u => ci ? `<div class="c ci">${u ? `<img decoding="sync" src="${esc(u)}">` : ''}</div>` : '';
+    $('.grid', L).innerHTML = `<div class="hd">${icell('')}${cols.map(cell).join('')}</div>` +
+      rows.map((r, k) => `<div class="tr" data-k="${k}">${icell(imgs[k] || '')}${cols.map((_, j) => cell(r[j] ?? '', j)).join('')}</div>`).join('');
     s._upto = Math.min(rows.length, +d.upto || rows.length);
     s._pre = s.cont ? Math.min(s._upto, +s.prev_shown || 0) : 0;   // dòng đã hiện ở cảnh trước: đứng yên ngay từ đầu
     const R = s.reveal || rows.map((_, k) => 0.45 + 0.2 * k);
@@ -1421,8 +1453,10 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
   const foot = $('#foot');
   const srcOk = /[\p{L}\p{N}]/u.test(String(d.source || ''));      // nguồn chỉ là "—" / "-": không ghi dòng nguồn
   const footTxt = [srcOk ? (vi ? 'Nguồn: ' : 'Source: ') + d.source : '', (s.type === 'map' || s.type === 'geo') && d.bg_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') +
-                   d.bg_credit : '', s._note || ''].filter(Boolean).join('   ·   ');
-  foot.style.display = GRAPH.includes(s.type) && footTxt ? 'block' : 'none';
+                   d.bg_credit : '', s.nen && s.nen_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') + s.nen_credit : '',
+                   s.type === 'table' && (s.row_imgs || []).some(Boolean) && d.img_credit ? (vi ? 'Ảnh: ' : 'Images: ') + d.img_credit : '',
+                   s._note || ''].filter(Boolean).join('   ·   ');
+  foot.style.display = (GRAPH.includes(s.type) || (s.type === 'chapter' && s.nen)) && footTxt ? 'block' : 'none';
   foot.textContent = footTxt;
   const il = $('#illus'), ilTxt = DGM.includes(s.type) ? dgNote(d, vi) : '';
   il.style.display = ilTxt ? 'block' : 'none';

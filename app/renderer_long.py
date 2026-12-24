@@ -95,20 +95,25 @@ def _run(cmd: list[str], what: str) -> None:
 
 # ---------------------------------------------------------------- kế hoạch cảnh / đoạn
 def flatten(job: dict) -> list[dict]:
-    """Danh sách cảnh phẳng theo thứ tự, có số chương; tự chèn thẻ chương ở đầu mỗi chương (trừ "card": false)."""
+    """Danh sách cảnh phẳng theo thứ tự, có số chương; tự chèn thẻ chương ở đầu mỗi chương (trừ "card": false).
+    Ảnh nền chương (chapters[].nen + nen_credit) chép vào thẻ chương và các cảnh đồ họa chữ của chương (NEN_TYPES);
+    cảnh tự ghi "nen" (kể cả "" để tắt) thì giữ của cảnh."""
     out: list[dict] = []
     chapters = job.get("chapters") or []
     for ci, ch in enumerate(chapters, 1):
         title = str(ch.get("title") or f"Chapter {ci}")
+        nen = {"nen": str(ch.get("nen") or "").strip(), "nen_credit": str(ch.get("nen_credit") or "").strip()}
         if ch.get("card", True):
             out.append({"type": "chapter", "chapter_no": ci, "chapter_title": title, "narration": "",
-                        "dur": float(ch.get("card_sec") or CHAPTER_CARD_SEC)})
+                        "dur": float(ch.get("card_sec") or CHAPTER_CARD_SEC), **(nen if nen["nen"] else {})})
         for sc in ch.get("scenes") or []:
             s = dict(sc)
             s.setdefault("type", "clip")
             if s["type"] not in SCENE_TYPES:
                 raise ValueError(f"chương {ci}: loại cảnh lạ {s['type']!r} (chỉ {', '.join(SCENE_TYPES)})")
             s["chapter_no"], s["chapter_title"] = ci, title
+            if nen["nen"] and s["type"] in NEN_TYPES and "nen" not in s:
+                s.update(nen)
             out.append(s)
     for i, s in enumerate(out):
         s["idx"] = i
@@ -172,6 +177,41 @@ def _seed_tts(key: str, seed: Path | None) -> dict | None:
     if d.get("engine") != "edge" or mp3.suffix.lower() != ".mp3" or not mp3.is_file() or dur <= 0.05:
         return None
     return {**d, "audio": str(mp3), "duration": dur}
+
+
+def _known_tts(text: str, voice: str, rate: str, cache: Path, seed: Path | None) -> dict | None:
+    """Giọng ĐÃ có (đệm dựng hoặc nạp sẵn) của câu, không bao giờ đọc mới; None nếu chưa có."""
+    key = tts_key(text, voice, rate)
+    meta = cache / f"tts_{key}.json"
+    if meta.exists():
+        try:
+            d = json.loads(meta.read_text(encoding="utf-8"))
+            if Path(d["audio"]).exists() and Path(d["audio"]).suffix.lower() == ".mp3" and d.get("engine") == "edge":
+                return d
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    return _seed_tts(key, seed)
+
+
+def scene_dur(s: dict, tts: dict | None) -> float:
+    """Thời lượng cảnh khi dựng (giây): dur khai sẵn, hoặc lời + đệm; sơ đồ vẽ chờ nét cuối xong + 0,5 s."""
+    dur = float(s.get("dur") or 0) or max(MIN_DUR.get(s["type"], 3.0), LEAD + (tts["duration"] if tts else 0.0) + TAIL)
+    if s["type"] in DIAGRAM_TYPES and not s.get("dur"):     # sơ đồ vẽ: chờ nét cuối vẽ xong + 0,5 s
+        dur = max(dur, round(diagram_end(s, reveal_times(s, tts, dur + 30.0)) + 0.5, 3))
+    return dur
+
+
+def chapter_elapsed(scenes: list[dict], i0: int, voice: str, rate: str, cache: Path, seed: Path | None) -> float:
+    """Giây của chương scenes[i0] đã trôi trước cảnh i0 (các cảnh cùng chương ở đoạn trước). Dùng giọng có sẵn; câu chưa có
+    giọng thì ước theo số từ (chỉ lệch pha trôi nền một chút, không ảnh hưởng thời lượng dựng)."""
+    ch, tot = scenes[i0]["chapter_no"], 0.0
+    for s in scenes[:i0]:
+        if s["chapter_no"] != ch:
+            continue
+        narr = str(s.get("narration") or "").strip()
+        tts = _known_tts(narr, voice, rate, cache, seed) if narr else None
+        tot += scene_dur(s, tts) if (tts or not narr) else estimate_dur(s)
+    return tot
 
 
 def _tts(text: str, voice: str, rate: str, cache: Path, seed: Path | None = None, seed_only: bool = False) -> dict:
@@ -555,6 +595,91 @@ def _map_key(p: dict) -> tuple:
     return (str(p.get("kind") or ""), float(p.get("x") or 0), float(p.get("y") or 0), str(p.get("label") or ""))
 
 
+NEN_TYPES = ("chapter", "stat", "compare", "quote", "timeline", "layers", "table")   # cảnh nhận ảnh nền chương
+NEN_ZOOM = 1.10                 # ảnh nền chương phóng 110 % để có chỗ trôi
+NEN_PERIOD = (47.0, 61.0)       # chu kỳ trôi ngang / dọc (giây) — rất chậm, không cùng nhịp để khỏi đi đường thẳng
+
+
+def nen_path(s: dict) -> str:
+    """Ảnh nền chương của cảnh (đường dẫn trong dự án): chỉ thẻ chương + cảnh đồ họa chữ; map/geo/sơ đồ giữ nền riêng."""
+    return str(s.get("nen") or "").strip() if s.get("type") in NEN_TYPES else ""
+
+
+def row_imgs(s: dict) -> list[str]:
+    """Ảnh nhỏ đầu hàng bảng (data.rows[k].img, đường dẫn trong dự án), "" cho hàng không ảnh; [] nếu không hàng nào có."""
+    if s.get("type") != "table":
+        return []
+    rows = ((s.get("data") or {}).get("rows") or [])[:6]
+    out = [str(r.get("img") or "").strip() if isinstance(r, dict) else "" for r in rows]
+    return out if any(out) else []
+
+
+def scene_assets(s: dict) -> list[tuple[str, str]]:
+    """[(loại, đường dẫn trong dự án)] tệp dữ liệu cảnh cần khi dựng: clip, ảnh nền map/geo, ảnh nền chương, ảnh đầu hàng
+    bảng. MỘT nguồn cho long_video.cloud_inputs và danh sách sparse-checkout của cloud_render_long.yml."""
+    out: list[tuple[str, str]] = []
+    if s.get("type") == "clip" and not s.get("missing") and str(s.get("source_clip") or "").strip():
+        out.append(("clip", str(s["source_clip"]).strip()))
+    bg = str((s.get("data") or {}).get("bg") or "").strip() if s.get("type") in ("map", "geo") else ""
+    if bg:
+        out.append(("ảnh nền", bg))
+    if nen_path(s):
+        out.append(("ảnh nền chương", nen_path(s)))
+    out += [(f"ảnh hàng {k}", p) for k, p in enumerate(row_imgs(s), 1) if p]
+    return out
+
+
+def _uri(p: str) -> str:
+    f = _root() / p if p else None
+    return f.resolve().as_uri() if f is not None and f.is_file() else ""
+
+
+def overlay_fields(s: dict) -> dict:
+    """Trường cảnh gửi lớp chữ liên quan ảnh: nền map/geo, cờ + ghi nguồn ảnh nền chương, ảnh đầu hàng bảng (file://).
+    Dùng chung cho render_segment và cổng L13 (long_video.layout_check) → L13 đo đúng bố cục sẽ dựng."""
+    return {"bg_uri": map_bg_uri(s), "nen": bool(nen_path(s)),
+            "nen_credit": str(s.get("nen_credit") or "") if nen_path(s) else "",
+            "row_imgs": [_uri(p) for p in row_imgs(s)]}
+
+
+def nen_still(img: Path, work: Path) -> Path:
+    """Ảnh nền chương làm sẵn MỘT lần (Pillow): phủ kín khung phóng NEN_ZOOM, mờ, nhạt màu và tối hẳn ở đây (không ở lớp
+    chữ) → 0,2 s lớp đồ họa mờ dần cuối cảnh không làm nền sáng bừng. Lưu PNG trong thư mục đoạn, dùng lại giữa các cảnh."""
+    import hashlib
+
+    from PIL import Image, ImageEnhance, ImageFilter
+
+    out = work / f"nen_{hashlib.md5(str(img).encode('utf-8')).hexdigest()[:10]}.png"
+    if out.is_file():
+        return out
+    w, h = round(W * NEN_ZOOM / 2) * 2, round(H * NEN_ZOOM / 2) * 2
+    im = Image.open(img).convert("RGB")
+    k = max(w / im.width, h / im.height)
+    im = im.resize((max(w, round(im.width * k)), max(h, round(im.height * k))), Image.LANCZOS)
+    im = im.crop(((im.width - w) // 2, (im.height - h) // 2, (im.width - w) // 2 + w, (im.height - h) // 2 + h))
+    im = ImageEnhance.Color(im.filter(ImageFilter.GaussianBlur(7))).enhance(0.75)
+    # phủ tối dọc (trên 66 % → dưới 82 %, màu nền đồ họa) như lớp chữ cũ, tính sẵn vào ảnh
+    top, bot = (10, 16, 24), (6, 9, 14)
+    grad = Image.new("RGB", (1, h))
+    alpha = Image.new("L", (1, h))
+    for y in range(h):
+        f = y / max(1, h - 1)
+        grad.putpixel((0, y), tuple(round(top[c] + (bot[c] - top[c]) * f) for c in range(3)))
+        alpha.putpixel((0, y), round(255 * (0.66 + 0.16 * f)))
+    im = Image.composite(grad.resize((w, h)), im, alpha.resize((w, h)))
+    im.save(out)
+    return out
+
+
+def nen_vf(phase: float) -> str:
+    """Cắt khung 1920x1080 trôi chậm hình sin trên ảnh nen_still. phase = giây kể từ đầu chương → các cảnh đồ họa của chương
+    (kể cả qua mối nối đoạn) trôi liền mạch. Cắt trên RGB (bước 1 px) rồi mới đổi yuv420p."""
+    w, h = round(W * NEN_ZOOM / 2) * 2, round(H * NEN_ZOOM / 2) * 2
+    ax, ay = (w - W) / 2, (h - H) / 2
+    return (f"crop={W}:{H}:x='{ax:.1f}*(1+0.9*sin(2*PI*(t+{phase:.3f})/{NEN_PERIOD[0]}))':"
+            f"y='{ay:.1f}*(1+0.9*sin(2*PI*(t+{phase:.3f})/{NEN_PERIOD[1]}))',format=yuv420p")
+
+
 def map_bg_uri(s: dict) -> str:
     """Ảnh nền làm mờ của sơ đồ map (data.bg, đường dẫn trong dự án) → file:// cho lớp chữ; không có thì ""."""
     bg = str((s.get("data") or {}).get("bg") or "").strip() if s.get("type") in ("map", "geo") else ""
@@ -677,7 +802,7 @@ def _probe_wh(p: Path) -> tuple[int, int]:
     return (int(m[1]), int(m[2])) if m else (0, 0)
 
 
-def _scene_base(s: dict, dur: float, out: Path, threads: int) -> Path:
+def _scene_base(s: dict, dur: float, out: Path, threads: int, phase: float = 0.0) -> Path:
     ff = _ffmpeg()
     common = ["-t", f"{dur:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-r", str(FPS),
               "-pix_fmt", "yuv420p", *SDR_TAGS, "-threads", str(threads), str(out)]
@@ -698,6 +823,12 @@ def _scene_base(s: dict, dur: float, out: Path, threads: int) -> Path:
         vf = clip_vf(zoom, anchor)
         _run([ff, "-y", "-threads", str(threads), "-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", str(clip),
               "-vf", vf] + common, f"cảnh {s['idx']} clip")
+    elif nen_path(s):   # đồ họa có ảnh nền chương: ảnh mờ + tối trôi chậm ở nền, lớp chữ phủ tối trong
+        img = _root() / nen_path(s)
+        if not img.is_file():
+            raise FileNotFoundError(f"cảnh {s['idx']}: thiếu ảnh nền chương {nen_path(s)}")
+        _run([ff, "-y", "-threads", str(threads), "-loop", "1", "-framerate", str(FPS),
+              "-i", str(nen_still(img, out.parent)), "-vf", nen_vf(phase)] + common, f"cảnh {s['idx']} nền ảnh chương")
     else:   # đồ họa toàn màn hình: lớp chữ phủ kín, nền chỉ để giữ nhịp khung
         _run([ff, "-y", "-threads", str(threads), "-f", "lavfi", "-i", f"color=c=0x0b1118:s={W}x{H}:r={FPS}"] + common,
              f"cảnh {s['idx']} nền")
@@ -789,17 +920,19 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
     auds: list[Path] = []
     t = 0.0
     draft = bool(job.get("draft"))
+    # pha trôi ảnh nền chương = giây kể từ đầu chương; chương bắt đầu ở đoạn trước → cộng thời gian đã trôi (giọng có sẵn)
+    chap_t0: dict[int, float] = {}
+    if any(nen_path(scenes[i]) for i in segs[seg_no]):
+        chap_t0[scenes[segs[seg_no][0]]["chapter_no"]] = -chapter_elapsed(scenes, segs[seg_no][0], voice, rate, cache, seed)
     for idx in segs[seg_no]:
         s = scenes[idx]
+        chap_t0.setdefault(s["chapter_no"], t)
         if s["type"] == "clip" and not str(s.get("source_clip") or "").strip():
             if not draft:
                 raise ValueError(f"cảnh {idx}: THIẾU clip — chỉ dựng được ở bản nháp (--draft)")
             s = {**s, "missing": True}
         tts = _tts(s["narration"], voice, rate, cache, seed, seed_only) if str(s.get("narration") or "").strip() else None
-        dur = float(s.get("dur") or 0) or max(MIN_DUR.get(s["type"], 3.0),
-                                              LEAD + (tts["duration"] if tts else 0.0) + TAIL)
-        if s["type"] in DIAGRAM_TYPES and not s.get("dur"):     # sơ đồ vẽ: chờ nét cuối vẽ xong + 0,5 s
-            dur = max(dur, round(diagram_end(s, reveal_times(s, tts, dur + 30.0)) + 0.5, 3))
+        dur = scene_dur(s, tts)
         caps = captions(s.get("narration") or "", tts["words"] if tts else [], t + LEAD)
         timeline.append({"idx": idx, "type": s["type"], "t0": round(t, 3), "dur": round(dur, 3),
                          "chapter_no": s["chapter_no"], "chapter_title": s["chapter_title"],
@@ -808,11 +941,11 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
                          "source": s.get("source") or (s.get("data") or {}).get("source") or "",
                          "reveal": reveal_times(s, tts, dur), "card": caption_card(s, tts),
                          "missing": bool(s.get("missing")), "note": str(s.get("note") or "") if s.get("missing") else "",
-                         "bg_uri": map_bg_uri(s),
+                         **overlay_fields(s),
                          **({"zoom": s.get("zoom"), "anchor": s.get("anchor")}
                             if s["type"] == "clip" and (s.get("zoom") not in (None, "") or s.get("anchor") is not None)
                             else {})})
-        bases.append(_scene_base(s, dur, work / f"base_{idx:03d}.mp4", threads))
+        bases.append(_scene_base(s, dur, work / f"base_{idx:03d}.mp4", threads, phase=t - chap_t0[s["chapter_no"]]))
         auds.append(_scene_audio(s, dur, tts, sfx, work / f"aud_{idx:03d}.wav", threads))
         t += dur
     seg_dur = t
@@ -823,7 +956,7 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
     payload = {"accent": job.get("accent_color") or "#ffcc00", "lang": job.get("language") or "", "draft": draft,
                "sample": bool(sample or job.get("sample")),
                "chapter_count": len(job.get("chapters") or []), "scenes": timeline,
-               "disclaimer": _disclaimer(job) if seg_no == 0 else None}
+               "disclaimer": _disclaimer(job) if seg_no == 0 else None, "center": bool(job.get("can_giua"))}
     out_mp4 = out_dir / f"{vid}_seg{seg_no:02d}.mp4"
     err_log = work / "ffmpeg_overlay.log"
     n_frames = int(math.ceil(seg_dur * ofps))
@@ -855,14 +988,17 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
             proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=ef)
             try:
                 last_key, png = None, b""
-                for i in range(n_frames):
-                    key = page.evaluate("t => window.renderAt(t)", i / ofps)
-                    if key != last_key or not png:      # khung giống hệt khung trước → gửi lại ảnh cũ
-                        png, last_key = grab(), key
-                        shots += 1
+                # gửi dư 1 giây khung cuối: ffmpeg trên cloud (bản Linux) bỏ 6–7 khung chót khi lớp chữ hết hình
+                # (25/12, a02 đoạn 5: 753/760 khung dù nền còn dư); -frames:v cắt đúng n_out
+                for i in range(n_frames + ofps):
+                    if i < n_frames:
+                        key = page.evaluate("t => window.renderAt(t)", i / ofps)
+                        if key != last_key or not png:      # khung giống hệt khung trước → gửi lại ảnh cũ
+                            png, last_key = grab(), key
+                            shots += 1
                     try:
                         proc.stdin.write(png)
-                    except BrokenPipeError:
+                    except OSError:      # ống đóng vì đã đủ khung (Linux: BrokenPipe, Windows: EINVAL); lỗi thật → rc bên dưới
                         break
             finally:
                 try:
@@ -873,6 +1009,17 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
         browser.close()
     if rc != 0:
         raise RuntimeError(f"ffmpeg lỗi (lớp chữ đoạn {seg_no}): {err_log.read_text(encoding='utf-8', errors='ignore')[-1200:]}")
+    raw = _video_frames(vid_mp4)
+    if raw < n_out:     # dự phòng: vẫn thiếu vài khung chót → nhân khung cuối cho đủ (thiếu > 0,5 s là lỗi thật, để kiểm dưới bắt)
+        if n_out - raw > FPS // 2:
+            raise RuntimeError(f"đoạn {seg_no}: hình có {raw} khung, cần {n_out} — thiếu quá 0,5 s")
+        print(f"đoạn {seg_no}: bù {n_out - raw} khung chót ({raw} → {n_out})", flush=True)
+        bu = work / "hinh_bu.mp4"
+        _run([_ffmpeg(), "-y", "-threads", str(threads), "-i", str(vid_mp4),
+              "-vf", f"tpad=stop_mode=clone:stop_duration=2,{SDR_PARAMS}", "-frames:v", str(n_out), "-an",
+              "-c:v", "libx264", "-preset", "fast", "-crf", "17", "-r", str(FPS), "-g", str(FPS * 2),
+              "-profile:v", "high", "-pix_fmt", "yuv420p", *SDR_TAGS, str(bu)], f"bù khung chót đoạn {seg_no}")
+        vid_mp4 = bu
     _run([_ffmpeg(), "-y", "-threads", str(threads), "-i", str(vid_mp4), "-i", str(narr), "-map", "0:v", "-map", "1:a",
           "-c:v", "copy", "-af", f"apad=whole_dur={out_dur:.6f},atrim=end={out_dur:.6f}",
           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out_mp4)],

@@ -106,14 +106,11 @@ jobs:
               voice, rate = job.get("voice") or "", job.get("rate") or R.DEFAULT_RATE
               for i in segs[k]:
                   s = scenes[i]
-                  if s["type"] == "clip" and not s.get("missing"):
-                      c = rel(s.get("source_clip"), f"cảnh {i} clip")
+                  # clip, ảnh nền map/geo, ảnh nền chương, ảnh đầu hàng bảng: cùng một hàm với renderer (R.scene_assets)
+                  for what, p in R.scene_assets(s):
+                      c = rel(p, f"cảnh {i} {what}")
                       if c:
-                          files.append((f"cảnh {i} clip", c))
-                  if s["type"] in ("map", "geo"):
-                      b = rel((s.get("data") or {}).get("bg"), f"cảnh {i} ảnh nền")
-                      if b:
-                          files.append((f"cảnh {i} ảnh nền", b))
+                          files.append((f"cảnh {i} {what}", c))
                   if str(s.get("narration") or "").strip():
                       seeds.append((i, R.tts_key(s["narration"], voice, rate), s["narration"]))
               if seeds:
