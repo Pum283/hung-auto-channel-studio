@@ -1,0 +1,208 @@
+{
+  "id": "mil_c35_marine_crucible",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "USMC • THE CRUCIBLE",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave35/posters/mil_c35_marine_crucible_bg.jpg",
+    "kicker": "USMC · BOOT CAMP",
+    "line1": "54 HOURS,",
+    "line2": "LITTLE SLEEP!",
+    "cta": "BUILDS OR BREAKS?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "The Crucible: 54 Hours to Become a Marine",
+  "niche": "military",
+  "description": "Oct. 21, 2026, Camp Pendleton, Calif.: Echo Company recruits from Marine Corps Recruit Depot San Diego began the Crucible.\nPer the U.S. Marine Corps, the Crucible is a 54-hour event where recruits apply the knowledge they have learned, facing grueling physical challenges, mental fatigue and little sleep. It comes after 13 weeks of recruit training and ends with recruits earning the Eagle, Globe and Anchor.\nDoes it build Marines, or break them? Comment BUILDS or BREAKS.\n\nSources: DVIDS video captions 1028914 (Oct. 21, 2026), 1008903, 1009170 (May 5, 2026), 1016697 (July 2026), 1027231 (Oct. 2026) and 1007684 (May 2026); U.S. Marine Corps recruiting site (marines.com, recruit training).\nFootage: U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Camp Pendleton, Calif. (May and Oct. 2026); Parris Island, S.C. (July and Oct. 2026).\n\n#usmc #marines #crucible #bootcamp #recruittraining #usmilitary #Shorts",
+  "hashtags": [
+    "#usmc",
+    "#marines",
+    "#crucible",
+    "#bootcamp",
+    "#recruittraining",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_01.mp4",
+      "clip_offset": 3.45,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "CAMP PENDLETON, CALIF.",
+        "title": "TAKING ON THE CRUCIBLE",
+        "sub": "Echo Co. • Oct. 21, 2026, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "Marine recruits hoist a heavy log together in the Crucible."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_05.mp4",
+      "clip_offset": 0.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE CRUCIBLE",
+        "name": "54 Hours",
+        "fx": "Per the U.S. Marine Corps • shown: Camp Pendleton, May 2026",
+        "color": "#00e5ff",
+        "stat_pct": 90
+      },
+      "narration": "54 hours to become a Marine."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_03.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BEFORE THIS",
+        "title": "13 WEEKS OF TRAINING",
+        "sub": "Recruit training, per DVIDS • shown: Parris Island, July 2026",
+        "color": "#00e676"
+      },
+      "narration": "It comes after 13 weeks of recruit training."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_19.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PER THE MARINE CORPS",
+        "title": "LITTLE SLEEP",
+        "sub": "Grueling challenges • shown: Camp Pendleton, May 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Grueling challenges, mental fatigue, little sleep."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_02.mp4",
+      "clip_offset": 4.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DAY AND NIGHT",
+        "title": "LONG HIKES",
+        "sub": "Shown: Camp Pendleton, Oct. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Long hikes link one event to the next."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AS A TEAM",
+        "title": "OBSTACLE EVENTS",
+        "sub": "Shown: Parris Island, S.C., July 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Obstacle events, done as a team."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_17.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE POINT",
+        "title": "USE WHAT THEY LEARNED",
+        "sub": "Per DVIDS • shown: Camp Pendleton, Oct. 2026",
+        "color": "#00e676"
+      },
+      "narration": "The point: use everything they've learned."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_15.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FINISH",
+        "title": "ONE LAST HIKE",
+        "sub": "Shown: Parris Island, S.C., July 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Then one last hike to the finish."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_12.mp4",
+      "clip_offset": 5.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE REWARD",
+        "name": "Eagle, Globe & Anchor",
+        "fx": "Marine Corps emblem • shown: Camp Pendleton, May 2026",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "Their reward: the Eagle, Globe and Anchor."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_14.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONLY THEN",
+        "title": "CALLED MARINES",
+        "sub": "Shown: Parris Island, S.C., Oct. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Only then are they called Marines."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_18.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "TOUGH OR TOO MUCH?",
+        "sub": "54 hours with little sleep",
+        "color": "#00e676"
+      },
+      "narration": "Does it build Marines, or break them?"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c4/w35c4_09.mp4",
+      "clip_offset": 4.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "BUILDS OR BREAKS?",
+        "sub": "Comment BUILDS or BREAKS below",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment BUILDS or BREAKS?"
+    }
+  ]
+}
