@@ -1,0 +1,210 @@
+{
+  "id": "mil_c34_hospital_ship_comfort",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • HOSPITAL SHIP",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_c34_hospital_ship_comfort_bg.jpg",
+    "kicker": "USNS COMFORT · MERCY CLASS",
+    "line1": "1,000 BEDS,",
+    "line2": "12 OPERATING ROOMS!",
+    "cta": "WOULD YOU SERVE?",
+    "sub": "17TH CONTINUING PROMISE MISSION • PER THE NAVY",
+    "bang": "!!"
+  },
+  "title": "1,000 Beds, 12 Operating Rooms, One Ship",
+  "niche": "military",
+  "description": "Dec. 18, 2026, Norfolk, Virginia: the hospital ship USNS Comfort (T-AH 20) left Naval Station Norfolk for Continuing Promise 2027, a two-month mission to Panama, Peru, Guatemala, El Salvador and Colombia. It is the 17th Continuing Promise mission since 2007 and the ninth aboard Comfort, per the Navy.\nComfort and her sister ship USNS Mercy (T-AH 19) are converted San Clemente-class supertankers. Each has 12 fully equipped operating rooms, a 1,000-bed hospital, a CAT scan, a lab, a pharmacy and two oxygen-producing plants, plus a deck for large military helicopters. Fully crewed, each carries about 71 civilian mariners and up to 1,200 Navy medical and communications personnel, and can be fully activated within five days (Navy fact file, updated 2020). By 2020, the two ships had cared for more than 550,000 people since 2001. During Continuing Promise 2025, Comfort's medical team cared for 12,616 patients in six countries, and surgeons performed 242 surgeries aboard.\nWould you serve on a hospital ship? Comment YES or NO.\n\nSources: U.S. Navy fact file \"Hospital Ships T-AH\" (navy.mil, updated April 2020); DVIDS images 10168351, 10168347 and 10168335 (U.S. Navy photos by Ryan Carter, Dec. 18, 2026); DVIDS news 545805 (U.S. Naval Forces Southern Command/U.S. 4th Fleet, Aug. 17, 2025); DVIDS video captions 967681, 966828, 911828, 899734, 899735, 899736, 899737 and 911339.\nFootage: U.S. Navy and U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USNS Comfort leaving Norfolk (video, March 2020; photos, Dec. 18, 2026), in the Caribbean Sea and at Grenada (June 2025); USNS Mercy during Pacific Partnership (2023), near Palau (Dec. 2023) and during medical drills (2021).\n\n#hospitalship #usnavy #usnscomfort #navymedicine #usmilitary #Shorts",
+  "hashtags": [
+    "#hospitalship",
+    "#usnavy",
+    "#usnscomfort",
+    "#navymedicine",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_19.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "USNS COMFORT (T-AH 20)",
+        "title": "A HOSPITAL THAT SAILS",
+        "sub": "Shown: Comfort leaving Norfolk, 2020",
+        "color": "#00e5ff"
+      },
+      "narration": "December 18: Navy hospital ship Comfort sails for Latin America."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_01.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SECRET",
+        "title": "CONVERTED SUPERTANKERS",
+        "sub": "San Clemente-class, per the Navy • shown: Comfort, Norfolk, Dec. 18, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "She and sister ship Mercy were once supertankers."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_03.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "EACH SHIP",
+        "name": "12 ORs",
+        "fx": "Fully equipped operating rooms, per the Navy • shown: Mercy, 2023",
+        "color": "#ff3b30",
+        "stat_pct": 85
+      },
+      "narration": "Each one has 12 operating rooms,"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "HOSPITAL",
+        "name": "1,000 beds",
+        "fx": "Per the Navy • shown: Mercy, 2023",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "and a 1,000-bed hospital."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALSO ON BOARD",
+        "title": "CAT SCAN • LAB • PHARMACY",
+        "sub": "Plus 2 oxygen plants, per the Navy • shown: Mercy, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "Plus a CAT scan, a lab and a pharmacy."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UP TOP",
+        "title": "HELICOPTER DECK",
+        "sub": "Lands large military helicopters, per the Navy • shown: Comfort, Caribbean, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Its deck lands big helicopters."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CREW",
+        "name": "Up to 1,200",
+        "fx": "Navy medical & communications personnel, per the Navy • shown: Mercy drills, 2021",
+        "color": "#ff3b30",
+        "stat_pct": 90
+      },
+      "narration": "Fully crewed: up to 1,200 staff."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "READY FAST",
+        "title": "ACTIVATED IN 5 DAYS",
+        "sub": "Fully activated and crewed, per the Navy • shown: Comfort, 2025",
+        "color": "#00e676"
+      },
+      "narration": "And it can be ready in five days."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CONTINUING PROMISE 2027",
+        "title": "MISSION NO. 17",
+        "sub": "Panama, Peru, Guatemala, El Salvador, Colombia, per the Navy • shown: Norfolk, Dec. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "It's Continuing Promise mission number 17."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_10.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BY 2020",
+        "name": "550,000+",
+        "fx": "Cared for by both ships since 2001, per the Navy • shown: Mercy, 2023",
+        "color": "#ffe600",
+        "stat_pct": 100
+      },
+      "narration": "By 2020: over 550,000 people cared for."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_11.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "2025 MISSION",
+        "name": "242 surgeries",
+        "fx": "Aboard Comfort; 12,616 patients in 6 countries, per the Navy • shown: Grenada, 2025",
+        "color": "#ff3b30",
+        "stat_pct": 80
+      },
+      "narration": "In 2025 alone: 242 surgeries aboard."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_16.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "WOULD YOU SERVE?",
+        "sub": "Comment YES or NO",
+        "color": "#00e676"
+      },
+      "narration": "Would you serve aboard? Comment YES or NO."
+    }
+  ]
+}
