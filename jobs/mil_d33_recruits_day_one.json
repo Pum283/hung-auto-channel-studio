@@ -1,0 +1,207 @@
+{
+  "id": "mil_d33_recruits_day_one",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • DAY ONE",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_d33_recruits_day_one_bg.jpg",
+    "kicker": "U.S. ARMY · FORT BENNING",
+    "line1": "WHAT RECRUITS FACE",
+    "line2": "ON DAY ONE!",
+    "cta": "COULD YOU DO IT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "What Army Recruits Face on Day One",
+  "niche": "military",
+  "description": "November 6, 2026, Fort Benning, Georgia: trainees with Delta Company, 1st Battalion, 50th Infantry Regiment, 198th Infantry Brigade, experienced the First 100 Yards on day one of Infantry One Station Unit Training (OSUT), per the Army. The name dates back to World War I, when Infantry Soldiers left the protection of the trench and crossed the battlefield.\nThe First 100 Yards replaced the old \"shark attack,\" in which drill sergeants swarmed newly arrived trainees and shouted orders. Per the Army, it teaches new recruits to work together from the minute they get off the bus.\nArmy basic training runs four phases over 10 weeks (Yellow, Red, White and Blue), per goarmy.com. At Fort Benning, trainees rappel down the Eagle Confidence Tower. Near the end of basic training at Fort Leonard Wood, Missouri, trainees carried full gear on a 10-mile foot march, and were then called Soldiers for the first time.\nCould you handle day one? Comment YES or NO.\n\nSources: DVIDS image captions 10082845 (Nov. 6, 2026) and 6431270; DVIDS video captions 969758, 889384, 999874 and 1018603; Fort Benning Public Affairs, \"First 100 Yards making a difference\" (DVIDS news 388241); U.S. Army, \"Infantry School ends traditional 'shark attack'\" (army.mil 239135); goarmy.com, Basic Training; Fort Leonard Wood Public Affairs, \"Send Me: The making of a Soldier | Week 9\" (DVIDS news 580320).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Training scenes: Fort Benning, Georgia (June 2025; March and August 2026); Fort Jackson, South Carolina (2023). The Nov. 6, 2026 event itself is not shown.\n\n#usarmy #basictraining #bootcamp #infantry #fortbenning #usmilitary #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#basictraining",
+    "#bootcamp",
+    "#infantry",
+    "#fortbenning",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_01.mp4",
+      "clip_offset": 11.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY • DAY ONE",
+        "title": "THE FIRST 100 YARDS",
+        "sub": "Infantry trainees • shown: Fort Benning, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "November 6, Fort Benning: what Army recruits face on day one."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY THAT NAME?",
+        "title": "WORLD WAR I",
+        "sub": "Infantry left the trenches • shown: Fort Jackson, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "The name goes back to World War One trenches."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_05.mp4",
+      "clip_offset": 6.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IT REPLACED",
+        "title": "THE \"SHARK ATTACK\"",
+        "sub": "Ended by the Infantry School • shown: Fort Benning, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "It replaced the old shark attack."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_08.mp4",
+      "clip_offset": 0.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE OLD WAY",
+        "title": "SWARMED + SHOUTED AT",
+        "sub": "Per the Army • shown: Fort Jackson, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "Drill sergeants used to swarm new trainees, shouting."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_05.mp4",
+      "clip_offset": 10.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NEW WAY",
+        "title": "TEAMWORK OFF THE BUS",
+        "sub": "Per the Army • shown: Fort Benning, 2025",
+        "color": "#00e676"
+      },
+      "narration": "Now it teaches teamwork from the moment they step off the bus."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_06.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BASIC TRAINING",
+        "name": "10 Weeks",
+        "fx": "Four phases — per goarmy.com",
+        "color": "#ffe600",
+        "stat_pct": 90
+      },
+      "narration": "Basic training runs ten weeks, in four phases."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_03.mp4",
+      "clip_offset": 0.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CONFIDENCE TEST",
+        "title": "THE EAGLE TOWER",
+        "sub": "Shown: Fort Benning, Aug. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "At Fort Benning, trainees rappel the Eagle Tower."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_02.mp4",
+      "clip_offset": 5.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY RAPPEL?",
+        "title": "CONFIDENCE UP HIGH",
+        "sub": "Per the Army • shown: Fort Benning, March 2026",
+        "color": "#00e676"
+      },
+      "narration": "The goal: confidence up high."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IN BASIC TRAINING",
+        "title": "STRIP + CLEAN",
+        "sub": "Weapon care • shown: Fort Jackson, 2023",
+        "color": "#ff3b30"
+      },
+      "narration": "They learn to strip and clean their weapons."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_08.mp4",
+      "clip_offset": 3.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NEAR THE END",
+        "title": "10-MILE MARCH",
+        "sub": "At Fort Leonard Wood • per the Army • shown: Fort Jackson, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "Near the end: a ten-mile march in full gear."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE PAYOFF",
+        "title": "CALLED \"SOLDIER\"",
+        "sub": "At Fort Leonard Wood • per the Army • shown: Fort Jackson, 2023",
+        "color": "#00e676"
+      },
+      "narration": "Only then are they finally called Soldier."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d4/w33d4_03.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TURN",
+        "title": "COULD YOU DO IT?",
+        "sub": "Comment YES or NO below",
+        "color": "#ff3b30"
+      },
+      "narration": "Could you handle day one? Comment YES or NO?"
+    }
+  ]
+}
