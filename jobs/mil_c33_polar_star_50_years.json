@@ -1,0 +1,209 @@
+{
+  "id": "mil_c33_polar_star_50_years",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. COAST GUARD • POLAR STAR",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_c33_polar_star_50_years_bg.jpg",
+    "kicker": "COAST GUARD · POLAR STAR",
+    "line1": "50 YEARS OLD,",
+    "line2": "STILL BREAKING ICE!",
+    "cta": "FIX IT OR BUILD NEW?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "America's Only Heavy Icebreaker Is 50 Years Old",
+  "niche": "military",
+  "description": "Dec. 1, 2026, Seattle: U.S. Coast Guard Cutter Polar Star (WAGB 10) departed on its 30th deployment to Antarctica for Operation Deep Freeze, per the Coast Guard. Commissioned in 1976 and now 50 years old, it is the nation's only operational heavy polar icebreaker.\nPer the Coast Guard, Polar Star is 399 feet long and displaces 13,500 tons; its six diesel engines and three gas-turbine engines produce up to 75,000 horsepower, and it can break ice up to 21 feet thick. Each year it breaks a navigable channel to McMurdo Station, the largest U.S. research station in Antarctica, and escorts fuel and supply vessels to the station. The deployment that began on December 1, 2026 is its 30th, which will surpass the 29-mission Operation Deep Freeze record held by the Coast Guard Cutter Glacier. The Coast Guard extended Polar Star's service life to keep it working until new polar icebreakers arrive.\nKeep fixing it or build new? Comment FIX or NEW.\n\nSources: U.S. Coast Guard Pacific Area, \"Coast Guard Cutter Polar Star departs Seattle for historic Antarctic patrol\" (DVIDS news 581207, Dec. 2026); U.S. Coast Guard Acquisitions, Polar Star service life extension program (dcms.uscg.mil 4339212, Nov. 2025); U.S. Coast Guard news release 4385905 (Jan. 2026); DVIDS video captions 1032784, 993154, 993152, 950444, 949556, 912379 and 998665.\nFootage: U.S. Coast Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Strait of Juan de Fuca (Dec. 3, 2026, this deployment); Ross Sea and McMurdo Sound, Antarctica (2023–2026). The Dec. 1 departure from Seattle is not shown.\nThumbnail: U.S. Coast Guard photo by Chief Petty Officer David Mosley (Polar Star in the Ross Sea, Jan. 16, 2017; DVIDS image 3102483, public domain).\n\n#uscg #coastguard #icebreaker #antarctica #polarstar #usmilitary #Shorts",
+  "hashtags": [
+    "#uscg",
+    "#coastguard",
+    "#icebreaker",
+    "#antarctica",
+    "#polarstar",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_01.mp4",
+      "clip_offset": 3.4,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. COAST GUARD",
+        "title": "OFF TO ANTARCTICA",
+        "sub": "Left Seattle Dec. 1, 2026 • shown: Ross Sea, Jan. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Seattle, December 1: a 50-year-old ship left for Antarctica."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_04.mp4",
+      "clip_offset": 5.0,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET THE",
+        "title": "POLAR STAR",
+        "sub": "USCGC Polar Star (WAGB 10) • shown: McMurdo Sound, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the Coast Guard icebreaker Polar Star."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_07.mp4",
+      "clip_offset": 5.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "COMMISSIONED",
+        "name": "1976",
+        "fx": "Per the Coast Guard • shown: Ross Sea, Feb. 2026",
+        "color": "#ffe600",
+        "stat_pct": 50
+      },
+      "narration": "It was commissioned in 1976."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_02.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE OF A KIND",
+        "title": "AMERICA'S ONLY",
+        "sub": "Operational heavy polar icebreaker, per the Coast Guard • shown: Ross Sea, 2026, timelapse",
+        "color": "#ff3b30"
+      },
+      "narration": "It's America's only working heavy polar icebreaker."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_10.mp4",
+      "clip_offset": 3.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ENGINE POWER",
+        "name": "75,000 hp",
+        "fx": "6 diesels + 3 gas turbines, per the Coast Guard • shown: Ross Sea, 2026",
+        "color": "#00e676",
+        "stat_pct": 90
+      },
+      "narration": "Its engines make up to 75,000 horsepower."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_05.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ICE IT CAN BREAK",
+        "name": "Up to 21 ft",
+        "fx": "Per the Coast Guard • shown: McMurdo Sound, 2024",
+        "color": "#00e5ff",
+        "stat_pct": 85
+      },
+      "narration": "Enough to break ice up to 21 feet thick."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_06.mp4",
+      "clip_offset": 2.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS YEARLY JOB",
+        "title": "A PATH TO MCMURDO",
+        "sub": "Largest U.S. station in Antarctica • shown: Ross Sea, Dec. 2023",
+        "color": "#ffe600"
+      },
+      "narration": "Every year, it cuts a channel to McMurdo Station."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THEN",
+        "title": "ESCORT THE SHIPS",
+        "sub": "Fuel and supply vessels, per the Coast Guard • shown: McMurdo Sound, 2024",
+        "color": "#00e676"
+      },
+      "narration": "Then it escorts fuel and supply ships in."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THIS TRIP",
+        "title": "NO. 30",
+        "sub": "Operation Deep Freeze • shown: this trip, Dec. 3, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "This trip is its 30th to Antarctica."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RECORD",
+        "title": "29 TRIPS TO BEAT",
+        "sub": "Held by the cutter Glacier, per the Coast Guard • shown: McMurdo Sound, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "That will beat the record of 29, per the Coast Guard."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_09.mp4",
+      "clip_offset": 0.3,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AT 50 YEARS OLD",
+        "title": "LIFE EXTENDED",
+        "sub": "Kept in service until new icebreakers arrive, per the Coast Guard • shown: McMurdo Sound, 2024",
+        "color": "#00e5ff"
+      },
+      "narration": "At 50 years old, its service life has been extended."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_c2/w33c2_10.mp4",
+      "clip_offset": 7.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "FIX IT OR BUILD NEW?",
+        "sub": "Comment FIX or NEW below",
+        "color": "#ff3b30"
+      },
+      "narration": "Keep fixing it or build new? Comment FIX or NEW?"
+    }
+  ]
+}
