@@ -173,28 +173,81 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
-      - name: Install FFmpeg & Vietnamese/English Fonts
-        timeout-minutes: 6
+      - name: Install Studio Python Dependencies
+        run: pip install -q -r requirements.txt
+
+      - name: Cài font + thư viện Chromium còn thiếu (apt bền, đổi gương khi treo)
+        timeout-minutes: 11
         run: |
-          # 24/12: apt kẹt 34 phút ở 1/6 đoạn (run 51601952162; bình thường 25–45 s). Mỗi lượt tối đa 95 s, thử 3 lượt.
-          # apt tự tải lại 3 lần, chờ mạng ≤ 20 s, chờ khóa dpkg ≤ 60 s (cấu hình này áp cả cho apt của playwright --with-deps).
+          # 24/12: apt treo ở gương Azure (run 51601952162: 34 phút; run 51614549402: cả 3 lượt 95 s).
+          # Không cài FFmpeg nữa: app/renderer_long chỉ dùng ffmpeg của gói pip imageio-ffmpeg (_ffmpeg()) → hình không đổi.
+          # Font giữ ĐÚNG gói cũ: overlay dùng Noto Sans 600–900, mặt SemiBold/ExtraBold/Black nằm trong fonts-noto-extra.
+          # Thư viện Chromium: chỉ gói Playwright báo còn thiếu (thay --with-deps, vốn chạy thêm một apt-get update không giới hạn giờ).
+          # Lượt 1: gương sẵn có (Azure), chỉ cập nhật nguồn Ubuntu. Lượt 2: archive.ubuntu.com. Lượt 3: archive.ubuntu.com + mọi nguồn.
           printf '%s\n' 'Acquire::Retries "3";' 'Acquire::http::Timeout "20";' 'Acquire::https::Timeout "20";' 'DPkg::Lock::Timeout "60";' \
             | sudo tee /etc/apt/apt.conf.d/99acs-retries > /dev/null
+          FONTS="fonts-noto fonts-dejavu-core"
+          DR=$(playwright install-deps --dry-run chromium 2>&1 || true)
+          if grep -q "All system dependencies are installed" <<< "$DR"; then
+            LIBS=""
+          elif grep -q "^Missing system dependencies" <<< "$DR"; then
+            LIBS=$(sed -n '/^Missing system dependencies/,$p' <<< "$DR" | sed -E 's/^Missing system dependencies \([0-9]+\)://' | xargs)
+          else
+            echo "::warning::không đọc được danh sách thư viện của Playwright — bước Chromium dùng --with-deps như cũ"
+            tail -n 5 <<< "$DR"
+            touch "$RUNNER_TEMP/with_deps"; LIBS=""
+          fi
+          for p in $LIBS; do
+            [[ "$p" =~ ^[a-z0-9][a-z0-9.+-]+$ ]] || { echo "::warning::tên gói lạ '$p' — dùng --with-deps"; touch "$RUNNER_TEMP/with_deps"; LIBS=""; break; }
+          done
+          NEED=""
+          for p in $FONTS; do
+            [ "$(dpkg-query -W -f='${Status}' "$p" 2>/dev/null)" = "install ok installed" ] || NEED="$NEED $p"
+          done
+          NEED=$(xargs <<< "$NEED")
+          echo "font cần cài: ${NEED:-(không)} | thư viện Chromium thiếu: ${LIBS:-(không)}"
+          if [ -z "$NEED$LIBS" ]; then echo "đủ sẵn, bỏ qua apt"; exit 0; fi
+          SRC=/etc/apt/sources.list.d/ubuntu.sources
+          if [ -f /etc/apt/apt-mirrors.txt ]; then echo "gương apt:"; sed 's/^/  /' /etc/apt/apt-mirrors.txt; fi
+          chay() {   # chay <pha> <giây> apt-get …: log riêng; hỏng/quá giờ thì in máy chủ apt đang chờ
+            local pha=$1 gioi=$2; shift 2
+            local log="$RUNNER_TEMP/apt_${pha}_$i.log"
+            if sudo env DEBIAN_FRONTEND=noninteractive timeout -k 5 "$gioi" "$1" -o Debug::Acquire::http=true -o Debug::Acquire::https=true "${@:2}" > "$log" 2>&1; then
+              echo "  $pha xong ($(grep -acE '^(Get|Hit):' "$log") mục tải/kiểm)"
+              return 0
+            fi
+            echo "::warning::apt $pha lượt $i hỏng hoặc quá $gioi s. Yêu cầu cuối (máy chủ chưa trả lời nằm cuối):"
+            grep -aE '^(Host: |Answer for: |Err:|Get:|E: )' "$log" | tr -d '\r' | tail -n 8 | sed 's/^/    /'
+            return 1
+          }
           for i in 1 2 3; do
-            if sudo env DEBIAN_FRONTEND=noninteractive timeout -k 5 95 bash -c 'apt-get update -qq && apt-get install -y -qq ffmpeg fonts-noto fonts-dejavu-core'; then
+            if [ "$i" -ge 2 ]; then
+              if [ -f /etc/apt/apt-mirrors.txt ]; then
+                printf 'http://archive.ubuntu.com/ubuntu/\tpriority:1\nhttps://security.ubuntu.com/ubuntu/\tpriority:2\n' | sudo tee /etc/apt/apt-mirrors.txt > /dev/null
+              fi
+              sudo sed -i -E 's#https?://azure\.archive\.ubuntu\.com/ubuntu/?#http://archive.ubuntu.com/ubuntu/#g' \
+                /etc/apt/sources.list /etc/apt/sources.list.d/*.sources /etc/apt/sources.list.d/*.list 2>/dev/null || true
+            fi
+            UPD=(apt-get update)
+            if [ "$i" -le 2 ] && [ -f "$SRC" ]; then
+              UPD+=(-o "Dir::Etc::SourceList=$SRC" -o Dir::Etc::SourceParts=- -o APT::Get::List-Cleanup=0)
+            fi
+            echo "lượt $i: gương $([ "$i" -ge 2 ] && echo archive.ubuntu.com || echo 'sẵn có'), cập nhật $([ "${#UPD[@]}" -gt 2 ] && echo 'nguồn Ubuntu' || echo 'mọi nguồn')"
+            if chay update 45 "${UPD[@]}" \
+               && { [ -z "$NEED" ] || chay font 90 apt-get install -y $NEED; } \
+               && { [ -z "$LIBS" ] || chay thu_vien 60 apt-get install -y --no-install-recommends $LIBS; }; then
               exit 0
             fi
-            echo "::warning::apt lượt $i hỏng hoặc quá 95 s — thử lại"
             sudo dpkg --configure -a || true
             sleep 5
           done
           echo "::error::apt hỏng cả 3 lượt"
           exit 1
 
-      - name: Install Studio Python Dependencies & Chromium
+      - name: Cài Chromium (Playwright)
+        timeout-minutes: 8
         run: |
-          pip install -q -r requirements.txt
-          playwright install chromium --with-deps
+          if [ -f "$RUNNER_TEMP/with_deps" ]; then playwright install chromium --with-deps; else playwright install chromium; fi
 
       - name: Dựng đoạn ${{ matrix.seg }}
         env:
@@ -276,24 +329,7 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
-      - name: Install FFmpeg
-        timeout-minutes: 6
-        run: |
-          # 24/12: apt kẹt 34 phút ở 1/6 đoạn (run 51601952162; bình thường 25–45 s). Mỗi lượt tối đa 95 s, thử 3 lượt.
-          # apt tự tải lại 3 lần, chờ mạng ≤ 20 s, chờ khóa dpkg ≤ 60 s (cấu hình này áp cả cho apt của playwright --with-deps).
-          printf '%s\n' 'Acquire::Retries "3";' 'Acquire::http::Timeout "20";' 'Acquire::https::Timeout "20";' 'DPkg::Lock::Timeout "60";' \
-            | sudo tee /etc/apt/apt.conf.d/99acs-retries > /dev/null
-          for i in 1 2 3; do
-            if sudo env DEBIAN_FRONTEND=noninteractive timeout -k 5 95 bash -c 'apt-get update -qq && apt-get install -y -qq ffmpeg'; then
-              exit 0
-            fi
-            echo "::warning::apt lượt $i hỏng hoặc quá 95 s — thử lại"
-            sudo dpkg --configure -a || true
-            sleep 5
-          done
-          echo "::error::apt hỏng cả 3 lượt"
-          exit 1
-
+      # Không cài FFmpeg bằng apt: bước ghép dùng ffmpeg của imageio-ffmpeg (app/renderer_long._ffmpeg).
       - name: Install Python Dependencies
         run: pip install -q -r requirements.txt
 
