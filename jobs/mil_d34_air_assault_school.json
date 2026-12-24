@@ -1,0 +1,206 @@
+{
+  "id": "mil_d34_air_assault_school",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • AIR ASSAULT",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave34/posters/mil_d34_air_assault_school_bg.jpg",
+    "kicker": "U.S. ARMY · AIR ASSAULT",
+    "line1": "10 DAYS.",
+    "line2": "OUT OF A BLACK HAWK!",
+    "cta": "ROPE OR SLING?",
+    "sub": "12-MILE RUCK IN UNDER 3 HOURS • PER THE ARMY",
+    "bang": "!!"
+  },
+  "title": "The Army's 10 Toughest Days",
+  "niche": "military",
+  "description": "Aug. 17, 2026, Fort Campbell, Kentucky: students at The Sabalauski Air Assault School rappelled from a UH-60 Black Hawk, per the Army.\nThe 10-day Air Assault School trains Soldiers in air assault operations, sling-load operations and rappelling. According to the Army, day zero includes an obstacle course and a run; phase one covers helicopters, landing zones and hand signals; phase two is sling load; phase three is rappelling, from a tower and then a helicopter. Students must also finish a 12-mile ruck march in under three hours. In one 2023 class at Fort Polk, 152 students started and 92 graduated, and most who were dropped fell out during the phase-two sling-load inspections.\nRappel or sling load: which is harder? Comment ROPE or SLING.\n\nSources: DVIDS video captions 1019123 and 1019904 (Fort Campbell, Aug. 2026), 875132 (course phases, Kuwait, 2023) and 963434; Army.mil, \"41st FAB Soldiers Graduate Air Assault School\" (Aug. 14, 2026); Army.mil, \"Air assault course maximizes Soldiers potential in units\" (Jan. 31, 2023); Army.mil, \"Air Assault! Fort Rucker soldiers complete Army's 10 toughest days\" (Sept. 3, 2026).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Campbell, Kentucky (Aug. 2026, Nov. 2026, May 2024 and July 2022); Camp Buehring, Kuwait (2023); Fort Bliss, Texas (Aug. 2026); Novo Selo, Bulgaria (2025); Schofield Barracks, Hawaii (Sept. 2026).\n\n#airassault #usarmy #blackhawk #rappelling #army #Shorts",
+  "hashtags": [
+    "#airassault",
+    "#usarmy",
+    "#blackhawk",
+    "#rappelling",
+    "#army",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_02.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT CAMPBELL, KY. • AUG. 17, 2026",
+        "title": "OUT OF A BLACK HAWK",
+        "sub": "Air Assault School students, per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "Could you slide down a rope from a hovering Black Hawk?"
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_03.mp4",
+      "clip_offset": 3.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SCHOOL",
+        "title": "AIR ASSAULT SCHOOL",
+        "sub": "10 days, per the Army • shown: Kuwait, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "It's part of the Army's 10-day Air Assault School."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_04.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NICKNAME",
+        "title": "THE 10 TOUGHEST DAYS",
+        "sub": "Per the Army • shown: graduation, Fort Campbell, Aug. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "The Army calls them its 10 toughest days."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_06.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DAY ZERO",
+        "title": "OBSTACLE COURSE + RUN",
+        "sub": "Per the Army • shown: Fort Campbell, 2022",
+        "color": "#00e676"
+      },
+      "narration": "Day zero: an obstacle course and a run."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_07.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHASE 1",
+        "title": "HELICOPTER OPERATIONS",
+        "sub": "Aircraft, landing zones, hand signals, per the Army • shown: Fort Campbell, Nov. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Phase one: helicopters, landing zones and hand signals."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_08.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHASE 2",
+        "title": "SLING LOAD",
+        "sub": "Where most get dropped, per the Army • shown: Fort Bliss, Texas, Aug. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Phase two, sling-load inspection, is where most get dropped."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PHASE 3",
+        "title": "RAPPELLING",
+        "sub": "From a tower, then a helicopter, per the Army • shown: Bulgaria, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "Phase three: rappelling, first from a tower."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_14.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RUCK",
+        "title": "12-MILE RUCK MARCH",
+        "sub": "Under 3 hours, or you're dropped, per the Army • shown: Fort Campbell, May 2024",
+        "color": "#00e676"
+      },
+      "narration": "Plus a 12-mile ruck march, in under three hours."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG ONE",
+        "title": "BLACK HAWK RAPPEL",
+        "sub": "Shown: Schofield Barracks, Hawaii, Sept. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Finally, out of a Black Hawk."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_11.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ONE CLASS (2023)",
+        "name": "92 of 152",
+        "fx": "Graduated at Fort Polk, per the Army • shown: Kuwait, 2023",
+        "color": "#ffe600",
+        "stat_pct": 60
+      },
+      "narration": "One 2023 class: 92 of 152 graduated."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_05.mp4",
+      "clip_offset": 1.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REWARD",
+        "title": "AIR ASSAULT WINGS",
+        "sub": "Graduation, Fort Campbell, Aug. 2026, per the Army",
+        "color": "#ff3b30"
+      },
+      "narration": "Those who pass earn their air assault wings."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_d6/w34d6_01.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "ROPE OR SLING?",
+        "sub": "Comment ROPE or SLING",
+        "color": "#00e676"
+      },
+      "narration": "Which is harder? Comment ROPE or SLING."
+    }
+  ]
+}
