@@ -125,8 +125,8 @@
   #table .tr { position: relative; display: flex; align-items: center; height: var(--trh, 112px); padding: 0 24px;
                border-bottom: 1px solid rgba(255,255,255,0.13); }
   #table .c { flex: var(--w, 1) 1 0; min-width: 0; padding-right: 26px; }
-  #table .tr .c { font-size: 32px; font-weight: 600; line-height: 1.15; color: #e8eef5; }
-  #table .tr .c:first-child { font-size: 40px; font-weight: 900; color: #fff; }
+  #table .tr .c { font-size: var(--tc, 32px); font-weight: 600; line-height: 1.15; color: #e8eef5; }
+  #table .tr .c:first-child { font-size: var(--tc1, 40px); font-weight: 900; color: #fff; }
   #table .tr.cur { background: rgba(255,255,255,0.07); }
   #table .tr.cur::before { content: ''; position: absolute; left: 0; top: 10px; bottom: 10px; width: 8px; border-radius: 4px;
                            background: var(--accent); }
@@ -932,19 +932,252 @@ function sceneAt(t) {
 // quanh y ≈ 549 (bản cũ 2 dòng giữ nguyên chỗ). Từ 4 dòng trở lên thu chữ 118 → 96 → 80 px.
 const CH_GAP = {num: 75, bar: 37, dots: 60, dotH: 18, barH: 10};
 function layoutChapter(L) {
-  const ti = $('.title', L);
+  const ti = $('.title', L), num = $('.num', L);
+  ti.style.transform = ''; num.style.transform = '';
   let h = 0;
   for (const fs of [118, 96, 80]) {
     ti.style.fontSize = fs + 'px';
     h = ti.offsetHeight;
     if (h <= fs * 1.05 * 3 + 6) break;
   }
-  const H = CH_GAP.num + h + CH_GAP.bar + CH_GAP.barH + (CH_GAP.dots - CH_GAP.barH) + CH_GAP.dotH;
-  const top = Math.round(Math.max(40, 549 - H / 2));
-  $('.num', L).style.top = top + 'px';
-  ti.style.top = (top + CH_GAP.num) + 'px';
-  $('.bar', L).style.top = (top + CH_GAP.num + h + CH_GAP.bar) + 'px';
-  $('.dots', L).style.top = (top + CH_GAP.num + h + CH_GAP.bar + CH_GAP.dots) + 'px';
+  const place = gNum => {
+    const H = gNum + h + CH_GAP.bar + CH_GAP.barH + (CH_GAP.dots - CH_GAP.barH) + CH_GAP.dotH;
+    const top = Math.round(Math.max(40, 549 - H / 2));
+    num.style.top = top + 'px';
+    ti.style.top = (top + gNum) + 'px';
+    $('.bar', L).style.top = (top + gNum + h + CH_GAP.bar) + 'px';
+    $('.dots', L).style.top = (top + gNum + h + CH_GAP.bar + CH_GAP.dots) + 'px';
+  };
+  place(CH_GAP.num);
+  // dấu tiếng Việt chồng trên chữ hoa (Ấ Ầ Ẩ Ể …) chạm dòng số chương: nới khoảng (tiêu đề không dấu chồng: như cũ)
+  const a = inkBox(num), b = inkBox(ti);
+  if (a && b && b.top - a.bottom < 14) place(CH_GAP.num + Math.ceil(14 - (b.top - a.bottom)));
+}
+
+// ---------------------------------------------------------------- chừa chỗ, tự co (Quản lý 24/12, bản dựng cloud a02 / b02)
+// Chỉ đổi bố cục khi CÓ chạm / đè / xuống dòng: cảnh vừa sẵn giữ nguyên hình (bài C/D không lỗi không đổi).
+const FIT_GAP = 16;          // thẻ chữ trên cảnh quay: cách câu miễn trừ
+const viNum = v => {         // số kiểu Việt: 200.000 · 0,5
+  const [a, b] = String(+(+v).toFixed(2)).split('.');
+  return a.replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (b ? ',' + b : '');
+};
+function discOn(s) { return !!(P && P.disclaimer && P.disclaimer.text && s.t0 < P.disclaimer.until); }
+function discRect() {        // khung câu miễn trừ (đo cả khi đang ẩn)
+  const dc = $('#disc'), was = dc.style.display;
+  dc.textContent = P.disclaimer.text; dc.style.display = 'block';
+  const r = dc.getBoundingClientRect(); dc.style.display = was;
+  return r;
+}
+function lineTops(el) {      // số dòng chữ thật trong el
+  const rg = document.createRange(); rg.selectNodeContents(el);
+  const fs = parseFloat(getComputedStyle(el).fontSize) || 20, out = [];
+  [...rg.getClientRects()].filter(r => r.width > 0.5 && r.height > 0.5).map(r => r.top).sort((a, b) => a - b)
+    .forEach(t => { if (!out.length || t - out[out.length - 1] > fs * 0.6) out.push(t); });
+  return out.length;
+}
+function textW(el) {         // bề rộng chữ khi để một dòng
+  const ws = el.style.whiteSpace; el.style.whiteSpace = 'nowrap';
+  const rg = document.createRange(); rg.selectNodeContents(el);
+  const w = rg.getBoundingClientRect().width; el.style.whiteSpace = ws;
+  return w;
+}
+function fitScene(s) {
+  const foot = $('#foot'), card = $('#capcard');
+  foot.style.left = ''; foot.style.maxWidth = ''; card.style.bottom = '';
+  // câu miễn trừ (đầu video) và dòng nguồn cùng ở đáy trái (a02/b02 cảnh 0 đè nhau): cảnh có câu miễn trừ → dòng nguồn sang phải nó
+  if (discOn(s) && foot.style.display !== 'none') {
+    const x = Math.round(discRect().right + 28);
+    foot.style.left = x + 'px'; foot.style.maxWidth = Math.max(400, 1860 - x) + 'px';
+  }
+  // thẻ chữ trên cảnh quay hiện khi câu miễn trừ còn: đặt trên câu miễn trừ
+  if (s.type === 'clip' && s.card && s.card.text && discOn(s) && s.t0 + (+s.card.at || 0) < P.disclaimer.until)
+    card.style.bottom = Math.round(1080 - discRect().top + FIT_GAP) + 'px';
+  if (s.type === 'stat') fitStat(s);
+  else if (s.type === 'table') fitTable(s);
+  else if (s.type === 'compare') fitCompare(s);
+  else if (s.type === 'timeline') fitTimeline(s);
+}
+function zoneTop(s) {        // y cao nhất được dùng: trên MỰC chữ dòng nguồn 8 px, trên khung câu miễn trừ 12 px
+  let y = 1080;
+  const foot = $('#foot');
+  if (foot.style.display !== 'none' && foot.textContent.trim()) { const r = inkBox(foot); if (r) y = Math.min(y, r.top - 8); }
+  if (discOn(s)) y = Math.min(y, discRect().top - 12);
+  return y;
+}
+function fitStat(s) {
+  const L = $('#stat'), big = $('.big', L), kick = $('.kicker', L), lab = $('.label', L), rows = $('.rows', L);
+  const cards = [...L.querySelectorAll('.card')];
+  [big, kick, lab, rows].forEach(e => { e.style.top = ''; });
+  big.style.fontSize = ''; big.style.whiteSpace = ''; big.style.transform = '';
+  cards.forEach(c => { c.style.transform = ''; $('.v', c).style.fontSize = ''; $('.l', c).style.fontSize = ''; });
+  big.textContent = s._big ? fmtNum(s._big, 1) : (s.data.big || '');
+  // 1) chữ to một dòng, rộng ≤ 1780 px (a02 "< 40 M: MẠNH HƠN" xuống 2 dòng đè dòng dưới)
+  let fs = parseFloat(getComputedStyle(big).fontSize);
+  if (big.textContent.trim()) {
+    const w = textW(big);
+    if (w > 1780 || lineTops(big) > 1) {
+      fs = Math.max(90, Math.floor(fs * Math.min(1, 1780 / w)));
+      big.style.fontSize = fs + 'px'; big.style.whiteSpace = 'nowrap';
+    }
+  }
+  // 2) dấu chồng trên chữ hoa chạm dòng nhỏ phía trên (b02 THẺ / CẤP / RỒI, a02 KHẨU): nâng dòng trên, hạ chữ to, rồi thu chữ
+  const gapUp = () => { const a = inkBox(kick), b = inkBox(big); return a && b ? b.top - a.bottom : 99; };
+  let need = 14 - gapUp();
+  if (need > 0) {
+    const k0 = parseFloat(getComputedStyle(kick).top), up = Math.min(need, k0 - 96);
+    if (up > 0) { kick.style.top = (k0 - up) + 'px'; need -= up; }
+  }
+  if (need > 0) {
+    const b = inkBox(big), l = inkBox(lab), b0 = parseFloat(getComputedStyle(big).top);
+    const dn = Math.max(0, Math.min(need, l && b ? l.top - 14 - b.bottom : 30));
+    if (dn > 0) { big.style.top = (b0 + dn) + 'px'; need -= dn; }
+  }
+  while (need > 0 && fs > 90) {
+    fs = Math.max(90, Math.floor(fs * 0.94)); big.style.fontSize = fs + 'px'; big.style.whiteSpace = 'nowrap';
+    need = 14 - gapUp();
+  }
+  // 2b) dấu nặng / chân chữ của chữ to chạm dòng nhãn dưới (b02 "2 TRIỆU", "ĐIỂM → HẠNG"): hạ dòng nhãn
+  const bb = inkBox(big), lb1 = inkBox(lab);
+  if (bb && lb1 && lb1.top - bb.bottom < 14) lab.style.top = (parseFloat(getComputedStyle(lab).top) + Math.ceil(14 - (lb1.top - bb.bottom))) + 'px';
+  if (!cards.length) return;
+  // 3) số trong thẻ một dòng (a02 "+40% → +50%" xuống 2 dòng)
+  const vs = cards.map(c => $('.v', c));
+  let f = parseFloat(getComputedStyle(vs[0]).fontSize);
+  while (f > 36 && vs.some(v => lineTops(v) > 1)) { f -= 4; vs.forEach(v => { v.style.fontSize = f + 'px'; }); }
+  // 4) hàng thẻ: dưới nhãn ≥ 24 px, trên vùng nguồn / câu miễn trừ (a02 cảnh 25 thẻ đè dòng nguồn)
+  const lim = zoneTop(s), lb = inkBox(lab) || inkBox(big);
+  const r0 = parseFloat(getComputedStyle(rows).top), minTop = lb ? Math.ceil(lb.bottom + 24) : r0;
+  let top = Math.max(r0, minTop);
+  const h = rows.getBoundingClientRect().height;
+  if (top + h > lim) top = Math.max(minTop, Math.floor(lim - h));
+  if (top !== r0) rows.style.top = top + 'px';
+  let fl = parseFloat(getComputedStyle($('.l', cards[0])).fontSize);
+  while (rows.getBoundingClientRect().bottom > lim && fl > 20) { fl -= 2; cards.forEach(c => { $('.l', c).style.fontSize = fl + 'px'; }); }
+}
+function fitTable(s) {
+  const L = $('#table'), grid = $('.grid', L), rows = [...L.querySelectorAll('.tr')], n = rows.length;
+  grid.style.top = ''; L.style.removeProperty('--tc'); L.style.removeProperty('--tc1');
+  if (!n) return;
+  rows.forEach(r => { r.style.transform = ''; });
+  // cột đầu xuống dòng (b02 "Tầm điều khiển xe tối đa") mà bảng không tự đặt độ rộng: thử nới cột đầu và chia cột theo bề rộng
+  // chữ thật; giữ cách ít ô xuống dòng nhất (ô cột số liệu xuống dòng phạt 3, cột đầu 1). Cột đầu không xuống dòng: như cũ.
+  if (!(s.data || {}).widths) {
+    const nc = $('.hd', L).children.length;
+    const cellsOf = j => [...L.querySelectorAll('.hd, .tr')].map(r => r.children[j]).filter(Boolean);
+    const wrapped = () => [...L.querySelectorAll('.tr')].reduce((t, r) => t + [...r.children]
+      .reduce((u, c, j) => u + (c.textContent.trim() && lineTops(c) > 1 ? (j ? 3 : 1) : 0), 0), 0);
+    if (cellsOf(0).some(c => c.textContent.trim() && lineTops(c) > 1)) {
+      const setW = ws => ws.forEach((w, j) => cellsOf(j).forEach(c => c.style.setProperty('--w', w)));
+      const orig = [...$('.hd', L).children].map(c => parseFloat(c.style.getPropertyValue('--w')) || 1);
+      const avail = $('.hd', L).clientWidth - 48;
+      const nat = orig.map((_, j) => Math.max(1, ...cellsOf(j).map(c => textW(c))) + 32);
+      const tot = nat.reduce((x, y) => x + y, 0);
+      const cands = [orig, ...[1.0, 1.2, 1.4].map(w => orig.map((v, j) => j ? v : w)),
+                     tot <= avail ? nat.map(w => w + (avail - tot) / nc) : nat];
+      let best = null;
+      cands.forEach(v => { setW(v); const k = wrapped(); if (!best || k < best[1]) best = [v, k]; });
+      setW(best[0]);
+    }
+  }
+  const lim = zoneTop(s), tb = inkBox($('.gtitle', L));
+  const minTop = tb ? Math.ceil(tb.bottom + 24) : 180, g0 = parseFloat(getComputedStyle(grid).top);
+  let gt = Math.max(g0, minTop);                                           // tiêu đề 2 dòng: bảng xuống dưới tiêu đề
+  if (gt !== g0) grid.style.top = gt + 'px';
+  // bảng chạm vùng nguồn (a02 / b02 bảng 6 hàng): kéo bảng lên (cách tiêu đề ≥ 24 px), còn thiếu thì co hàng
+  let over = rows[n - 1].getBoundingClientRect().bottom - lim;
+  if (over > 0) {
+    const up = Math.min(over, gt - minTop);
+    if (up > 0) { gt -= up; grid.style.top = gt + 'px'; over -= up; }
+    if (over > 0) {
+      const trh = parseFloat(L.style.getPropertyValue('--trh')) || 112;
+      L.style.setProperty('--trh', Math.max(44, trh - Math.ceil(over / n)) + 'px');
+    }
+  }
+  // chữ trong ô cao hơn hàng (b02 tên 2 dòng trong hàng thấp): thu chữ cả bảng
+  const tall = () => rows.some(r => [...r.children].some(c => c.getBoundingClientRect().height > r.clientHeight - 6));
+  for (const [a, b] of [[36, 30], [33, 28], [30, 26], [28, 24]]) {
+    if (!tall()) break;
+    L.style.setProperty('--tc1', a + 'px'); L.style.setProperty('--tc', b + 'px');
+  }
+}
+function fitCompare(s) {     // tên dài xuống dòng đè dòng ghi chú (b02 "Vốn vào AZ3 Supercritical"): nới tên sang trái, thu chữ cả cột
+  const L = $('#compare'), names = [...L.querySelectorAll('.name')];
+  names.forEach(e => { e.style.fontSize = ''; e.style.left = ''; e.style.width = ''; e.style.whiteSpace = ''; });
+  if (!names.some(e => lineTops(e) > 1)) return;
+  const f0 = parseFloat(getComputedStyle(names[0]).fontSize), W = 440;
+  names.forEach(e => { e.style.left = '-80px'; e.style.width = W + 'px'; });
+  const need = Math.max(...names.map(textW));
+  if (need <= W - 8) return;
+  const f = Math.max(26, Math.floor(f0 * (W - 8) / need));
+  names.forEach(e => { e.style.fontSize = f + 'px'; e.style.whiteSpace = f > 26 || textW(e) <= W - 8 ? 'nowrap' : ''; });
+}
+function fitTimeline(s) {    // mốc dài hơn ô (C4 "SECOND SYSTEM" đè "HELMET"): thu chữ mọi mốc, vẫn không vừa thì cho xuống dòng
+  const L = $('#timeline'), ws = [...L.querySelectorAll('.when')];
+  ws.forEach(w => { w.style.fontSize = ''; w.style.whiteSpace = ''; });
+  if (!ws.length) return;
+  const avail = ws[0].parentElement.getBoundingClientRect().width - 12, need = Math.max(...ws.map(textW));
+  if (need <= avail) return;
+  const f = Math.max(32, Math.floor(parseFloat(getComputedStyle(ws[0]).fontSize) * avail / need));
+  ws.forEach(w => { w.style.fontSize = f + 'px'; });
+  if (Math.max(...ws.map(textW)) > avail) ws.forEach(w => { w.style.whiteSpace = 'normal'; });
+}
+// nhãn lớp k ra ngoài vòng của nó bao nhiêu px (từng dòng tên / dòng phụ đo riêng: góc trên của dòng hẹp không lấy bề rộng dòng rộng)
+function ringOver(lb, g, k) {
+  const a0 = g.r0 + g.bw * k, a1 = a0 + g.bw;
+  let o = 0, bot = -1e9;
+  lb.querySelectorAll('.n, .r').forEach(e => {
+    const b = inkBox(e); if (!b) return;
+    o = Math.max(o, Math.hypot(Math.max(g.cx - b.left, b.right - g.cx), g.by - b.top) - (a1 - 3));
+    bot = Math.max(bot, b.bottom);
+  });
+  return bot > -1e9 ? Math.max(o, (a0 + 3) - (g.by - bot)) : 0;
+}
+// sơ đồ lớp (nửa vòng tròn): vòng + nhãn. Nhãn lõi rộng hơn lõi (b02 "DESMOULINS") → nới lõi tới 130 px rồi mới thu chữ;
+// nhãn lớp không lọt vòng của nó → thu chữ các nhãn lớp. Nhãn vừa sẵn: hình như cũ.
+function layLayers(L, d, lay) {
+  const n = lay.length, cx = 960, by = 850, R = 490;
+  const draw = r0 => {
+    const bw = (R - r0) / Math.max(1, n);
+    const half = (r1, r2) => r1 <= 0
+      ? `M${cx - r2} ${by} A${r2} ${r2} 0 0 1 ${cx + r2} ${by} Z`
+      : `M${cx - r2} ${by} A${r2} ${r2} 0 0 1 ${cx + r2} ${by} L${cx + r1} ${by} A${r1} ${r1} 0 0 0 ${cx - r1} ${by} Z`;
+    let svg = `<path class="core" d="${half(0, r0)}"/>`;
+    lay.forEach((_, k) => {
+      const a = r0 + bw * k, b = r0 + bw * (k + 1);
+      svg += `<g data-k="${k}"><path class="ring" d="${half(a, b)}"/><path class="hi" d="${half(a, b)}" style="opacity:0"/></g>`;
+    });
+    $('svg', L).innerHTML = svg;
+    $('.labs', L).innerHTML = `<div class="base" style="left:${cx - R - 50}px;width:${2 * R + 100}px;top:${by - 2}px"></div>` +
+      `<div class="lab core" style="left:${cx}px;top:${by - r0 * 0.42}px">${esc(d.center || '')}</div>` +
+      lay.map((x, k) => `<div class="lab" data-k="${k}" style="left:${cx}px;top:${by - (r0 + bw * (k + 0.5))}px">` +
+        `<div class="n">${esc(x.name)}</div>${x.range ? `<div class="r">${esc(x.range)}</div>` : ''}</div>`).join('');
+    return {cx, by, r0, bw, n};
+  };
+  let g = draw(82);
+  const coreOut = gg => {    // > 0: nhãn lõi (mực chữ + 6 px) ra ngoài nửa đĩa lõi
+    const b = inkBox($('.lab.core', L)); if (!b) return 0;
+    const hw = Math.max(cx - b.left, b.right - cx) + 6;
+    return Math.hypot(hw, by - b.top + 4) - (gg.r0 - 3);
+  };
+  let o = coreOut(g);
+  if (o > 0) {
+    let r0 = 82;
+    while (o > 0 && r0 < 130) { r0 = Math.min(130, r0 + Math.max(2, Math.ceil(o))); g = draw(r0); o = coreOut(g); }
+    let f = 22;
+    while (o > 0 && f > 14) { f -= 1; $('.lab.core', L).style.fontSize = f + 'px'; o = coreOut(g); }
+  }
+  // nhãn lớp ra ngoài vòng của nó > 4 px (d01 "small drones near troops" cắt viền vòng): thu riêng nhãn đó
+  L.querySelectorAll('.lab[data-k]').forEach(lb => {
+    const k = +lb.dataset.k, a0 = g.r0 + g.bw * k, a1 = a0 + g.bw;
+    const out = () => ringOver(lb, g, k);
+    let f = 1;
+    while (out() > 4 && f > 0.62) {
+      f -= 0.04;
+      lb.querySelectorAll('.n').forEach(e => { e.style.fontSize = Math.round(36 * f) + 'px'; });
+      lb.querySelectorAll('.r').forEach(e => { e.style.fontSize = Math.round(22 * f) + 'px'; });
+    }
+  });
+  return g;
 }
 
 function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), renderAt chỉ đổi thuộc tính động
@@ -956,7 +1189,7 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
   const vi = String(P.lang || '').startsWith('vi');
   if (s.type === 'chapter') {
     const L = $('#chapter'); L.classList.add('show');
-    $('.num', L).textContent = 'CHAPTER ' + String(s.chapter_no).padStart(2, '0');
+    $('.num', L).textContent = vi ? 'CHƯƠNG ' + s.chapter_no : 'CHAPTER ' + String(s.chapter_no).padStart(2, '0');
     $('.title', L).textContent = s.chapter_title || '';
     $('.dots', L).innerHTML = Array.from({length: P.chapter_count || 0},
       (_, k) => `<div class="dot${k < s.chapter_no ? ' on' : ''}"></div>`).join('');
@@ -1003,7 +1236,7 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     grid.style.height = (h + 40) + 'px';
     grid.innerHTML = ticks.map(v => {
       const x = v / vmax * avail * 100;
-      const lab = (Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : +v.toFixed(2)) + (v === 0 || !d.unit ? '' : ' ' + d.unit);
+      const lab = (vi ? viNum(v) : Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : +v.toFixed(2)) + (v === 0 || !d.unit ? '' : ' ' + d.unit);
       return `<div class="gl${v === 0 ? ' zero' : ''}" style="left:${x}%;height:${h - 10}px"></div>` +
              `<div class="tk" style="left:${x}%;top:${h + 4}px">${esc(lab)}</div>`;
     }).join('');
@@ -1038,20 +1271,7 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     s._on = onSet(d.on); s._prev = s.cont ? onSet(s.prev_on) : new Set();
     const one = s._on.size === 1 ? [...s._on][0] : 0;
     $('.gkick', L).textContent = d.kicker != null ? d.kicker : (one ? (vi ? `LỚP ${one}/${n}` : `LAYER ${one} OF ${n}`) : '');
-    const cx = 960, by = 850, r0 = 82, R = 490, bw = (R - r0) / Math.max(1, n);
-    const half = (r1, r2) => r1 <= 0
-      ? `M${cx - r2} ${by} A${r2} ${r2} 0 0 1 ${cx + r2} ${by} Z`
-      : `M${cx - r2} ${by} A${r2} ${r2} 0 0 1 ${cx + r2} ${by} L${cx + r1} ${by} A${r1} ${r1} 0 0 0 ${cx - r1} ${by} Z`;
-    let svg = `<path class="core" d="${half(0, r0)}"/>`;
-    lay.forEach((_, k) => {
-      const a = r0 + bw * k, b = r0 + bw * (k + 1);
-      svg += `<g data-k="${k}"><path class="ring" d="${half(a, b)}"/><path class="hi" d="${half(a, b)}" style="opacity:0"/></g>`;
-    });
-    $('svg', L).innerHTML = svg;
-    $('.labs', L).innerHTML = `<div class="base" style="left:${cx - R - 50}px;width:${2 * R + 100}px;top:${by - 2}px"></div>` +
-      `<div class="lab core" style="left:${cx}px;top:${by - r0 * 0.42}px">${esc(d.center || '')}</div>` +
-      lay.map((x, k) => `<div class="lab" data-k="${k}" style="left:${cx}px;top:${by - (r0 + bw * (k + 0.5))}px">` +
-        `<div class="n">${esc(x.name)}</div>${x.range ? `<div class="r">${esc(x.range)}</div>` : ''}</div>`).join('');
+    s._geo = layLayers(L, d, lay);
   } else if (s.type === 'table') {
     const L = $('#table'); L.classList.add('show');
     $('.gtitle', L).textContent = d.title || '';
@@ -1199,7 +1419,8 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
   tag.style.display = s.label ? 'block' : 'none';
   tag.textContent = s.label || '';
   const foot = $('#foot');
-  const footTxt = [d.source ? 'Source: ' + d.source : '', (s.type === 'map' || s.type === 'geo') && d.bg_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') +
+  const srcOk = /[\p{L}\p{N}]/u.test(String(d.source || ''));      // nguồn chỉ là "—" / "-": không ghi dòng nguồn
+  const footTxt = [srcOk ? (vi ? 'Nguồn: ' : 'Source: ') + d.source : '', (s.type === 'map' || s.type === 'geo') && d.bg_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') +
                    d.bg_credit : '', s._note || ''].filter(Boolean).join('   ·   ');
   foot.style.display = GRAPH.includes(s.type) && footTxt ? 'block' : 'none';
   foot.textContent = footTxt;
@@ -1209,6 +1430,7 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
   const chip = $('#chip');
   chip.style.display = s.type !== 'chapter' && s.chapter_title ? 'block' : 'none';
   chip.innerHTML = `<b>CH ${s.chapter_no}</b> · ${esc(s.chapter_title || '')}`;
+  fitScene(s);
 }
 
 function drawCaption(s, t) {
@@ -1230,6 +1452,103 @@ function drawCaption(s, t) {
 }
 
 // ---------------------------------------------------------------- kiểm bố cục (cổng L13 của long_video, Quản lý 24/12)
+// Đo theo MỰC chữ thật (canvas measureText: tính cả dấu tiếng Việt chồng trên chữ hoa, dấu nặng dưới chân), không theo khung dòng.
+const _cv = document.createElement('canvas').getContext('2d');
+function inkBox(el) {
+  if (!el) return null;
+  let L0 = 1e9, T = 1e9, R0 = -1e9, B = -1e9;
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  for (let nd = tw.nextNode(); nd; nd = tw.nextNode()) {
+    const txt = nd.nodeValue; if (!txt.trim()) continue;
+    const cs = getComputedStyle(nd.parentElement);
+    if (cs.display === 'none' || cs.visibility === 'hidden') continue;
+    const rg = document.createRange(); rg.selectNodeContents(nd);
+    const rs = [...rg.getClientRects()].filter(r => r.width > 0.5 && r.height > 0.5);
+    if (!rs.length) continue;
+    _cv.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+    const m = _cv.measureText(cs.textTransform === 'uppercase' ? txt.toUpperCase() : txt);
+    // khung một đoạn chữ = vùng nội dung (ascent + descent của font) → chân chữ = đỉnh khung + ascent
+    T = Math.min(T, Math.min(...rs.map(r => r.top)) + m.fontBoundingBoxAscent - m.actualBoundingBoxAscent);
+    B = Math.max(B, Math.max(...rs.map(r => r.bottom)) - m.fontBoundingBoxDescent + m.actualBoundingBoxDescent);
+    L0 = Math.min(L0, ...rs.map(r => r.left)); R0 = Math.max(R0, ...rs.map(r => r.right));
+  }
+  return T < 1e9 ? {left: L0, top: T, right: R0, bottom: B, width: R0 - L0, height: B - T} : null;
+}
+const lcOv = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+const lcNm = el => `«${el.textContent.trim().replace(/\s+/g, ' ').slice(0, 26)}»`;
+function lcLines(el) {
+  const rg = document.createRange(); rg.selectNodeContents(el);
+  const fs = parseFloat(getComputedStyle(el).fontSize) || 20, out = [];
+  [...rg.getClientRects()].filter(r => r.width > 0.5 && r.height > 0.5).map(r => r.top).sort((a, b) => a - b)
+    .forEach(t => { if (!out.length || t - out[out.length - 1] > fs * 0.6) out.push(t); });
+  return out.length;
+}
+// cảnh đồ họa chữ (Quản lý 24/12, a02/b02 cloud): chữ đè chữ, chữ / hàng bảng / thẻ số chạm dòng nguồn hay câu miễn trừ,
+// dòng trên – dòng dưới cách < 6 px (dấu chồng), chữ to xuống dòng, chữ ô cao hơn hàng, mốc thời gian sát nhau, nhãn tràn vòng
+const LC_TXT = {stat: '.kicker, .big, .label, .card .v, .card .l', table: '.gtitle, .hd', compare: '.title, .metric, .name, .note, .val, .tk',
+                timeline: '.gtitle, .gkick, .when, .txt', layers: '.gtitle, .gkick, .lab .n, .lab .r, .lab.core',
+                quote: '.kicker, .text, .who, .role'};
+const LC_BOX = {stat: '.card', table: '.tr'};
+const LC_STACK = {stat: [['.kicker', '.big'], ['.big', '.label']], table: [['.gtitle', '.hd']], compare: [['.title', '.metric']],
+                  timeline: [['.gtitle', '.gkick']], layers: [['.gtitle', '.gkick']], quote: [['.kicker', '.text']]};
+function lcText(s, out, zones) {
+  const L = $('#' + s.type), d = s.data || {};
+  const TT = `${s.type} «${String(d.title || d.kicker || d.big || '').slice(0, 30)}»`;
+  const vis = e => e && lcVisible(e, L) && e.textContent.trim();
+  const txt = [...L.querySelectorAll(LC_TXT[s.type])].filter(vis).map(el => ({el, r: inkBox(el)})).filter(x => x.r);
+  const box = LC_BOX[s.type] ? [...L.querySelectorAll(LC_BOX[s.type])].filter(e => lcVisible(e, L)).map(el => ({el, r: el.getBoundingClientRect()})) : [];
+  zones.forEach(([zn, zr]) => txt.concat(box).forEach(({el, r}) => {
+    if (lcOv(r, {left: zr.left, right: zr.right, top: zr.top - 4, bottom: zr.bottom}) > 0) out.push(`${TT}: ${lcNm(el)} chạm/đè ${zn}`);
+  }));
+  for (let i = 0; i < txt.length; i++) for (let j = i + 1; j < txt.length; j++) {
+    const a = txt[i], b = txt[j];
+    if (a.el.contains(b.el) || b.el.contains(a.el)) continue;
+    if (lcOv(a.r, b.r) > 30) out.push(`${TT}: chữ ${lcNm(a.el)} đè chữ ${lcNm(b.el)}`);
+  }
+  (LC_STACK[s.type] || []).forEach(([u, v]) => {
+    const a = $(u, L), b = $(v, L);
+    if (!vis(a) || !vis(b)) return;
+    const ra = inkBox(a), rb = inkBox(b);
+    if (ra && rb && Math.min(ra.right, rb.right) > Math.max(ra.left, rb.left) && rb.top - ra.bottom < 6)
+      out.push(`${TT}: ${lcNm(a)} sát ${lcNm(b)} (cách ${Math.round(rb.top - ra.bottom)} px — dấu chữ chạm dòng)`);
+  });
+  if (s.type === 'stat') {
+    const big = $('.big', L);
+    if (vis(big) && lcLines(big) > 1) out.push(`${TT}: chữ to xuống ${lcLines(big)} dòng`);
+    L.querySelectorAll('.card .v').forEach(v => { if (vis(v) && lcLines(v) > 1) out.push(`${TT}: số trong thẻ ${lcNm(v)} xuống dòng`); });
+  } else if (s.type === 'table') {
+    L.querySelectorAll('.tr').forEach(r => {
+      if (!lcVisible(r, L)) return;
+      [...r.children].forEach(c => {
+        if (c.textContent.trim() && c.getBoundingClientRect().height > r.clientHeight - 2) out.push(`${TT}: chữ ô ${lcNm(c)} cao hơn hàng`);
+      });
+    });
+  } else if (s.type === 'compare') {
+    L.querySelectorAll('.name').forEach(e => { if (vis(e) && lcLines(e) > 1) out.push(`${TT}: tên ${lcNm(e)} xuống dòng`); });
+  } else if (s.type === 'timeline') {
+    const ws = [...L.querySelectorAll('.when')].filter(vis).map(el => ({el, r: inkBox(el)})).filter(x => x.r)
+      .sort((a, b) => a.r.left - b.r.left);
+    for (let i = 1; i < ws.length; i++)
+      if (ws[i].r.left - ws[i - 1].r.right < 8) out.push(`${TT}: mốc ${lcNm(ws[i - 1].el)} sát/đè mốc ${lcNm(ws[i].el)}`);
+  } else if (s.type === 'layers') {
+    const nl = L.querySelectorAll('.lab[data-k]').length;
+    const g = s._geo || {cx: 960, by: 850, r0: 82, bw: (490 - 82) / Math.max(1, nl)};
+    const core = $('.lab.core', L), cb = vis(core) ? inkBox(core) : null;
+    if (cb && Math.hypot(Math.max(g.cx - cb.left, cb.right - g.cx), g.by - cb.top) > g.r0 - 3)
+      out.push(`${TT}: nhãn lõi ${lcNm(core)} tràn ra ngoài lõi`);
+    L.querySelectorAll('.lab[data-k]').forEach(lb => {
+      if (!vis(lb)) return;
+      const k = +lb.dataset.k, a0 = g.r0 + g.bw * k, a1 = a0 + g.bw;
+      let o = 0, bot = -1e9;
+      lb.querySelectorAll('.n, .r').forEach(e => {
+        const b = inkBox(e); if (!b) return;
+        o = Math.max(o, Math.hypot(Math.max(g.cx - b.left, b.right - g.cx), g.by - b.top) - (a1 - 3)); bot = Math.max(bot, b.bottom);
+      });
+      if (bot > -1e9) o = Math.max(o, (a0 + 3) - (g.by - bot));
+      if (o > 4) out.push(`${TT}: nhãn lớp ${lcNm(lb)} tràn khỏi vòng ${Math.round(o)} px`);
+    });
+  }
+}
 // Gọi ở trạng thái CUỐI cảnh đang hiện (sau renderAt). Trả danh sách vi phạm (chuỗi):
 //  - thẻ chương: chữ tiêu đề chạm/đè vạch vàng hoặc dãy chấm, hay tràn khung;
 //  - sơ đồ flight / geo / cycle / map: đường vẽ, vòng, biểu tượng, nhãn đi vào VÙNG TIÊU ĐỀ = từ mép trên tới đáy chữ
@@ -1252,6 +1571,12 @@ window.layoutCheck = function () {
   const out = [], s = P && P.scenes ? P.scenes[CUR] : null;
   if (!s) return out;
   const yy = v => Math.round(v);
+  // vùng đáy: dòng nguồn (mực chữ) + câu miễn trừ (khung nền) — a02/b02 cảnh 0: câu miễn trừ đè dòng nguồn
+  const zones = [], ft = $('#foot'), dcl = $('#disc');
+  if (lcVisible(ft, document.body) && ft.textContent.trim()) { const r = inkBox(ft); if (r) zones.push(['dòng nguồn', r]); }
+  if (lcVisible(dcl, document.body) && dcl.textContent.trim()) zones.push(['câu miễn trừ', dcl.getBoundingClientRect()]);
+  if (zones.length === 2 && lcOv(zones[0][1], zones[1][1]) > 0) out.push('câu miễn trừ đè dòng nguồn');
+  if (LC_TXT[s.type]) { lcText(s, out, zones); return [...new Set(out)].slice(0, 10); }
   if (s.type === 'chapter') {
     const L = $('#chapter'), tr = lcTextRect($('.title', L)), bar = $('.bar', L).getBoundingClientRect();
     const dots = [...L.querySelectorAll('.dot')].map(e => e.getBoundingClientRect());
@@ -1262,6 +1587,9 @@ window.layoutCheck = function () {
       if (dots.length && tr.bottom > dt - 6 && tr.top < db)
         out.push(`thẻ chương ${s.chapter_no}: chữ tiêu đề (đáy y=${yy(tr.bottom)}) chạm/đè dãy chấm (y=${yy(dt)})`);
       if (tr.top < 30 || tr.bottom > 1050) out.push(`thẻ chương ${s.chapter_no}: tiêu đề tràn khung (y ${yy(tr.top)}–${yy(tr.bottom)})`);
+      const nb = inkBox($('.num', L)), tb = inkBox($('.title', L));
+      if (nb && tb && tb.top - nb.bottom < 6)
+        out.push(`thẻ chương ${s.chapter_no}: dấu chữ tiêu đề chạm dòng số chương (cách ${yy(tb.top - nb.bottom)} px)`);
     }
     return out;
   }
@@ -1355,7 +1683,7 @@ window.renderAt = function (t) {
     const L = $('#stat'); L.style.opacity = fadeOut;
     const a = cont ? 1 : ease(k / 0.35);
     $('.kicker', L).style.opacity = a;
-    const cnt = clamp((k - 0.1) / 0.5, 0, 1);                       // xong trong 0,6 s đầu cảnh
+    const cnt = s.idx === 0 ? 1 : clamp((k - 0.1) / 0.5, 0, 1);    // xong trong 0,6 s đầu cảnh; cảnh mở video: số đúng ngay (QA 24/12)
     $('.big', L).textContent = s._big ? fmtNum(s._big, cnt >= 1 ? 1 : ease(cnt)) : (s.data.big || '');
     $('.big', L).style.transform = `scale(${0.9 + 0.1 * ease(k / 0.5)})`;
     $('.label', L).style.opacity = ease((k - 0.5) / 0.4);

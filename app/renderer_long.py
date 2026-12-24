@@ -603,6 +603,24 @@ def link_scenes(timeline: list[dict]) -> None:
         k = j + 1
 
 
+LINK_KEYS = ("cont", "cont_next", "prev_on", "prev_shown", "prev_data", "map_layout")
+
+
+def link_segment(timeline: list[dict], scenes: list[dict]) -> None:
+    """link_scenes trên CẢ bài rồi chép cờ nối về các cảnh của đoạn: hai cảnh cùng nhóm nằm hai bên ranh đoạn vẫn nối liền,
+    bố cục nhóm map tính trên cả nhóm. (QA 24/12: bảng long_a02 120,32 s / 177,47 s, long_b02 110,88 s / 285,28 s mờ đi ở
+    cuối đoạn rồi hiện lại từng hàng từ trống ở đoạn sau — link_scenes cũ chỉ thấy cảnh trong đoạn.)"""
+    full = [{"idx": s["idx"], "type": s["type"], "data": s.get("data") or {}} for s in scenes]
+    link_scenes(full)
+    by = {x["idx"]: x for x in full}
+    for t in timeline:
+        f = by[t["idx"]]
+        for k in LINK_KEYS:
+            t.pop(k, None)
+            if k in f:
+                t[k] = f[k]
+
+
 # ---------------------------------------------------------------- dựng 1 đoạn
 # Thẻ màu ra luôn là SDR BT.709: vài clip DVIDS 8-bit gắn thẻ HLG/BT.2020 (w30d1_01, dv3_06, w26b_07, w26c_05) — để
 # nguyên thì thẻ lan sang cả bài (ghép -c copy lấy thẻ đoạn đầu) và YouTube coi cả video là HDR (soi D1 nháp 23/12).
@@ -717,6 +735,13 @@ def _disclaimer(job: dict) -> dict | None:
     return {"text": cfg["text"], "until": max(5.0, float(cfg["duration"]))} if cfg else None
 
 
+def _video_frames(p: Path) -> int:
+    """Số khung hình trong tệp (đọc gói, không giải mã)."""
+    r = subprocess.run([_ffmpeg(), "-v", "error", "-i", str(p), "-map", "0:v:0", "-c", "copy", "-f", "framemd5", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return sum(1 for ln in r.stdout.splitlines() if ln and not ln.startswith("#"))
+
+
 def _grabber(page):
     """Hàm chụp lớp chữ (PNG nền trong suốt). Ưu tiên CDP captureScreenshot optimizeForSpeed (nén PNG nhanh hơn nhiều);
     Chromium cũ không hỗ trợ thì dùng page.screenshot."""
@@ -791,7 +816,7 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
         auds.append(_scene_audio(s, dur, tts, sfx, work / f"aud_{idx:03d}.wav", threads))
         t += dur
     seg_dur = t
-    link_scenes(timeline)
+    link_segment(timeline, scenes)
     base = _concat(bases, work / "base.mp4", work, ["-c", "copy"])
     narr = _concat(auds, work / "narr.wav", work, ["-c", "copy"])
 
@@ -802,13 +827,19 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
     out_mp4 = out_dir / f"{vid}_seg{seg_no:02d}.mp4"
     err_log = work / "ffmpeg_overlay.log"
     n_frames = int(math.ceil(seg_dur * ofps))
+    # Hình ra ĐÚNG n_out khung, chưa có tiếng; tiếng ghép ở bước sau, đệm lặng vừa khít n_out / FPS. Bản cũ dựng chung
+    # hình + tiếng rồi cắt -t: trên cloud, đoạn kết bằng cảnh đồ họa mất 6–7 khung cuối → mỗi mối nối khựng ~0,2 s
+    # (long_a02 24/12, QA L1 29,90 fps). tpad nhân khung nền cuối để không bao giờ hết nền trước n_out.
+    n_out = max(1, int(math.ceil(seg_dur * FPS - 1e-6)))
+    out_dur = n_out / FPS
+    vid_mp4 = work / "hinh.mp4"
     cmd = [_ffmpeg(), "-y", "-threads", str(threads),
-           "-i", str(base), "-f", "image2pipe", "-vcodec", "png", "-r", str(ofps), "-i", "-", "-i", str(narr),
-           "-filter_complex", f"[0:v][1:v]overlay=0:0:eof_action=repeat,fps={FPS},format=yuv420p,{SDR_PARAMS}[v]",
-           "-map", "[v]", "-map", "2:a", "-t", f"{seg_dur:.3f}",
+           "-i", str(base), "-f", "image2pipe", "-vcodec", "png", "-r", str(ofps), "-i", "-",
+           "-filter_complex", f"[0:v]tpad=stop_mode=clone:stop_duration=2[b];"
+                              f"[b][1:v]overlay=0:0:eof_action=repeat,fps={FPS},format=yuv420p,{SDR_PARAMS}[v]",
+           "-map", "[v]", "-frames:v", str(n_out), "-an",
            "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-r", str(FPS), "-g", str(FPS * 2),
-           "-profile:v", "high", "-pix_fmt", "yuv420p", *SDR_TAGS, "-threads", str(threads),
-           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out_mp4)]
+           "-profile:v", "high", "-pix_fmt", "yuv420p", *SDR_TAGS, "-threads", str(threads), str(vid_mp4)]
     with sync_playwright() as p:
         kw: dict[str, Any] = {"headless": True, "args": ["--no-sandbox", "--disable-dev-shm-usage"]}
         exe = _find_browser_exe()
@@ -842,7 +873,16 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
         browser.close()
     if rc != 0:
         raise RuntimeError(f"ffmpeg lỗi (lớp chữ đoạn {seg_no}): {err_log.read_text(encoding='utf-8', errors='ignore')[-1200:]}")
-    meta = {"id": vid, "engine": ENGINE, "segment": seg_no, "segments": len(segs), "duration": round(seg_dur, 3),
+    _run([_ffmpeg(), "-y", "-threads", str(threads), "-i", str(vid_mp4), "-i", str(narr), "-map", "0:v", "-map", "1:a",
+          "-c:v", "copy", "-af", f"apad=whole_dur={out_dur:.6f},atrim=end={out_dur:.6f}",
+          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(out_mp4)],
+         f"ghép tiếng đoạn {seg_no}")
+    got = _video_frames(out_mp4)
+    if got != n_out:
+        raise RuntimeError(f"đoạn {seg_no}: hình có {got} khung, cần {n_out} ({seg_dur:.3f} s × {FPS}) — mối nối sẽ khựng")
+    # duration = độ dài thật của tệp đoạn (hình = tiếng = n_out khung): ghép, mốc chương, tổng -t đều cộng theo số này
+    meta = {"id": vid, "engine": ENGINE, "segment": seg_no, "segments": len(segs), "duration": round(out_dur, 3),
+            "scenes_dur": round(seg_dur, 3), "video_frames": got,
             "overlay_frames": n_frames, "overlay_shots": shots, "disclaimer": bool(payload.get("disclaimer")),
             "overlay_md5": hashlib.md5(OVERLAY_PATH.read_bytes()).hexdigest(),     # cổng L13: khuôn dùng lúc dựng
             "path": str(out_mp4), "scenes": [{k: v for k, v in x.items() if k not in ("caps", "data")} for x in timeline]}
@@ -958,7 +998,7 @@ def _main(argv: list[str]) -> int:
     todo = list(range(len(segs))) if a.all else (a.segment or [])
     for k in todo:
         m = render_segment(job, k, out, threads=a.threads, overlay_fps=a.overlay_fps, sample=a.sample)
-        print(f"đoạn {k}: {m['duration']:.1f}s → {m['path']}")
+        print(f"đoạn {k}: {m['duration']:.1f}s, {m.get('video_frames')} khung → {m['path']}")
     if a.all or a.assemble:
         info = assemble(job, out, threads=a.threads)
         print(f"video: {info['duration']:.1f}s → {info['path']}\nmốc chương:\n{info['chapters']}")
