@@ -1,0 +1,207 @@
+{
+  "id": "mil_d35_golden_knights_freefall",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • GOLDEN KNIGHTS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave35/posters/mil_d35_golden_knights_freefall_bg.jpg",
+    "kicker": "U.S. ARMY · GOLDEN KNIGHTS",
+    "line1": "120 MPH,",
+    "line2": "ONE FORMATION!",
+    "cta": "SKILL OR SHOW?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Golden Knights Fall at 120 MPH in Formation",
+  "niche": "military",
+  "description": "October 2026, Fort Bliss, Texas: the U.S. Army Parachute Team, the Golden Knights, flew a hybrid mass formation during a freefall demonstration at the Amigo Airshow, combining belly-to-earth formation skydiving with vertical freefall.\nPer the U.S. Army, Golden Knights can jump from 12,500 feet, and jumpers fall at about 120 miles per hour.\nReal combat skill, or a recruiting show? Comment SKILL or SHOW.\n\nSources: DVIDS video captions 1027516 (Oct. 25, 2026), 1027410 (Oct. 24, 2026), 1026666 (Oct. 16, 2026), 1005329 (May 2026) and 1029029 (Nov. 7, 2026); U.S. Army (army.mil story 189345, 2017).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Bliss, Texas (Oct. 2026); Minden, Nevada (Oct. 2026); Louisville, Kentucky (May 2026); Florida (Nov. 2026).\n\n#goldenknights #usarmy #skydiving #parachute #military #Shorts",
+  "hashtags": [
+    "#goldenknights",
+    "#usarmy",
+    "#skydiving",
+    "#parachute",
+    "#military",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_14.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "FORT BLISS, TEXAS • 2026",
+        "title": "HYBRID FORMATION",
+        "sub": "Amigo Airshow • Oct. 2026, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "Falling at 120 mph, they lock into one formation."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_10.mp4",
+      "clip_offset": 2.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY PARACHUTE TEAM",
+        "title": "THE GOLDEN KNIGHTS",
+        "sub": "Shown: Louisville, Ky., May 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "These are the Army's Golden Knights."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_02.mp4",
+      "clip_offset": 1.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "JUMP ALTITUDE",
+        "name": "12,500 Feet",
+        "fx": "Per the U.S. Army • shown: Fort Bliss, Oct. 2026",
+        "color": "#00e676",
+        "stat_pct": 85
+      },
+      "narration": "They jump from 12,500 feet."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_06.mp4",
+      "clip_offset": 0.95,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "FREEFALL SPEED",
+        "name": "120 MPH",
+        "fx": "Per the U.S. Army • shown: Minden, Nev., Oct. 2026",
+        "color": "#ff3b30",
+        "stat_pct": 95
+      },
+      "narration": "And fall at about 120 mph, per the Army."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_05.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TRICK",
+        "title": "ONE FORMATION",
+        "sub": "Shown: Fort Bliss, Oct. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Yet they still build one formation."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_03.mp4",
+      "clip_offset": 3.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HYBRID FORMATION",
+        "title": "SOME FLY HEAD-DOWN",
+        "sub": "Vertical freefall mixed with belly-to-earth — per DVIDS",
+        "color": "#00e5ff"
+      },
+      "narration": "Some fly head-down, below the others."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_04.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE DANGER",
+        "title": "NO ROOM FOR ERROR",
+        "sub": "Shown: Fort Bliss, Oct. 2026",
+        "color": "#00e676"
+      },
+      "narration": "At that speed, there's no room for error."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_07.mp4",
+      "clip_offset": 2.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THEN",
+        "title": "BREAK APART",
+        "sub": "Shown: Minden, Nev., Oct. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "Then they split apart and open their chutes."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_16.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNDER CANOPY",
+        "title": "TO THE TARGET",
+        "sub": "Shown: Louisville, Ky., May 2026",
+        "color": "#ffe600"
+      },
+      "narration": "And steer down to land in front of the crowd."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_15.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO THEY ARE",
+        "title": "ARMY SOLDIERS",
+        "sub": "Shown: Fort Bliss, Oct. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Every jumper is an Army soldier."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_17.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "SKILL OR SHOW?",
+        "sub": "Combat skill, or a recruiting showcase?",
+        "color": "#00e676"
+      },
+      "narration": "Real combat skill, or a flashy recruiting show?"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d3/w35d3_18.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "SKILL OR SHOW?",
+        "sub": "Comment SKILL or SHOW below",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment SKILL or SHOW?"
+    }
+  ]
+}
