@@ -1,0 +1,204 @@
+{
+  "id": "mil_c35_shipboard_firefighting",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • DAMAGE CONTROL",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave35/posters/mil_c35_shipboard_firefighting_bg.jpg",
+    "kicker": "USS BONHOMME RICHARD · 2020",
+    "line1": "WARSHIP FIRE:",
+    "line2": "\"PREVENTABLE\"",
+    "cta": "ROBOTS OR SAILORS?",
+    "sub": "A TOTAL LOSS, PER THE NAVY",
+    "bang": "!!"
+  },
+  "title": "At Sea, Sailors Must Fight Fires Themselves",
+  "niche": "military",
+  "description": "July 12, 2020, Naval Base San Diego: a fire broke out aboard the amphibious assault ship USS Bonhomme Richard (LHD 6) while it was moored pier side for maintenance. The fire resulted in the total loss of the ship, per the Navy.\nThe Navy's investigation named four categories of causal factors that led to an ineffective fire response: the material condition of the ship, the training and readiness of the crew, integration with shore-based firefighters, and oversight. \"The loss of this ship was completely preventable,\" said Vice Chief of Naval Operations Adm. Bill Lescher (Oct. 20, 2021).\nUnderway, sailors dress out and fight fires themselves, and drill damage control such as hose handling, pipe patching and general quarters. On July 22, 2026, aviation boatswain's mates aboard USS Essex (LHD 2) ran a joint firefighting drill with U.S. Army soldiers of the 25th Combat Aviation Brigade and Marines of the 15th Marine Expeditionary Unit during RIMPAC 2026, per DVIDS.\nRobots or sailors? Comment ROBOTS or SAILORS.\n\nSources: U.S. Navy (navy.mil, Oct. 20, 2021, Bonhomme Richard fire report and Major Fires Review); DVIDS video captions 759639, 759677 and 759731 (July 13–14, 2020), 1016607 (July 22, 2026), 958657 (April 2025), 968344 (June 14, 2025), 864200 (Nov. 2022), 824723 (Nov. 23, 2021) and 869985 (Oct. 2022).\nFootage: U.S. Navy, U.S. Army and U.S. Coast Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS Bonhomme Richard fire, Naval Base San Diego (July 13–14, 2020); USS Iwo Jima, Atlantic (April 2025); USCGC Stone, Pacific (Nov. 2021); USS Gerald R. Ford, Atlantic (Nov. 2022); USS Essex, Pacific (July 2026); USS Mount Whitney, Baltic Sea (June 2025); USS Nimitz, Pacific (Oct. 2022).\n\n#navy #damagecontrol #firefighting #sailors #usmilitary #Shorts",
+  "hashtags": [
+    "#navy",
+    "#damagecontrol",
+    "#firefighting",
+    "#sailors",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_14.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NAVAL BASE SAN DIEGO • JULY 12, 2020",
+        "title": "WARSHIP ON FIRE",
+        "sub": "USS Bonhomme Richard, moored for maintenance, per the Navy • shown: July 13, 2020",
+        "color": "#ff3b30"
+      },
+      "narration": "July 12, 2020: USS Bonhomme Richard caught fire in San Diego."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_15.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "THE RESULT",
+        "name": "Total loss",
+        "fx": "Per the Navy • shown: July 13, 2020",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "The Navy called the ship a total loss."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NAVY'S VICE CHIEF SAID",
+        "title": "COMPLETELY PREVENTABLE",
+        "sub": "Adm. Bill Lescher, Oct. 2021 • shown: July 14, 2020",
+        "color": "#ffe600"
+      },
+      "narration": "A top admiral called it completely preventable."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_12.mp4",
+      "clip_offset": 1.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE NAVY FOUND",
+        "title": "4 CAUSAL FACTORS",
+        "sub": "Crew training and readiness was one, per the Navy • shown: July 13, 2020",
+        "color": "#00e5ff"
+      },
+      "narration": "One of four factors, the Navy found: crew training."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_16.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UNDERWAY",
+        "title": "DRESS OUT. FIGHT IT.",
+        "sub": "Shown: USS Iwo Jima, Atlantic, 2025",
+        "color": "#00e676"
+      },
+      "narration": "At sea, sailors must fight fires themselves."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_17.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "COAST GUARD TOO",
+        "title": "THROUGH THE SMOKE",
+        "sub": "Simulated fire • shown: USCGC Stone, Pacific, 2021",
+        "color": "#ff3b30"
+      },
+      "narration": "Drills send them through thick smoke."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_18.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GENERAL QUARTERS",
+        "title": "HAUL THE HOSES",
+        "sub": "Shown: USS Gerald R. Ford, Atlantic, 2022",
+        "color": "#ffe600"
+      },
+      "narration": "Hoses get hauled down passageways."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_19.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PACIFIC • JULY 22, 2026",
+        "title": "FLIGHT DECK DRILL",
+        "sub": "USS Essex, RIMPAC 2026, per DVIDS",
+        "color": "#00e5ff"
+      },
+      "narration": "On the flight deck, they man the nozzle."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DAMAGE CONTROL",
+        "title": "PATCH THE PIPES",
+        "sub": "Shown: USS Mount Whitney, Baltic Sea, 2025",
+        "color": "#00e676"
+      },
+      "narration": "They even patch broken pipes."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_06.mp4",
+      "clip_offset": 0.05,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIND THE HEAT",
+        "title": "THERMAL CAMERAS",
+        "sub": "Shown: USS Nimitz, Pacific, 2022",
+        "color": "#ffe600"
+      },
+      "narration": "And thermal cameras hunt for heat."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_20.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "ROBOTS OR SAILORS?",
+        "color": "#00e5ff"
+      },
+      "narration": "Robots and sprinklers, or trained sailors?"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_c10/w35c10_11.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "ROBOTS OR SAILORS?",
+        "sub": "Comment ROBOTS or SAILORS",
+        "color": "#00e676"
+      },
+      "narration": "Comment ROBOTS or SAILORS."
+    }
+  ]
+}
