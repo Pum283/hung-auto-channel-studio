@@ -18,7 +18,7 @@
   },
   "title": "41,000 Pounds of Thrust, Straight Down",
   "niche": "military",
-  "description": "June 10, 2025, Coral Sea: a Marine F-35B Lightning II of Marine Fighter Attack Squadron (VMFA) 242, 31st Marine Expeditionary Unit, flew operations aboard the amphibious assault ship USS America (LHA 6), per DVIDS.\nThe F-35B is the short takeoff, vertical landing (STOVL) version. On March 18, 2010, the test jet BF-1 rode more than 41,000 pounds of thrust to its first vertical landing at Naval Air Station Patuxent River, Md., after a hover 150 feet above the airfield, confirming it can land in confined areas ashore and afloat, per the Marine Corps. America-class ships are 855 feet long, per the Navy.\nHover or catapult? Comment HOVER or CATAPULT.\n\nSources: U.S. Marine Corps news (eglin.af.mil, March 19, 2010); U.S. Navy fact file, Amphibious Assault Ships LHD/LHA(R) (navy.mil); DVIDS video captions 968525 (June 10, 2025) and 991315 (Dec. 7, 2025).\nFootage: U.S. Marine Corps and U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS America, Coral Sea, Philippine Sea and Talisman Sabre 25 (2025); USS Tripoli (2024–2025).\n\n#f35b #f35 #marines #usmc #usmilitary #Shorts",
+  "description": "June 10, 2025, Coral Sea: a Marine F-35B Lightning II of Marine Fighter Attack Squadron (VMFA) 242, 31st Marine Expeditionary Unit, flew operations aboard the amphibious assault ship USS America (LHA 6), per DVIDS.\nThe F-35B is the short takeoff, vertical landing (STOVL) version. On March 18, 2010, the test jet BF-1 rode more than 41,000 pounds of thrust to its first vertical landing at Naval Air Station Patuxent River, Md., after a hover 150 feet above the airfield, confirming it can land in confined areas ashore and afloat, per the Marine Corps.\nHover or catapult? Comment HOVER or CATAPULT.\n\nSources: U.S. Marine Corps news (eglin.af.mil, March 19, 2010); DVIDS video captions 968525 (June 10, 2025) and 991315 (Dec. 7, 2025).\nFootage: U.S. Marine Corps and U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS America, Coral Sea, Philippine Sea and Talisman Sabre 25 (2025); USS Tripoli (2024–2025).\n\n#f35b #f35 #marines #usmc #usmilitary #Shorts",
   "hashtags": [
     "#f35b",
     "#f35",
@@ -35,7 +35,7 @@
   "shots": [
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_01.mp4",
-      "clip_offset": 1.0,
+      "clip_offset": 0.8,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -48,33 +48,32 @@
       "narration": "Hanging in midair, a Marine F-35B drops straight onto USS America."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c1/w36c1_02.mp4",
-      "clip_offset": 0.35,
+      "source_clip": "assets/wave36/pool_w36_c1/w36c1_12.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "ON THIS SHIP",
-        "title": "NO CATAPULT • NO WIRE",
-        "sub": "Shown: USS Tripoli, Dec. 2025",
+        "title": "NO CATAPULT",
+        "sub": "Shown: USS America, 2025",
         "color": "#00e5ff"
       },
-      "narration": "No catapult, and no arresting wire."
+      "narration": "No catapult."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c1/w36c1_03.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/wave36/pool_w36_c1/w36c1_10.mp4",
+      "clip_offset": 2.8,
       "framing": "clean_fill",
       "flash": false,
-      "overlay": "attachment",
+      "overlay": "card",
       "data": {
-        "slot": "THE WHOLE SHIP",
-        "name": "855 ft",
-        "fx": "America-class length, per the Navy • shown: USS America, 2025",
-        "color": "#ff3b30",
-        "stat_pct": 60
+        "kicker": "AND",
+        "title": "NO ARRESTING WIRE",
+        "sub": "Shown: USS Tripoli, Dec. 2025",
+        "color": "#ff3b30"
       },
-      "narration": "The ship is just 855 feet long, per the Navy."
+      "narration": "No arresting wire."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_04.mp4",
@@ -119,30 +118,30 @@
       "narration": "and a fan behind the cockpit blows air straight down."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c1/w36c1_13.mp4",
-      "clip_offset": 0.1,
+      "source_clip": "assets/wave36/pool_w36_c1/w36c1_08.mp4",
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
         "slot": "FIRST TEST • MARCH 2010",
         "name": "41,000+ lb",
-        "fx": "Thrust, per the Marine Corps • shown: 2025",
+        "fx": "Thrust, per the Marine Corps • shown: USS Tripoli, 2024",
         "color": "#ff3b30",
         "stat_pct": 100
       },
       "narration": "In its first test, it rode more than 41,000 pounds of thrust"
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c1/w36c1_08.mp4",
-      "clip_offset": 0.6,
+      "source_clip": "assets/wave36/pool_w36_c1/w36c1_02.mp4",
+      "clip_offset": 0.35,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE RESULT",
         "title": "A VERTICAL LANDING",
-        "sub": "Test jet BF-1, 2010, per the Marine Corps • shown: USS Tripoli, 2024",
+        "sub": "Test jet BF-1, 2010, per the Marine Corps • shown: USS Tripoli, Dec. 2025",
         "color": "#00e676"
       },
       "narration": "to a vertical landing, per the Marine Corps."
@@ -160,7 +159,7 @@
         "color": "#00e5ff",
         "stat_pct": 40
       },
-      "narration": "That 2010 test jet hovered 150 feet up, then came down."
+      "narration": "It hovered 150 feet up first."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_10.mp4",
@@ -190,7 +189,7 @@
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_12.mp4",
-      "clip_offset": 0.1,
+      "clip_offset": 2.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
