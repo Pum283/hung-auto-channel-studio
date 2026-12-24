@@ -34,22 +34,22 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/wave36/pool_w36_c4/w36c4_01.mp4",
-      "clip_offset": 3.0,
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_08.mp4",
+      "clip_offset": 5.6,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
       "data": {
         "kicker": "CREECH AFB, NEV. • FEB. 2026",
         "title": "MQ-9 REAPER",
-        "sub": "Preflight, per DVIDS",
+        "sub": "Preflight, per DVIDS • shown: Shaw AFB, S.C., 2024",
         "color": "#ffe600"
       },
       "narration": "No one aboard: an MQ-9 Reaper gets ready to fly in Nevada."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
-      "clip_offset": 4.5,
+      "clip_offset": 3.5,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
@@ -133,15 +133,15 @@
       "narration": "With Satellite Launch and Recovery, crews launch and land it"
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c4/w36c4_08.mp4",
-      "clip_offset": 0.6,
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_05.mp4",
+      "clip_offset": 11.75,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "FROM",
         "title": "SOMEWHERE ELSE",
-        "sub": "A geographically separated location, per DVIDS",
+        "sub": "A geographically separated location, per DVIDS • shown: Creech AFB, 2024",
         "color": "#00e676"
       },
       "narration": "from a place far away from the runway."
@@ -162,22 +162,22 @@
       "narration": "Its range: 1,150 miles, per the Air Force."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
-      "clip_offset": 8.0,
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_01.mp4",
+      "clip_offset": 8.3,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "SHIPPING",
         "title": "ONE CONTAINER",
-        "sub": "Disassembled, per the Air Force • shown: Creech AFB, 2025",
+        "sub": "Disassembled, per the Air Force • shown: Creech AFB, 2026",
         "color": "#00e5ff"
       },
       "narration": "Taken apart, it fits in one container."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c4/w36c4_08.mp4",
-      "clip_offset": 5.0,
+      "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
+      "clip_offset": 7.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
