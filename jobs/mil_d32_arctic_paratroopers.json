@@ -1,0 +1,206 @@
+{
+  "id": "mil_d32_arctic_paratroopers",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • ARCTIC",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave32/posters/mil_d32_arctic_paratroopers_bg.jpg",
+    "kicker": "11TH AIRBORNE · ALASKA",
+    "line1": "~4.5 HRS OF SUN",
+    "line2": "TENTS ON SLEDS!",
+    "cta": "COLD OR HEAT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "The Army's Arctic Division at 40 Below",
+  "niche": "military",
+  "description": "December 2026. Yukon Training Area, Alaska. The 1st Mobile Brigade Combat Team (Air Assault), 11th Airborne Division, flew a brigade air assault with UH-60 Black Hawks and CH-47 Chinooks, in subzero temperatures with about four and a half hours (4.5) of daylight.\nThe 11th Airborne is the Army's only Arctic division, and its Alaska winters can fall below minus 40 degrees Fahrenheit. Soldiers sleep in 10-person tents with stoves pulled on sleds, melt snow for water, keep water and snacks inside their jackets, and move on snow machines and Cold Weather All-Terrain Vehicles. Cold can cut battery life by up to 80 percent, according to the Army.\nCold or heat: which is tougher? Comment COLD or HEAT.\n\nSources: army.mil (Dec. 16, 2026; July 2025); DVIDS (Nov. 6, 2026).\nFootage: U.S. Army and Alaska National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes shown are from earlier Alaska training: Donnelly Training Area (March 2018; Dec. 2023; Feb. 2024; Jan. 2025) and Joint Pacific Multinational Readiness Center 26-02 (Feb. 2026). DVIDS IDs 909091, 909097, 914915, 950837, 996323, 996820, 996828 and photo 4183062. The December 2026 air assault itself is not shown.\n\n#usarmy #11thairborne #arctic #alaska #wintertraining #usmilitary #Shorts",
+  "hashtags": [
+    "#usarmy",
+    "#11thairborne",
+    "#arctic",
+    "#alaska",
+    "#wintertraining",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_10.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "11TH AIRBORNE DIVISION • ALASKA",
+        "title": "TRAINING IN SUBZERO COLD",
+        "sub": "Shown: CATVs, Donnelly Training Area, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "This December in Alaska: an air assault in subzero cold."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_13.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "DAYLIGHT",
+        "name": "About 4.5 Hours",
+        "fx": "Sunrise ~10:18 a.m. • sunset ~2:56 p.m. • shown: Feb. 2026",
+        "color": "#ffe600",
+        "stat_pct": 20
+      },
+      "narration": "They had about four and a half hours of daylight."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RIDES",
+        "title": "BLACK HAWKS + CHINOOKS",
+        "sub": "UH-60 and CH-47 helicopters • shown: CH-47s, Feb. 2026",
+        "color": "#00e676"
+      },
+      "narration": "Black Hawks and Chinooks flew the troops in."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_09.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE UNIT",
+        "title": "THE ARMY'S ONLY ARCTIC DIVISION",
+        "sub": "11th Airborne Division • shown: Alaska, Feb. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "They're from the Army's only Arctic division."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_17.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "WINTERS BELOW -40°F",
+        "color": "#ff3b30"
+      },
+      "narration": "Its winters can drop below minus 40."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_14.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WAY #1",
+        "title": "HEATED TENTS",
+        "sub": "10-soldier tents with stoves • shown: Alaska, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "Way one: ten-soldier tents with stoves, pulled on sleds."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_07.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WATER?",
+        "title": "MELT THE SNOW",
+        "sub": "Melting snow for water • shown: Alaska Guard, 2018",
+        "color": "#00e5ff"
+      },
+      "narration": "Soldiers melt snow for water."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_08.mp4",
+      "clip_offset": 4.5,
+      "framing": "fit_sharp",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WAY #2",
+        "title": "KEEP IT WARM",
+        "sub": "Water and snacks go inside the jacket • shown: Alaska, 2023",
+        "color": "#00e676"
+      },
+      "narration": "Way two: water and snacks ride inside the jacket."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_03.mp4",
+      "clip_offset": 4.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "BATTERIES",
+        "name": "Up to 80% Less Life",
+        "fx": "What cold can do to batteries, per the Army",
+        "color": "#ff3b30",
+        "stat_pct": 80
+      },
+      "narration": "Cold can cut battery life by up to 80 percent."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WAY #3",
+        "title": "SNOW MACHINES + CATVs",
+        "sub": "Cold Weather All-Terrain Vehicles • shown: Alaska, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "Way three: snow machines and cold-weather all-terrain vehicles."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_16.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BY HAND",
+        "title": "TENTS UP IN THE SNOW",
+        "sub": "Shown: JPMRC, Alaska, Feb. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Soldiers pitch those tents by hand, right in the snow."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_06.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "COLD OR HEAT?",
+        "sub": "Comment COLD or HEAT below",
+        "color": "#ff3b30"
+      },
+      "narration": "Cold or heat, which is tougher? Comment COLD or HEAT?"
+    }
+  ]
+}
