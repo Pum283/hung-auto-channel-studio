@@ -137,7 +137,7 @@ jobs:
               if not os.path.isfile(f):
                   miss.append(f"{what}: thiếu {f}")
           need_seed = str(job.get("language") or "") in R.TTS_SEED_ONLY_LANGS
-          sd = R.tts_seed_dir(vid)
+          sd = R.Path(os.getcwd()) / R.TTS_SEED_DIR / vid          # không gọi R.tts_seed_dir: hàm đó cần edge_tts, bước này chạy trước pip
           ok_seed = 0
           for i, key, text in seeds:
               if R._seed_tts(key, sd if sd.is_dir() else None) is not None:
