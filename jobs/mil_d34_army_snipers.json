@@ -132,9 +132,9 @@
       "narration": "And they stalk: crawling close without being seen."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_d3/w34d3_15.mp4",
-      "clip_offset": 0.1,
-      "framing": "clean_fill",
+      "source_clip": "assets/wave34/pool_w34_d3/w34d3_07.mp4",
+      "clip_offset": 5.7,
+      "framing": "fit_sharp",
       "flash": false,
       "overlay": "card",
       "data": {
