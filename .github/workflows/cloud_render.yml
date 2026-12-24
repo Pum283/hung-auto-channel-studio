@@ -20,7 +20,101 @@ jobs:
         job_file: ${{ fromJson(inputs.jobs_json) }}
     steps:
       - name: Checkout Studio Repository
+        # 24/12: repo ~9,2 GB (assets/ chiếm gần hết) → checkout đủ mất 5–9 phút. Lấy thưa: tệp gốc + thư mục code;
+        # assets lấy đúng tệp job tham chiếu ở bước sau.
+        timeout-minutes: 8
         uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            /.github/
+            /app/
+            /config/
+            /jobs/
+            /scripts/
+            /strategy/
+            /team/
+
+      - name: Lấy tệp job cần (clip, ảnh, poster) + kiểm đủ
+        timeout-minutes: 12
+        env:
+          JOB: ${{ matrix.job_file }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          [[ "$JOB" =~ ^jobs/[A-Za-z0-9_./-]+\.json$ && "$JOB" != *..* ]] || { echo "::error::job_file không hợp lệ: $JOB"; exit 1; }
+          [ -f "$JOB" ] || { echo "::error::chưa có $JOB trên repo"; exit 1; }
+          cat > "$RUNNER_TEMP/tep_short.py" <<'PY'
+          # Tệp repo mà một job Short tham chiếu: MỌI chuỗi trong job (bỏ nhánh có khóa bắt đầu bằng "_", vd _cut_from = clip gốc
+          # trước khi cắt, không dựng từ đó), đối chiếu với danh sách tệp git theo dõi → tương đương checkout đủ, không phải đoán
+          # trường nào là đường dẫn (shots[].source_clip, poster.image, scenes[].data.img_a/imgs/sides…, gameplay_clip, map_image…).
+          #   list  <job>            → mẫu sparse-checkout (không-cone) cho tệp git có mà đĩa chưa có
+          #   check <job> [--quiet]  → mọi chuỗi "assets/…" trong job phải có trên đĩa; thiếu → ::error:: + thoát 1
+          #                            (--quiet: chỉ in số lượng, không in tên tệp — cho kho Drive riêng)
+          import json, os, re, subprocess, sys
+
+          mode, jp = sys.argv[1], sys.argv[2]
+          quiet = "--quiet" in sys.argv[3:]
+          job = json.load(open(jp, encoding="utf-8"))
+          refs = []
+
+          def walk(o):
+              if isinstance(o, dict):
+                  for k, v in o.items():
+                      if not str(k).startswith("_"):
+                          walk(v)
+              elif isinstance(o, list):
+                  for v in o:
+                      walk(v)
+              elif isinstance(o, str):
+                  s = o.strip().replace("\\", "/")
+                  if s.startswith("./"):
+                      s = s[2:]
+                  if (s and len(s) < 400 and "/" in s and not re.search(r"\s", s) and not s.startswith("/")
+                          and not re.match(r"^[A-Za-z]:", s) and not re.match(r"^[A-Za-z][A-Za-z0-9+.-]*://", s)
+                          and ".." not in s.split("/")):
+                      refs.append(s)
+
+          walk(job)
+          refs = list(dict.fromkeys(refs))
+
+          if mode == "list":
+              out = subprocess.run(["git", "ls-files", "-z"], capture_output=True, check=True).stdout.decode("utf-8")
+              tracked = set(out.split("\0")) - {""}
+              for r in refs:
+                  if r in tracked and not os.path.isfile(r):
+                      print("/" + re.sub(r"([\\*?\[])", r"\\\1", r))
+              sys.exit(0)
+
+          need = [r for r in refs if r.startswith("assets/")]
+          miss = [r for r in need if not os.path.isfile(r)]
+          print(f"{job.get('id', '?')}: job tham chiếu {len(need)} tệp assets, có {len(need) - len(miss)}")
+          if miss:
+              if quiet:
+                  print(f"::error::thiếu {len(miss)} tệp assets (không in tên: kho riêng)")
+              else:
+                  for m in miss:
+                      print(f"::error::thiếu {m}")
+              print(f"THIẾU {len(miss)} tệp — dừng trước khi dựng")
+              sys.exit(1)
+          print("ĐỦ mọi tệp")
+          PY
+          python3 "$RUNNER_TEMP/tep_short.py" list "$JOB" > "$RUNNER_TEMP/mau.txt"
+          echo "tệp assets cần lấy thêm từ repo: $(wc -l < "$RUNNER_TEMP/mau.txt")"
+          cat "$RUNNER_TEMP/mau.txt"
+          if [ -s "$RUNNER_TEMP/mau.txt" ]; then
+            ok=0
+            for i in 1 2 3; do
+              if timeout -k 10 300 git sparse-checkout add --stdin < "$RUNNER_TEMP/mau.txt"; then ok=1; break; fi
+              echo "::warning::lấy tệp lượt $i hỏng hoặc quá 300 s — thử lại"
+              rm -f .git/index.lock
+              sleep 5
+            done
+            [ "$ok" = 1 ] || { echo "::error::không lấy được tệp sau 3 lượt"; exit 1; }
+          fi
+          python3 "$RUNNER_TEMP/tep_short.py" check "$JOB"
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -28,15 +122,81 @@ jobs:
           python-version: "3.12"
           cache: "pip"
 
-      - name: Install FFmpeg & Vietnamese/English Fonts
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto fonts-dejavu-core
+      - name: Install Studio Python Dependencies
+        run: pip install -q -r requirements.txt
 
-      - name: Install Studio Python Dependencies & Chromium
+      - name: Cài font + thư viện Chromium còn thiếu (apt bền, đổi gương khi treo)
+        timeout-minutes: 11
         run: |
-          pip install -q -r requirements.txt
-          playwright install chromium --with-deps
+          # 24/12: apt treo ở gương Azure (run 51601952162: 34 phút; run 51614549402: cả 3 lượt 95 s).
+          # Không cài FFmpeg nữa: app/renderer_long chỉ dùng ffmpeg của gói pip imageio-ffmpeg (_ffmpeg()) → hình không đổi.
+          # Font giữ ĐÚNG gói cũ: overlay dùng Noto Sans 600–900, mặt SemiBold/ExtraBold/Black nằm trong fonts-noto-extra.
+          # Thư viện Chromium: chỉ gói Playwright báo còn thiếu (thay --with-deps, vốn chạy thêm một apt-get update không giới hạn giờ).
+          # Lượt 1: gương sẵn có (Azure), chỉ cập nhật nguồn Ubuntu. Lượt 2: archive.ubuntu.com. Lượt 3: archive.ubuntu.com + mọi nguồn.
+          printf '%s\n' 'Acquire::Retries "3";' 'Acquire::http::Timeout "20";' 'Acquire::https::Timeout "20";' 'DPkg::Lock::Timeout "60";' \
+            | sudo tee /etc/apt/apt.conf.d/99acs-retries > /dev/null
+          FONTS="fonts-noto fonts-dejavu-core"
+          DR=$(playwright install-deps --dry-run chromium 2>&1 || true)
+          if grep -q "All system dependencies are installed" <<< "$DR"; then
+            LIBS=""
+          elif grep -q "^Missing system dependencies" <<< "$DR"; then
+            LIBS=$(sed -n '/^Missing system dependencies/,$p' <<< "$DR" | sed -E 's/^Missing system dependencies \([0-9]+\)://' | xargs)
+          else
+            echo "::warning::không đọc được danh sách thư viện của Playwright — bước Chromium dùng --with-deps như cũ"
+            tail -n 5 <<< "$DR"
+            touch "$RUNNER_TEMP/with_deps"; LIBS=""
+          fi
+          for p in $LIBS; do
+            [[ "$p" =~ ^[a-z0-9][a-z0-9.+-]+$ ]] || { echo "::warning::tên gói lạ '$p' — dùng --with-deps"; touch "$RUNNER_TEMP/with_deps"; LIBS=""; break; }
+          done
+          NEED=""
+          for p in $FONTS; do
+            [ "$(dpkg-query -W -f='${Status}' "$p" 2>/dev/null)" = "install ok installed" ] || NEED="$NEED $p"
+          done
+          NEED=$(xargs <<< "$NEED")
+          echo "font cần cài: ${NEED:-(không)} | thư viện Chromium thiếu: ${LIBS:-(không)}"
+          if [ -z "$NEED$LIBS" ]; then echo "đủ sẵn, bỏ qua apt"; exit 0; fi
+          SRC=/etc/apt/sources.list.d/ubuntu.sources
+          if [ -f /etc/apt/apt-mirrors.txt ]; then echo "gương apt:"; sed 's/^/  /' /etc/apt/apt-mirrors.txt; fi
+          chay() {   # chay <pha> <giây> apt-get …: log riêng; hỏng/quá giờ thì in máy chủ apt đang chờ
+            local pha=$1 gioi=$2; shift 2
+            local log="$RUNNER_TEMP/apt_${pha}_$i.log"
+            if sudo env DEBIAN_FRONTEND=noninteractive timeout -k 5 "$gioi" "$1" -o Debug::Acquire::http=true -o Debug::Acquire::https=true "${@:2}" > "$log" 2>&1; then
+              echo "  $pha xong ($(grep -acE '^(Get|Hit):' "$log") mục tải/kiểm)"
+              return 0
+            fi
+            echo "::warning::apt $pha lượt $i hỏng hoặc quá $gioi s. Yêu cầu cuối (máy chủ chưa trả lời nằm cuối):"
+            grep -aE '^(Host: |Answer for: |Err:|Get:|E: )' "$log" | tr -d '\r' | tail -n 8 | sed 's/^/    /'
+            return 1
+          }
+          for i in 1 2 3; do
+            if [ "$i" -ge 2 ]; then
+              if [ -f /etc/apt/apt-mirrors.txt ]; then
+                printf 'http://archive.ubuntu.com/ubuntu/\tpriority:1\nhttps://security.ubuntu.com/ubuntu/\tpriority:2\n' | sudo tee /etc/apt/apt-mirrors.txt > /dev/null
+              fi
+              sudo sed -i -E 's#https?://azure\.archive\.ubuntu\.com/ubuntu/?#http://archive.ubuntu.com/ubuntu/#g' \
+                /etc/apt/sources.list /etc/apt/sources.list.d/*.sources /etc/apt/sources.list.d/*.list 2>/dev/null || true
+            fi
+            UPD=(apt-get update)
+            if [ "$i" -le 2 ] && [ -f "$SRC" ]; then
+              UPD+=(-o "Dir::Etc::SourceList=$SRC" -o Dir::Etc::SourceParts=- -o APT::Get::List-Cleanup=0)
+            fi
+            echo "lượt $i: gương $([ "$i" -ge 2 ] && echo archive.ubuntu.com || echo 'sẵn có'), cập nhật $([ "${#UPD[@]}" -gt 2 ] && echo 'nguồn Ubuntu' || echo 'mọi nguồn')"
+            if chay update 45 "${UPD[@]}" \
+               && { [ -z "$NEED" ] || chay font 90 apt-get install -y $NEED; } \
+               && { [ -z "$LIBS" ] || chay thu_vien 60 apt-get install -y --no-install-recommends $LIBS; }; then
+              exit 0
+            fi
+            sudo dpkg --configure -a || true
+            sleep 5
+          done
+          echo "::error::apt hỏng cả 3 lượt"
+          exit 1
+
+      - name: Cài Chromium (Playwright)
+        timeout-minutes: 8
+        run: |
+          if [ -f "$RUNNER_TEMP/with_deps" ]; then playwright install chromium --with-deps; else playwright install chromium; fi
 
       - name: Render V3 Video on GitHub Cloud (0% Local PC CPU)
         run: |
