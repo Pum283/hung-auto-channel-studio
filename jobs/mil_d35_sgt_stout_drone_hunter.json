@@ -1,0 +1,207 @@
+{
+  "id": "mil_d35_sgt_stout_drone_hunter",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • M-SHORAD",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave35/posters/mil_d35_sgt_stout_drone_hunter_bg.jpg",
+    "kicker": "U.S. ARMY · SGT STOUT",
+    "line1": "DRONE HUNTER",
+    "line2": "NAMED FOR A HERO!",
+    "cta": "MISSILE OR GUN?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Drone Hunter Named for Medal of Honor Hero",
+  "niche": "military",
+  "description": "The Army's M-SHORAD Stryker named SGT Stout fires Stinger missiles; shown first: SGT Stout live fire at Putlos, Germany, Nov. 18, 2025 (DVIDS 986889).\nMay 5, 2026, Fort Hood, Texas: soldiers with 6th Battalion, 56th Air Defense Artillery Regiment fired FIM-92D Stinger missiles from the Maneuver Short-Range Air Defense System (M-SHORAD) Stryker, named SGT Stout.\nPer the U.S. Army, Sgt. Mitchell W. Stout is the only Air Defense Artillery soldier to receive the Medal of Honor. On March 12, 1970, in Vietnam, his searchlight crew position came under heavy enemy mortar fire; Stout grabbed a grenade and ran for the door, but it exploded before he made it out, protecting his fellow soldiers in the bunker.\nTo stop cheap drones: missiles or guns? Comment MISSILE or GUN.\n\nSources: U.S. Army (army.mil story 277291, June 15, 2024); DVIDS 986889, 817606, 1006452, 1001534, 917261, 1005557, 955667.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Putlos, Germany (2021, 2025); Fort Hood, Texas (2026); Grafenwoehr, Germany (2023, 2025, 2026); Fort Drum, N.Y. (2026). The 1970 part uses illustrative modern training footage, not Vietnam footage.\n\n#mshorad #stinger #usarmy #airdefense #medalofhonor #military #Shorts",
+  "hashtags": [
+    "#mshorad",
+    "#stinger",
+    "#usarmy",
+    "#airdefense",
+    "#medalofhonor",
+    "#military",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_01.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "PUTLOS, GERMANY • 2025",
+        "title": "STINGER LAUNCH",
+        "sub": "shown: Putlos, Germany, 2025 • per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "A Stinger missile leaps off an Army Stryker."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_17.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS JOB",
+        "title": "DRONE HUNTER",
+        "sub": "Maneuver Short-Range Air Defense • shown: Fort Hood, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "It's a drone hunter for Army armor units."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_20.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS NAME",
+        "title": "SGT STOUT",
+        "sub": "Named for Sgt. Mitchell W. Stout • shown: Germany, 2023",
+        "color": "#00e676"
+      },
+      "narration": "And it's named for a Medal of Honor hero."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_13.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "VIETNAM • MARCH 12, 1970",
+        "title": "UNDER MORTAR FIRE",
+        "sub": "His searchlight crew came under heavy fire, per the Army • illustrative: training, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "In 1970, Sergeant Stout's crew came under mortar fire."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_16.mp4",
+      "clip_offset": 0.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THEN",
+        "title": "A GRENADE",
+        "sub": "Inside their bunker, per the Army • illustrative: training smoke, 2025",
+        "color": "#ffe600"
+      },
+      "narration": "A grenade landed in their bunker."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_18.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HIS CHOICE",
+        "title": "HE GRABBED IT",
+        "sub": "And ran for the door, per the Army • illustrative: training, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "He grabbed it and ran for the door."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_06.mp4",
+      "clip_offset": 1.7,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HIS SACRIFICE",
+        "title": "HE SAVED HIS MEN",
+        "sub": "Protecting fellow soldiers, per the Army • shown: air defense flag, 2025",
+        "color": "#00e676"
+      },
+      "narration": "He never made it out. He saved the men inside."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_19.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MEDAL OF HONOR",
+        "name": "The Only One",
+        "fx": "Only Air Defense Artillery soldier to receive it, per the Army • shown: Germany, 2021",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "He's the only air defense soldier with the Medal of Honor."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TODAY",
+        "title": "6-56 AIR DEFENSE",
+        "sub": "6th Battalion, 56th ADA Regiment • shown: Fort Hood, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Today, air defense soldiers fire from it."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_08.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ITS WEAPON",
+        "title": "STINGER MISSILES",
+        "sub": "FIM-92D Stinger, per DVIDS • shown: Putlos, Germany, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "It fires FIM-92D Stinger missiles."
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_10.mp4",
+      "clip_offset": 2.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "MISSILE OR GUN?",
+        "sub": "Pricey missiles vs. cheap drones • shown: target drone, 2026",
+        "color": "#00e676"
+      },
+      "narration": "To stop cheap drones: missiles, or guns?"
+    },
+    {
+      "source_clip": "assets/wave35/pool_w35_d5/w35d5_09.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "MISSILE OR GUN?",
+        "sub": "Comment MISSILE or GUN below",
+        "color": "#ff3b30"
+      },
+      "narration": "Comment MISSILE or GUN?"
+    }
+  ]
+}
