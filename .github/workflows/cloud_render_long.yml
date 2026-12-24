@@ -56,9 +56,22 @@ jobs:
           cache: "pip"
 
       - name: Install FFmpeg & Vietnamese/English Fonts
+        timeout-minutes: 6
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto fonts-dejavu-core
+          # 24/12: apt kẹt 34 phút ở 1/6 đoạn (run 51601952162; bình thường 25–45 s). Mỗi lượt tối đa 95 s, thử 3 lượt.
+          # apt tự tải lại 3 lần, chờ mạng ≤ 20 s, chờ khóa dpkg ≤ 60 s (cấu hình này áp cả cho apt của playwright --with-deps).
+          printf '%s\n' 'Acquire::Retries "3";' 'Acquire::http::Timeout "20";' 'Acquire::https::Timeout "20";' 'DPkg::Lock::Timeout "60";' \
+            | sudo tee /etc/apt/apt.conf.d/99acs-retries > /dev/null
+          for i in 1 2 3; do
+            if sudo env DEBIAN_FRONTEND=noninteractive timeout -k 5 95 bash -c 'apt-get update -qq && apt-get install -y -qq ffmpeg fonts-noto fonts-dejavu-core'; then
+              exit 0
+            fi
+            echo "::warning::apt lượt $i hỏng hoặc quá 95 s — thử lại"
+            sudo dpkg --configure -a || true
+            sleep 5
+          done
+          echo "::error::apt hỏng cả 3 lượt"
+          exit 1
 
       - name: Install Studio Python Dependencies & Chromium
         run: |
@@ -113,10 +126,25 @@ jobs:
           cache: "pip"
 
       - name: Install FFmpeg
+        timeout-minutes: 6
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          pip install -q -r requirements.txt
+          # 24/12: apt kẹt 34 phút ở 1/6 đoạn (run 51601952162; bình thường 25–45 s). Mỗi lượt tối đa 95 s, thử 3 lượt.
+          # apt tự tải lại 3 lần, chờ mạng ≤ 20 s, chờ khóa dpkg ≤ 60 s (cấu hình này áp cả cho apt của playwright --with-deps).
+          printf '%s\n' 'Acquire::Retries "3";' 'Acquire::http::Timeout "20";' 'Acquire::https::Timeout "20";' 'DPkg::Lock::Timeout "60";' \
+            | sudo tee /etc/apt/apt.conf.d/99acs-retries > /dev/null
+          for i in 1 2 3; do
+            if sudo env DEBIAN_FRONTEND=noninteractive timeout -k 5 95 bash -c 'apt-get update -qq && apt-get install -y -qq ffmpeg'; then
+              exit 0
+            fi
+            echo "::warning::apt lượt $i hỏng hoặc quá 95 s — thử lại"
+            sudo dpkg --configure -a || true
+            sleep 5
+          done
+          echo "::error::apt hỏng cả 3 lượt"
+          exit 1
+
+      - name: Install Python Dependencies
+        run: pip install -q -r requirements.txt
 
       - name: Lấy các đoạn
         uses: actions/download-artifact@v4
