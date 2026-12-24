@@ -49,30 +49,30 @@
       "narration": "An ejection seat blasts out of a rocket sled in New Mexico."
     },
     {
-      "source_clip": "assets/wave32/pool_w32_c1/w32c1_16.mp4",
-      "clip_offset": 0.5,
-      "framing": "clean_fill",
-      "flash": false,
-      "overlay": "attachment",
-      "data": {
-        "slot": "OCT. 7, 2026 TEST",
-        "name": "550 Knots",
-        "fx": "Simulated ejection airspeed • shown: Holloman track, 2023 photo",
-        "color": "#ffe600",
-        "stat_pct": 95
-      },
-      "narration": "On October 7, a test there simulated 550 knots."
-    },
-    {
       "source_clip": "assets/wave32/pool_w32_c1/w32c1_13.mp4",
       "clip_offset": 0.3,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "attachment",
       "data": {
+        "slot": "OCT. 7, 2026 TEST",
+        "name": "550 Knots",
+        "fx": "Simulated ejection airspeed • shown: Holloman MagLev sled, 2016",
+        "color": "#ffe600",
+        "stat_pct": 95
+      },
+      "narration": "On October 7, a test there simulated 550 knots."
+    },
+    {
+      "source_clip": "assets/wave32/pool_w32_c1/w32c1_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
         "slot": "IN MPH",
         "name": "About 633 mph",
-        "fx": "550 knots, converted • shown: Holloman MagLev sled, 2016",
+        "fx": "550 knots, converted • shown: earlier Holloman test",
         "color": "#ff3b30",
         "stat_pct": 97
       },
