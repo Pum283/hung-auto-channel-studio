@@ -773,7 +773,9 @@ function buildGeo(s, d, L) {
     }
     if (nt) items.push({el: nt, ax: g.c[0], ay: g.c[1] + g.rad, gap: 14, pos: 'down'});
   });
-  s._lk.forEach((g, j) => { const el = g && body.querySelector(`.pl2[data-l="${j}"]`); if (el) items.push({el, ax: g.lab[0], ay: g.lab[1], gap: 14}); });
+  // nhãn đường nối: data links[].label_pos (up/down/left/right/ru/rd/lu/ld) ép chỗ, như pos của điểm (24/12)
+  s._lk.forEach((g, j) => { const el = g && body.querySelector(`.pl2[data-l="${j}"]`);
+    if (el) items.push({el, ax: g.lab[0], ay: g.lab[1], gap: 14, pos: links[j].label_pos || ''}); });
   places.forEach((p, k) => { const el = body.querySelector(`.nl[data-p="${k}"]`);
     if (el) items.push({el, ax: PP[k][0], ay: PP[k][1], gap: (p.kind && p.kind !== 'dot' ? clamp(+p.size || 52, 30, 110) : 34) / 2 + 8, pos: p.pos}); });
   placeLabels(items, obst, [70, top - 6, 1850, 852]);
@@ -1295,6 +1297,34 @@ window.layoutCheck = function () {
     const ov = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
     if (ov > 150) out.push(`${s.type} «${(s.data || {}).title || ''}»: nhãn «${labs[i].el.textContent.trim().slice(0, 24)}» đè nhãn «${labs[j].el.textContent.trim().slice(0, 24)}» (${Math.round(ov)} px²)`);
   }
+  // nhãn đè biểu tượng (C3 "TWO WAYS TO REFUEL": "Refueling airspace moves" che máy bay) — đo theo hộp NÉT VẼ thật của
+  // biểu tượng (không tính hộp vuông chứa / vầng sáng); chồng > 150 px² và > 8 % hộp biểu tượng
+  const NM = el => `«${el.textContent.trim().replace(/\s+/g, ' ').slice(0, 24)}»`, TT = `${s.type} «${(s.data || {}).title || ''}»`;
+  const icons = [...body.querySelectorAll(':scope > .nd, :scope > .gp, :scope > .orb, :scope > .pt')].filter(el => lcVisible(el, body)).map(el => {
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    el.querySelectorAll('svg *').forEach(sh => {
+      if (!SHAPES.includes(sh.tagName.toLowerCase()) || sh.closest('defs, mask, marker, clipPath')) return;
+      const r = sh.getBoundingClientRect(); if (r.width < 0.5 && r.height < 0.5) return;
+      x0 = Math.min(x0, r.left); y0 = Math.min(y0, r.top); x1 = Math.max(x1, r.right); y1 = Math.max(y1, r.bottom);
+    });
+    return x1 > x0 ? {el, r: {left: x0, top: y0, right: x1, bottom: y1}} : null;
+  }).filter(Boolean);
+  const ovA = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+  labs.forEach(L1 => icons.forEach(ic => {
+    const ov = ovA(L1.r, ic.r), ar = (ic.r.right - ic.r.left) * (ic.r.bottom - ic.r.top);
+    if (ov > 150 && ov > 0.08 * ar) out.push(`${TT}: nhãn ${NM(L1.el)} đè biểu tượng (${Math.round(ov / ar * 100)} % biểu tượng)`);
+  }));
+  // chữ tràn: nhãn bị cắt trong hộp của nó, hay ra ngoài khung hình; nhãn / biểu tượng đè dòng nguồn hoặc thẻ "Illustration"
+  labs.forEach(({el, r}) => {
+    if (el.scrollWidth > el.clientWidth + 2 || el.scrollHeight > el.clientHeight + 2) out.push(`${TT}: chữ nhãn ${NM(el)} bị cắt trong hộp`);
+    if (r.left < 8 || r.right > 1912 || r.top < 8 || r.bottom > 1072) out.push(`${TT}: nhãn ${NM(el)} tràn ra ngoài khung hình`);
+  });
+  const foot = [lcTextRect($('#foot')), $('#illus')].filter(e => e && (e.getBoundingClientRect ? lcVisible(e, document.body) && e.textContent.trim() : true))
+    .map(e => e.getBoundingClientRect ? e.getBoundingClientRect() : e);
+  foot.forEach(fr => {
+    labs.forEach(({el, r}) => { if (ovA(r, fr) > 0) out.push(`${TT}: nhãn ${NM(el)} đè dòng nguồn / thẻ chú thích dưới`); });
+    icons.forEach(({el, r}) => { if (ovA(r, fr) > 0) out.push(`${TT}: biểu tượng đè dòng nguồn / thẻ chú thích dưới`); });
+  });
   // chữ bị cắt trong ô (cycle: tên / số trong ô hẹp)
   body.querySelectorAll('.sg .nm, .sg .vl, .bd').forEach(el => {
     if (!lcVisible(el, body)) return;
@@ -1302,7 +1332,7 @@ window.layoutCheck = function () {
                 (!el.classList.contains('bd') && el.getBoundingClientRect().right > el.parentElement.getBoundingClientRect().right - 4);
     if (cut) out.push(`${s.type} «${(s.data || {}).title || ''}»: chữ «${el.textContent.trim().slice(0, 24)}» bị cắt trong ô`);
   });
-  return [...new Set(out)].slice(0, 8);
+  return [...new Set(out)].slice(0, 10);
 };
 
 window.renderAt = function (t) {
