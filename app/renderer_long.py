@@ -803,6 +803,7 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
         raise RuntimeError(f"ffmpeg lỗi (lớp chữ đoạn {seg_no}): {err_log.read_text(encoding='utf-8', errors='ignore')[-1200:]}")
     meta = {"id": vid, "engine": ENGINE, "segment": seg_no, "segments": len(segs), "duration": round(seg_dur, 3),
             "overlay_frames": n_frames, "overlay_shots": shots, "disclaimer": bool(payload.get("disclaimer")),
+            "overlay_md5": hashlib.md5(OVERLAY_PATH.read_bytes()).hexdigest(),     # cổng L13: khuôn dùng lúc dựng
             "path": str(out_mp4), "scenes": [{k: v for k, v in x.items() if k not in ("caps", "data")} for x in timeline]}
     (out_dir / f"{vid}_seg{seg_no:02d}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     if not job.get("keep_work"):       # ổ E sát ngưỡng: bỏ tệp tạm của đoạn (giữ bộ đệm giọng đọc ở _work_<id>/tts)
