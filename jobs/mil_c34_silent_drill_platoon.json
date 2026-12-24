@@ -177,8 +177,8 @@
       "narration": "Their home unit: Marine Barracks Washington."
     },
     {
-      "source_clip": "assets/wave34/pool_w34_c3/w34c3_16.mp4",
-      "clip_offset": 0.3,
+      "source_clip": "assets/wave34/pool_w34_c3/w34c3_06.mp4",
+      "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
