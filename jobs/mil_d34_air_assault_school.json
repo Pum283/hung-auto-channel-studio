@@ -35,7 +35,7 @@
   "shots": [
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_02.mp4",
-      "clip_offset": 0.3,
+      "clip_offset": 2.0,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
