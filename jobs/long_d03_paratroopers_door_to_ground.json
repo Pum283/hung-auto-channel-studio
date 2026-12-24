@@ -578,7 +578,8 @@
                 "x": 50,
                 "y": 34,
                 "size": 120,
-                "pos": "up"
+                "pos": "up",
+                "sub": "20 per pass"
               },
               {
                 "name": "Left door",
@@ -613,15 +614,6 @@
                 "tone": "accent",
                 "arrow": true,
                 "cue": "side"
-              }
-            ],
-            "rings": [
-              {
-                "at": "C-130",
-                "r": 44,
-                "label": "20 per pass",
-                "tone": "gold",
-                "cue": "20"
               }
             ],
             "note": "Seen from above · illustrative"
@@ -1162,7 +1154,7 @@
                 "kind": "aircraft",
                 "label": "Aircraft",
                 "x": 18,
-                "y": 16,
+                "y": 34,
                 "sub": "cargo door",
                 "size": 110,
                 "pos": "down"
@@ -1171,8 +1163,8 @@
                 "id": "pal",
                 "kind": "dot",
                 "label": "Howitzer + Humvee",
-                "x": 46,
-                "y": 52,
+                "x": 36,
+                "y": 64,
                 "sub": "on one pallet",
                 "size": 60,
                 "pos": "right",
@@ -1183,7 +1175,7 @@
                 "kind": "squad",
                 "label": "Paratroopers",
                 "x": 78,
-                "y": 30,
+                "y": 46,
                 "sub": "minutes later",
                 "size": 70,
                 "pos": "down",
@@ -1559,5 +1551,5 @@
     "note": "Thumbnail 24/12: bản Quản lý duyệt. Nền = DVIDS 1019792 (C-17, 07/2026) fix_15 @3 s; nguồn ở assets/long_thumbs/long_d03_paratroopers_door_to_ground_bg.source.json. Hai lệnh có trong mô tả (U.S. Army, 2021)."
   },
   "sample": false,
-  "description": "How does a U.S. Army paratrooper get from the aircraft door to the ground? We follow one static-line jump in six stages: practice, the last 20 minutes on board, the door, under the canopy, the ground, and the heavy gear that drops too.\n\nKey facts\n- Airborne School: students exit from 34 feet in ground week, are hoisted to 250 feet in tower week, then jump from a C-130 at 1,200 feet (U.S. Army, 2015). The Basic Airborne Course is a three-week course (U.S. Army Reserve, 2025).\n- Five steps the school teaches: proper exit, check body position and count; check canopy, gain canopy control; keep a sharp lookout during the entire descent; prepare to land; and land (U.S. Army, 2015).\n- Jumpmasters inspect each paratrooper's gear (JMPI), then call the commands: 20 minutes, 10 minutes, get ready, stand up, hook up, check static lines, check equipment, sound off for equipment check (U.S. Army, 2021).\n- A static line runs from the aircraft to the paratrooper's deployment bag; when the paratrooper jumps, it pulls tight and pulls the parachute out of the bag (DVIDS news 318702, 2019).\n- At Airborne School, 10 students jump on each pass, alternating out of each side of the aircraft, for a total of 20 per pass; the aircraft makes several passes (U.S. Army, 2015).\n- One C-17 jump over Sicily Drop Zone, Fort Bragg: about 1,250 feet above ground level (U.S. Army, 2017). The opening footage is from the same drop zone in 2023. One Army article puts the plane at 150 mph over the drop zone (U.S. Army, 2016).\n- The T-11 parachute slows the descent from 22 to 19.1 feet per second and has a load capacity of more than 400 pounds (U.S. Army, 2012). The T-11 was phased in to replace the T-10 as the Army's main parachute (U.S. Army, 2009). \"Roughly a minute\" (≈65 s) under the canopy is our own rough math: 1,250 ÷ 19.1, ignoring the opening and wind.\n- Heavy drop, 2009: a pallet with a howitzer and a Humvee left the cargo door first; paratroopers followed minutes later. Up to 7 soldiers moved the gun, more than two tons, onto its base plate (U.S. Army, 2009). The M777 drop shown is from January 2019.\n- One day at Fort Bragg, 2016: 6 C-130 and C-17 aircraft made almost 100 passes, dropping over 4,700 paratroopers, 6 howitzer artillery combos and 2 Humvees. About 50,300 parachute jumps in fiscal year 2015 (U.S. Army, 2016).\n\nWhich part would you find hardest: THE DOOR, THE CANOPY or THE LANDING? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- Airborne School (2015): https://www.army.mil/article/142624\n- Jumpmaster commands (2021): https://www.army.mil/article/242977\n- C-17 jump at 1,250 ft (2017): https://www.army.mil/article/193201\n- One day at Fort Bragg (2016): https://www.army.mil/article/173967\n- T-11 parachute (2012): https://www.army.mil/article/76976\n- T-11 replaces the T-10 (2009): https://www.army.mil/article/28805\n- Static line (2019): https://www.dvidshub.net/news/318702\n- Heavy drop (2009): https://www.army.mil/article/28951\n\nFootage: U.S. Army and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). All footage shows training jumps. Diagrams are illustrations, not to scale; ≈ marks our own rough math.\n\nSources & credits:\n- dvids:892293 | https://www.dvidshub.net/video/892293\n- dvids:1015260 | https://www.dvidshub.net/video/1015260\n- dvids:967691 | https://www.dvidshub.net/video/967691\n- dvids:974244 | https://www.dvidshub.net/video/974244\n- dvids:881640 | https://www.dvidshub.net/video/881640\n- dvids:468080 | https://www.dvidshub.net/video/468080\n- dvids:963617 | https://www.dvidshub.net/video/963617\n- dvids:975735 | https://www.dvidshub.net/video/975735\n- dvids:1019792 | https://www.dvidshub.net/video/1019792\n- dvids:672498 | https://www.dvidshub.net/video/672498\n- dvids:962323 | https://www.dvidshub.net/video/962323\n- dvids:1025054 | https://www.dvidshub.net/video/1025054\n- dvids:974246 | https://www.dvidshub.net/video/974246\n- dvids:971618 | https://www.dvidshub.net/video/971618\n- dvids:962104 | https://www.dvidshub.net/video/962104\n- dvids:656235 | https://www.dvidshub.net/video/656235\n- dvids:902904 | https://www.dvidshub.net/video/902904\n- dvids:902917 | https://www.dvidshub.net/video/902917\n- Data: U.S. Army, 2017\n- Data: U.S. Army, 2017; U.S. Army, 2016 (Fort Bragg)\n- Data: U.S. Army, 2015 (Airborne School); U.S. Army, 2021; U.S. Army, 2012 (T-11); U.S. Army, 2009\n- Data: U.S. Army, 2015 (Airborne School)\n- Data: U.S. Army, 2015 (Airborne School); U.S. Army Reserve, 2025 (DVIDS image 9111560)\n- Data: U.S. Army Reserve, 2025 (DVIDS image 9111560)\n- Data: U.S. Army, 2021\n- Data: U.S. Army, 2015 (Airborne School); U.S. Army, 2016 (Fort Bragg)\n- Data: U.S. Army, 2012 (T-11)\n- Data: U.S. Army, 2017; U.S. Army, 2012 (T-11)\n- Data: U.S. Army, 2009\n- Data: U.S. Army, 2016 (Fort Bragg)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+  "description": "How does a U.S. Army paratrooper get from the aircraft door to the ground? We follow one static-line jump in six stages: practice, the last 20 minutes on board, the door, under the canopy, the ground, and the heavy gear that drops too.\n\nKey facts\n- Airborne School: students exit from 34 feet in ground week, are hoisted to 250 feet in tower week, then jump from a C-130 at 1,200 feet (U.S. Army, 2015). The Basic Airborne Course is a three-week course (U.S. Army Reserve, 2025).\n- Five steps the school teaches: proper exit, check body position and count; check canopy, gain canopy control; keep a sharp lookout during the entire descent; prepare to land; and land (U.S. Army, 2015).\n- Jumpmasters inspect each paratrooper's gear (JMPI), then call the commands: 20 minutes, 10 minutes, get ready, stand up, hook up, check static lines, check equipment, sound off for equipment check (U.S. Army, 2021).\n- A static line runs from the aircraft to the paratrooper's deployment bag; when the paratrooper jumps, it pulls tight and pulls the parachute out of the bag (DVIDS news 318702, 2019).\n- At Airborne School, 10 students jump on each pass, alternating out of each side of the aircraft, for a total of 20 per pass; the aircraft makes several passes (U.S. Army, 2015).\n- One C-17 jump over Sicily Drop Zone, Fort Bragg: about 1,250 feet above ground level (U.S. Army, 2017). The opening footage is from the same drop zone in 2023. One Army article puts the plane at 150 mph over the drop zone (U.S. Army, 2016).\n- The T-11 parachute slows the descent from 22 to 19.1 feet per second and has a load capacity of more than 400 pounds (U.S. Army, 2012). The T-11 was phased in to replace the T-10 as the Army's main parachute (U.S. Army, 2009). \"Roughly a minute\" (≈65 s) under the canopy is our own rough math: 1,250 ÷ 19.1, ignoring the opening and wind.\n- Heavy drop, 2009: a pallet with a howitzer and a Humvee left the cargo door first; paratroopers followed minutes later. Up to 7 soldiers moved the gun, more than two tons, onto its base plate (U.S. Army, 2009). The M777 drop shown is from January 2019.\n- One day at Fort Bragg, 2016: 6 C-130 and C-17 aircraft made almost 100 passes, dropping over 4,700 paratroopers, 6 howitzer artillery combos and 2 Humvees. About 50,300 parachute jumps in fiscal year 2015 (U.S. Army, 2016).\n\nWhich part would you find hardest: THE DOOR, THE CANOPY or THE LANDING? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- Airborne School (2015): https://www.army.mil/article/142624\n- Jumpmaster commands (2021): https://www.army.mil/article/242977\n- C-17 jump at 1,250 ft (2017): https://www.army.mil/article/193201\n- One day at Fort Bragg (2016): https://www.army.mil/article/173967\n- T-11 parachute (2012): https://www.army.mil/article/76976\n- T-11 replaces the T-10 (2009): https://www.army.mil/article/28805\n- Static line (2019): https://www.dvidshub.net/news/318702\n- Heavy drop (2009): https://www.army.mil/article/28951\n\nFootage: U.S. Army and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). All footage shows training jumps. Diagrams are illustrations, not to scale; ≈ marks our own rough math.\n\nSources & credits:\n- dvids:892293 | https://www.dvidshub.net/video/892293\n- dvids:1015260 | https://www.dvidshub.net/video/1015260\n- dvids:967691 | https://www.dvidshub.net/video/967691\n- dvids:974244 | https://www.dvidshub.net/video/974244\n- dvids:881640 | https://www.dvidshub.net/video/881640\n- dvids:468080 | https://www.dvidshub.net/video/468080\n- dvids:963617 | https://www.dvidshub.net/video/963617\n- dvids:975735 | https://www.dvidshub.net/video/975735\n- dvids:1019792 | https://www.dvidshub.net/video/1019792\n- dvids:672498 | https://www.dvidshub.net/video/672498\n- dvids:962323 | https://www.dvidshub.net/video/962323\n- dvids:1025054 | https://www.dvidshub.net/video/1025054\n- dvids:974246 | https://www.dvidshub.net/video/974246\n- dvids:971618 | https://www.dvidshub.net/video/971618\n- dvids:962104 | https://www.dvidshub.net/video/962104\n- dvids:656235 | https://www.dvidshub.net/video/656235\n- dvids:902904 | https://www.dvidshub.net/video/902904\n- dvids:902917 | https://www.dvidshub.net/video/902917\n- Data: U.S. Army Reserve, 2025 (DVIDS image 9111560)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
 }
