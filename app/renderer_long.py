@@ -58,6 +58,7 @@ DEFAULT_BGM = "ambient_long_gen_v1.wav"   # assets/bgm/, tự sinh bằng script
 DEFAULT_SEGMENT_SEC = 75.0
 CHAPTER_CARD_SEC = 2.4
 LEAD, TAIL = 0.15, 0.45        # lặng trước/sau lời trong mỗi cảnh
+END_TAIL = 1.0                 # lặng sau câu cuối của CẢ bài (Quản lý 25/12: đuôi a02/b02 chỉ 0,46 s)
 MIN_DUR = {"clip": 3.0, "stat": 4.5, "compare": 5.0, "quote": 5.0, "timeline": 5.0, "layers": 4.5, "table": 5.0,
            "map": 5.0, "flight": 5.0, "geo": 5.0, "cycle": 5.0, "chapter": CHAPTER_CARD_SEC}
 WORDS_PER_SEC = 2.6            # ước lượng trước TTS (≈ en +12 %, vi chậm hơn chút) — chỉ để chia đoạn
@@ -376,9 +377,24 @@ def _item_cue(s: dict, k: int, item: Any) -> str:
     return str(cues[k]) if k < len(cues) and cues[k] else ""
 
 
-def reveal_times(s: dict, tts: dict | None, dur: float) -> list[float] | None:
+def table_pre(s: dict, link: dict | None) -> int:
+    """Số hàng bảng đã hiện ở cảnh trước (bảng nối tiếp) — ĐÚNG như overlay: cont ? min(upto, prev_shown) : 0."""
+    if s.get("type") != "table" or not link or not link.get("cont"):
+        return 0
+    d = s.get("data") or {}
+    n = len(d.get("rows") or [])
+    upto = min(n, int(d.get("upto") or n)) if str(d.get("upto") or "").strip() else n
+    return max(0, min(upto, int(link.get("prev_shown") or 0)))
+
+
+def reveal_times(s: dict, tts: dict | None, dur: float, pre: int = 0) -> list[float] | None:
     """Giây (tính từ đầu cảnh) mà từng dòng bảng / mốc thời gian hiện ra. None = hiện nhanh liền nhau lúc mở cảnh.
-    reveal "step": rải đều trong lời; "cue" (hoặc dòng nào có cue): hiện đúng lúc lời đọc tới từ đó."""
+    reveal "step": rải đều trong lời; "cue" (hoặc dòng nào có cue): hiện đúng lúc lời đọc tới từ đó.
+    25/12 (QA 1: a02 12 hàng trễ 1–3,8 s so với lời):
+      - pre (bảng nối tiếp, table_pre): pre hàng đầu đã hiện ở cảnh trước → 0,0 (overlay vẽ sẵn từ đầu cảnh), không chiếm
+        mốc rải đều, không dò cue, không đẩy hàng sau; mốc rải đều chia cho các hàng còn lại (pre = 0: y như cũ);
+      - hàng không có cue (hoặc cue không thấy trong lời) không được muộn hơn hàng CÓ cue kế sau trừ 0,3 s — trước đây mốc rải
+        đều của nó muộn hơn rồi max(cue, last + 0,3) đẩy hàng có cue ra sau lời (#47 "Polaris" đọc 1,00 s, hiện 2,27 s)."""
     if s["type"] in DIAGRAM_TYPES:
         return diagram_reveal(s, tts, dur)
     items = _items_of(s)
@@ -387,22 +403,47 @@ def reveal_times(s: dict, tts: dict | None, dur: float) -> list[float] | None:
     has_cue = any(_item_cue(s, k, x) for k, x in enumerate(items))
     if not items or (mode in ("", "all") and not has_cue):
         return None
+    pre = max(0, min(int(pre or 0), len(items)))
     speak = (tts or {}).get("duration") or max(1.0, dur - LEAD - TAIL)
     a, b = LEAD + 0.15, LEAD + speak * 0.8
-    step = [a + (b - a) * k / max(1, len(items) - 1) for k in range(len(items))] if len(items) > 1 else [a]
-    out, pos, last = [], 0, -1.0
+    nn = len(items) - pre
+    step = [0.0] * pre + [a + (b - a) * (k - pre) / max(1, nn - 1) if nn > 1 else a for k in range(pre, len(items))]
     words = (tts or {}).get("words") or []
+    cue_at: dict[int, float] = {}                      # mốc lời của hàng có cue (dò lần lượt như cũ, bỏ hàng mang sang)
+    pos = 0
     for k, x in enumerate(items):
-        tk = step[k]
-        cue = _item_cue(s, k, x) if (mode == "cue" or has_cue) else ""
+        cue = _item_cue(s, k, x) if k >= pre and (mode == "cue" or has_cue) else ""
         if cue and words:
             hit = cue_time(words, cue, pos)
             if hit:
-                tk, pos = LEAD + hit[0], hit[1] + 1
-        tk = max(tk, last + 0.3)
-        out.append(round(min(tk, max(0.0, dur - 0.6)), 3))
-        last = out[-1]
-    return out
+                cue_at[k], pos = LEAD + hit[0], hit[1] + 1
+    n = len(items)
+    tt: list[float] = [0.0] * n                        # hàng mang sang (k < pre): 0,0 — hiện sẵn, không đụng last
+    last: float | None = None
+    k = pre
+    while k < n:
+        if k in cue_at:                                # hàng có cue: đúng lúc đọc (cách hàng trước ≥ 0,3 s như cũ)
+            tt[k] = cue_at[k] if last is None else max(cue_at[k], last + 0.3)
+            last, k = tt[k], k + 1
+            continue
+        e = k                                          # đoạn hàng không cue k..e-1, sau nó là hàng có cue e (nếu có)
+        while e < n and e not in cue_at:
+            e += 1
+        L, lo = e - k, (0.0 if last is None else last + 0.3)
+        if e < n and lo + 0.3 * (L - 1) > cue_at[e] - 0.3:   # không đủ chỗ trước hàng có cue: nén nhịp, không dưới 0
+            g = max(0.1, (cue_at[e] - lo) / L) if cue_at[e] > lo else 0.1
+            for i in range(L):
+                tt[k + i] = lo + g * i
+            tt[e] = max(cue_at[e], tt[e - 1] + min(0.3, g))
+            last, k = tt[e], e + 1
+            continue
+        for i in range(L):                             # mốc rải đều, trễ nhất là hàng có cue kế sau − 0,3 s / hàng
+            t_i = max(step[k + i], lo if i == 0 else tt[k + i - 1] + 0.3)
+            if e < n:
+                t_i = min(t_i, cue_at[e] - 0.3 * (L - i))
+            tt[k + i] = t_i
+        last, k = tt[e - 1], e
+    return [round(min(x, max(0.0, dur - 0.6)), 3) if j >= pre else 0.0 for j, x in enumerate(tt)]
 
 
 # ---------------------------------------------------------------- sơ đồ vẽ: flight / geo / cycle
@@ -731,13 +772,18 @@ def link_scenes(timeline: list[dict]) -> None:
 LINK_KEYS = ("cont", "cont_next", "prev_on", "prev_shown", "prev_data", "map_layout")
 
 
+def full_links(scenes: list[dict]) -> dict[int, dict]:
+    """link_scenes trên CẢ bài → {idx: cờ nối} (cont / prev_shown … như overlay nhận)."""
+    full = [{"idx": s["idx"], "type": s["type"], "data": s.get("data") or {}} for s in scenes]
+    link_scenes(full)
+    return {x["idx"]: x for x in full}
+
+
 def link_segment(timeline: list[dict], scenes: list[dict]) -> None:
     """link_scenes trên CẢ bài rồi chép cờ nối về các cảnh của đoạn: hai cảnh cùng nhóm nằm hai bên ranh đoạn vẫn nối liền,
     bố cục nhóm map tính trên cả nhóm. (QA 24/12: bảng long_a02 120,32 s / 177,47 s, long_b02 110,88 s / 285,28 s mờ đi ở
     cuối đoạn rồi hiện lại từng hàng từ trống ở đoạn sau — link_scenes cũ chỉ thấy cảnh trong đoạn.)"""
-    full = [{"idx": s["idx"], "type": s["type"], "data": s.get("data") or {}} for s in scenes]
-    link_scenes(full)
-    by = {x["idx"]: x for x in full}
+    by = full_links(scenes)
     for t in timeline:
         f = by[t["idx"]]
         for k in LINK_KEYS:
@@ -924,6 +970,7 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
     chap_t0: dict[int, float] = {}
     if any(nen_path(scenes[i]) for i in segs[seg_no]):
         chap_t0[scenes[segs[seg_no][0]]["chapter_no"]] = -chapter_elapsed(scenes, segs[seg_no][0], voice, rate, cache, seed)
+    links = full_links(scenes)                       # cờ nối cả bài: hàng bảng mang sang từ cảnh trước (reveal_times)
     for idx in segs[seg_no]:
         s = scenes[idx]
         chap_t0.setdefault(s["chapter_no"], t)
@@ -933,13 +980,15 @@ def render_segment(job: dict, seg_no: int, out_dir: Path, *, threads: int = 2, o
             s = {**s, "missing": True}
         tts = _tts(s["narration"], voice, rate, cache, seed, seed_only) if str(s.get("narration") or "").strip() else None
         dur = scene_dur(s, tts)
+        if idx == len(scenes) - 1 and tts:          # câu cuối của bài: lặng ≥ END_TAIL trước khi hết video
+            dur = max(dur, round(LEAD + float(tts["duration"]) + END_TAIL, 3))
         caps = captions(s.get("narration") or "", tts["words"] if tts else [], t + LEAD)
         timeline.append({"idx": idx, "type": s["type"], "t0": round(t, 3), "dur": round(dur, 3),
                          "chapter_no": s["chapter_no"], "chapter_title": s["chapter_title"],
                          "label": s.get("label") or "", "data": s.get("data") or {}, "caps": caps,
                          "source_clip": s.get("source_clip") or "", "clip_offset": s.get("clip_offset"),
                          "source": s.get("source") or (s.get("data") or {}).get("source") or "",
-                         "reveal": reveal_times(s, tts, dur), "card": caption_card(s, tts),
+                         "reveal": reveal_times(s, tts, dur, table_pre(s, links.get(idx))), "card": caption_card(s, tts),
                          "missing": bool(s.get("missing")), "note": str(s.get("note") or "") if s.get("missing") else "",
                          **overlay_fields(s),
                          **({"zoom": s.get("zoom"), "anchor": s.get("anchor")}
