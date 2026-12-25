@@ -1190,11 +1190,11 @@
             "rows": [
               {
                 "value": "HIDE",
-                "label": "The submarine: built for stealth, 25+ knots"
+                "label": "Missile subs: designed specifically for stealth"
               },
               {
                 "value": "HUNT",
-                "label": "The P-8A: up to 490 knots, with sonobuoys"
+                "label": "The P-8A: dashes at up to 490 knots, lays sonobuoys"
               }
             ],
             "source": "All Hands, U.S. Navy (May 2014); U.S. Navy fact file, Attack Submarines (2025)"
