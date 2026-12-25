@@ -67,7 +67,7 @@ SCENE_TYPES = ("clip", "stat", "compare", "quote", "timeline", "layers", "table"
 # sơ đồ vẽ (đường bay / bản đồ đơn giản / thanh chu kỳ): biểu tượng, màu, kiểu đường — xem GLYPH, TONE trong overlay
 DIAGRAM_TYPES = ("flight", "geo", "cycle")
 DIAGRAM_KINDS = ("launcher", "target", "tank", "aircraft", "sub", "ship", "squad", "drone", "base", "port", "station",
-                 "dot")
+                 "gun", "catapult", "dot")
 DIAGRAM_TONES = ("accent", "gold", "blue", "white", "green", "red", "orange", "grey", "navy", "slate")
 FLIGHT_SHAPES = ("straight", "arc", "curve", "wire", "wave")
 GEO_BASES = ("us", "none")

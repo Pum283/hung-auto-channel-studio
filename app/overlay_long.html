@@ -377,6 +377,14 @@ function placeLabels(items, obstacles, bounds) {
   }
 }
 
+// số + đơn vị (Quản lý 25/12: trục "1 $ billion" → "$1 billion"): ký hiệu tiền $ € £ ¥ đứng TRƯỚC số, chữ còn lại
+// đứng sau ("$ billion" → "$1 billion", "$" → "$1", -2 → "-$2"); đơn vị khác giữ như cũ ("12 m", "40 %").
+function withUnit(n, u) {
+  const t = String(n ?? ''), w = String(u ?? '').trim(), m = w.match(/^([$€£¥])\s*(.*)$/);
+  if (!m) return `${t} ${w}`.trim();
+  const neg = /^[-−]/.test(t);
+  return (neg ? t[0] : '') + m[1] + (neg ? t.slice(1) : t) + (m[2] ? ' ' + m[2] : '');
+}
 // "$4.2M" → {pre:'$', num:4.2, dec:1, sep:'', suf:'M', still:true}: đếm lên giữ nguyên dạng số (still = hiện thẳng)
 function parseNum(s) {
   const m = String(s ?? '').match(/^(.*?)(\d[\d,.]*)(.*)$/);
@@ -457,8 +465,25 @@ const dgNote = (d, vi) => d.note === '' || d.note === false ? ''
 // cut = bán kính cắt đầu đường khi đường đi từ tâm. %A% = màu nhấn
 const GS = 'stroke="#e8eef5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"', GF = '#334152';
 const GLYPH = {
-  launcher: {g: `<path d="M-7 6L-16 30M-7 6L3 30" fill="none" ${GS}/><g transform="rotate(-24)"><rect x="-34" y="-7" width="64" height="14" rx="5" fill="${GF}" ${GS}/><rect x="-16" y="-18" width="17" height="11" rx="2" fill="${GF}" ${GS}/></g>`,
-             out: [27, -12], base: 30, cut: 30},
+  // bệ phóng (khối thang) + giá chữ A + ống phóng nghiêng 34°, đầu đạn màu nhấn nhô khỏi miệng ống (Quản lý 25/12: bản cũ
+  // giá ba chân + ống + hộp nhỏ trông như kính viễn vọng); out = mũi đạn
+  launcher: {g: `<path d="M-33 30L-27 17H27L33 30Z" fill="${GF}" ${GS}/><path d="M12 17L5 2" fill="none" ${GS}/>` +
+                `<g transform="translate(-24 12) rotate(-34)"><path d="M44-6H50Q60-6 66 0Q60 6 50 6H44Z" fill="%A%" stroke="#e8eef5" stroke-width="2.5" stroke-linejoin="round"/>` +
+                `<rect x="0" y="-8.5" width="46" height="17" rx="2.5" fill="${GF}" ${GS}/><path d="M9-8.5V8.5M37-8.5V8.5" fill="none" stroke="#e8eef5" stroke-width="2.2"/></g>`,
+             out: [30, -24], base: 30, cut: 30},
+  // súng máy trên giá ba chân (nòng dài + ốp nòng + hộp khóa nòng + tay cầm sau + hộp đạn màu nhấn); out = miệng nòng.
+  // Thêm 25/12 cho long_d05 «M2 .50 cal» (đang dùng launcher); cần "gun" trong renderer_long.DIAGRAM_KINDS mới dùng được
+  gun:      {g: `<path d="M-6 8L-24 30M-6 8L-2 30M-6 8L18 30" fill="none" ${GS}/><path d="M1-1H34" fill="none" stroke="#e8eef5" stroke-width="4" stroke-linecap="round"/>` +
+                `<rect x="2" y="-4.5" width="13" height="7" rx="1.5" fill="${GF}" stroke="#e8eef5" stroke-width="2.6"/><rect x="-24" y="-7" width="26" height="13" rx="2" fill="${GF}" ${GS}/>` +
+                `<path d="M-24-1H-29M-29-6V5" fill="none" ${GS}/><rect x="-15" y="6" width="11" height="9" rx="1.5" fill="%A%" stroke="#e8eef5" stroke-width="2.4"/>` +
+                `<path d="M-6-7V-12" fill="none" stroke="#e8eef5" stroke-width="3" stroke-linecap="round"/>`,
+             out: [34, -1], base: 30, cut: 30},
+  // máy phóng tàu sân bay nhìn từ trên: đường phóng trên boong, tấm chắn khí phản lực ở đuôi, máy bay to trên đường phóng,
+  // con trượt + mũi tên màu nhấn chỉ hướng phóng (Quản lý 25/12, long_c01 «Catapult 1–4»); out = mũi tên
+  catapult: {g: `<rect x="-35" y="-10" width="70" height="20" rx="3" fill="${GF}" ${GS}/><rect x="-35.5" y="-17" width="4.5" height="34" rx="1.5" fill="#e8eef5"/>` +
+                `<g transform="translate(4.5 0) scale(1.5)"><path d="M14 0L0-4L-6-17H-11L-9-4L-16-3L-20-9H-23L-21 0L-23 9H-20L-16 3L-9 4L-11 17H-6L0 4Z" fill="#e8eef5" stroke="${GF}" stroke-width="1.2" stroke-linejoin="round"/></g>` +
+                `<rect x="21" y="-3" width="6" height="6" rx="1" fill="%A%"/><path d="M29-6.5L35 0L29 6.5" fill="none" stroke="%A%" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`,
+             out: [35, 0], base: 26, cut: 30},
   target:   {g: `<circle r="24" fill="rgba(255,69,58,0.16)" stroke="#ff453a" stroke-width="4"/><circle r="9" fill="none" stroke="#ff453a" stroke-width="4"/><path d="M0-34V-16M0 16V34M-34 0H-16M16 0H34" stroke="#ff453a" stroke-width="4" stroke-linecap="round"/>`,
              base: 34, cut: 30},
   tank:     {g: `<path d="M-33 4H31L25 18H-27Z" fill="${GF}" ${GS}/><path d="M-15 4V-7H9L13 4" fill="${GF}" ${GS}/><path d="M11-2H35" fill="none" ${GS} stroke-width="4.5"/><circle cx="-17" cy="11.5" r="3" fill="#e8eef5"/><circle cx="-1" cy="11.5" r="3" fill="#e8eef5"/><circle cx="15" cy="11.5" r="3" fill="#e8eef5"/>`,
@@ -862,7 +887,7 @@ function buildCycle(s, d, L, vi) {
                                      `<div class="tq" data-q="${q}" style="left:${X(v) - 1}px;top:${y0 - 14}px;height:${bh + 28}px"></div>`).join('');
   segs.forEach((g, i) => {
     const p = ph[g.j], col = toneOf(p.tone, g.j % 2 ? 'slate' : 'navy'), w = X(g.b) - X(g.a) - gap;
-    const lab = p.label || `${p.value} ${p.unit || d.unit || ''}`.trim();
+    const lab = p.label || withUnit(p.value, p.unit || d.unit);
     const big = w >= 300 ? 60 : w >= 190 ? 46 : 36;
     h += `<div class="sg" data-s="${i}" style="left:${X(g.a) + gap / 2}px;top:${y0}px;width:${w}px;height:${bh}px;background:${col};color:${inkOn(col)}">` +
          (w >= 170 ? `<div class="nm">${nob(p.name || '')}</div>` : '') +
@@ -902,7 +927,7 @@ function buildCycle(s, d, L, vi) {
   s._ts = segs.map((g, i) => g.r === 0 ? tPh[g.j] : tAlt + 0.25 + 0.4 * (i - nP));
   s._tb = Array.from({length: rep}, (_, r) => r === 0 ? tAlt : Math.max(tAlt, s._ts[r * nP + (clamp(Math.round(+(alt || {}).on || 1), 1, nP) - 1)] + 0.35));
   s._tl = loop ? Math.max(...s._ts, ...(alt ? s._tb : [0])) + 0.7 : -1;
-  s._segs = segs.map(g => ({lab: parseNum(ph[g.j].label || `${ph[g.j].value} ${ph[g.j].unit || d.unit || ''}`.trim())}));
+  s._segs = segs.map(g => ({lab: parseNum(ph[g.j].label || withUnit(ph[g.j].value, ph[g.j].unit || d.unit))}));
   s._ts.forEach(a => s._win.push([a, a + 0.7]));
   if (alt) s._tb.forEach(a => s._win.push([a, a + 0.45]));
   if (loop) s._win.push([s._tl, s._tl + 0.95]);
@@ -1348,7 +1373,8 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     grid.style.height = (h + 40) + 'px';
     grid.innerHTML = ticks.map(v => {
       const x = v / vmax * avail * 100;
-      const lab = (vi ? viNum(v) : Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : +v.toFixed(2)) + (v === 0 || !d.unit ? '' : ' ' + d.unit);
+      const num = vi ? viNum(v) : Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : +v.toFixed(2);
+      const lab = v === 0 ? String(num) : withUnit(num, d.unit);     // "$ billion" → "$1 billion" (withUnit)
       return `<div class="gl${v === 0 ? ' zero' : ''}" style="left:${x}%;height:${h - 10}px"></div>` +
              `<div class="tk" style="left:${x}%;top:${h + 4}px">${esc(lab)}</div>`;
     }).join('');
