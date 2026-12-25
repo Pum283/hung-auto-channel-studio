@@ -335,7 +335,7 @@
                   "Trạm Haavk 2.0",
                   "Bến Cảng, xuống được nước"
                 ],
-                "cue": "Bến Cảng"
+                "cue": "Trạm Không Gian"
               },
               {
                 "cells": [
@@ -651,7 +651,7 @@
                   "8",
                   "Cuộc Săn Mắt Lửa Vô Hình"
                 ],
-                "cue": "Mắt Lửa"
+                "cue": "kiểu chơi"
               },
               {
                 "cells": [
@@ -1554,7 +1554,7 @@
                   "8",
                   "Dư Chấn"
                 ],
-                "cue": "Dư Chấn"
+                "cue": "bản đồ mới"
               },
               {
                 "cells": [
