@@ -35,7 +35,7 @@
   "shots": [
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_01.mp4",
-      "clip_offset": 0.8,
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -87,7 +87,7 @@
         "sub": "Shown: USS Tripoli, 2024",
         "color": "#00e676"
       },
-      "narration": "So the jet slows down until it hangs in the air."
+      "narration": "So the jet slows until it hangs in the air."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_05.mp4",
@@ -151,7 +151,7 @@
       "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
-      "overlay": "attachment",
+      "overlay": "card",
       "data": {
         "kicker": "NEXT STEP",
         "title": "SEA TRIALS",
@@ -172,7 +172,7 @@
         "sub": "VMFA-242 flight ops, per DVIDS • shown: USS Tripoli, 2025",
         "color": "#ffe600"
       },
-      "narration": "Now it flies from ships like USS Tripoli and USS America."
+      "narration": "Now it flies from USS Tripoli and USS America."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_11.mp4",
