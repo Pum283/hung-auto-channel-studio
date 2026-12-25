@@ -1,0 +1,1810 @@
+{
+  "id": "long_b04_balo_rig_cho_chuot",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_b04",
+  "channel_id": "yt_truyen_1",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "26 Balo Và 19 Rig: Chuột Mang Cái Nào? Cái To Nhất Lại Không Bán Được",
+  "hashtags": [
+    "pithichlamchuot",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "lamchuotdf",
+    "DeltaForce"
+  ],
+  "description_intro": "Delta Force có 26 loại balo và 19 loại rig ngực. Cái to nhất, GTO Heavy Tactical Bag 45 ô, lại không bán được trên chợ. Chuột nên mang cái nào?\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài: số ô theo GameWith (cập nhật 25/11/2026) và Official Wiki (khớp cả 45 món, đọc 24/12/2026); bán được trên chợ theo GameWith; tên theo Official Wiki\n- Balo (26, 6–45 ô): 6 Sling Bag; 8 Sports Backpack; 10 Travel Backpack, Rucksack; 12 DG Sports Backpack, Light Outdoor Backpack; 15 Camping, Tactical QR, Assault Tactical; 16 Large Climbing Bag; 18 3H Tactical; 20 DASH Tactical, GA Field; 21 Rainforest Hunter; 24 MAP Recon, Field Hiking, D2 Tactical Climbing; 25 GT1 Outdoor Climbing; 28 ALS Load System, HLS-2 Heavy, D3 Tactical Climbing, Pangolin Universal Tactical; 30 GT5 Field; 35 D7 Tactical (không bán được); 40 Heavy Climbing Bag; 45 GTO Heavy Tactical Bag (không bán được).\n- Rig ngực (19, 6–24 ô): 6 Portable, Quick Recon, Light Tactical, Basic; 8 Nylon Sling Bag, HK3 Portable, D01 Light; 9 Universal Tactical; 10 Basic Portable; 12 HD3, DSA; 13 G01; 14 Assault Tactical Vest; 16 Raider Tactical Vest; 17 DRC Advanced Recon; 20 GIR Field; 22 Hurricane, Black Hawk (không bán được); 24 DAR Assault (không bán được).\n- Bán được trên chợ: 24/26 balo, 16/19 rig. Không có balo bán được nào cỡ 31–39 ô.\n- Kênh tự tính: mua được tối đa 40 + 20 = 60 ô; to nhất game 45 + 24 = 69 ô; balo nhỏ 6 → 15 ô gấp 2,5 lần; GIR 20 → DAR 24 thêm 4 ô; GT5 → Heavy Climbing Bag thêm 10 ô, nặng thêm 0,58 kg.\n- Cân nặng theo Official Wiki: Sling Bag 0,75 kg; GT5 2,27 kg; Heavy Climbing Bag 2,85 kg; GTO 3,30 kg; GIR 1,61 kg; DAR 2,30 kg.\n- Bản vá S12 (10/11/2026) và bản cập nhật 10/12/2026 của Garena không đổi balo hay rig nào. GameWith không ghi cách lấy 5 món không bán được, kênh chưa có nguồn chính thức nên không nói.\n\nBạn mang balo mấy ô, rig mấy ô? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, bảng balo và rig ngực (gamewith.jp/deltaforce/article/show/501499, cập nhật 25/11/2026); Delta Force Official Wiki, mục Gear (playdeltaforce.com/act/officialwiki); Garena, bản vá S12 (deltaforce.garena.com/en/news/all/GWPGVY) và cập nhật 10/12/2026 (EJ4VP3).\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Cái to nhất lại không bán được?",
+      "card": false,
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch1.jpg",
+      "scenes": [
+        {
+          "type": "stat",
+          "narration": "Game có hai mươi sáu loại balo và mười chín loại rig ngực.",
+          "data": {
+            "kicker": "BALO + RIG",
+            "big": "26 + 19",
+            "label": "26 loại balo, 19 loại rig ngực",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Cái to nhất, balo GTO bốn mươi lăm ô, lại không bán được trên chợ.",
+          "data": {
+            "kicker": "BALO TO NHẤT",
+            "big": "45 Ô",
+            "label": "GTO Heavy Tactical Bag: không bán được trên chợ",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Đồ mua được trên chợ gom tối đa sáu mươi ô. Đồ to nhất game cộng lại sáu mươi chín ô.",
+          "data": {
+            "title": "BALO + RIG TO NHẤT",
+            "metric": "Tổng số ô",
+            "unit": "ô",
+            "items": [
+              {
+                "name": "Mua được trên chợ",
+                "value": 60,
+                "label": "40 + 20"
+              },
+              {
+                "name": "To nhất game",
+                "value": 69,
+                "label": "45 + 24",
+                "note": "hơn 9 ô, không bán được"
+              }
+            ],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tổng: tự tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy chuột nên mang cái nào? Pi xếp đủ bốn mươi lăm món cho bạn.",
+          "data": {
+            "kicker": "BALO + RIG",
+            "big": "45 MÓN",
+            "label": "26 balo + 19 rig, xếp theo số ô",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); 26 + 19: tự tính"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bảng này đọc thế nào?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch2.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Bảng này đọc thế nào? Pi lấy sức chứa và chuyện bán được hay không từ GameWith, cập nhật hai lăm tháng mười một.",
+          "data": {
+            "title": "ĐỌC BẢNG THẾ NÀO",
+            "columns": [
+              "MỤC",
+              "GHI CHÚ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Số ô",
+                  "sức chứa, theo GameWith (cập nhật 25/11)"
+                ],
+                "cue": "sức chứa"
+              },
+              {
+                "cells": [
+                  "Bán được",
+                  "đăng bán trên chợ được hay không"
+                ],
+                "cue": "bán được"
+              },
+              {
+                "cells": [
+                  "Tên",
+                  "theo Official Wiki tiếng Anh"
+                ]
+              },
+              {
+                "cells": [
+                  "Bản vá",
+                  "S12 và 10/12: không đổi balo, rig"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tên món theo Official Wiki. Bản vá mùa này và bản mười tháng mười hai không đổi balo hay rig nào.",
+          "data": {
+            "title": "ĐỌC BẢNG THẾ NÀO",
+            "columns": [
+              "MỤC",
+              "GHI CHÚ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Số ô",
+                  "sức chứa, theo GameWith (cập nhật 25/11)"
+                ]
+              },
+              {
+                "cells": [
+                  "Bán được",
+                  "đăng bán trên chợ được hay không"
+                ]
+              },
+              {
+                "cells": [
+                  "Tên",
+                  "theo Official Wiki tiếng Anh"
+                ],
+                "cue": "Official Wiki"
+              },
+              {
+                "cells": [
+                  "Bản vá",
+                  "S12 và 10/12: không đổi balo, rig"
+                ],
+                "cue": "không đổi"
+              }
+            ],
+            "reveal": "cue",
+            "source": "tên theo Delta Force Official Wiki (đọc 24/12/2026); Bản vá S12 Aurora (Garena, áp dụng 10/11/2026); Cập nhật 10/12/2026 (Garena): không dòng nào đổi balo, rig"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Balo từ sáu tới bốn lăm ô, rig từ sáu tới hai tư ô.",
+          "data": {
+            "kicker": "BALO + RIG",
+            "big": "6–45 • 6–24",
+            "label": "số ô của balo • số ô của rig ngực",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Balo nhỏ nhất bao nhiêu ô?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch3.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Balo nhỏ nhất bao nhiêu ô? Sling Bag, chỉ sáu ô. Rồi Sports Backpack tám ô.",
+          "data": {
+            "title": "BALO NHỎ: 6–15 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Sling Bag"
+                ],
+                "cue": "Sling Bag"
+              },
+              {
+                "cells": [
+                  "8",
+                  "Sports Backpack"
+                ],
+                "cue": "Sports"
+              },
+              {
+                "cells": [
+                  "10",
+                  "Travel Backpack • Rucksack"
+                ]
+              },
+              {
+                "cells": [
+                  "12",
+                  "DG Sports Backpack • Light Outdoor Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "15",
+                  "Camping • Tactical QR • Assault Tactical"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mười ô có Travel Backpack và Rucksack.",
+          "data": {
+            "title": "BALO NHỎ: 6–15 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Sling Bag"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Sports Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Travel Backpack • Rucksack"
+                ],
+                "cue": "Mười ô"
+              },
+              {
+                "cells": [
+                  "12",
+                  "DG Sports Backpack • Light Outdoor Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "15",
+                  "Camping • Tactical QR • Assault Tactical"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mười hai ô có DG Sports và Light Outdoor.",
+          "data": {
+            "title": "BALO NHỎ: 6–15 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Sling Bag"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Sports Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Travel Backpack • Rucksack"
+                ]
+              },
+              {
+                "cells": [
+                  "12",
+                  "DG Sports Backpack • Light Outdoor Backpack"
+                ],
+                "cue": "mười hai ô"
+              },
+              {
+                "cells": [
+                  "15",
+                  "Camping • Tactical QR • Assault Tactical"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mười lăm ô có tới ba balo: Camping, Tactical QR và Assault Tactical.",
+          "data": {
+            "title": "BALO NHỎ: 6–15 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Sling Bag"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Sports Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Travel Backpack • Rucksack"
+                ]
+              },
+              {
+                "cells": [
+                  "12",
+                  "DG Sports Backpack • Light Outdoor Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "15",
+                  "Camping • Tactical QR • Assault Tactical"
+                ],
+                "cue": "Mười lăm ô"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Từ sáu lên mười lăm ô, tức gấp hai lần rưỡi, mà cả chín balo này đều bán được.",
+          "data": {
+            "kicker": "BALO NHỎ",
+            "big": "6 → 15 Ô",
+            "label": "gấp 2,5 lần; 9 balo, đều bán được",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); 2,5 lần: tự tính"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Balo tầm trung có gì?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch4.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Balo tầm trung có gì? Mười sáu ô là Large Climbing Bag, mười tám ô là 3H.",
+          "data": {
+            "title": "BALO TẦM TRUNG: 16–25 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "16",
+                  "Large Climbing Bag"
+                ],
+                "cue": "Large Climbing"
+              },
+              {
+                "cells": [
+                  "18",
+                  "3H Tactical Backpack"
+                ],
+                "cue": "3H"
+              },
+              {
+                "cells": [
+                  "20",
+                  "DASH Tactical • GA Field"
+                ]
+              },
+              {
+                "cells": [
+                  "21",
+                  "Rainforest Hunter Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "24",
+                  "MAP Recon • Field Hiking • D2"
+                ]
+              },
+              {
+                "cells": [
+                  "25",
+                  "GT1 Outdoor Climbing Bag"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Hai mươi ô có DASH và GA Field, hai mốt ô là Rainforest Hunter.",
+          "data": {
+            "title": "BALO TẦM TRUNG: 16–25 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "16",
+                  "Large Climbing Bag"
+                ]
+              },
+              {
+                "cells": [
+                  "18",
+                  "3H Tactical Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "20",
+                  "DASH Tactical • GA Field"
+                ],
+                "cue": "DASH"
+              },
+              {
+                "cells": [
+                  "21",
+                  "Rainforest Hunter Backpack"
+                ],
+                "cue": "Rainforest"
+              },
+              {
+                "cells": [
+                  "24",
+                  "MAP Recon • Field Hiking • D2"
+                ]
+              },
+              {
+                "cells": [
+                  "25",
+                  "GT1 Outdoor Climbing Bag"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Hai mươi tư ô có ba balo: MAP Recon, Field Hiking và D2.",
+          "data": {
+            "title": "BALO TẦM TRUNG: 16–25 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "16",
+                  "Large Climbing Bag"
+                ]
+              },
+              {
+                "cells": [
+                  "18",
+                  "3H Tactical Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "20",
+                  "DASH Tactical • GA Field"
+                ]
+              },
+              {
+                "cells": [
+                  "21",
+                  "Rainforest Hunter Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "24",
+                  "MAP Recon • Field Hiking • D2"
+                ],
+                "cue": "MAP Recon"
+              },
+              {
+                "cells": [
+                  "25",
+                  "GT1 Outdoor Climbing Bag"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 5
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn GT1 hai mươi lăm ô.",
+          "data": {
+            "title": "BALO TẦM TRUNG: 16–25 Ô",
+            "columns": [
+              "Ô",
+              "BALO (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "16",
+                  "Large Climbing Bag"
+                ]
+              },
+              {
+                "cells": [
+                  "18",
+                  "3H Tactical Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "20",
+                  "DASH Tactical • GA Field"
+                ]
+              },
+              {
+                "cells": [
+                  "21",
+                  "Rainforest Hunter Backpack"
+                ]
+              },
+              {
+                "cells": [
+                  "24",
+                  "MAP Recon • Field Hiking • D2"
+                ]
+              },
+              {
+                "cells": [
+                  "25",
+                  "GT1 Outdoor Climbing Bag"
+                ],
+                "cue": "GT1"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Balo to: vì sao không có cỡ 31 tới 39?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch5.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Balo to thì sao? Hai mươi tám ô có tới bốn balo, nhiều nhất bảng.",
+          "data": {
+            "title": "BALO TO: 28–45 Ô",
+            "columns": [
+              "Ô",
+              "BALO",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "28",
+                  "ALS • HLS-2 • D3 • Pangolin",
+                  "có"
+                ],
+                "cue": "bốn balo"
+              },
+              {
+                "cells": [
+                  "30",
+                  "GT5 Field Backpack",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "35",
+                  "D7 Tactical Backpack",
+                  "KHÔNG"
+                ]
+              },
+              {
+                "cells": [
+                  "40",
+                  "Heavy Climbing Bag",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "45",
+                  "GTO Heavy Tactical Bag",
+                  "KHÔNG"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 1
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "ALS, HLS-2, D3 và Pangolin, bốn balo cùng hai mươi tám ô.",
+          "data": {
+            "kicker": "BALO 28 Ô",
+            "big": "4 BALO",
+            "label": "ALS Load System • HLS-2 Heavy • D3 Tactical Climbing • Pangolin Universal Tactical",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Rồi GT5 Field Backpack ba mươi ô.",
+          "data": {
+            "title": "BALO TO: 28–45 Ô",
+            "columns": [
+              "Ô",
+              "BALO",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "28",
+                  "ALS • HLS-2 • D3 • Pangolin",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "30",
+                  "GT5 Field Backpack",
+                  "có"
+                ],
+                "cue": "GT5"
+              },
+              {
+                "cells": [
+                  "35",
+                  "D7 Tactical Backpack",
+                  "KHÔNG"
+                ]
+              },
+              {
+                "cells": [
+                  "40",
+                  "Heavy Climbing Bag",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "45",
+                  "GTO Heavy Tactical Bag",
+                  "KHÔNG"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Sau GT5 là một khoảng trống: không có balo bán được nào từ ba mốt tới ba chín ô. Chỉ có D7 ba lăm ô, mà không bán được.",
+          "data": {
+            "title": "BALO TO: 28–45 Ô",
+            "columns": [
+              "Ô",
+              "BALO",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "28",
+                  "ALS • HLS-2 • D3 • Pangolin",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "30",
+                  "GT5 Field Backpack",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "35",
+                  "D7 Tactical Backpack",
+                  "KHÔNG"
+                ],
+                "cue": "D7"
+              },
+              {
+                "cells": [
+                  "40",
+                  "Heavy Climbing Bag",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "45",
+                  "GTO Heavy Tactical Bag",
+                  "KHÔNG"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Heavy Climbing Bag bốn mươi ô, to nhất trong số bán được.",
+          "data": {
+            "title": "BALO TO: 28–45 Ô",
+            "columns": [
+              "Ô",
+              "BALO",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "28",
+                  "ALS • HLS-2 • D3 • Pangolin",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "30",
+                  "GT5 Field Backpack",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "35",
+                  "D7 Tactical Backpack",
+                  "KHÔNG"
+                ]
+              },
+              {
+                "cells": [
+                  "40",
+                  "Heavy Climbing Bag",
+                  "có"
+                ],
+                "cue": "Heavy Climbing"
+              },
+              {
+                "cells": [
+                  "45",
+                  "GTO Heavy Tactical Bag",
+                  "KHÔNG"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Và GTO bốn lăm ô, to nhất game, cũng không bán được.",
+          "data": {
+            "title": "BALO TO: 28–45 Ô",
+            "columns": [
+              "Ô",
+              "BALO",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "28",
+                  "ALS • HLS-2 • D3 • Pangolin",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "30",
+                  "GT5 Field Backpack",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "35",
+                  "D7 Tactical Backpack",
+                  "KHÔNG"
+                ]
+              },
+              {
+                "cells": [
+                  "40",
+                  "Heavy Climbing Bag",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "45",
+                  "GTO Heavy Tactical Bag",
+                  "KHÔNG"
+                ],
+                "cue": "GTO"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Tức là trên chợ, từ ba mươi ô muốn lên nữa thì phải nhảy thẳng bốn mươi.",
+          "data": {
+            "kicker": "BALO BÁN ĐƯỢC",
+            "big": "30 → 40 Ô",
+            "label": "không có balo bán được nào cỡ 31–39 ô",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rig ngực nhỏ nhất bao nhiêu ô?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch6.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Rig ngực nhỏ nhất bao nhiêu ô? Sáu ô, có tới bốn loại cùng cỡ.",
+          "data": {
+            "title": "RIG NHỎ: 6–13 Ô",
+            "columns": [
+              "Ô",
+              "RIG (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Portable • Quick Recon • Light • Basic"
+                ],
+                "cue": "sáu ô"
+              },
+              {
+                "cells": [
+                  "8",
+                  "Nylon Sling Bag • HK3 Portable • D01 Light"
+                ]
+              },
+              {
+                "cells": [
+                  "9",
+                  "Universal Tactical Chest Rig"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Basic Portable Chest Rig"
+                ]
+              },
+              {
+                "cells": [
+                  "12",
+                  "HD3 Tactical • DSA Tactical"
+                ]
+              },
+              {
+                "cells": [
+                  "13",
+                  "G01 Tactical Chest Rig"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 1
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bốn rig sáu ô là nhỏ nhất, chỉ bằng balo nhỏ nhất Sling Bag.",
+          "data": {
+            "kicker": "RIG NHỎ NHẤT",
+            "big": "6 Ô",
+            "label": "4 rig cùng 6 ô, bằng balo Sling Bag",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tám ô có ba loại: Nylon Sling Bag, HK3 và D01.",
+          "data": {
+            "title": "RIG NHỎ: 6–13 Ô",
+            "columns": [
+              "Ô",
+              "RIG (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Portable • Quick Recon • Light • Basic"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Nylon Sling Bag • HK3 Portable • D01 Light"
+                ],
+                "cue": "Tám ô"
+              },
+              {
+                "cells": [
+                  "9",
+                  "Universal Tactical Chest Rig"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Basic Portable Chest Rig"
+                ]
+              },
+              {
+                "cells": [
+                  "12",
+                  "HD3 Tactical • DSA Tactical"
+                ]
+              },
+              {
+                "cells": [
+                  "13",
+                  "G01 Tactical Chest Rig"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Chín ô là Universal, mười ô là Basic Portable.",
+          "data": {
+            "title": "RIG NHỎ: 6–13 Ô",
+            "columns": [
+              "Ô",
+              "RIG (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Portable • Quick Recon • Light • Basic"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Nylon Sling Bag • HK3 Portable • D01 Light"
+                ]
+              },
+              {
+                "cells": [
+                  "9",
+                  "Universal Tactical Chest Rig"
+                ],
+                "cue": "Chín ô"
+              },
+              {
+                "cells": [
+                  "10",
+                  "Basic Portable Chest Rig"
+                ],
+                "cue": "mười ô"
+              },
+              {
+                "cells": [
+                  "12",
+                  "HD3 Tactical • DSA Tactical"
+                ]
+              },
+              {
+                "cells": [
+                  "13",
+                  "G01 Tactical Chest Rig"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mười hai ô có HD3 và DSA, mười ba ô là G01.",
+          "data": {
+            "title": "RIG NHỎ: 6–13 Ô",
+            "columns": [
+              "Ô",
+              "RIG (ĐỀU BÁN ĐƯỢC)"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Portable • Quick Recon • Light • Basic"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Nylon Sling Bag • HK3 Portable • D01 Light"
+                ]
+              },
+              {
+                "cells": [
+                  "9",
+                  "Universal Tactical Chest Rig"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Basic Portable Chest Rig"
+                ]
+              },
+              {
+                "cells": [
+                  "12",
+                  "HD3 Tactical • DSA Tactical"
+                ],
+                "cue": "Mười hai ô"
+              },
+              {
+                "cells": [
+                  "13",
+                  "G01 Tactical Chest Rig"
+                ],
+                "cue": "mười ba ô"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rig to nhất có bán được không?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch7.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Rig to nhất có bán được không? Mười bốn, mười sáu và mười bảy ô thì vẫn bán được.",
+          "data": {
+            "title": "RIG TO: 14–24 Ô",
+            "columns": [
+              "Ô",
+              "RIG",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "14",
+                  "Assault Tactical Vest",
+                  "có"
+                ],
+                "cue": "Mười bốn"
+              },
+              {
+                "cells": [
+                  "16",
+                  "Raider Tactical Vest",
+                  "có"
+                ],
+                "cue": "mười sáu"
+              },
+              {
+                "cells": [
+                  "17",
+                  "DRC Advanced Recon Chest Rig",
+                  "có"
+                ],
+                "cue": "mười bảy"
+              },
+              {
+                "cells": [
+                  "20",
+                  "GIR Field Chest Rig",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "22",
+                  "Hurricane • Black Hawk",
+                  "KHÔNG"
+                ]
+              },
+              {
+                "cells": [
+                  "24",
+                  "DAR Assault Chest Rig",
+                  "KHÔNG"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "GIR Field Chest Rig hai mươi ô, to nhất trong số bán được.",
+          "data": {
+            "title": "RIG TO: 14–24 Ô",
+            "columns": [
+              "Ô",
+              "RIG",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "14",
+                  "Assault Tactical Vest",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "16",
+                  "Raider Tactical Vest",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "17",
+                  "DRC Advanced Recon Chest Rig",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "20",
+                  "GIR Field Chest Rig",
+                  "có"
+                ],
+                "cue": "GIR"
+              },
+              {
+                "cells": [
+                  "22",
+                  "Hurricane • Black Hawk",
+                  "KHÔNG"
+                ]
+              },
+              {
+                "cells": [
+                  "24",
+                  "DAR Assault Chest Rig",
+                  "KHÔNG"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn Hurricane, Black Hawk hai mươi hai ô và DAR hai mươi tư ô, cả ba đều không bán được.",
+          "data": {
+            "title": "RIG TO: 14–24 Ô",
+            "columns": [
+              "Ô",
+              "RIG",
+              "BÁN ĐƯỢC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "14",
+                  "Assault Tactical Vest",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "16",
+                  "Raider Tactical Vest",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "17",
+                  "DRC Advanced Recon Chest Rig",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "20",
+                  "GIR Field Chest Rig",
+                  "có"
+                ]
+              },
+              {
+                "cells": [
+                  "22",
+                  "Hurricane • Black Hawk",
+                  "KHÔNG"
+                ],
+                "cue": "Hurricane"
+              },
+              {
+                "cells": [
+                  "24",
+                  "DAR Assault Chest Rig",
+                  "KHÔNG"
+                ],
+                "cue": "DAR"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Từ GIR hai mươi ô lên DAR hai mươi tư ô chỉ thêm bốn ô, mà đã là đồ không bán được.",
+          "data": {
+            "kicker": "RIG TO NHẤT",
+            "big": "20 → 24 Ô",
+            "label": "GIR (bán được) → DAR (không bán được): +4 ô",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); 4 ô: tự tính"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Mang tối đa bao nhiêu ô?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch8.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Mang tối đa bao nhiêu ô? Đồ mua được trên chợ: Heavy Climbing Bag bốn mươi, cộng GIR hai mươi, là sáu mươi ô.",
+          "data": {
+            "title": "GHÉP BALO + RIG",
+            "columns": [
+              "CÁCH GHÉP",
+              "BALO",
+              "RIG",
+              "TỔNG Ô"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Mua được trên chợ",
+                  "Heavy Climbing 40",
+                  "GIR 20",
+                  "60"
+                ],
+                "cue": "trên chợ"
+              },
+              {
+                "cells": [
+                  "To nhất game",
+                  "GTO 45",
+                  "DAR 24",
+                  "69"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tổng: tự tính",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đồ to nhất game: GTO bốn lăm cộng DAR hai tư, sáu mươi chín ô. Hơn chín ô, nhưng toàn đồ không bán được.",
+          "data": {
+            "title": "GHÉP BALO + RIG",
+            "columns": [
+              "CÁCH GHÉP",
+              "BALO",
+              "RIG",
+              "TỔNG Ô"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Mua được trên chợ",
+                  "Heavy Climbing 40",
+                  "GIR 20",
+                  "60"
+                ]
+              },
+              {
+                "cells": [
+                  "To nhất game",
+                  "GTO 45",
+                  "DAR 24",
+                  "69"
+                ],
+                "cue": "to nhất game"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tổng: tự tính"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tính cả hai loại, hai mươi tư trên hai mươi sáu balo và mười sáu trên mười chín rig bán được trên chợ.",
+          "data": {
+            "title": "BÁN ĐƯỢC TRÊN CHỢ",
+            "columns": [
+              "LOẠI",
+              "BÁN ĐƯỢC",
+              "KHÔNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Balo",
+                  "24",
+                  "2"
+                ],
+                "cue": "hai mươi tư"
+              },
+              {
+                "cells": [
+                  "Rig ngực",
+                  "16",
+                  "3"
+                ],
+                "cue": "mười sáu"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); đếm: kênh tự đếm"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Năm món không bán được: balo ba lăm và bốn lăm ô, rig hai hai, hai hai và hai tư ô.",
+          "data": {
+            "kicker": "KHÔNG BÁN ĐƯỢC",
+            "big": "5 MÓN",
+            "label": "D7 35 • GTO 45 • Hurricane 22 • Black Hawk 22 • DAR 24",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "GameWith không ghi cách lấy năm món này, Pi chưa có nguồn chính thức, nên Pi không đoán.",
+          "data": {
+            "kicker": "KHÔNG BÁN ĐƯỢC",
+            "big": "?",
+            "label": "cách lấy 5 món này: chưa có nguồn chính thức",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Balo to có nặng hơn nhiều không?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch9.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Balo to có nặng hơn nhiều không? Theo Official Wiki, Sling Bag nặng không phẩy bảy lăm ký, GT5 hai phẩy hai bảy.",
+          "data": {
+            "title": "NẶNG BAO NHIÊU",
+            "columns": [
+              "MÓN",
+              "Ô",
+              "NẶNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Sling Bag",
+                  "6",
+                  "0,75 kg"
+                ],
+                "cue": "Sling Bag"
+              },
+              {
+                "cells": [
+                  "GT5 Field Backpack",
+                  "30",
+                  "2,27 kg"
+                ],
+                "cue": "GT5"
+              },
+              {
+                "cells": [
+                  "Heavy Climbing Bag",
+                  "40",
+                  "2,85 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "GTO Heavy Tactical Bag",
+                  "45",
+                  "3,30 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "GIR Field Chest Rig",
+                  "20",
+                  "1,61 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "DAR Assault Chest Rig",
+                  "24",
+                  "2,30 kg"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026) (số ô); cân nặng theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Heavy Climbing Bag nặng hai phẩy tám lăm ký, GTO ba phẩy ba.",
+          "data": {
+            "title": "NẶNG BAO NHIÊU",
+            "columns": [
+              "MÓN",
+              "Ô",
+              "NẶNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Sling Bag",
+                  "6",
+                  "0,75 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "GT5 Field Backpack",
+                  "30",
+                  "2,27 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "Heavy Climbing Bag",
+                  "40",
+                  "2,85 kg"
+                ],
+                "cue": "Heavy Climbing"
+              },
+              {
+                "cells": [
+                  "GTO Heavy Tactical Bag",
+                  "45",
+                  "3,30 kg"
+                ],
+                "cue": "GTO"
+              },
+              {
+                "cells": [
+                  "GIR Field Chest Rig",
+                  "20",
+                  "1,61 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "DAR Assault Chest Rig",
+                  "24",
+                  "2,30 kg"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026) (số ô); cân nặng theo Delta Force Official Wiki (đọc 24/12/2026)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Rig GIR nặng một phẩy sáu mốt ký, DAR hai phẩy ba.",
+          "data": {
+            "title": "NẶNG BAO NHIÊU",
+            "columns": [
+              "MÓN",
+              "Ô",
+              "NẶNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Sling Bag",
+                  "6",
+                  "0,75 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "GT5 Field Backpack",
+                  "30",
+                  "2,27 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "Heavy Climbing Bag",
+                  "40",
+                  "2,85 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "GTO Heavy Tactical Bag",
+                  "45",
+                  "3,30 kg"
+                ]
+              },
+              {
+                "cells": [
+                  "GIR Field Chest Rig",
+                  "20",
+                  "1,61 kg"
+                ],
+                "cue": "GIR"
+              },
+              {
+                "cells": [
+                  "DAR Assault Chest Rig",
+                  "24",
+                  "2,30 kg"
+                ],
+                "cue": "DAR"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026) (số ô); cân nặng theo Delta Force Official Wiki (đọc 24/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Pi tự tính: từ GT5 lên Heavy Climbing Bag, thêm mười ô mà chỉ nặng thêm không phẩy năm tám ký.",
+          "data": {
+            "kicker": "GT5 → HEAVY CLIMBING",
+            "big": "+10 Ô • +0,58 KG",
+            "label": "30 → 40 ô; 2,27 → 2,85 kg",
+            "rows": [],
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026) (số ô); cân nặng theo Delta Force Official Wiki (đọc 24/12/2026); tự tính"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vậy chuột nên mang gì?",
+      "nen": "assets/long_nen_chuong/long_b04/long_b04_ch10.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Vậy chuột nên mang gì? Muốn to nhất mà mua được trên chợ: Heavy Climbing Bag với GIR, sáu mươi ô.",
+          "data": {
+            "title": "CHUỘT NÊN MANG GÌ",
+            "columns": [
+              "TRƯỜNG HỢP",
+              "GỢI Ý"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Muốn to nhất, mua trên chợ",
+                  "Heavy Climbing Bag + GIR: 60 ô"
+                ],
+                "cue": "to nhất"
+              },
+              {
+                "cells": [
+                  "Chưa có Heavy Climbing Bag",
+                  "4 balo 28 ô: cùng số ô"
+                ]
+              },
+              {
+                "cells": [
+                  "Có sẵn GTO, DAR",
+                  "cứ mang: 69 ô, không bán được"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); gợi ý: kênh tự rút từ bảng",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Chưa có Heavy Climbing Bag thì nhìn mốc hai mươi tám ô: bốn balo cùng cỡ, cái nào cũng đủ hai mươi tám ô.",
+          "data": {
+            "title": "CHUỘT NÊN MANG GÌ",
+            "columns": [
+              "TRƯỜNG HỢP",
+              "GỢI Ý"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Muốn to nhất, mua trên chợ",
+                  "Heavy Climbing Bag + GIR: 60 ô"
+                ]
+              },
+              {
+                "cells": [
+                  "Chưa có Heavy Climbing Bag",
+                  "4 balo 28 ô: cùng số ô"
+                ],
+                "cue": "hai mươi tám"
+              },
+              {
+                "cells": [
+                  "Có sẵn GTO, DAR",
+                  "cứ mang: 69 ô, không bán được"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); gợi ý: kênh tự rút từ bảng",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn ai có sẵn GTO hay DAR thì cứ mang đi lục, vì đằng nào cũng không bán được.",
+          "data": {
+            "title": "CHUỘT NÊN MANG GÌ",
+            "columns": [
+              "TRƯỜNG HỢP",
+              "GỢI Ý"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Muốn to nhất, mua trên chợ",
+                  "Heavy Climbing Bag + GIR: 60 ô"
+                ]
+              },
+              {
+                "cells": [
+                  "Chưa có Heavy Climbing Bag",
+                  "4 balo 28 ô: cùng số ô"
+                ]
+              },
+              {
+                "cells": [
+                  "Có sẵn GTO, DAR",
+                  "cứ mang: 69 ô, không bán được"
+                ],
+                "cue": "GTO"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); gợi ý: kênh tự rút từ bảng"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn đang mang balo mấy ô, rig mấy ô? Comment cho Pi biết nhé!",
+          "data": {
+            "kicker": "BẠN THÌ SAO?",
+            "big": "?",
+            "label": "comment: balo + rig của bạn bao nhiêu ô?",
+            "rows": [],
+            "source": "—"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026)",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tên theo Delta Force Official Wiki (đọc 24/12/2026)",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); tổng: tự tính",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); 26 + 19: tự tính",
+    "tên theo Delta Force Official Wiki (đọc 24/12/2026); Bản vá S12 Aurora (Garena, áp dụng 10/11/2026); Cập nhật 10/12/2026 (Garena): không dòng nào đổi balo, rig",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); 2,5 lần: tự tính",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); 4 ô: tự tính",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); đếm: kênh tự đếm",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026) (số ô); cân nặng theo Delta Force Official Wiki (đọc 24/12/2026)",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026) (số ô); cân nặng theo Delta Force Official Wiki (đọc 24/12/2026); tự tính",
+    "GameWith 501499 (balo, rig: số ô và bán được trên chợ; cập nhật 25/11/2026); gợi ý: kênh tự rút từ bảng",
+    "—"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_b04_balo_rig_cho_chuot_bg.jpg",
+    "kicker": "",
+    "line1": "BALO 45 Ô",
+    "line2": "KHÔNG BÁN ĐƯỢC",
+    "badge": "",
+    "text_scale": 1.3,
+    "note": "Thumbnail 24/12 (lệnh Quản lý: không tải ảnh mới, tự vẽ nền, tối đa 2 dòng): nền tự vẽ = balo lưới 5x9 = 45 ô + nhãn giá bị gạch (không bán được), nguồn ở assets/long_thumbs/long_b04_balo_rig_cho_chuot_bg.source.json. Chữ theo hook 0.2 ('balo GTO bốn mươi lăm ô, lại không bán được trên chợ'); 45 có trong mô tả. Bỏ kicker '26 BALO • 19 RIG' và 'CHUỘT MANG CÁI NÀO?' vì lặp tiêu đề và quá 2 dòng."
+  },
+  "sample": false,
+  "can_giua": true,
+  "description": "Delta Force có 26 loại balo và 19 loại rig ngực. Cái to nhất, GTO Heavy Tactical Bag 45 ô, lại không bán được trên chợ. Chuột nên mang cái nào?\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài: số ô theo GameWith (cập nhật 25/11/2026) và Official Wiki (khớp cả 45 món, đọc 24/12/2026); bán được trên chợ theo GameWith; tên theo Official Wiki\n- Balo (26, 6–45 ô): 6 Sling Bag; 8 Sports Backpack; 10 Travel Backpack, Rucksack; 12 DG Sports Backpack, Light Outdoor Backpack; 15 Camping, Tactical QR, Assault Tactical; 16 Large Climbing Bag; 18 3H Tactical; 20 DASH Tactical, GA Field; 21 Rainforest Hunter; 24 MAP Recon, Field Hiking, D2 Tactical Climbing; 25 GT1 Outdoor Climbing; 28 ALS Load System, HLS-2 Heavy, D3 Tactical Climbing, Pangolin Universal Tactical; 30 GT5 Field; 35 D7 Tactical (không bán được); 40 Heavy Climbing Bag; 45 GTO Heavy Tactical Bag (không bán được).\n- Rig ngực (19, 6–24 ô): 6 Portable, Quick Recon, Light Tactical, Basic; 8 Nylon Sling Bag, HK3 Portable, D01 Light; 9 Universal Tactical; 10 Basic Portable; 12 HD3, DSA; 13 G01; 14 Assault Tactical Vest; 16 Raider Tactical Vest; 17 DRC Advanced Recon; 20 GIR Field; 22 Hurricane, Black Hawk (không bán được); 24 DAR Assault (không bán được).\n- Bán được trên chợ: 24/26 balo, 16/19 rig. Không có balo bán được nào cỡ 31–39 ô.\n- Kênh tự tính: mua được tối đa 40 + 20 = 60 ô; to nhất game 45 + 24 = 69 ô; balo nhỏ 6 → 15 ô gấp 2,5 lần; GIR 20 → DAR 24 thêm 4 ô; GT5 → Heavy Climbing Bag thêm 10 ô, nặng thêm 0,58 kg.\n- Cân nặng theo Official Wiki: Sling Bag 0,75 kg; GT5 2,27 kg; Heavy Climbing Bag 2,85 kg; GTO 3,30 kg; GIR 1,61 kg; DAR 2,30 kg.\n- Bản vá S12 (10/11/2026) và bản cập nhật 10/12/2026 của Garena không đổi balo hay rig nào. GameWith không ghi cách lấy 5 món không bán được, kênh chưa có nguồn chính thức nên không nói.\n\nBạn mang balo mấy ô, rig mấy ô? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, bảng balo và rig ngực (gamewith.jp/deltaforce/article/show/501499, cập nhật 25/11/2026); Delta Force Official Wiki, mục Gear (playdeltaforce.com/act/officialwiki); Garena, bản vá S12 (deltaforce.garena.com/en/news/all/GWPGVY) và cập nhật 10/12/2026 (EJ4VP3).\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith 501499 (balo, rig: số ô và bán được trên chợ; tên theo Delta Force Official Wiki (đọc 24/12/2026); Bản vá S12 Aurora (Garena, áp dụng 10/11/2026); Cập nhật 10/12/2026 (Garena): không dòng nào đổi balo, rig; cân nặng theo Delta Force Official Wiki (đọc 24/12/2026); gợi ý: kênh tự rút từ bảng"
+}
