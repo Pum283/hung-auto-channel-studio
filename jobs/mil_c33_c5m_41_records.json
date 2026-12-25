@@ -18,7 +18,7 @@
   },
   "title": "One Flight, 41 World Records: The C-5M",
   "niche": "military",
-  "description": "Sept. 13, 2009, Dover Air Force Base, Delaware: a C-5M Super Galaxy named the Spirit of Normandy set 41 world records in a single flight, per the Air Force. Carrying more than 175,000 pounds, it climbed to 12,000 meters in under 28 minutes, setting altitude, payload and time-to-climb records. One of them had been held since 1989 by a Russian Tu-160. The National Aeronautic Association later certified all 41.\nPer the Air Force fact sheet, the C-5M has a wingspan of 222 feet 9 inches and room for 36 pallets, and the Air Force operates 52 of them. It has hauled two HH-60 Pave Hawk helicopters at once, and even a SBIRS satellite.\nC-5 or C-17: which hauls better? Comment C-5 or C-17.\n\nSources: U.S. Air Force, \"C-5M Super Galaxy unofficially sets 41 world records\" (af.mil); Dover Air Force Base, \"C-5M sets 41 world records\"; Air Mobility Command, \"Air Force C-5M flies into U.S. record books\"; Air Mobility Command C-5 fact sheet (April 2025); DVIDS video captions 972803, 972802, 972800, 970534, 943091, 862679 and 848006.\nFootage: U.S. Air Force and U.S. Space Force via DVIDS (public domain; use does not imply DoD endorsement). No footage is from the 2009 record flight. Scenes: MCAS Miramar, California (Aug. 2025), Joint Base Elmendorf-Richardson, Alaska (July 2025), Pittsburgh (Nov. 2024), Southwest Asia (Oct. 2022) and Moffett Federal Airfield, California (May 2022).\nThumbnail: U.S. Air Force photo by Tech. Sgt. Luther Mitchell (C-5M, Exercise Swamp Devil, July 27, 2020), via DVIDS.\n\n#c5galaxy #c5m #usairforce #militaryaviation #cargoplane #usmilitary #Shorts",
+  "description": "A C-5M Super Galaxy once broke 41 world records in a single flight, per Air Mobility Command (2010). The remodeled C-5M got upgraded engines and avionics plus 50 other reliability enhancements, became operational in early 2009, and can fly from the U.S. to Iraq without aerial refueling, AMC said.\nThe C-5 is the Air Force's largest airlifter: it can carry 73 troops and 36 standard cargo pallets, or outsize cargo such as tanks and helicopters (GAO, 1995). It has unloaded two HH-60 Pave Hawk helicopters at once and carried the SBIRS GEO-6 satellite, per DVIDS (2022).\nC-5 or C-17: which hauls better? Comment C-5 or C-17.\n\nSources: Air Mobility Command, \"Flight aboard Super Galaxy impresses scientists\" (Sept. 10, 2010), as published at nasa.gov; GAO, Strategic Airlift: Improvements in C-5 Mission Capability Can Help Meet Airlift Requirements (GAO/NSIAD-96-43, Nov. 20, 1995), via govinfo.gov; DVIDS video captions 972803, 972802, 972800, 970534, 943091, 862679 and 848006.\nFootage: U.S. Air Force and U.S. Space Force via DVIDS (public domain; use does not imply DoD endorsement). No footage is from the record flight. Scenes: MCAS Miramar, California (Aug. 2025), Joint Base Elmendorf-Richardson, Alaska (July 2025), Pittsburgh (Nov. 2024), Southwest Asia (Oct. 2022) and Moffett Federal Airfield, California (May 2022).\nThumbnail: U.S. Air Force photo by Tech. Sgt. Luther Mitchell (C-5M, Exercise Swamp Devil, July 27, 2020), via DVIDS.\n\n#c5galaxy #c5m #usairforce #militaryaviation #cargoplane #usmilitary #Shorts",
   "hashtags": [
     "#c5galaxy",
     "#c5m",
@@ -43,10 +43,10 @@
       "data": {
         "kicker": "U.S. AIR FORCE • C-5M",
         "title": "41 RECORDS, ONE FLIGHT",
-        "sub": "Dover AFB, Sept. 13, 2009 • shown: Miramar, Calif., 2025",
+        "sub": "Per Air Mobility Command (2010) • shown: Miramar, Calif., 2025",
         "color": "#ffe600"
       },
-      "narration": "Dover, 2009: this plane set 41 world records."
+      "narration": "A plane like this once broke 41 world records."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c6/w33c6_13.mp4",
@@ -69,13 +69,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE LOAD",
-        "name": "175,000+ Pounds",
-        "fx": "On the 2009 flight, per the Air Force • shown: Miramar, 2025",
+        "slot": "OUTSIZE CARGO",
+        "name": "Even Tanks",
+        "fx": "Per GAO (1995) • shown: Miramar, 2025",
         "color": "#ff3b30",
         "stat_pct": 85
       },
-      "narration": "It carried more than 175,000 pounds."
+      "narration": "It can haul outsize cargo, even tanks."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c6/w33c6_08.mp4",
@@ -84,12 +84,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE CLIMB",
-        "title": "12,000 METERS",
-        "sub": "In under 28 minutes, per the Air Force • shown: Miramar, 2025",
+        "kicker": "THE UPGRADE",
+        "title": "NEW ENGINES",
+        "sub": "Plus 50 other reliability upgrades, per AMC (2010) • shown: Miramar, 2025",
         "color": "#00e676"
       },
-      "narration": "It climbed to 12,000 meters in under 28 minutes."
+      "narration": "It got new engines, plus 50 other upgrades."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c6/w33c6_10.mp4",
@@ -98,12 +98,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "ONE RECORD",
-        "title": "HELD SINCE 1989",
-        "sub": "Set by a Russian Tu-160, per the Air Force • shown: a C-5M, Southwest Asia, 2022",
+        "kicker": "THE RANGE",
+        "title": "NO TANKER NEEDED",
+        "sub": "U.S. to Iraq nonstop, per AMC (2010) • shown: Southwest Asia, 2022",
         "color": "#ff3b30"
       },
-      "narration": "It even broke a Russian record from 1989."
+      "narration": "It can reach Iraq from the U.S. without refueling."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c6/w33c6_01.mp4",
@@ -113,11 +113,11 @@
       "overlay": "card",
       "data": {
         "kicker": "THE SIZE",
-        "title": "222 FT 9 IN WINGSPAN",
-        "sub": "Per the Air Force fact sheet",
+        "title": "LARGEST AIRLIFTER",
+        "sub": "Per GAO (1995) • shown: Miramar, Calif., 2025",
         "color": "#ffe600"
       },
-      "narration": "Its wings span more than 222 feet."
+      "narration": "It's the biggest airlifter in the fleet."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c6/w33c6_04.mp4",
@@ -128,7 +128,7 @@
       "data": {
         "kicker": "THE CARGO BAY",
         "title": "36 PALLET SPOTS",
-        "sub": "Per the Air Force • shown: JBER, Alaska, July 2025",
+        "sub": "Per GAO (1995) • shown: JBER, Alaska, July 2025",
         "color": "#00e5ff"
       },
       "narration": "Inside, there's room for 36 cargo pallets."
@@ -168,13 +168,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE FLEET",
-        "name": "52 C-5Ms",
-        "fx": "Per the Air Force, April 2025",
+        "slot": "IN SERVICE",
+        "name": "Since 2009",
+        "fx": "Operational early 2009, per AMC (2010) • shown: Miramar, 2025",
         "color": "#00e5ff",
         "stat_pct": 70
       },
-      "narration": "The Air Force flies 52 of them."
+      "narration": "It's been in service since early 2009."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c6/w33c6_12.mp4",
