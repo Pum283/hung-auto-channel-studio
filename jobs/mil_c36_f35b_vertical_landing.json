@@ -10,15 +10,15 @@
   "poster": {
     "image": "assets/wave36/posters/mil_c36_f35b_vertical_landing_bg.jpg",
     "kicker": "U.S. MARINES · F-35B",
-    "line1": "41,000 LB,",
+    "line1": "IT LANDS",
     "line2": "STRAIGHT DOWN!",
     "cta": "HOVER OR CATAPULT?",
     "sub": "",
     "bang": "!!"
   },
-  "title": "41,000 Pounds of Thrust, Straight Down",
+  "title": "Straight Down: How the F-35B Lands on a Ship",
   "niche": "military",
-  "description": "June 10, 2025, Coral Sea: a Marine F-35B Lightning II of Marine Fighter Attack Squadron (VMFA) 242, 31st Marine Expeditionary Unit, flew operations aboard the amphibious assault ship USS America (LHA 6), per DVIDS.\nThe F-35B is the short takeoff, vertical landing (STOVL) version. On March 18, 2010, the test jet BF-1 rode more than 41,000 pounds of thrust to its first vertical landing at Naval Air Station Patuxent River, Md., after a hover 150 feet above the airfield, confirming it can land in confined areas ashore and afloat, per the Marine Corps.\nHover or catapult? Comment HOVER or CATAPULT.\n\nSources: U.S. Marine Corps news (eglin.af.mil, March 19, 2010); DVIDS video captions 968525 (June 10, 2025) and 991315 (Dec. 7, 2025).\nFootage: U.S. Marine Corps and U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS America, Coral Sea, Philippine Sea and Talisman Sabre 25 (2025); USS Tripoli (2024–2025).\n\n#f35b #f35 #marines #usmc #usmilitary #Shorts",
+  "description": "June 10, 2025, Coral Sea: a Marine F-35B Lightning II of Marine Fighter Attack Squadron (VMFA) 242, 31st Marine Expeditionary Unit, flew operations aboard the amphibious assault ship USS America (LHA 6), per DVIDS.\nThe F-35B is the Marine Corps' short takeoff and vertical landing (STOVL) version. In 2010, F-35B flight testing achieved the first vertical landing and short takeoff, with STOVL sea trials aboard an amphibious ship planned next, per a Senate Armed Services Committee hearing record. To land vertically, it uses an aft vectoring nozzle and a shaft-driven lift fan, per NASA. Today, Marine F-35B squadrons fly from amphibious assault ships such as USS America and USS Tripoli, per DVIDS.\nHover or catapult? Comment HOVER or CATAPULT.\n\nSources: S. Hrg. 111-823, The Joint Strike Fighter (Senate Armed Services Committee, March 11, 2010), via govinfo.gov; Michael Dudley, NASA Aeronautics Research Institute, AIAA 2016 International Powered Lift Conference presentation, via ntrs.nasa.gov; DVIDS video captions 968525 (June 10, 2025) and 991315 (Dec. 7, 2025).\nFootage: U.S. Marine Corps and U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS America, Coral Sea, Philippine Sea and Talisman Sabre 25 (2025); USS Tripoli (2024–2025).\n\n#f35b #f35 #marines #usmc #usmilitary #Shorts",
   "hashtags": [
     "#f35b",
     "#f35",
@@ -62,8 +62,8 @@
       "narration": "No catapult."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c1/w36c1_10.mp4",
-      "clip_offset": 2.8,
+      "source_clip": "assets/wave36/pool_w36_c1/w36c1_13.mp4",
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -98,7 +98,7 @@
       "data": {
         "kicker": "HOW",
         "title": "THE NOZZLE SWIVELS DOWN",
-        "sub": "Shown: USS America, 2025",
+        "sub": "Aft vectoring nozzle, per NASA (2016) • shown: USS America, 2025",
         "color": "#00e5ff"
       },
       "narration": "Its rear nozzle swivels to point at the deck,"
@@ -112,10 +112,10 @@
       "data": {
         "kicker": "PLUS",
         "title": "A LIFT FAN",
-        "sub": "Behind the cockpit • shown: USS America, 2025",
+        "sub": "Shaft-driven, per NASA (2016) • shown: USS America, 2025",
         "color": "#ffe600"
       },
-      "narration": "and a fan behind the cockpit blows air straight down."
+      "narration": "and behind the cockpit, a lift-fan door opens."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_08.mp4",
@@ -124,13 +124,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "FIRST TEST • MARCH 2010",
-        "name": "41,000+ lb",
-        "fx": "Thrust, per the Marine Corps • shown: USS Tripoli, 2024",
+        "slot": "THE VERSION",
+        "name": "STOVL",
+        "fx": "Short takeoff, vertical landing, per a Senate hearing (2010) • shown: USS Tripoli, 2024",
         "color": "#ff3b30",
         "stat_pct": 100
       },
-      "narration": "In its first test, it rode more than 41,000 pounds of thrust"
+      "narration": "The F-35B is the Marine version: short takeoff, vertical landing."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_02.mp4",
@@ -139,12 +139,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE RESULT",
+        "kicker": "THE FIRST",
         "title": "A VERTICAL LANDING",
-        "sub": "Test jet BF-1, 2010, per the Marine Corps • shown: USS Tripoli, Dec. 2025",
+        "sub": "Flight testing, 2010, per a Senate hearing • shown: USS Tripoli, Dec. 2025",
         "color": "#00e676"
       },
-      "narration": "to a vertical landing, per the Marine Corps."
+      "narration": "In testing, it first landed vertically in 2010."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_09.mp4",
@@ -153,13 +153,12 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE HOVER • 2010",
-        "name": "150 ft",
-        "fx": "Above the airfield, per the Marine Corps • shown: USS America, 2025",
-        "color": "#00e5ff",
-        "stat_pct": 40
+        "kicker": "NEXT STEP",
+        "title": "SEA TRIALS",
+        "sub": "Aboard an amphibious ship, planned for 2011, per a Senate hearing • shown: USS America, 2025",
+        "color": "#00e5ff"
       },
-      "narration": "It hovered 150 feet up first."
+      "narration": "Ship trials were planned next."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_10.mp4",
@@ -168,12 +167,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "WHY IT MATTERS",
-        "title": "TIGHT SPOTS",
-        "sub": "Ashore and afloat, per the Marine Corps • shown: USS Tripoli, 2025",
+        "kicker": "TODAY",
+        "title": "TRIPOLI + AMERICA",
+        "sub": "VMFA-242 flight ops, per DVIDS • shown: USS Tripoli, 2025",
         "color": "#ffe600"
       },
-      "narration": "That's how it lands in tight spots, at sea or ashore."
+      "narration": "Now it flies from ships like USS Tripoli and USS America."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c1/w36c1_11.mp4",
@@ -188,8 +187,8 @@
       "narration": "Land like a helicopter, or launch off a catapult?"
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c1/w36c1_12.mp4",
-      "clip_offset": 2.6,
+      "source_clip": "assets/wave36/pool_w36_c1/w36c1_03.mp4",
+      "clip_offset": 0.7,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
