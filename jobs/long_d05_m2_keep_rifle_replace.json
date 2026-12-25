@@ -1,0 +1,1065 @@
+{
+  "id": "long_d05_m2_keep_rifle_replace",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d05",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Keep or Replace? The Army's 1918 Machine Gun and Its New Rifle",
+  "hashtags": [
+    "usarmy",
+    "m2browning",
+    "m7rifle"
+  ],
+  "description_intro": "The U.S. Army still uses a machine gun designed in 1918, and keeps rebuilding it. Its rifles, though, are being replaced. Why keep one and replace the other?\n\nKey facts\n- M2: designed in 1918 by John Browning; production began in 1921 (Anniston Army Depot, 2015). Belt-fed, recoil-operated, air-cooled; ground or vehicle mounted; highly effective against light-armored vehicles, low and slow-flying aircraft and small boats. 84 lb (receiver and barrel); 86 lb as the M2A1 with flash hider and carrying handle. Soldiers rate it among their most effective small arms in post-combat surveys (PAE Maneuver Ground).\n- Gun 324: reached Anniston in 2015, about 94 years after the first production run; never overhauled, it gauged better than most other weapons and may go on display (Anniston, 2015).\n- M2A1: fixed headspace and timing ends setting them by hand, which the Army called the number one safety issue for operators; quick-change barrel; a flash hider cuts muzzle flash by 95% (U.S. Army, 2012). A barrel change takes about 30 seconds versus three to five minutes. The Army planned to modernize all of its more than 54,000 M2s (2012); by 2015 Anniston had rebuilt more than 14,000, and its weapons chief called it the first major change since the gun was fielded (Anniston, 2015).\n- Rifles: in April 2022, Army officials said the 5.56mm round had been maxed out; 6.8mm weapons run at higher pressure for more performance. The M7 and M250 replace the M4 and M249 in the close combat force, historically 80% of combat casualties; other units keep the M4, M249 and M240B. The M7 is about 2 lb heavier than the M4, the M250 4 lb lighter than the M249 (empty). Testing: 1,000+ Soldiers, 20,000+ hours of feedback (U.S. Army, 2022). With its suppressor, the M7 weighs nearly 10 lb (Military Times, Oct. 2026). \"Everyone else\" at 20%: our math.\n- M8 (first called XM8): first delivery from Sig Sauer accepted April 3, 2026, after prototype testing and Soldier feedback; set to replace the M4A1 in the close combat force (U.S. Army, 2026). It has a fixed stock instead of the M7's folding one (Military Times, Oct. 2026).\n- Best Squad 2026: 11 squads at Fort Benning, Ga., Sept. 11-19: a formal board, fitness tests, weapons lanes, an 18.6-mile night foot march; a five-Soldier squad from the 75th Ranger Regiment won (U.S. Army, Oct. 12, 2026).\n\nShould the M2 keep going past 100? Comment KEEP or REPLACE.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Army, \"M2A1 Machine Gun features greater safety, heightened lethality\" (2012): https://www.army.mil/article/92130/m2a1_machine_gun_features_greater_safety_heightened_lethality\n- Anniston Army Depot, \"Making the old like new\" (2015): https://www.army.mil/article/150794/making_the_old_like_new\n- PAE Maneuver Ground, \"M2/M2A1 .50 Caliber Machine Gun\": https://paemaneuverground.army.mil/Equipment/Equipment-Portfolio/PM-SL-Portfolio/M2-M2A1-50-Caliber-Machine-Gun/\n- U.S. Army, \"Army Officials Brief The Media On The Next Generation Squad Weapon\" (2022): https://www.army.mil/article/255909/army_officials_brief_the_media_on_the_next_generation_squad_weapon\n- U.S. Army, \"US Army accepts first delivery of XM8 Carbine\" (2026): https://www.army.mil/article/291602/us_army_accepts_first_delivery_of_xm8_carbine\n- U.S. Army, \"Army names USASOC team as Best Squad, NCO and Soldier of the Year winners\" (2026): https://www.army.mil/article/296071/army_names_usasoc_team_as_best_squad_nco_and_soldier_of_the_year_winners\n- Military Times, \"It's official: US Army's improved M8 rifle to begin fielding in December\" (Oct. 6, 2026): https://www.militarytimes.com/industry/techwatch/2026/10/06/its-official-us-armys-improved-m8-rifle-to-begin-fielding-in-december/\n\nFootage: U.S. Army and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). M2 scenes: Army units in Estonia (2026) and the Army Reserve (2024), plus a Marine Corps M2A1 live fire (2025); no footage shows gun number 324. M7 scenes: 25th Infantry Division (2026) and PAE Maneuver Ground (Feb. 2026). M8 (then XM8) and M4 scenes: Best Squad Competition, Fort Benning (Sept. 2026). Diagrams are illustrations, not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Keep or replace?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_11.mp4",
+          "clip_offset": 0.1,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "Estonia, December 2026: Army gunners fire the M2.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_11 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_04.mp4",
+          "clip_offset": 2.55,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "And at Fort Benning: the Army's newest carbine, the M8.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_04 @2.55, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "timeline",
+          "narration": "The machine gun was designed in 1918. The carbine's first delivery came in April 2026.",
+          "data": {
+            "title": "TWO GUNS, 108 YEARS APART",
+            "kicker": "M2 MACHINE GUN AND M8 CARBINE",
+            "items": [
+              {
+                "when": "1918",
+                "text": "Browning's .50-cal design"
+              },
+              {
+                "when": "1921",
+                "text": "M2 production begins"
+              },
+              {
+                "when": "2011",
+                "text": "M2A1 upgrade fielded"
+              },
+              {
+                "when": "2022",
+                "text": "new 6.8mm squad weapons chosen"
+              },
+              {
+                "when": "APR 2026",
+                "text": "first new carbines delivered"
+              }
+            ],
+            "focus": 5,
+            "reveal": "all",
+            "source": "Anniston (2015); U.S. Army (2012, 2022, 2026); 108 years: our math"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_03.mp4",
+          "clip_offset": 5.5,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "Why rebuild the old gun, but replace the rifles?",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_03 @5.5, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "A gun from 1918",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_01.mp4",
+          "clip_offset": 5.0,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "John Browning designed it near the end of World War One.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_01 @5.0, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_10.mp4",
+          "clip_offset": 3.7,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "Production began in 1921.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_10 @3.7, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "layers",
+          "narration": "It was built so one receiver could become seven different guns, by adding jackets, barrels or other parts.",
+          "data": {
+            "title": "ONE RECEIVER, SEVEN GUNS",
+            "kicker": "THE ORIGINAL BROWNING DESIGN",
+            "center": "RECEIVER",
+            "layers": [
+              {
+                "name": "BARRELS",
+                "range": "add or swap"
+              },
+              {
+                "name": "JACKETS",
+                "range": "add"
+              },
+              {
+                "name": "PARTS",
+                "range": "= 7 variants"
+              }
+            ],
+            "on": "all",
+            "source": "Anniston Army Depot (2015)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_04.mp4",
+          "clip_offset": 9.1,
+          "label": "Army Reserve M2A1 range, June 2024 · DVIDS 926492",
+          "narration": "Today's M2 is belt-fed and air-cooled, for the ground or a vehicle.",
+          "source": {
+            "id": "dvids:926492",
+            "url": "https://www.dvidshub.net/video/926492",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_04 @9.1, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:3x: ĐỔI LỜI theo Nghiên cứu (thêm 'Today's M2', giọng thật 3,14→3,70 s; cảnh 4,30 s, @9.1 hết 13,40 < 13,53) → QA 2 đo lại"
+        },
+        {
+          "type": "geo",
+          "narration": "The Army calls it highly effective against light armored vehicles, low- and slow-flying aircraft, and small boats.",
+          "data": {
+            "title": "WHAT THE M2 IS FOR",
+            "kicker": "GROUND OR VEHICLE MOUNTED",
+            "source": "PAE Maneuver Ground, M2/M2A1",
+            "base": "none",
+            "places": [
+              {
+                "name": "M2 .50 cal",
+                "kind": "launcher",
+                "x": 50,
+                "y": 48,
+                "size": 100,
+                "pos": "down"
+              },
+              {
+                "name": "Light armored vehicles",
+                "kind": "tank",
+                "x": 18,
+                "y": 30,
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "name": "Low, slow aircraft",
+                "kind": "aircraft",
+                "x": 82,
+                "y": 26,
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "name": "Small boats",
+                "kind": "ship",
+                "x": 82,
+                "y": 66,
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "name": "Troops",
+                "kind": "squad",
+                "x": 18,
+                "y": 68,
+                "size": 84,
+                "pos": "down"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_02.mp4",
+          "clip_offset": 5.0,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "In post-combat surveys, soldiers rank it among their most effective weapons.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_02 @5.0, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Old, not worn out",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_03.mp4",
+          "clip_offset": 0.2,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "In 2015, gun number 324 came in for repair.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_03 @0.2, đã xem khung ngang và đo giọng. Hình không phải khẩu số 324: nhãn ghi đúng Estonia 2026."
+        },
+        {
+          "type": "table",
+          "narration": "It was about 94 years old, and had never been overhauled. A repair leader said it gauged better than most of the other guns. It might go on display, not to scrap.",
+          "data": {
+            "title": "SERIAL NUMBER 324",
+            "columns": [
+              "",
+              "WHAT THE DEPOT FOUND"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Age",
+                  "about 94 years since the first run"
+                ],
+                "cue": "94"
+              },
+              {
+                "cells": [
+                  "Overhauls",
+                  "none, in more than 90 years"
+                ],
+                "cue": "never"
+              },
+              {
+                "cells": [
+                  "Condition",
+                  "gauged better than most"
+                ],
+                "cue": "gauged"
+              },
+              {
+                "cells": [
+                  "Next stop",
+                  "maybe a display, not scrap"
+                ],
+                "cue": "display"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Anniston Army Depot (2015)",
+            "kicker": "ANNISTON ARMY DEPOT, 2015",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_01.mp4",
+          "clip_offset": 1.6,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "But the old M2 had one dangerous chore.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_01 @1.7, đã xem khung ngang và đo giọng. | QA 2 25/12 08:4x: @1.7 → @1.6, dừng trước điểm cắt cảnh."
+        },
+        {
+          "type": "table",
+          "narration": "Soldiers had to set headspace and timing by hand: before firing, after assembly, and after every barrel change. Get it wrong, and the gun could malfunction, and hurt someone.",
+          "data": {
+            "title": "HEADSPACE AND TIMING",
+            "columns": [
+              "",
+              "WHAT IT MEANS"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Headspace",
+                  "gap between bolt face and cartridge base"
+                ],
+                "cue": "headspace"
+              },
+              {
+                "cells": [
+                  "Timing",
+                  "firing when recoiling parts are in place"
+                ],
+                "cue": "timing"
+              },
+              {
+                "cells": [
+                  "Old M2",
+                  "set by hand, after every barrel change"
+                ],
+                "cue": "barrel"
+              },
+              {
+                "cells": [
+                  "If wrong",
+                  "malfunctions, possible injuries"
+                ],
+                "cue": "wrong"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Army, Picatinny Arsenal (2012); Anniston Army Depot (2015)",
+            "kicker": "THE OLD M2",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_02.mp4",
+          "clip_offset": 0.3,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "The Army called it the number one safety issue for operators.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_02 @0.3, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "layers",
+          "narration": "The fix: the M2A1 upgrade. Headspace and timing are now fixed, and it adds a quick-change barrel, a flash hider, and a carrying handle.",
+          "data": {
+            "title": "THE M2A1 UPGRADE",
+            "kicker": "SAME GUN, NEW PARTS",
+            "center": "M2 RECEIVER",
+            "layers": [
+              {
+                "name": "TIMING",
+                "range": "now fixed"
+              },
+              {
+                "name": "BARREL",
+                "range": "quick-change"
+              },
+              {
+                "name": "FLASH",
+                "range": "new hider"
+              },
+              {
+                "name": "HANDLE",
+                "range": "for carrying"
+              }
+            ],
+            "on": "all",
+            "source": "U.S. Army, Picatinny Arsenal (2012); PAE Maneuver Ground, M2/M2A1"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_05.mp4",
+          "clip_offset": 2.15,
+          "label": "U.S. Marines, M2A1 live fire, Sept. 2025 (Marine Corps, not Army) · DVIDS 992450",
+          "narration": "And after heavy firing, a hot barrel has to come off.",
+          "source": {
+            "id": "dvids:992450",
+            "url": "https://www.dvidshub.net/video/992450",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_05 @2.4, đã xem khung ngang và đo giọng. Nhãn ghi rõ. | QA 2 25/12 08:4x: @2.4 → @2.15, dừng trước điểm cắt cảnh."
+        },
+        {
+          "type": "compare",
+          "narration": "With the M2A1, a barrel swap takes about 30 seconds, instead of three to five minutes.",
+          "data": {
+            "title": "BARREL CHANGE TIME",
+            "metric": "Time to change the barrel",
+            "unit": "minutes",
+            "items": [
+              {
+                "name": "Old M2 (flex)",
+                "value": 5,
+                "label": "3 to 5 min"
+              },
+              {
+                "name": "M2A1",
+                "value": 0.5,
+                "label": "about 30 s"
+              }
+            ],
+            "source": "Anniston Army Depot (2015)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_05.mp4",
+          "clip_offset": 5.82,
+          "label": "U.S. Marines, M2A1 live fire, Sept. 2025 (Marine Corps, not Army) · DVIDS 992450",
+          "narration": "A new flash hider cuts muzzle flash by 95 percent.",
+          "source": {
+            "id": "dvids:992450",
+            "url": "https://www.dvidshub.net/video/992450",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_05 @5.95, đã xem khung ngang và đo giọng. | QA 2 25/12 08:2x: @5.95 → @6.2, đo giọng theo máy dựng, tránh hai cảnh cùng clip chồng nhau. | QA 2 25/12 08:4x: @6.2 → @5.82, dừng trước điểm cắt cảnh."
+        },
+        {
+          "type": "compare",
+          "narration": "With the flash hider and a new carrying handle, the M2A1 weighs 86 pounds.",
+          "data": {
+            "title": "WHAT THE UPGRADE WEIGHS",
+            "metric": "Receiver and barrel",
+            "unit": "lb",
+            "items": [
+              {
+                "name": "M2",
+                "value": 84,
+                "label": "84 lb"
+              },
+              {
+                "name": "M2A1",
+                "value": 86,
+                "label": "86 lb",
+                "note": "with flash hider and carrying handle"
+              }
+            ],
+            "source": "PAE Maneuver Ground, M2/M2A1"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "The goal: upgrade the whole fleet, more than 54,000 guns in 2012. By 2015, Anniston alone had rebuilt more than 14,000.",
+          "data": {
+            "title": "REBUILD, DON'T REPLACE",
+            "metric": "M2 machine guns",
+            "unit": "",
+            "items": [
+              {
+                "name": "M2 inventory",
+                "value": 54000,
+                "label": "more than 54,000",
+                "note": "2012"
+              },
+              {
+                "name": "Rebuilt by depot",
+                "value": 14000,
+                "label": "more than 14,000",
+                "note": "by 2015"
+              }
+            ],
+            "source": "U.S. Army, Picatinny Arsenal (2012); Anniston Army Depot (2015)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_11.mp4",
+          "clip_offset": 6.2,
+          "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
+          "narration": "The depot's weapons chief called it the first major change since the gun was first fielded.",
+          "source": {
+            "id": "dvids:1033214",
+            "url": "https://www.dvidshub.net/video/1033214",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_11 @6.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_04.mp4",
+          "clip_offset": 2.55,
+          "label": "Army Reserve M2A1 range, June 2024 · DVIDS 926492",
+          "narration": "So the M2 stayed. Rifles were a different story.",
+          "source": {
+            "id": "dvids:926492",
+            "url": "https://www.dvidshub.net/video/926492",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w31d1_04 @2.75, đã xem khung ngang và đo giọng. | QA 2 25/12 08:4x: @2.75 → @2.55, dừng trước điểm cắt cảnh."
+        }
+      ]
+    },
+    {
+      "title": "Why the rifle changed",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_10.mp4",
+          "clip_offset": 0.1,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "Most soldiers still carry the M4 and its 5.56-millimeter round.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_10 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_09.mp4",
+          "clip_offset": 3.5,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "In 2022, Army officials said that round had been maxed out.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_09 @3.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_12.mp4",
+          "clip_offset": 1.55,
+          "label": "25th Infantry Division, M7 qualification, Hawaii, Jan. 2026 · DVIDS 995367",
+          "narration": "The answer: a new rifle, and a bigger 6.8-millimeter round.",
+          "source": {
+            "id": "dvids:995367",
+            "url": "https://www.dvidshub.net/video/995367",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_12 @1.55, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "So the Army chose new 6.8-millimeter weapons for the close combat force: the troops who have historically taken 80 percent of combat casualties.",
+          "data": {
+            "title": "WHO GETS THE NEW GUNS FIRST",
+            "metric": "Share of combat casualties, historically",
+            "unit": "%",
+            "items": [
+              {
+                "name": "Close combat force",
+                "value": 80,
+                "label": "80%"
+              },
+              {
+                "name": "Everyone else",
+                "value": 20,
+                "label": "20%",
+                "note": "our math (100 - 80)"
+              }
+            ],
+            "source": "U.S. Army NGSW briefing (April 2022); 20%: our math"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "There, the M7 rifle replaces the M4, and the M250 replaces the M249 automatic rifle. Everyone else keeps the old guns.",
+          "data": {
+            "title": "WHO CARRIES WHAT",
+            "columns": [
+              "",
+              "CLOSE COMBAT FORCE",
+              "EVERYONE ELSE"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Rifle",
+                  "M7 (6.8mm)",
+                  "M4 (5.56mm)"
+                ],
+                "cue": "M7"
+              },
+              {
+                "cells": [
+                  "Automatic rifle",
+                  "M250 (6.8mm)",
+                  "M249 (5.56mm)"
+                ],
+                "cue": "M250"
+              },
+              {
+                "cells": [
+                  "Round",
+                  "6.8mm",
+                  "5.56mm"
+                ],
+                "cue": "Everyone"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Army NGSW briefing (April 2022)",
+            "widths": [
+              1.0,
+              1.2,
+              1.2
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_11.mp4",
+          "clip_offset": 1.8,
+          "label": "M7 rifle live fire, PAE Maneuver Ground, Feb. 2026 · DVIDS 1004640",
+          "narration": "The new rifle runs at higher pressure, for more energy on target.",
+          "source": {
+            "id": "dvids:1004640",
+            "url": "https://www.dvidshub.net/video/1004640",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_11 @2.0, đã xem khung ngang và đo giọng. | QA 2 25/12 08:2x: @2.0 → @1.8, đo giọng theo máy dựng, tránh hai cảnh cùng clip chồng nhau."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_11.mp4",
+          "clip_offset": 6.08,
+          "label": "M7 rifle live fire, PAE Maneuver Ground, Feb. 2026 · DVIDS 1004640",
+          "narration": "But there was a trade-off.",
+          "source": {
+            "id": "dvids:1004640",
+            "url": "https://www.dvidshub.net/video/1004640",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_11 @6.08, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "The M7 is about two pounds heavier than the M4, and nearly ten pounds with its suppressor. The M250 is four pounds lighter than the M249.",
+          "data": {
+            "title": "WEIGHT VS. THE OLD GUNS",
+            "metric": "Empty weight difference",
+            "unit": "lb",
+            "items": [
+              {
+                "name": "M7 vs. M4",
+                "value": 2,
+                "label": "about 2 lb heavier",
+                "note": "≈10 lb total with suppressor"
+              },
+              {
+                "name": "M250 vs. M249",
+                "value": 4,
+                "label": "4 lb lighter"
+              }
+            ],
+            "source": "U.S. Army NGSW briefing (April 2022); M7 with suppressor: Military Times (Oct. 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_08.mp4",
+          "clip_offset": 0.1,
+          "label": "25th Infantry Division, M7 training, Philippines, April 2026 · DVIDS 1007751",
+          "narration": "Over 1,000 soldiers. Over 20,000 hours of feedback.",
+          "source": {
+            "id": "dvids:1007751",
+            "url": "https://www.dvidshub.net/video/1007751",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_08 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_06.mp4",
+          "clip_offset": 1.1,
+          "label": "25th Infantry Division, M7 training, Philippines, April 2026 · DVIDS 1007751",
+          "narration": "And in tight spaces, every inch and pound counts.",
+          "source": {
+            "id": "dvids:1007751",
+            "url": "https://www.dvidshub.net/video/1007751",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_06 @1.1, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "A lighter version",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_01.mp4",
+          "clip_offset": 0.1,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "So the Army also ordered a shorter carbine: the M8.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_01 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_03.mp4",
+          "clip_offset": 0.1,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "It followed prototype testing and soldier feedback.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_03 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_03.mp4",
+          "clip_offset": 7.5,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "It also trades the M7's folding stock for a fixed one.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_03 @7.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_04.mp4",
+          "clip_offset": 7.0,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "It's set to replace the M4A1 for soldiers in the close combat force.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_04 @7.0, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Old and new on one range",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_07.mp4",
+          "clip_offset": 0.0,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "At Best Squad 2026, squads fired the M4 and the new carbine, then called the XM8.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_07 @0.1, đã xem khung ngang và đo giọng. | QA 2 25/12 08:2x: @0.1 → @0.0, đo giọng theo máy dựng, tránh hai cảnh cùng clip chồng nhau."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_01.mp4",
+          "clip_offset": 7.2,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "Eleven squads competed, from September 11 to 19.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_01 @7.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "timeline",
+          "narration": "There was a formal board, fitness tests, weapons lanes, and an 18.6-mile night foot march.",
+          "data": {
+            "title": "BEST SQUAD 2026",
+            "kicker": "FORT BENNING, GA.",
+            "items": [
+              {
+                "when": "SEPT 11",
+                "text": "11 squads begin"
+              },
+              {
+                "when": "BOARD",
+                "text": "formal board"
+              },
+              {
+                "when": "RANGE",
+                "text": "weapons lanes"
+              },
+              {
+                "when": "NIGHT",
+                "text": "18.6-mile foot march"
+              },
+              {
+                "when": "OCT 12",
+                "text": "winner named"
+              }
+            ],
+            "focus": 5,
+            "reveal": "all",
+            "source": "U.S. Army (Oct. 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_10.mp4",
+          "clip_offset": 6.0,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "The winner: a five-soldier squad from the 75th Ranger Regiment.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_10 @6.0, đã xem khung ngang và đo giọng. Hình không phải đội thắng: nhãn không ghi tên đơn vị."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_09.mp4",
+          "clip_offset": 8.4,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "Old carbines and new ones, on the same range.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_09 @8.4, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Why one stays and one goes",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "The M2's problems could be fixed with new parts. The rifle's limit was the round itself, so the Army changed the whole weapon.",
+          "data": {
+            "title": "KEEP OR REPLACE?",
+            "columns": [
+              "",
+              "M2 MACHINE GUN",
+              "M4 CARBINE"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Problem",
+                  "risky, slow barrel changes",
+                  "5.56 round maxed out"
+                ],
+                "cue": "problems"
+              },
+              {
+                "cells": [
+                  "Fix",
+                  "upgrade kit: M2A1",
+                  "new 6.8mm weapons"
+                ],
+                "cue": "parts"
+              },
+              {
+                "cells": [
+                  "Who",
+                  "the whole fleet",
+                  "close combat force"
+                ],
+                "cue": "round"
+              },
+              {
+                "cells": [
+                  "Result",
+                  "rebuilt and kept",
+                  "M7 and M8 replace it"
+                ],
+                "cue": "whole weapon"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Army and Anniston (2012, 2015, 2022, 2026)",
+            "widths": [
+              0.8,
+              1.3,
+              1.3
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_07.mp4",
+          "clip_offset": 6.35,
+          "label": "Best Squad Competition, M4 and XM8 range, Fort Benning, Ga., Sept. 2026 · DVIDS 1023030",
+          "narration": "Old isn't the problem. A design that still works gets rebuilt.",
+          "source": {
+            "id": "dvids:1023030",
+            "url": "https://www.dvidshub.net/video/1023030",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_07 @6.35, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "Should the M2 keep going past 100? Tell us in the comments: KEEP or REPLACE.",
+          "data": {
+            "title": "YOUR CALL",
+            "kicker": "THE M2: A 1918 DESIGN",
+            "source": "Anniston Army Depot (2015); PAE Maneuver Ground, M2/M2A1",
+            "nodes": [
+              {
+                "id": "k",
+                "kind": "launcher",
+                "label": "Keep it",
+                "x": 30,
+                "y": 46,
+                "sub": "rebuild again",
+                "size": 100,
+                "pos": "down",
+                "cue": "keep"
+              },
+              {
+                "id": "r",
+                "kind": "target",
+                "label": "Replace it",
+                "x": 70,
+                "y": 46,
+                "sub": "time for new",
+                "size": 100,
+                "pos": "down",
+                "cue": "REPLACE"
+              }
+            ],
+            "paths": [],
+            "note": ""
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:1033214",
+      "url": "https://www.dvidshub.net/video/1033214",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1023030",
+      "url": "https://www.dvidshub.net/video/1023030",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:926492",
+      "url": "https://www.dvidshub.net/video/926492",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:992450",
+      "url": "https://www.dvidshub.net/video/992450",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:995367",
+      "url": "https://www.dvidshub.net/video/995367",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1004640",
+      "url": "https://www.dvidshub.net/video/1004640",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1007751",
+      "url": "https://www.dvidshub.net/video/1007751",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "Anniston (2015); U.S. Army (2012, 2022, 2026); 108 years: our math",
+    "Anniston Army Depot (2015)",
+    "PAE Maneuver Ground, M2/M2A1",
+    "U.S. Army, Picatinny Arsenal (2012); Anniston Army Depot (2015)",
+    "U.S. Army, Picatinny Arsenal (2012); PAE Maneuver Ground, M2/M2A1",
+    "U.S. Army NGSW briefing (April 2022); 20%: our math",
+    "U.S. Army NGSW briefing (April 2022)",
+    "U.S. Army NGSW briefing (April 2022); M7 with suppressor: Military Times (Oct. 2026)",
+    "U.S. Army (Oct. 2026)",
+    "U.S. Army and Anniston (2012, 2015, 2022, 2026)",
+    "Anniston Army Depot (2015); PAE Maneuver Ground, M2/M2A1"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "U.S. ARMY",
+    "line1": "1918 DESIGN: KEPT",
+    "line2": "RIFLE: REPLACED",
+    "badge": "",
+    "note": "THIẾU (Biên kịch 25/12): đề xuất nền M2 đang bắn trong tuyết (w31d1_11 @1 s, DVIDS 1033214) hoặc XM8 sau tấm chắn (w30d2_04 @1 s, DVIDS 1023030). Thumbnail chốt."
+  },
+  "sample": false,
+  "description": "The U.S. Army still uses a machine gun designed in 1918, and keeps rebuilding it. Its rifles, though, are being replaced. Why keep one and replace the other?\n\nKey facts\n- M2: designed in 1918 by John Browning; production began in 1921 (Anniston Army Depot, 2015). Belt-fed, recoil-operated, air-cooled; ground or vehicle mounted; highly effective against light-armored vehicles, low and slow-flying aircraft and small boats. 84 lb (receiver and barrel); 86 lb as the M2A1 with flash hider and carrying handle. Soldiers rate it among their most effective small arms in post-combat surveys (PAE Maneuver Ground).\n- Gun 324: reached Anniston in 2015, about 94 years after the first production run; never overhauled, it gauged better than most other weapons and may go on display (Anniston, 2015).\n- M2A1: fixed headspace and timing ends setting them by hand, which the Army called the number one safety issue for operators; quick-change barrel; a flash hider cuts muzzle flash by 95% (U.S. Army, 2012). A barrel change takes about 30 seconds versus three to five minutes. The Army planned to modernize all of its more than 54,000 M2s (2012); by 2015 Anniston had rebuilt more than 14,000, and its weapons chief called it the first major change since the gun was fielded (Anniston, 2015).\n- Rifles: in April 2022, Army officials said the 5.56mm round had been maxed out; 6.8mm weapons run at higher pressure for more performance. The M7 and M250 replace the M4 and M249 in the close combat force, historically 80% of combat casualties; other units keep the M4, M249 and M240B. The M7 is about 2 lb heavier than the M4, the M250 4 lb lighter than the M249 (empty). Testing: 1,000+ Soldiers, 20,000+ hours of feedback (U.S. Army, 2022). With its suppressor, the M7 weighs nearly 10 lb (Military Times, Oct. 2026). \"Everyone else\" at 20%: our math.\n- M8 (first called XM8): first delivery from Sig Sauer accepted April 3, 2026, after prototype testing and Soldier feedback; set to replace the M4A1 in the close combat force (U.S. Army, 2026). It has a fixed stock instead of the M7's folding one (Military Times, Oct. 2026).\n- Best Squad 2026: 11 squads at Fort Benning, Ga., Sept. 11-19: a formal board, fitness tests, weapons lanes, an 18.6-mile night foot march; a five-Soldier squad from the 75th Ranger Regiment won (U.S. Army, Oct. 12, 2026).\n\nShould the M2 keep going past 100? Comment KEEP or REPLACE.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Army, \"M2A1 Machine Gun features greater safety, heightened lethality\" (2012): https://www.army.mil/article/92130/m2a1_machine_gun_features_greater_safety_heightened_lethality\n- Anniston Army Depot, \"Making the old like new\" (2015): https://www.army.mil/article/150794/making_the_old_like_new\n- PAE Maneuver Ground, \"M2/M2A1 .50 Caliber Machine Gun\": https://paemaneuverground.army.mil/Equipment/Equipment-Portfolio/PM-SL-Portfolio/M2-M2A1-50-Caliber-Machine-Gun/\n- U.S. Army, \"Army Officials Brief The Media On The Next Generation Squad Weapon\" (2022): https://www.army.mil/article/255909/army_officials_brief_the_media_on_the_next_generation_squad_weapon\n- U.S. Army, \"US Army accepts first delivery of XM8 Carbine\" (2026): https://www.army.mil/article/291602/us_army_accepts_first_delivery_of_xm8_carbine\n- U.S. Army, \"Army names USASOC team as Best Squad, NCO and Soldier of the Year winners\" (2026): https://www.army.mil/article/296071/army_names_usasoc_team_as_best_squad_nco_and_soldier_of_the_year_winners\n- Military Times, \"It's official: US Army's improved M8 rifle to begin fielding in December\" (Oct. 6, 2026): https://www.militarytimes.com/industry/techwatch/2026/10/06/its-official-us-armys-improved-m8-rifle-to-begin-fielding-in-december/\n\nFootage: U.S. Army and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). M2 scenes: Army units in Estonia (2026) and the Army Reserve (2024), plus a Marine Corps M2A1 live fire (2025); no footage shows gun number 324. M7 scenes: 25th Infantry Division (2026) and PAE Maneuver Ground (Feb. 2026). M8 (then XM8) and M4 scenes: Best Squad Competition, Fort Benning (Sept. 2026). Diagrams are illustrations, not to scale.\n\nSources & credits:\n- DVIDS video (www.dvidshub.net/video/<number>): dvids:1033214, dvids:1023030, dvids:926492, dvids:992450, dvids:995367, dvids:1004640, dvids:1007751\n- Data: 108 years: our math; U.S. Army, Picatinny Arsenal (2012); U.S. Army NGSW briefing (April 2022); U.S. Army and Anniston (2012, 2015, 2022, 2026)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
