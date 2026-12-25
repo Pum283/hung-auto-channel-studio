@@ -69,13 +69,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE SHAPE",
-        "name": "Elliptical",
+        "slot": "ON TOP",
+        "name": "Two struts",
         "fx": "On top of a modified 707, per Air Force history • shown: Alaska, 2024",
         "color": "#ff3b30",
         "stat_pct": 40
       },
-      "narration": "From the side, it's a flat oval, on top of the jet."
+      "narration": "Two struts hold it up, on top of the jet."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c2/w36c2_04.mp4",
@@ -177,8 +177,8 @@
       "narration": "In all, 34 E-3As entered service."
     },
     {
-      "source_clip": "assets/wave36/pool_w36_c2/w36c2_11.mp4",
-      "clip_offset": 0.1,
+      "source_clip": "assets/wave36/pool_w36_c2/w36c2_13.mp4",
+      "clip_offset": 0.6,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
