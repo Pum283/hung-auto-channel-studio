@@ -14,9 +14,13 @@ KHUÔN WAVE — waves/long_<tên>.json:
      "description": "Mở bài ...",     có thể chứa [[CHAPTERS]] / [[SOURCES]]; thiếu thì tự nối vào cuối
      "voice"/"rate"/"accent_color"/"bgm_volume"/"segment_sec": tùy chọn (mặc định theo kênh, đọc +12 %)
      "thumbnail": {"bg_clip": "assets/...mp4", "bg_at": 3.0 | "bg_image": "...jpg", "kicker": "", "line1": "",
-                   "line2": "", "badge": ""},
+                   "line2": "", "badge": "", "text_scale": 1.0 (tùy chọn, 0,6–1,6: nhân cỡ chữ + bề rộng khối chữ)},
      "short_spinoffs": ["mil_d40_..."],    Short tách ra từ CHÍNH bài này (ngoại lệ dùng lại cảnh)
-     "chapters": [{"title": "Tên chương", "card": true, "scenes": [
+     "can_giua": true    tùy chọn: bảng ít hàng / khối bảng số căn giữa khoảng trống dọc (bài không khai: như cũ)
+     "chapters": [{"title": "Tên chương", "card": true,
+                   "nen": "assets/long_nen_chuong/...jpg", "nen_credit": "..." (tùy chọn: ảnh nền chương — làm mờ, tối,
+                   trôi chậm sau thẻ chương + cảnh đồ họa chữ của chương; cảnh ghi "nen": "" để tắt; nen_credit hiện ở
+                   dòng nguồn + mô tả, bỏ được khi ảnh do đội tự vẽ), "scenes": [
         {"type": "clip", "source_clip": "assets/...mp4", "clip_offset": 2.0, "label": "nhãn nguồn trên hình",
          "narration": "lời", "source": "dvids:975010" | {"id","url","credit"}   (thiếu thì đọc manifest của pool)},
         {"type": "stat", "narration": "...", "data": {"kicker","big","label","rows":[{"value","label"}],"source"}},
@@ -26,7 +30,8 @@ KHUÔN WAVE — waves/long_<tên>.json:
         {"type": "timeline", "data": {"title","kicker","items":[{"when","text","cue"}] (2–6),"focus": n,"reveal","source"}},
         {"type": "layers", "data": {"title","kicker" (mặc định "LAYER n OF N"),"layers":[{"name","range"}] (TRONG → NGOÀI,
                                     2–5),"on": n | [n,…] | "all","center": "BASE","source"}},
-        {"type": "table", "data": {"title","columns":[…] (2–4),"rows":[[…] | {"cells":[…],"cue":"từ"}] (1–6),
+        {"type": "table", "data": {"title","columns":[…] (2–4),"rows":[[…] | {"cells":[…],"cue":"từ","img":"assets/…png"}] (1–6),
+                                   (img: ảnh nhỏ đầu hàng, vd. assets/df_wiki_sung/trim/…; có img thì cần "img_credit")
                                    "reveal": "all" | "step" | "cue","upto": n,"widths":[…],"source"}},
         {"type": "map", "data": {"title","kicker","source", "zones":[{"name" (≤ 22),"x","y","pos"}] (≤ 16),
                                  "points":[{"kind","label" (≤ 18),"x","y","pos","cue"}] (≤ 24),
@@ -68,7 +73,9 @@ L8 dải đen 4 cạnh trên khung 16:9; L9 cảnh không vượt độ dài cli
 chỉ cho video long_): clip của Short cùng kênh dùng được khi Short đã lên sóng ≥ 14 ngày trước ngày đăng bài ngang và
 đoạn giây trùng với Short ≤ 10 % thời lượng bài; mỗi clip tối đa 2 lần trong bài, lần hai đoạn khác; không dùng chung
 clip giữa hai video ngang; Short tách từ chính bài (short_spinoffs) được miễn; L11 không #Shorts; L12 QA mắt soi TOÀN KHUNG 16:9 từng cảnh quay
-(watermark, con dấu, nút, chữ) — không dùng lại kết quả soi của Short (ghi chú manifest chỉ đúng với khung dọc 9:16).
+(watermark, con dấu, nút, chữ) — không dùng lại kết quả soi của Short (ghi chú manifest chỉ đúng với khung dọc 9:16);
+L13 bố cục đồ họa (24/12): dựng thử bằng trình duyệt, chữ tiêu đề chương không chạm vạch/chấm, nét vẽ / vòng / nhãn
+của sơ đồ flight, geo, cycle, map không vào vùng tiêu đề — kiểm cả lúc build (ĐỎ, chưa ghi job) lẫn ở cổng.
 Máy không dò được logo/con dấu/chữ cháy trên khung ngang (thử 23/12: con dấu xoay WSMR không bắt được, cạnh thiết bị
 báo nhầm) → lệnh qa xuất bảng khung toàn cảnh + phóng 4 góc cho từng cảnh quay, người soi kết luận bằng lệnh eye.
 
@@ -118,6 +125,57 @@ RULES = {
     "reuse_gap_days": 14, "reuse_overlap_max": 0.10, "reuse_max_per_clip": 2,
 }
 DEFAULT_RATE = {"en": "+12%", "vi": "+15%"}
+# Ước độ dài trước khi dựng (Quản lý 24/12): ước theo chữ của 3 bài EN đã dựng DƯ 0–8 % (C3 +8, D1 +0, D3 +8) → EN:
+# ĐỎ khi ước < 240 s (thật chắc chắn thiếu) hoặc > 665 s (615 × 1,08); ±8 % quanh 240 / 375 / 615 → vàng.
+LEN_EST = {"over": 0.08, "red_hi": 665.0, "marks": (240.0, 375.0, 615.0)}
+# Tiếng Việt đọc theo âm tiết: hiệu chỉnh 24/12 từ 146 mp3 thẻ số (edge-tts vi-VN-NamMinhNeural +40 %) trong bộ đệm
+# E:/ACS_tam/tmp/sokeo/_tts — mp3 ≈ a + b·âm tiết chữ + c·mỗi số + d·mỗi chữ số (sai số câu TB 0,47 s, tổng ±0); quy đổi
+# sang rate của bài theo (1 + 0,40) / (1 + rate). CHƯA đối chiếu với bài ngang VI đã dựng → chỉ VÀNG, không chặn.
+VI_TTS_FIT = {"a": 0.86, "b": 0.213, "c": 0.504, "d": 0.114, "rate": 0.40}
+
+
+def _rate_frac(rate: str) -> float:
+    m = re.match(r"\s*([+-]?\d+(?:\.\d+)?)\s*%\s*$", str(rate or ""))
+    return float(m.group(1)) / 100.0 if m else 0.0
+
+
+def len_est_scene(s: dict, lang: str, rate: str) -> float:
+    """Ước độ dài một cảnh cho luật độ dài: EN như cũ (0,6 + từ / 2,6); VI theo âm tiết đã hiệu chỉnh + đúng rate."""
+    from app import renderer_long as RL
+
+    t = s.get("type", "clip")
+    words = str(s.get("narration") or "").split()
+    if lang != "vi":
+        return max(RL.MIN_DUR.get(t, 3.0), 0.6 + len(words) / 2.6)
+    nums = [w for w in words if re.search(r"\d", w)]
+    digits = sum(len(re.findall(r"\d", w)) for w in nums)
+    k = (1 + VI_TTS_FIT["rate"]) / (1 + _rate_frac(rate))
+    mp3 = (VI_TTS_FIT["a"] + k * (VI_TTS_FIT["b"] * (len(words) - len(nums)) + VI_TTS_FIT["c"] * len(nums)
+                                  + VI_TTS_FIT["d"] * digits)) if words else 0.0
+    return max(RL.MIN_DUR.get(t, 3.0), RL.LEAD + mp3 + RL.TAIL)
+
+
+def len_est_flags(p: str, est: float, lang: str) -> tuple[list[str], list[str]]:
+    """(lỗi, cảnh báo) cho độ dài ước của cả bài. VI: chỉ cảnh báo (mốc chưa đối chiếu bài VI đã dựng)."""
+    errs: list[str] = []
+    warns: list[str] = []
+    lo, hi, ov = RULES["min_sec"], LEN_EST["red_hi"], LEN_EST["over"]
+    tag = " (VI: ước theo âm tiết, chưa đối chiếu bài VI đã dựng — chỉ cảnh báo)" if lang == "vi" else ""
+    out = warns if lang == "vi" else errs
+    if est < lo:
+        out.append(f"{p} độ dài ước {est / 60:.1f} phút ({est:.0f} s) < 4 phút — ước theo chữ dư 0–8 % nên bản dựng "
+                   f"chắc chắn thiếu{tag}")
+    elif est > hi:
+        out.append(f"{p} độ dài ước {est / 60:.1f} phút ({est:.0f} s) > {hi:.0f} s (615 × 1,08) — bản dựng chắc chắn "
+                   f"quá 10 phút{tag}")
+    else:
+        near = [m for m in LEN_EST["marks"] if abs(est - m) <= m * ov]
+        if near:
+            warns.append(f"{p} độ dài ước {est / 60:.1f} phút ({est:.0f} s) sát ngưỡng {near[0]:.0f} s (±8 %) — "
+                         f"đo lại sau khi có giọng{tag}")
+        elif est > RULES["trial_max_sec"]:
+            warns.append(f"{p} độ dài ước {est / 60:.1f} phút — giai đoạn thử là 4–6 phút{tag}")
+    return errs, warns
 TIKTOK_SKIP = "skip_long"                # video ngang không đăng TikTok (autopub chỉ nhặt tiktok_status rỗng/lỗi)
 CHAPTERS_MARK, SOURCES_MARK = "[[CHAPTERS]]", "[[SOURCES]]"
 HEAD = {"en": {"chapters": "Chapters:", "sources": "Sources & credits:", "data": "Data"},
@@ -273,7 +331,14 @@ def build_job(wave: str, v: dict) -> dict:
                            else ""):
                     if ds and ds not in data_src:
                         data_src.append(ds)
+            if s["type"] == "table" and str((s.get("data") or {}).get("img_credit") or "").strip():
+                ic = str(s["data"]["img_credit"]).strip()       # nguồn ảnh đầu hàng bảng → khối nguồn mô tả
+                if any(isinstance(r, dict) and r.get("img") for r in s["data"].get("rows") or []) and ic not in data_src:
+                    data_src.append(ic)
             scenes.append(s)
+        nc = str(c.get("nen_credit") or "").strip()
+        if str(c.get("nen") or "").strip() and nc and nc not in data_src:       # nguồn ảnh nền chương → khối nguồn mô tả
+            data_src.append(nc)
         chapters.append({**{k: c[k] for k in c if k != "scenes"}, "scenes": scenes})
     job = {
         "id": v["id"], "engine": ENGINE, "format": LONG_FORMAT, "wave": wave, "channel_id": ch.id,
@@ -288,6 +353,8 @@ def build_job(wave: str, v: dict) -> dict:
     }
     if "disclaimer" in v:
         job["disclaimer"] = v["disclaimer"]
+    if v.get("can_giua"):       # bảng ít hàng / bảng số căn giữa khoảng trống (Quản lý 24/12, chỉ bài khai)
+        job["can_giua"] = True
     job["description"] = compose_description(job)
     return job
 
@@ -296,28 +363,250 @@ def job_text(job: dict) -> str:
     return json.dumps(job, ensure_ascii=False, indent=2)
 
 
-def sources_block(job: dict) -> str:
+DESC_BUILD_MAX = 4900          # build ĐỎ khi mô tả (tính cả mốc chương ước) vượt mức này; cổng L7 chặn ở desc_max 5000
+_TOK = re.compile(r"[a-z0-9]+")
+_TOK_SKIP = {"via", "and", "the", "of", "a", "an", "on", "in", "for", "to", "also", "s", "see", "from"}
+_DVIDS_NUM = re.compile(r"^(?:dvids:)?(\d+)$")
+
+
+def _toks(s: str) -> set[str]:
+    return {w for w in _TOK.findall(str(s).lower()) if w not in _TOK_SKIP}
+
+
+def data_items(job: dict, context: str = "") -> list[str]:
+    """Các mục "Data:" sau khi GỘP TRÙNG (Quản lý 24/12, mô tả D1 5.147 ký tự): tách từng nguồn theo ';', bỏ mục lặp
+    lại, và bỏ mục mà mọi từ khóa (chữ/số, trừ từ nối) đã nằm trong MỘT dòng của phần mô tả còn lại (danh sách
+    Reports/Links của Biên kịch, dòng nguồn hình). Vd "CRS IF12397, Apr. 2026" khi đã có dòng "CRS IF12397, … Apr. 28,
+    2026: https://…"; "U.S. Air Force, 2010" khi đã có "U.S. Air Force, Coronet missions (2010): https://…"."""
+    lines = [_toks(ln) for ln in str(context or "").splitlines() if ln.strip()]
+    out: list[str] = []
+    seen: set[frozenset] = set()
+    for d in job.get("data_sources") or []:
+        for item in (x.strip(" .") for x in str(d).split(";")):
+            tk = frozenset(_toks(item))
+            if not item or not tk or tk in seen:
+                continue
+            seen.add(tk)
+            if any(tk <= ln for ln in lines):
+                continue
+            out.append(item)
+    # mục nằm gọn trong mục dài hơn đã giữ (vd "USAF fact sheet, KC-135" ⊂ "USAF fact sheet, KC-135, 2014") → bỏ
+    keep = [x for x in out if not any(x != y and _toks(x) < _toks(y) for y in out)]
+    return keep
+
+
+def sources_block(job: dict, context: str = "", compact: bool = False) -> str:
+    """Khối nguồn. context = phần mô tả còn lại (để gộp trùng mục "Data:"). compact: gộp các clip DVIDS KHÔNG có
+    dòng ghi công (chỉ mã + đường dẫn chuẩn) thành 1 dòng, vẫn giữ nguyên mã từng nguồn (cổng L7 tìm đúng mã)."""
     h = HEAD.get(job.get("language") or "en", HEAD["en"])
     lines = [h["sources"]]
+    bare: list[str] = []
     for s in job.get("sources") or []:
-        bits = [s.get("credit") or "", s.get("id") or "", s.get("url") or ""]
+        sid, url, cred = str(s.get("id") or ""), str(s.get("url") or ""), str(s.get("credit") or "")
+        m = _DVIDS_NUM.match(sid)
+        if compact and not cred and m and url.rstrip("/") in ("", f"https://www.dvidshub.net/video/{m.group(1)}"):
+            bare.append(sid)
+            continue
+        bits = [cred, sid, url]
         lines.append("- " + " | ".join(b for b in bits if b))
-    for d in job.get("data_sources") or []:
-        lines.append(f"- {h['data']}: {d}")
+    if bare:
+        lines.append("- DVIDS video (www.dvidshub.net/video/<number>): " + ", ".join(bare))
+    items = data_items(job, context + "\n" + "\n".join(lines))
+    if items:
+        lines.append(f"- {h['data']}: " + "; ".join(items))
     if any(str(s.get("id") or "").startswith("dvids:") or "dvidshub" in str(s.get("url") or "")
            for s in job.get("sources") or []):
         lines.append(DOD_NOTE)
     return "\n".join(lines)
 
 
+def chapters_len_est(job: dict) -> int:
+    """Độ dài ước của khối mốc chương (tiêu đề + 1 dòng "M:SS Tên" mỗi chương, dư 2 ký tự/dòng)."""
+    h = HEAD.get(job.get("language") or "en", HEAD["en"])["chapters"]
+    return len(h) + sum(len(str(c.get("title") or "")) + 8 for c in job.get("chapters") or [])
+
+
+def desc_len_est(desc: str, job: dict) -> int:
+    """Độ dài mô tả sẽ đăng: còn [[CHAPTERS]] thì thay bằng độ dài ước của khối mốc chương."""
+    d = desc or ""
+    return len(d) - len(CHAPTERS_MARK) + chapters_len_est(job) if CHAPTERS_MARK in d else len(d)
+
+
+# ================================================================ L13 bố cục đồ họa (Quản lý 24/12, D3: QA máy 100/100 mà
+# thẻ chương 3 dòng bị vạch/chấm đè, cung bản đồ đè tiêu đề, vòng tròn cắt dòng phụ)
+LAYOUT_TYPES = ("chapter", "flight", "geo", "cycle", "map", "stat", "table", "compare", "timeline", "layers", "quote")
+# Font đo L13 (Quản lý 24/12: L13 báo 0 mà bản cloud đè chữ). Khuôn dùng 'Noto Sans' — cloud cài fonts-noto, máy này không có
+# nên Chromium thay bằng Segoe UI, hẹp hơn ~5 %. Open Sans (bộ nét Latin mà Noto Sans dựng lại) đo khớp khung cloud trong ±2 %
+# (a02: chữ to 921/919 px, nhãn 972/969, tiêu đề chương 1335/1324, ô bảng 240/238) → đứng thay 'Noto Sans', phóng 101,5 % cho
+# chắc phía rộng. Tìm tệp: ACS_L13_FONT_DIR → fonts_l13/ cạnh studio → bản Open Sans có sẵn trong máy (S75Pro, Garena).
+L13_FONT_FACES = (("OpenSans-Regular.ttf", "100 549"), ("OpenSans-Semibold.ttf", "550 649"),
+                  ("OpenSans-Bold.ttf", "650 749"), ("OpenSans-ExtraBold.ttf", "750 1000"))
+L13_FONT_DIRS = (config.ROOT / "fonts_l13", Path(r"C:\Program Files (x86)\S75Pro\font"),
+                 Path(r"C:\Program Files (x86)\Garena\Garena\2.0.1909.2618\web\assets\fonts\opensans"))
+L13_FONT_SCALE = 1.015
+
+
+def l13_font_css() -> str | None:
+    """CSS @font-face cho L13: '' nếu máy có Noto Sans thật (vd. cloud), CSS Open Sans đứng thay nếu không,
+    None nếu không có cả hai (L13 đo bằng font khác cloud → báo đỏ, không tin số đo)."""
+    import os
+
+    noto = [Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts" / "NotoSans-Regular.ttf",
+            Path(os.environ.get("LOCALAPPDATA", ".")) / "Microsoft" / "Windows" / "Fonts" / "NotoSans-Regular.ttf",
+            Path("/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf")]
+    if any(p.is_file() for p in noto):
+        return ""
+    dirs = ([Path(os.environ["ACS_L13_FONT_DIR"])] if os.environ.get("ACS_L13_FONT_DIR") else []) + list(L13_FONT_DIRS)
+    out = []
+    for name, w in L13_FONT_FACES:
+        p = next((d / name for d in dirs if (d / name).is_file()), None)
+        if p is None:
+            return None
+        out.append(f"@font-face {{ font-family: 'Noto Sans'; src: url('{p.resolve().as_uri()}'); font-weight: {w}; "
+                   f"size-adjust: {L13_FONT_SCALE * 100:.1f}%; }}")
+    return "\n".join(out)
+LAYOUT_CACHE_DIR = config.ROOT / "output" / "long" / "_layout_cache"
+LC_MARK_A = "// ---------------------------------------------------------------- kiểm bố cục"   # khối layoutCheck trong
+LC_MARK_B = "window.renderAt = function (t) {"                                              # overlay_long.html
+
+
+def khuon_luu(ov: Path | None = None) -> set[str]:
+    """Giữ bản khuôn overlay theo md5 (output/long/_layout_cache/khuon_<md5>.html) để cổng L13 kiểm ĐÚNG khuôn đã dùng
+    khi dựng, kể cả khi khuôn hiện tại đổi sau đó (vd. chỉ thêm luật kiểm). Giữ cả bản xuống dòng LF và CRLF (máy cloud
+    có thể ra md5 khác). Trả tập md5 của khuôn hiện tại (mọi kiểu xuống dòng)."""
+    from app import renderer_long as RL
+
+    raw = Path(ov or RL.OVERLAY_PATH).read_bytes()
+    lf = raw.replace(b"\r\n", b"\n")
+    out = set()
+    for v in (raw, lf, lf.replace(b"\n", b"\r\n")):
+        m = hashlib.md5(v).hexdigest()
+        out.add(m)
+        f = LAYOUT_CACHE_DIR / f"khuon_{m}.html"
+        if not f.is_file():
+            try:
+                LAYOUT_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+                f.write_bytes(v)
+            except OSError:
+                pass
+    return out
+
+
+def khuon_kiem(md5: str) -> Path | None:
+    """Bản khuôn đã dùng khi dựng (theo md5) ghép khối layoutCheck của khuôn HIỆN TẠI: kiểm đúng hình trong video bằng
+    luật mới nhất. None nếu không còn giữ bản khuôn đó."""
+    from app import renderer_long as RL
+
+    f = LAYOUT_CACHE_DIR / f"khuon_{md5}.html"
+    if not f.is_file():
+        return None
+    old = f.read_bytes().decode("utf-8")
+    cur = RL.OVERLAY_PATH.read_bytes().decode("utf-8")
+    a, b = cur.find(LC_MARK_A), cur.find(LC_MARK_B)
+    if a < 0 or b < a or old.count(LC_MARK_B) != 1:
+        return None
+    blk = cur[a:b].replace("\r\n", "\n")
+    if "\r\n" in old:
+        blk = blk.replace("\n", "\r\n")
+    oa, ob = old.find(LC_MARK_A), old.find(LC_MARK_B)
+    new = old[:oa] + blk + old[ob:] if 0 <= oa < ob else old.replace(LC_MARK_B, blk + LC_MARK_B)
+    out = LAYOUT_CACHE_DIR / f"kiem_{md5[:12]}_{hashlib.md5(blk.encode('utf-8')).hexdigest()[:8]}.html"
+    if not out.is_file():
+        out.write_bytes(new.encode("utf-8"))
+    return out
+
+
+def layout_check(job: dict, overlay: Path | None = None) -> list[str]:
+    """Dựng thử lớp đồ họa bằng trình duyệt (KHÔNG cần video, không TTS): mỗi thẻ chương / sơ đồ flight, geo, cycle,
+    map hiện ở trạng thái cuối (mọi nét đã vẽ), gọi window.layoutCheck() của overlay_long.html. Trả danh sách vi phạm:
+    chữ tiêu đề chương chạm vạch/chấm, nét vẽ / vòng / biểu tượng / nhãn vào vùng tiêu đề. Có bộ đệm theo (nội dung
+    cảnh + khuôn) trong output/long/_layout_cache/."""
+    from app import renderer_long as RL
+
+    ov = Path(overlay or RL.OVERLAY_PATH)
+    flat = RL.flatten(job)
+    sc: list[dict] = []
+    t = 0.0
+    for s in flat:
+        if s["type"] not in LAYOUT_TYPES:
+            continue
+        sc.append({"idx": s["idx"], "type": s["type"], "t0": round(t, 3), "dur": 30.0, "chapter_no": s["chapter_no"],
+                   "chapter_title": s["chapter_title"], "label": "", "data": s.get("data") or {}, "caps": [],
+                   "source_clip": "", "clip_offset": None, "source": "", "reveal": None, "card": None,
+                   "missing": False, "note": "", **RL.overlay_fields(s)})
+        t += 30.0
+    if not sc:
+        return []
+    # câu miễn trừ (kênh A/B) hiện ở cảnh mở video: kiểm cùng cảnh 0 (a02/b02: câu miễn trừ đè dòng nguồn)
+    disc = RL._disclaimer(job) if sc[0]["idx"] == 0 else None
+    payload = {"accent": job.get("accent_color") or "#ffcc00", "lang": job.get("language") or "", "draft": False,
+               "sample": False, "chapter_count": len(job.get("chapters") or []), "scenes": sc,
+               "disclaimer": {**disc, "until": 29.5} if disc else None, "center": bool(job.get("can_giua"))}
+    css = l13_font_css()
+    if css is None:
+        return ["máy kiểm thiếu font giống cloud (Noto Sans / Open Sans trong fonts_l13/) — L13 đo bằng font khác, "
+                "không tin được: chép Open Sans vào fonts_l13/ rồi kiểm lại"]
+    key = hashlib.sha1((json.dumps(payload, ensure_ascii=False, sort_keys=True) + hashlib.md5(ov.read_bytes()).hexdigest()
+                        + css).encode("utf-8")).hexdigest()[:20]
+    cf = LAYOUT_CACHE_DIR / f"{job.get('id') or 'job'}_{hashlib.md5(ov.read_bytes()).hexdigest()[:8]}.json"
+    try:
+        c = json.loads(cf.read_text(encoding="utf-8"))
+        if c.get("key") == key:
+            return list(c.get("out") or [])
+    except (OSError, ValueError):
+        pass
+    from playwright.sync_api import sync_playwright
+
+    from app.motion_renderer import _find_browser_exe
+
+    out: list[str] = []
+    with sync_playwright() as p:
+        kw: dict = {"headless": True, "args": ["--no-sandbox", "--disable-dev-shm-usage", "--allow-file-access-from-files"]}
+        exe = _find_browser_exe()
+        if exe:
+            kw["executable_path"] = exe
+        br = p.chromium.launch(**kw)
+        try:
+            page = br.new_page(viewport={"width": 1920, "height": 1080}, device_scale_factor=1)
+            page.goto(ov.resolve().as_uri(), wait_until="load")
+            if not page.evaluate("() => typeof window.layoutCheck === 'function'"):
+                raise PipelineError(f"{ov.name} chưa có layoutCheck (khuôn cũ)")
+            if css:
+                page.add_style_tag(content=css)
+            # nạp hết mặt chữ trước khi dựng cảnh: khuôn đo chữ lúc dựng (tự co), font chưa nạp thì đo sai
+            page.evaluate("() => Promise.all([...document.fonts].map(f => f.load().catch(() => null))).then(() => true)")
+            page.evaluate("d => window.initLong(d)", payload)
+            page.evaluate("() => document.fonts.ready.then(() => true)")
+            for s in sc:
+                page.evaluate("t => window.renderAt(t)", s["t0"] + 29.0)
+                for x in page.evaluate("() => window.layoutCheck()") or []:
+                    out.append(f"chương {s['chapter_no']}, cảnh #{s['idx']} ({s['type']}): {x}")
+        finally:
+            br.close()
+    try:
+        LAYOUT_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cf.write_text(json.dumps({"key": key, "out": out}, ensure_ascii=False, indent=1), encoding="utf-8")
+    except OSError:
+        pass
+    return out
+
+
 def compose_description(job: dict) -> str:
-    """Mô tả = mở bài + [[CHAPTERS]] (thay bằng mốc thật sau khi dựng) + khối nguồn. #Shorts bị bỏ."""
+    """Mô tả = mở bài + [[CHAPTERS]] (thay bằng mốc thật sau khi dựng) + khối nguồn. #Shorts bị bỏ.
+    Mục "Data:" gộp trùng với danh sách nguồn có sẵn trong mở bài. Ước vượt DESC_BUILD_MAX → gộp clip DVIDS không ghi
+    công thành 1 dòng (vẫn đủ mã)."""
     intro = _SHORTS.sub("", job.get("description_intro") or "").strip()
     if CHAPTERS_MARK not in intro:
         intro = f"{intro}\n\n{CHAPTERS_MARK}".strip()
-    src = sources_block(job)
-    intro = intro.replace(SOURCES_MARK, src) if SOURCES_MARK in intro else f"{intro}\n\n{src}"
-    return intro.strip()
+    ctx = intro.replace(SOURCES_MARK, "")
+
+    def put(src: str) -> str:
+        return (intro.replace(SOURCES_MARK, src) if SOURCES_MARK in intro else f"{intro}\n\n{src}").strip()
+
+    d = put(sources_block(job, ctx))
+    if desc_len_est(d, job) > DESC_BUILD_MAX:
+        d = put(sources_block(job, ctx, compact=True))
+    return d
 
 
 def chapter_block(job: dict, chapters_txt: str) -> str:
@@ -415,6 +704,12 @@ def _check_graphic(t: str, s: dict, q: str, errors: list[str], warns: list[str])
             errors.append(f"{q} table cần 2–4 columns")
         if not 1 <= len(rows) <= 6:
             errors.append(f"{q} table cần 1–6 rows")
+        for k, r in enumerate(rows, 1):       # ảnh nhỏ đầu hàng (rows[].img): tệp trong dự án + ghi nguồn
+            im = str(r.get("img") or "").strip() if isinstance(r, dict) else ""
+            if im and not (config.ROOT / im).is_file():
+                errors.append(f"{q} table dòng {k}: ảnh {im} không có trong dự án")
+        if any(isinstance(r, dict) and str(r.get("img") or "").strip() for r in rows) and not str(d.get("img_credit") or "").strip():
+            errors.append(f"{q} table có ảnh đầu hàng (rows[].img) nhưng thiếu img_credit (ghi nguồn ảnh)")
         for k, r in enumerate(rows, 1):
             cells = r if isinstance(r, list) else (r.get("cells") if isinstance(r, dict) else None)
             if not isinstance(cells, list) or len(cells) != len(cols):
@@ -423,7 +718,8 @@ def _check_graphic(t: str, s: dict, q: str, errors: list[str], warns: list[str])
             for c in cells:
                 if len(str(c)) > 44:
                     warns.append(f"{q} table dòng {k}: ô {str(c)[:24]!r}… dài {len(str(c))} ký tự (> 44)")
-            cue = r.get("cue") if isinstance(r, dict) else ((d.get("cues") or [None] * k)[k - 1] if d.get("cues") else None)
+            cues = d.get("cues") or []
+            cue = r.get("cue") if isinstance(r, dict) else (cues[k - 1] if k <= len(cues) else None)
             if _cue_missing(nar, cue):
                 warns.append(f"{q} table dòng {k}: cue {cue!r} không có trong lời — sẽ hiện theo nhịp đều")
         if str(d.get("reveal") or "all").lower() not in ("all", "step", "cue"):
@@ -776,10 +1072,18 @@ def validate(data: dict, videos: list[dict], stats: dict | None = None) -> tuple
         n = 0
         n_missing = 0
         est_total = est_self = 0.0
+        lang = str(v.get("language") or ch.language or "")
+        rate = str(v.get("rate") or DEFAULT_RATE.get(lang, "+12%"))
+        est_len = 0.0           # luật độ dài (VI theo âm tiết); est_total giữ cách ước cũ cho cửa sổ clip / phần tự làm
         clip_uses: dict[str, list[tuple[float, float]]] = {}
         for ci, c in enumerate(chs, 1):
             if not str(c.get("title") or "").strip():
                 errors.append(f"{p} chương {ci} thiếu title")
+            nen = str(c.get("nen") or "").strip()       # ảnh nền chương: tệp trong dự án + ghi nguồn
+            if nen and not (config.ROOT / nen).is_file():
+                errors.append(f"{p} chương {ci}: ảnh nền {nen} không có trong dự án")
+            if nen and not str(c.get("nen_credit") or "").strip():
+                warns.append(f"{p} chương {ci}: ảnh nền không có nen_credit — chỉ bỏ được khi ảnh do đội tự vẽ")
             for si, s in enumerate(c.get("scenes") or [], 1):
                 q = f"{p} c{ci}.{si}"
                 t = s.get("type", "clip")
@@ -792,6 +1096,7 @@ def validate(data: dict, videos: list[dict], stats: dict | None = None) -> tuple
                     errors.append(f"{q} thiếu narration")
                 est = max(RL.MIN_DUR.get(t, 3.0), 0.6 + words / 2.6)
                 est_total += est
+                est_len += len_est_scene(s, lang, rate)
                 if t in SELF_MADE:
                     est_self += est
                     _check_graphic(t, s, q, errors, warns)
@@ -839,8 +1144,9 @@ def validate(data: dict, videos: list[dict], stats: dict | None = None) -> tuple
             need = RULES["self_share_ab"] if ch.key in AB_KEYS else RULES["self_share"]
             if est_self / est_total < need:
                 warns.append(f"{p} phần tự làm ước {est_self / est_total:.0%} < {need:.0%}")
-            if not (RULES["min_sec"] <= est_total <= RULES["max_sec"]):
-                warns.append(f"{p} độ dài ước {est_total / 60:.1f} phút (cần 4–10, thử nghiệm 4–6)")
+            e2, w2 = len_est_flags(p, est_len, lang)
+            errors += e2
+            warns += w2
         if n and not (RULES["min_scenes"] <= n <= RULES["max_scenes"]):
             warns.append(f"{p} {n} cảnh (cần {RULES['min_scenes']}–{RULES['max_scenes']})")
         for sid in v.get("short_spinoffs") or []:
@@ -848,7 +1154,8 @@ def validate(data: dict, videos: list[dict], stats: dict | None = None) -> tuple
                 warns.append(f"{p} short_spinoffs: chưa có video {sid} trong DB")
         need = RULES["self_share_ab"] if ch.key in AB_KEYS else RULES["self_share"]
         if stats is not None:
-            stats[vid] = {"est_sec": est_total, "scenes": n, "self": est_self / est_total if est_total else 0.0,
+            stats[vid] = {"est_sec": est_len, "est_words_sec": est_total, "scenes": n,
+                          "self": est_self / est_total if est_total else 0.0,
                           "need": need, "missing": n_missing}
         # L10 xem trước (chỉ cảnh báo ở bước build; cổng mới chặn)
         try:
@@ -880,9 +1187,35 @@ def build(wave_arg: str, only: list[str] | None = None, dry_run: bool = False, s
             f"(cần ≥ {st['need']:.0%}){miss}{tail}")
     if errors:
         raise PipelineError(f"File wave ngang có {len(errors)} lỗi — sửa {wave_file(wave_arg)} rồi chạy lại")
+    built = [build_job(wave, v) for v in videos]
+    too_long = []
+    for job in built:       # mô tả sẽ đăng (DB nếu đã có dòng và không --sync-meta, không thì bản ghép mới) ≤ 4.900
+        rec = get_rec(job["id"])
+        desc = job["description"] if (rec is None or sync_meta) else (rec.get("description") or "")
+        n = desc_len_est(desc, job)
+        src = "bản ghép mới" if (rec is None or sync_meta) else "mô tả trong DB"
+        log(f"  [{job['id']}] mô tả ~{n} ký tự ({src}, tính cả mốc chương ước; tối đa {DESC_BUILD_MAX})")
+        if n > DESC_BUILD_MAX:
+            too_long.append(f"{job['id']}: mô tả ~{n} ký tự > {DESC_BUILD_MAX} ({src}, tính cả mốc chương ước)")
+    lay_bad = []
+    for job in built:       # L13 bố cục đồ họa: kiểm TRƯỚC khi ghi job / dựng cloud (Quản lý 24/12)
+        try:
+            khuon_luu()     # giữ bản khuôn sắp dùng để dựng: cổng L13 sau này kiểm đúng khuôn này
+            lb = layout_check(job)
+        except Exception as e:      # máy không chạy được trình duyệt: chỉ báo, cổng L13 kiểm lại trước khi đăng
+            log(f"  cảnh báo: [{job['id']}] chưa kiểm được bố cục đồ họa (L13): {type(e).__name__}: {str(e)[:120]}")
+            continue
+        log(f"  [{job['id']}] bố cục đồ họa (L13): {len(lb)} vi phạm")
+        lay_bad += [f"{job['id']} L13: {x}" for x in lb]
+    for x in too_long + lay_bad:
+        log(f"  ĐỎ: {x}")
+    if lay_bad and not too_long:
+        raise PipelineError(f"{len(lay_bad)} vi phạm bố cục đồ họa (L13) — sửa toạ độ/nhãn trong wave rồi chạy lại; chưa ghi job nào")
+    if too_long:
+        raise PipelineError(f"{len(too_long)} bài mô tả quá dài — rút phần mở bài/Key facts trong wave (hoặc mô tả trên web) "
+                            f"rồi chạy lại; chưa ghi job nào")
     jobs = []
-    for v in videos:
-        job = build_job(wave, v)
+    for v, job in zip(videos, built):
         path = job_path(job["id"])
         new = job_text(job)
         old = path.read_text(encoding="utf-8").rstrip("\n") if path.exists() else None
@@ -968,6 +1301,8 @@ def render(vid: str, segments: list[int] | None = None, all_: bool = False, asse
 
 # ================================================================ dựng trên GitHub (cloud_render_long.yml)
 LONG_WORKFLOW = "cloud_render_long.yml"
+# lô đẩy dữ liệu dựng ngang: 8 MB/lần push (mạng chậm hay HTTP 408 với lô 50 MB); đổi bằng ACS_LONG_BATCH_MB
+LONG_BATCH_BYTES = int(float(__import__("os").environ.get("ACS_LONG_BATCH_MB", "").strip() or 8) * 1e6)
 # Code cloud cần (KHÔNG tự đẩy: Quản lý soát rồi đẩy). Khác bản trên repo → chặn lượt dựng cloud.
 LONG_CODE_FILES = [".github/workflows/cloud_render_long.yml", "requirements.txt", "app/__init__.py",
                    "app/renderer_long.py", "app/overlay_long.html", "app/audio.py", "app/motion_renderer.py",
@@ -976,20 +1311,139 @@ DRAFT_JOB_DIR = "jobs/long_nhap"     # job BẢN NHÁP gửi đi (bản nháp d�
 CLOUD_STATE = "_cloud.json"
 
 
+def _seed_root() -> Path:
+    return config.ROOT
+
+
+def tts_lines(job: dict) -> list[tuple[str, str]]:
+    """(khóa, lời) của mọi câu đọc, ĐÚNG như renderer_long.render_segment (lời gốc, giọng/rate của job)."""
+    from app import renderer_long as R
+
+    voice, rate = job.get("voice") or "", job.get("rate") or R.DEFAULT_RATE
+    out = [(R.tts_key(s["narration"], voice, rate), s["narration"]) for s in R.flatten(job)
+           if str(s.get("narration") or "").strip()]
+    return list(dict.fromkeys(out))
+
+
+def tts_nap_dirs(vid: str) -> list[Path]:
+    """Bộ đệm giọng trên máy để gom vào assets/tts_long: bộ đệm dựng tại máy (bản thật, bản nháp) + thư mục nạp sẵn
+    (ACS_LONG_TTS_NAP/<id>/tts, mặc định ACS_tam/tmp/ky_su/giong_ngang của nap_giong.py)."""
+    import os
+
+    nap = Path(os.environ.get("ACS_LONG_TTS_NAP") or (config.ROOT.parent / "ACS_tam" / "tmp" / "ky_su" / "giong_ngang"))
+    return [out_dir(vid) / f"_work_{vid}" / "tts", out_dir(vid) / "draft" / f"_work_{vid}" / "tts", nap / vid / "tts"]
+
+
+def _private_re():
+    home = Path.home().name
+    return re.compile(r"(?i)(?<![a-z])[a-z]:[\\/]|\\\\|/(?:home|users|mnt|tmp|var)/|[\w.+-]+@[\w-]+\.[\w.]+"
+                      + (rf"|\b{re.escape(home)}\b" if len(home) >= 3 else ""))
+
+
+def _mp3_problem(p: Path) -> str:
+    """'' = mp3 thật (khung MPEG / ID3, > 100 byte, thẻ ID3 không chứa đường dẫn máy)."""
+    if not p.is_file() or p.stat().st_size <= 100:
+        return "không có tiếng"
+    if p.suffix.lower() != ".mp3":
+        return f"tệp {p.suffix} (giọng SAPI / .wav)"
+    b = p.read_bytes()
+    if b[:3] == b"ID3" and len(b) > 10:
+        n = 10 + ((b[6] & 0x7F) << 21 | (b[7] & 0x7F) << 14 | (b[8] & 0x7F) << 7 | (b[9] & 0x7F))
+        if _private_re().search(b[10:n].decode("latin-1")):
+            return "thẻ ID3 có đường dẫn / tên máy"
+    elif not (b[0] == 0xFF and (b[1] & 0xE0) == 0xE0):
+        return f"không phải mp3 (đầu tệp {b[:4].hex()})"
+    return ""
+
+
+def tts_seed(vid: str, job: dict, *, write: bool) -> dict:
+    """Gom giọng nạp sẵn của bài vào assets/tts_long/<id>/ để cloud dùng (Quản lý 24/12). Mỗi câu: tts_<khóa>.mp3 +
+    tts_<khóa>.json chỉ gồm audio (TÊN tệp), duration, engine, voice, rate, words — không đường dẫn máy. Câu đã có trong
+    assets thì kiểm lại; chưa có thì lấy từ bộ đệm trên máy (tts_nap_dirs). Không nhận giọng không phải edge-tts / .wav.
+    write=False: chỉ đếm. Trả về {"lines", "have", "copy", "missing", "bad", "files"}."""
+    import os
+    import shutil
+
+    from app import renderer_long as R
+
+    seed = _seed_root() / R.TTS_SEED_DIR / vid
+    priv = _private_re()
+    res: dict = {"lines": 0, "have": 0, "copy": [], "missing": [], "bad": [], "files": []}
+    for key, text in tts_lines(job):
+        res["lines"] += 1
+        sj = seed / f"tts_{key}.json"
+        if sj.is_file():
+            sd = R._seed_tts(key, seed)
+            prob = ("json/mp3 hỏng hoặc không phải edge-tts" if sd is None else _mp3_problem(Path(sd["audio"]))
+                    or ("json có đường dẫn / tên máy / email" if priv.search(sj.read_text(encoding="utf-8")) else ""))
+            if prob:
+                res["bad"].append(f"{key}: {prob} ({text[:40]!r})")
+            else:
+                res["have"] += 1
+            continue
+        found, why = None, ""
+        for d in tts_nap_dirs(vid):
+            m = d / f"tts_{key}.json"
+            if not m.is_file():
+                continue
+            try:
+                dd = json.loads(m.read_text(encoding="utf-8"))
+                a = Path(str(dd.get("audio") or ""))
+                a = a if a.is_absolute() else m.parent / a.name
+                dur = float(dd.get("duration") or 0)
+            except (OSError, ValueError, TypeError) as e:
+                why = f"json hỏng ({type(e).__name__})"
+                continue
+            why = ("không phải edge-tts (engine " + repr(dd.get("engine")) + ")" if dd.get("engine") != "edge"
+                   else _mp3_problem(a) or ("" if dur > 0.05 else f"độ dài {dur}"))
+            if not why:
+                found = (a, dd)
+                break
+        if found is None:
+            (res["bad"] if why else res["missing"]).append(f"{key}: {why or 'chưa nạp'} ({text[:40]!r})")
+            continue
+        res["copy"].append(key)
+        if write:
+            a, dd = found
+            seed.mkdir(parents=True, exist_ok=True)
+            clean = {"audio": f"tts_{key}.mp3", "duration": round(float(dd["duration"]), 4), "engine": "edge",
+                     "voice": str(dd.get("voice") or job.get("voice") or ""), "rate": str(dd.get("rate") or job.get("rate") or ""),
+                     "words": [{"w": str(w.get("w") or ""), "t0": float(w.get("t0") or 0), "t1": float(w.get("t1") or 0)}
+                               for w in dd.get("words") or []]}
+            js = json.dumps(clean, ensure_ascii=False)
+            if priv.search(js):
+                res["bad"].append(f"{key}: json sẽ chứa đường dẫn / tên máy / email — không ghi ({text[:40]!r})")
+                res["copy"].remove(key)
+                continue
+            tmp = seed / f".moi_{key}.mp3"
+            shutil.copyfile(a, tmp)
+            os.replace(tmp, seed / f"tts_{key}.mp3")
+            tj = seed / f".moi_{key}.json"
+            tj.write_text(js, encoding="utf-8")
+            os.replace(tj, sj)
+    for key, _ in tts_lines(job):
+        for ext in ("json", "mp3"):
+            if (seed / f"tts_{key}.{ext}").is_file():
+                res["files"].append(f"{R.TTS_SEED_DIR}/{vid}/tts_{key}.{ext}")
+    return res
+
+
 def cloud_inputs(job: dict) -> list[str]:
-    """Tệp dữ liệu (đường dẫn trong dự án) mà renderer_long đọc khi dựng job: clip, ảnh nền map, nhạc nền."""
+    """Tệp dữ liệu (đường dẫn trong dự án) mà renderer_long đọc khi dựng job: clip, ảnh nền map, nhạc nền, và giọng nạp
+    sẵn assets/tts_long/<id>/ của các câu trong job (chỉ tệp đã có — bài EN không có thư mục này → như cũ)."""
     from app import renderer_long as R
 
     out: list[str] = []
-    for s in R.flatten(job):
-        clip = str(s.get("source_clip") or "").strip() if s.get("type") == "clip" else ""
-        if clip:
-            out.append(clip)
-        bg = str((s.get("data") or {}).get("bg") or "").strip() if s.get("type") in ("map", "geo") else ""
-        if bg:
-            out.append(bg)
+    for s in R.flatten(job):        # clip, ảnh nền map/geo, ảnh nền chương, ảnh đầu hàng bảng (chung với workflow)
+        out += [p for _, p in R.scene_assets(s)]
     bgm = str(job.get("bgm") or f"assets/bgm/{R.DEFAULT_BGM}")
     out.append(bgm)
+    seed = _seed_root() / R.TTS_SEED_DIR / str(job.get("id") or "")
+    if job.get("id") and seed.is_dir():
+        for key, _ in tts_lines(job):
+            for ext in ("json", "mp3"):
+                if (seed / f"tts_{key}.{ext}").is_file():
+                    out.append(f"{R.TTS_SEED_DIR}/{job['id']}/tts_{key}.{ext}")
     return list(dict.fromkeys(x.replace("\\", "/").lstrip("/") for x in out))
 
 
@@ -1033,6 +1487,160 @@ def _trigger_long(job_rel: str, segs: int, name: str) -> tuple[str, str]:
     raise PipelineError(f"Đã gọi {LONG_WORKFLOW} nhưng không thấy run mới sau 2 phút — xem tab Actions trên GitHub")
 
 
+# ---- tải thành phẩm từ release: tải NỐI TIẾP được (Kỹ sư 24/12; trước đây gh release download hết giờ 900 s với
+# tệp 159 MB khi mạng chậm, phải tải lại từ đầu). curl -C - vào <tệp>.part, so sha256 với digest GitHub ghi cho tệp,
+# đúng mới đổi tên thành tệp thật. Hết giờ / đứt mạng: .part còn nguyên, chạy lại lệnh là tải tiếp từ chỗ dở.
+DL_DEADLINE_MIN = float(__import__("os").environ.get("ACS_LONG_DL_MIN", "").strip() or 180)   # cả bước tải
+DL_ATTEMPT_SEC = float(__import__("os").environ.get("ACS_LONG_DL_ATTEMPT_SEC", "").strip() or 0)  # 0 = không giới hạn (để thử)
+DL_STALL = (2000, 90)      # curl bỏ lượt nếu < 2 KB/s suốt 90 s → lượt sau tải nối tiếp
+DL_STUCK_MAX = 8           # số lượt liên tiếp không thêm được byte nào thì dừng (giữ .part)
+
+
+def _sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def release_asset_info(names: list[str]) -> dict[str, dict]:
+    """name → {name, size, sha256, url} của các tệp trên release (đọc qua gh api, không in token)."""
+    from app.pipeline import cloud as C
+
+    def pick(a: dict) -> dict:
+        d = str(a.get("digest") or "")
+        return {"name": a["name"], "size": int(a.get("size") or 0), "url": a.get("browser_download_url") or "",
+                "sha256": d.split(":", 1)[1].lower() if d.lower().startswith("sha256:") else ""}
+
+    r = C.gh(["api", f"repos/{config.REPO}/releases/tags/{config.RELEASE_TAG}"], timeout=180)
+    if r.returncode != 0:
+        raise PipelineError(f"Không đọc được release {config.RELEASE_TAG}: {(r.stderr or '')[:200]}")
+    rel = json.loads(r.stdout)
+    got = {a["name"]: pick(a) for a in rel.get("assets", [])}
+    if any(n not in got for n in names):          # danh sách nhúng có thể bị cắt khi release có quá nhiều tệp
+        r = C.gh(["api", "--paginate", f"repos/{config.REPO}/releases/{rel.get('id')}/assets?per_page=100",
+                  "--jq", ".[] | {name, size, digest, browser_download_url}"], timeout=600)
+        for line in (r.stdout or "").splitlines():
+            if line.strip():
+                a = json.loads(line)
+                got[a["name"]] = pick(a)
+    miss = [n for n in names if n not in got]
+    if miss:
+        raise PipelineError(f"Release {config.RELEASE_TAG} không có: {', '.join(miss)}")
+    return {n: got[n] for n in names}
+
+
+def _curl_once(curl: str, a: dict, part: Path, timeout: float) -> tuple[int, str]:
+    """Một lượt curl tải nối tiếp vào part; in tiến độ mỗi ~2 phút. Trả (mã thoát, lỗi)."""
+    import time
+
+    cmd = [curl, "-sS", "-L", "--fail", "-C", "-", "--connect-timeout", "30", "--speed-limit", str(DL_STALL[0]),
+           "--speed-time", str(DL_STALL[1]), "-o", str(part), a["url"]]
+    if DL_ATTEMPT_SEC > 0:
+        cmd[1:1] = ["--max-time", str(int(DL_ATTEMPT_SEC))]
+    pr = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, encoding="utf-8",
+                          errors="replace")
+    t0 = time.monotonic()
+    b0 = part.stat().st_size if part.exists() else 0
+    while True:
+        try:
+            pr.wait(timeout=120)
+            break
+        except subprocess.TimeoutExpired:
+            now = part.stat().st_size if part.exists() else 0
+            el = time.monotonic() - t0
+            log(f"    tải {a['name']}: {now / 1e6:.1f}/{a['size'] / 1e6:.1f} MB ({(now - b0) / 1e3 / el:.0f} KB/s)")
+            if el > timeout:
+                pr.kill()
+                pr.wait()
+                return 28, f"hết {timeout:.0f}s của bước tải"
+    err = "\n".join(x for x in (pr.stderr.read() or "").splitlines() if "Debug-enabled" not in x).strip()
+    return pr.returncode, err
+
+
+def download_release_resumable(names: list[str], dest: Path) -> None:
+    """Tải các tệp release về dest, nối tiếp được, kiểm size + sha256; lỗi thì giữ .part và báo chạy lại lệnh."""
+    import shutil
+    import time
+
+    from app.pipeline import cloud as C
+
+    dest.mkdir(parents=True, exist_ok=True)
+    curl = shutil.which("curl")
+    info = release_asset_info(names)
+    if not curl or not all(a["url"] for a in info.values()):
+        log("  (không có curl / URL tải — tải bằng gh release download, không nối tiếp được)")
+        C.download_assets(names, dest)
+        return
+    deadline = time.monotonic() + DL_DEADLINE_MIN * 60
+    for n in names:
+        a = info[n]
+        final, part = dest / n, dest / (n + ".part")
+        if final.is_file() and final.stat().st_size == a["size"] and (not a["sha256"] or _sha256(final) == a["sha256"]):
+            log(f"    {n}: đã có, đúng sha256 — bỏ qua")
+            continue
+        stuck = 0
+        while True:
+            have = part.stat().st_size if part.exists() else 0
+            if have > a["size"]:
+                part.unlink()
+                have = 0
+            if have < a["size"]:
+                left = deadline - time.monotonic()
+                if left <= 0:
+                    raise PipelineError(f"Tải {n} chưa xong sau {DL_DEADLINE_MIN:.0f} phút ({have / 1e6:.1f}/"
+                                        f"{a['size'] / 1e6:.1f} MB, giữ {part.name}) — chạy lại lệnh để tải nối tiếp")
+                if have:
+                    log(f"    {n}: tải nối tiếp từ {have / 1e6:.1f}/{a['size'] / 1e6:.1f} MB")
+                rc, err = _curl_once(curl, a, part, left)
+                now = part.stat().st_size if part.exists() else 0
+                if rc == 22 and "404" in err and not now:
+                    log(f"    {n}: URL công khai trả 404 (repo riêng tư?) — tải bằng gh, không nối tiếp")
+                    C.download_assets([n], dest)
+                    break
+                if rc == 33:                      # máy chủ không nhận tải nối tiếp → tải lại từ đầu
+                    part.unlink(missing_ok=True)
+                stuck = 0 if now > have else stuck + 1
+                if now < a["size"]:
+                    if stuck >= DL_STUCK_MAX:
+                        raise PipelineError(f"Tải {n} đứng {stuck} lượt liền (curl {rc}: {err[:150]}); giữ {part.name} "
+                                            f"({now / 1e6:.1f}/{a['size'] / 1e6:.1f} MB) — chạy lại lệnh để tải nối tiếp")
+                    wait = min(60, 5 * (stuck + 1))
+                    log(f"    {n}: {now / 1e6:.1f}/{a['size'] / 1e6:.1f} MB, curl {rc} ({err[:120] or 'ngắt'}) — "
+                        f"thử lại sau {wait}s")
+                    time.sleep(wait)
+                    continue
+            if a["sha256"] and _sha256(part) != a["sha256"]:
+                stuck += 1
+                part.unlink()
+                if stuck >= DL_STUCK_MAX:
+                    raise PipelineError(f"Tải {n}: sha256 lệch {stuck} lần liền")
+                log(f"    {n}: sha256 lệch với release — tải lại từ đầu")
+                continue
+            part.replace(final)
+            log(f"    {n}: xong {a['size'] / 1e6:.1f} MB{', sha256 khớp' if a['sha256'] else ''}")
+            break
+
+
+def _job_fp(job: dict) -> str:
+    """Dấu vân tay nội dung job (không phụ thuộc xuống dòng / thứ tự khóa)."""
+    return hashlib.sha1(json.dumps(job, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
+
+def _same_job_on_repo(job_rel: str, job: dict) -> bool | None:
+    """Job trên repo (bản run dở đã dựng) có giống job hiện tại? None = không đọc được (mạng / không có tệp)."""
+    from app.pipeline import cloud as C
+
+    r = C.gh(["api", f"repos/{config.REPO}/contents/{job_rel}", "-H", "Accept: application/vnd.github.raw"], timeout=120)
+    if r.returncode != 0:
+        return None
+    try:
+        return _job_fp(json.loads(r.stdout)) == _job_fp(job)
+    except ValueError:
+        return None
+
+
 def render_cloud(vid: str, job: dict, od: Path, n_segs: int, *, draft: bool, dry_run: bool, wait_min: int = 90) -> dict:
     """Dựng trên GitHub: đẩy job + clip/ảnh/nhạc (chỉ tệp khác bản trên repo, như Short), gọi cloud_render_long.yml (ma
     trận theo đoạn rồi ghép), chờ, tải thành phẩm từ release về `od` y như dựng tại máy, rồi ghi DB (trừ bản nháp).
@@ -1041,6 +1649,21 @@ def render_cloud(vid: str, job: dict, od: Path, n_segs: int, *, draft: bool, dry
 
     name = f"{vid}__nhap" if draft else vid
     job_rel = f"{DRAFT_JOB_DIR}/{vid}.json" if draft else f"jobs/{vid}.json"
+    from app import renderer_long as RL
+
+    ts = None
+    if str(job.get("language") or "") in RL.TTS_SEED_ONLY_LANGS:      # bài VI: runner KHÔNG tự đọc (Quản lý 24/12)
+        ts = tts_seed(vid, job, write=not dry_run)
+        ts_bad = ([f"thiếu {len(ts['missing'])}/{ts['lines']} câu nạp sẵn: " + "; ".join(ts["missing"][:3])
+                   + (" …" if len(ts["missing"]) > 3 else "")] if ts["missing"] else []) + ts["bad"][:5]
+        log(f"  [{vid}] GIỌNG NẠP SẴN ({RL.TTS_SEED_DIR}/{vid}): {ts['lines']} câu, có sẵn {ts['have']}, "
+            f"{'sẽ gom' if dry_run else 'vừa gom'} {len(ts['copy'])}, thiếu {len(ts['missing'])}, hỏng {len(ts['bad'])}")
+        if ts_bad:
+            if dry_run:
+                log(f"  [{vid}] CLOUD: SẼ CHẶN — bài tiếng Việt chỉ dựng cloud bằng giọng nạp sẵn: {' | '.join(ts_bad)}")
+            else:
+                raise PipelineError(f"{vid}: DỪNG trước khi đẩy — bài tiếng Việt chỉ dựng cloud bằng giọng nạp sẵn, runner "
+                                    f"không tự đọc: {' | '.join(ts_bad)}")
     inputs = cloud_inputs(job)
     miss = [f for f in inputs if not (config.ROOT / f).is_file()]
     for f in inputs:
@@ -1049,6 +1672,14 @@ def render_cloud(vid: str, job: dict, od: Path, n_segs: int, *, draft: bool, dry
     st_path = od / CLOUD_STATE
     state = read_json(st_path, {}) if st_path.exists() else {}
     resume = bool(state.get("run_id")) and not state.get("done") and state.get("name") == name
+    fp = _job_fp(job)
+    if resume:                      # chỉ nối run dở khi job y như lúc gọi run đó (Kỹ sư 24/12: nháp 2 D1 suýt tải lại nháp 1)
+        same = state["job_fp"] == fp if state.get("job_fp") else _same_job_on_repo(job_rel, job)
+        if same is False:
+            log(f"  [{vid}] CLOUD: run dở {state['run_id']} dựng job CŨ (job đã đổi) — bỏ qua, gọi run mới")
+            resume = False
+        elif same is None:
+            log(f"  [{vid}] CLOUD: không so được job với run dở {state['run_id']} (mạng?) — coi như cùng job, chờ tiếp")
     if dry_run:
         code = cloud_code_check()
         bad = [f"{f} ({s})" for f, s in code if s != "same"]
@@ -1087,10 +1718,10 @@ def render_cloud(vid: str, job: dict, od: Path, n_segs: int, *, draft: bool, dry
             sources[job_rel] = job_path(vid)
         from app.pipeline import gitpush  # job đẩy từ sources không có bản gốc để lùi contents API → git hỏng thì dừng
 
-        gitpush.push_files([*inputs, job_rel], label=vid, sources=sources)
+        gitpush.push_files([*inputs, job_rel], label=vid, sources=sources, batch_bytes=LONG_BATCH_BYTES)
         run_id, t0 = _trigger_long(job_rel, n_segs, name)
         state = {"run_id": run_id, "triggered_at": t0, "name": name, "job": job_rel, "segments": n_segs, "done": False,
-                 "url": f"https://github.com/{config.REPO}/actions/runs/{run_id}"}
+                 "url": f"https://github.com/{config.REPO}/actions/runs/{run_id}", "job_fp": fp}
         st_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"  [{vid}] CLOUD đã gọi run {run_id}: {state['url']}")
     else:
@@ -1105,7 +1736,7 @@ def render_cloud(vid: str, job: dict, od: Path, n_segs: int, *, draft: bool, dry
         raise PipelineError(f"{vid}: run {state['run_id']} {st.get('conclusion')} — xem {state.get('url')}")
     names = [f"{name}.mp4", f"{name}_render.json", f"{name}_chapters.txt"] + \
             [f"{name}_seg{k:02d}.json" for k in range(int(state.get("segments") or n_segs))]
-    C.download_assets(names, od)
+    download_release_resumable(names, od)
     if name != vid:                      # bản nháp: đổi về tên như dựng tại máy
         for n in names:
             (od / n).replace(od / n.replace(name, vid, 1))
@@ -1397,6 +2028,7 @@ def reuse_check(job: dict, meta: dict | None = None, rec: dict | None = None, no
     gap = timedelta(days=RULES["reuse_gap_days"])
     earliest = None
     unknown_date = False
+    date_red: list[str] = []      # luật NGÀY (Short lên sóng ≥ 14 ngày trước) — Giám đốc có thể miễn từng bài
     ov_total = 0.0
     ov_lines: list[str] = []
     seen_short: set[str] = set()
@@ -1414,17 +2046,17 @@ def reuse_check(job: dict, meta: dict | None = None, rec: dict | None = None, no
                     if when:
                         e = when + gap
                         earliest = max(earliest, e) if earliest else e
-                        red.append(f"Short {oid} chưa lên sóng (hẹn {_vn(when)}) mà bài dùng clip của nó ({name}) — sớm "
-                                   f"nhất đăng bài ngang {_vn(e)}")
+                        date_red.append(f"Short {oid} chưa lên sóng (hẹn {_vn(when)}) mà bài dùng clip của nó ({name}) — "
+                                        f"sớm nhất đăng bài ngang {_vn(e)}")
                     else:
                         unknown_date = True
-                        red.append(f"Short {oid} chưa lên sóng, chưa có ngày ({st}) mà bài dùng clip của nó ({name}) — "
-                                   f"chưa tính được ngày sớm nhất")
+                        date_red.append(f"Short {oid} chưa lên sóng, chưa có ngày ({st}) mà bài dùng clip của nó ({name}) — "
+                                        f"chưa tính được ngày sớm nhất")
                 elif pub_at < when + gap:
                     e = when + gap
                     earliest = max(earliest, e) if earliest else e
-                    red.append(f"Short {oid} lên sóng {_vn(when)}; {pub_txt} — cần cách ≥ {RULES['reuse_gap_days']} ngày, "
-                               f"sớm nhất {_vn(e)}")
+                    date_red.append(f"Short {oid} lên sóng {_vn(when)}; {pub_txt} — cần cách ≥ {RULES['reuse_gap_days']} "
+                                    f"ngày, sớm nhất {_vn(e)}")
             sw = _short_windows(orec, clip)
             if not sw:
                 continue
@@ -1443,13 +2075,38 @@ def reuse_check(job: dict, meta: dict | None = None, rec: dict | None = None, no
         else:
             yel.append(msg + f" (≤ {RULES['reuse_overlap_max']:.0%}, được phép)")
     if earliest and not unknown_date:
-        red.append(f"NGÀY SỚM NHẤT được đăng bài ngang: {_vn(earliest)} (giờ VN) — đặt scheduled_at từ ngày đó")
+        date_red.append(f"NGÀY SỚM NHẤT được đăng bài ngang: {_vn(earliest)} (giờ VN) — đặt scheduled_at từ ngày đó")
+    waiver = _l10_waiver(job["id"]) if date_red else None
+    if waiver:
+        tag = (f"MIỄN luật ngày L10 ({waiver.get('by')} {waiver.get('at') or ''}"
+               f"{': ' + str(waiver['note']) if waiver.get('note') else ''})")
+        yel = [f"{tag} — {x}" for x in date_red] + yel
+        earliest = None
+    else:
+        red += date_red
     _HARD.clear()
     _HARD.extend(hard)
     return hard + red, yel, earliest
 
 
 _HARD: list[str] = []
+L10_WAIVER_FILE = config.ROOT / "config" / "long_l10_mien.json"
+
+
+def _l10_waiver(vid: str) -> dict | None:
+    """Miễn luật NGÀY của L10 cho từng bài (Giám đốc quyết, vd D1 24/12 "đăng ngay, không chờ tới 10/01").
+    config/long_l10_mien.json: {"<id bài ngang>": {"by": "Giám đốc", "at": "YYYY-MM-DD", "note": "..."}}.
+    Chỉ miễn luật ngày (Short lên sóng ≥ 14 ngày trước); trùng đoạn giây > 10 %, dùng clip của video ngang khác,
+    1 clip quá 2 lần / lần hai trùng đoạn vẫn ĐỎ. Tệp ngoài job → không làm bản dựng thành cũ."""
+    try:
+        d = json.loads(L10_WAIVER_FILE.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return None
+    except (OSError, ValueError) as e:
+        log(f"  ⚠ đọc {L10_WAIVER_FILE.name} lỗi ({e}) — không miễn L10")
+        return None
+    w = d.get(vid) if isinstance(d, dict) else None
+    return w if isinstance(w, dict) and w.get("by") else None
 
 
 def reuse_conflicts(job: dict) -> list[str]:
@@ -1680,6 +2337,26 @@ def gate(vid: str, rec: dict | None = None, job: dict | None = None, meta: dict 
             R("L12_eye", "chưa có QA mắt soi TOÀN KHUNG 16:9 từng cảnh quay (lệnh qa rồi eye pass)")
         elif mp4.is_file() and rep.get("mp4_mtime") and abs(float(rep["mp4_mtime"]) - mp4.stat().st_mtime) > 1:
             R("L12_eye", "QA mắt là của bản dựng cũ — chạy lại qa và soi lại")
+    # L13 bố cục đồ họa: tiêu đề chương không chạm vạch/chấm; nét vẽ và nhãn sơ đồ không vào vùng tiêu đề (Quản lý 24/12)
+    codes.append("L13_layout")
+    # Kiểm bằng ĐÚNG khuôn đã dựng video (bản giữ theo md5) + luật kiểm mới nhất; khuôn đổi mà không còn bản cũ → ĐỎ.
+    try:
+        cur = khuon_luu()
+        used = {m.get("overlay_md5") for m in (meta or {}).get("segment_meta") or []}
+        ov_kiem, tag = None, ""
+        if mp4.is_file() and used and None not in used and not used <= cur:
+            if len(used) == 1:
+                ov_kiem = khuon_kiem(next(iter(used)))
+                tag = f" [khuôn lúc dựng {next(iter(used))[:8]}]"
+            if ov_kiem is None:
+                R("L13_layout", "bản dựng làm bằng khuôn đồ họa khác khuôn hiện tại và không còn giữ bản khuôn đó — dựng lại rồi kiểm "
+                                "(hình trong video ≠ hình máy kiểm)")
+        elif mp4.is_file() and meta and None in used:
+            Y("L13_layout", "bản dựng trước 24/12 không ghi khuôn đồ họa: L13 kiểm theo khuôn hiện tại, có thể khác hình trong video")
+        for x in layout_check(job, overlay=ov_kiem):
+            R("L13_layout", x + tag)
+    except Exception as e:
+        Y("L13_layout", f"chưa kiểm được bố cục đồ họa ({type(e).__name__}: {str(e)[:100]})")
     # thời gian / kịch bản
     from app.video_stale import stale_message
 
@@ -1731,18 +2408,85 @@ def _font(size: int):
     return ImageFont.load_default()
 
 
+SHEET_MP4_AT = 0.9                 # khung ở 90 % thời lượng cảnh: chữ / nét vẽ đã hiện đủ (Quản lý 25/12)
+SHEET_MP4_COLS, SHEET_MP4_ROWS = 3, 6
+
+
+def _sheets_from_mp4(vid: str, meta: dict | None, dst: Path) -> list[Path]:
+    """Bảng khung cho bài KHÔNG có cảnh quay (toàn đồ họa / ảnh — b05, b06, a06…): mỗi cảnh của bản dựng (timeline trong render meta,
+    tính cả thẻ chương) 1 khung lấy từ CHÍNH mp4 đã dựng ở SHEET_MP4_AT thời lượng cảnh, 3 cột × 6 hàng / trang, nhãn số cảnh + giây.
+    Khung không lấy được → ô đỏ «KHÔNG LẤY ĐƯỢC KHUNG» (không bỏ im lặng). ffmpeg qua khóa (app/ffmpeg_lock.py), -threads 2."""
+    from PIL import Image, ImageDraw
+
+    from app import ffmpeg_lock
+    from app.pipeline.common import ffmpeg_exe
+
+    mp4 = Path((meta or {}).get("path") or out_dir(vid) / f"{vid}.mp4")
+    tl = [s for s in (meta or {}).get("timeline") or [] if s.get("t_video") is not None]
+    if not mp4.is_file() or not tl:
+        return []
+    total = float((meta or {}).get("duration") or 0.0)
+    dst.mkdir(parents=True, exist_ok=True)
+    tmp = dst / "_frames"
+    tmp.mkdir(exist_ok=True)
+    CW, CH, GAP, LAB = 624, 351, 12, 30                    # 3 × 624 + 4 × 12 = 1920
+    cells = []
+    for s in tl:
+        t = float(s["t_video"]) + float(s.get("dur") or 0.0) * SHEET_MP4_AT
+        if total > 0:
+            t = min(t, total - 0.05)
+        fp = tmp / f"k{int(s['idx']):03d}.png"
+        with ffmpeg_lock.one_ffmpeg():
+            subprocess.run([ffmpeg_exe(), "-v", "error", "-y", "-threads", "2", "-ss", f"{t:.2f}", "-i", str(mp4),
+                            "-frames:v", "1", "-vf", f"scale={CW}:{CH}:flags=area", str(fp)], capture_output=True)
+        im = None
+        if fp.exists():
+            with Image.open(fp) as f0:
+                im = f0.convert("RGB")
+        cells.append((s, t, im))
+    pages = []
+    per = SHEET_MP4_COLS * SHEET_MP4_ROWS
+    font = _font(20)
+    for pi in range(0, len(cells), per):
+        chunk = cells[pi:pi + per]
+        nrow = (len(chunk) + SHEET_MP4_COLS - 1) // SHEET_MP4_COLS
+        sheet = Image.new("RGB", (1920, nrow * (LAB + CH + GAP) + GAP), (18, 18, 18))
+        d = ImageDraw.Draw(sheet)
+        for k, (s, t, im) in enumerate(chunk):
+            x = GAP + (k % SHEET_MP4_COLS) * (CW + GAP)
+            y = GAP + (k // SHEET_MP4_COLS) * (LAB + CH + GAP)
+            d.text((x + 4, y + 3), f"cảnh {s['idx']} @{t:.1f}s | {s.get('type') or ''} | chương {s.get('chapter_no') or '-'}",
+                   fill=(255, 220, 0), font=font)
+            if im is not None:
+                sheet.paste(im, (x, y + LAB))
+            else:
+                d.rectangle([x, y + LAB, x + CW - 1, y + LAB + CH - 1], outline=(255, 40, 40), width=4)
+                d.text((x + 20, y + LAB + CH // 2 - 12), "KHÔNG LẤY ĐƯỢC KHUNG", fill=(255, 40, 40), font=font)
+        out = dst / f"{vid}_toan_khung_{pi // per + 1:02d}.jpg"
+        sheet.save(out, quality=86)
+        pages.append(out)
+    for f in tmp.glob("*.png"):
+        f.unlink()
+    tmp.rmdir()
+    return pages
+
+
 def contact_sheets(vid: str, job: dict, meta: dict | None, dst: Path) -> list[Path]:
     """Mỗi cảnh quay 1 hàng: khung giữa 800x450 + 4 GÓC CẮT 1:1 (400x225 điểm ảnh gốc của khung 1920x1080, để thấy logo /
-    con dấu nhỏ) + khung đầu và cuối đoạn dùng. 4 cảnh / trang."""
+    con dấu nhỏ) + khung đầu và cuối đoạn dùng. 4 cảnh / trang. Bài KHÔNG có cảnh quay: _sheets_from_mp4 (khung lấy từ chính mp4
+    đã dựng, mỗi cảnh 1 khung — Quản lý 25/12)."""
     from PIL import Image, ImageDraw
 
     from app.pipeline.common import ffmpeg_exe
 
+    wins = scene_windows(job, meta)
+    if not wins:                       # toàn đồ họa / ảnh: trước đây 0 trang → eye pass không bao giờ ghi được (b05 7835a866)
+        return _sheets_from_mp4(vid, meta, dst)
     dst.mkdir(parents=True, exist_ok=True)
     tmp = dst / "_frames"
     tmp.mkdir(exist_ok=True)
     rows = []
-    for w in scene_windows(job, meta):
+    for w in wins:
         p = _abs(w["clip"])
         if not p.exists():
             continue
@@ -1845,6 +2589,9 @@ def eye(vid: str, verdict: str, note: str, by: str = "Dựng & QA", dry_run: boo
             why.append("chưa có bảng khung toàn khung (chạy long_video qa)")
         elif mp4.is_file() and rep.get("mp4_mtime") and abs(float(rep["mp4_mtime"]) - mp4.stat().st_mtime) > 1:
             why.append("bảng khung là của bản dựng cũ — chạy lại long_video qa")
+        elif mp4.is_file() and any(not Path(p).is_file() or Path(p).stat().st_mtime < mp4.stat().st_mtime - 1
+                                   for p in rep["sheets"]):
+            why.append("bảng khung thiếu tệp hoặc cũ hơn video đã dựng — chạy lại long_video qa")
         if why:
             raise PipelineError(f"{vid}: chưa pass được — " + "; ".join(why))
     if dry_run:
@@ -1890,6 +2637,15 @@ def _thumb_bg(job: dict, dst: Path) -> Path:
     return dst
 
 
+def _text_scale(th: dict) -> float:
+    """thumbnail.text_scale (tùy chọn, mặc định 1.0): nhân cỡ 3 dòng chữ, khoảng cách và bề rộng khối chữ ảnh bìa.
+    Giới hạn 0,6–1,6; sai dạng → 1.0."""
+    try:
+        return min(1.6, max(0.6, float(th.get("text_scale") or 1.0)))
+    except (TypeError, ValueError):
+        return 1.0
+
+
 def make_thumb(job: dict, dry_run: bool = False, force: bool = False) -> Path | None:
     import base64
 
@@ -1904,7 +2660,8 @@ def make_thumb(job: dict, dry_run: bool = False, force: bool = False) -> Path | 
     th = job.get("thumbnail") or {}
     if dry_run:
         log(f"  [{job['id']}] SẼ vẽ ảnh bìa 1280x720 → {out} | nền: {th.get('bg_image') or th.get('bg_clip') or 'clip đầu'}"
-            f" | chữ: {th.get('kicker', '')} / {th.get('line1', '')} / {th.get('line2', '')}")
+            f" | chữ: {th.get('kicker', '')} / {th.get('line1', '')} / {th.get('line2', '')}"
+            f"{f' | cỡ chữ ×{_text_scale(th):g}' if _text_scale(th) != 1.0 else ''}")
         return None
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp_bg = out.with_name(out.stem + "_bg_tmp.jpg")
@@ -1912,7 +2669,7 @@ def make_thumb(job: dict, dry_run: bool = False, force: bool = False) -> Path | 
     data = {"bg": "data:image/jpeg;base64," + base64.b64encode(bg.read_bytes()).decode(),
             "accent": job.get("accent_color") or "#FFC400", "kicker": th.get("kicker") or "",
             "line1": th.get("line1") or job.get("title") or "", "line2": th.get("line2") or "", "badge": th.get("badge") or "",
-            "sample": bool(job.get("sample"))}
+            "sample": bool(job.get("sample")), "text_scale": _text_scale(th)}
     with sync_playwright() as p:
         kw: dict[str, Any] = {"headless": True}
         exe = _find_browser_exe()
@@ -2037,6 +2794,8 @@ def selftest() -> list[str]:
     rv = RL.reveal_times({"type": "cycle", "data": cy}, None, 6.0)
     if not rv or len(rv) != 3 or not (rv[0] < rv[1] < rv[2]):
         errs.append(f"diagram_reveal cycle: {rv}")
+    if _sheets_from_mp4("x", None, Path("_khong_co")) != [] or SHEET_MP4_COLS * SHEET_MP4_ROWS != 18:
+        errs.append("_sheets_from_mp4 không meta phải trả []")
     return errs
 
 
