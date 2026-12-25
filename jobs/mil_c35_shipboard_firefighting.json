@@ -11,14 +11,14 @@
     "image": "assets/wave35/posters/mil_c35_shipboard_firefighting_bg.jpg",
     "kicker": "USS BONHOMME RICHARD · 2020",
     "line1": "WARSHIP FIRE:",
-    "line2": "\"PREVENTABLE\"",
+    "line2": "BEYOND REPAIR",
     "cta": "ROBOTS OR SAILORS?",
-    "sub": "A TOTAL LOSS, PER THE NAVY",
+    "sub": "\"AN UNACCEPTABLE LOSS\" • NAVY VICE CHIEF, 2022",
     "bang": "!!"
   },
   "title": "At Sea, Sailors Must Fight Fires Themselves",
   "niche": "military",
-  "description": "July 12, 2020, Naval Base San Diego: a fire broke out aboard the amphibious assault ship USS Bonhomme Richard (LHD 6) while it was moored pier side for maintenance. The fire resulted in the total loss of the ship, per the Navy.\nThe Navy's investigation named four categories of causal factors that led to an ineffective fire response: the material condition of the ship, the training and readiness of the crew, integration with shore-based firefighters, and oversight. \"The loss of this ship was completely preventable,\" said Vice Chief of Naval Operations Adm. Bill Lescher (Oct. 20, 2021).\nUnderway, sailors dress out and fight fires themselves, and drill damage control such as hose handling, pipe patching and general quarters. On July 22, 2026, aviation boatswain's mates aboard USS Essex (LHD 2) ran a joint firefighting drill with U.S. Army soldiers of the 25th Combat Aviation Brigade and Marines of the 15th Marine Expeditionary Unit during RIMPAC 2026, per DVIDS.\nRobots or sailors? Comment ROBOTS or SAILORS.\n\nSources: U.S. Navy (navy.mil, Oct. 20, 2021, Bonhomme Richard fire report and Major Fires Review); DVIDS video captions 759639, 759677 and 759731 (July 13–14, 2020), 1016607 (July 22, 2026), 958657 (April 2025), 968344 (June 14, 2025), 864200 (Nov. 2022), 824723 (Nov. 23, 2021) and 869985 (Oct. 2022).\nFootage: U.S. Navy, U.S. Army and U.S. Coast Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS Bonhomme Richard fire, Naval Base San Diego (July 13–14, 2020); USS Iwo Jima, Atlantic (April 2025); USCGC Stone, Pacific (Nov. 2021); USS Gerald R. Ford, Atlantic (Nov. 2022); USS Essex, Pacific (July 2026); USS Mount Whitney, Baltic Sea (June 2025); USS Nimitz, Pacific (Oct. 2022).\n\n#navy #damagecontrol #firefighting #sailors #usmilitary #Shorts",
+  "description": "July 12, 2020, Naval Base San Diego: a fire was called away aboard the amphibious assault ship USS Bonhomme Richard (LHD 6) while it was moored pier side during a maintenance availability, and base and shipboard firefighters responded, per DVIDS.\nTestifying before the House Armed Services Committee on March 3, 2022, Vice Chief of Naval Operations Adm. William Lescher said the ship burned \"to an irreparable state\" and called it \"the unacceptable loss of the Bonhomme Richard.\" His \"fundamental diagnosis,\" he said, was \"remarkable organizational drift and an insufficiently intrusive ISIC,\" the immediate superior in command.\nUnderway, sailors dress out and fight fires themselves, and drill damage control such as hose handling, pipe patching and general quarters. On July 22, 2026, aviation boatswain's mates aboard USS Essex (LHD 2) ran a joint firefighting drill with U.S. Army soldiers of the 25th Combat Aviation Brigade and Marines of the 15th Marine Expeditionary Unit during RIMPAC 2026, per DVIDS.\nRobots or sailors? Comment ROBOTS or SAILORS.\n\nSources: H.A.S.C. No. 117-66, State of the Surface Navy (House Armed Services Committee hearing, March 3, 2022), via govinfo.gov; DVIDS video captions 759639, 759677 and 759731 (July 13–14, 2020), 1016607 (July 22, 2026), 958657 (April 2025), 968344 (June 14, 2025), 864200 (Nov. 2022), 824723 (Nov. 23, 2021) and 869985 (Oct. 2022).\nFootage: U.S. Navy, U.S. Army and U.S. Coast Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: USS Bonhomme Richard fire, Naval Base San Diego (July 13–14, 2020); USS Iwo Jima, Atlantic (April 2025); USCGC Stone, Pacific (Nov. 2021); USS Gerald R. Ford, Atlantic (Nov. 2022); USS Essex, Pacific (July 2026); USS Mount Whitney, Baltic Sea (June 2025); USS Nimitz, Pacific (Oct. 2022).\n\n#navy #damagecontrol #firefighting #sailors #usmilitary #Shorts",
   "hashtags": [
     "#navy",
     "#damagecontrol",
@@ -55,12 +55,12 @@
       "overlay": "attachment",
       "data": {
         "slot": "THE RESULT",
-        "name": "Total loss",
-        "fx": "Per the Navy • shown: July 13, 2020",
+        "name": "Beyond repair",
+        "fx": "Navy vice chief to Congress, 2022 • shown: July 13, 2020",
         "color": "#ff3b30",
         "stat_pct": 100
       },
-      "narration": "The Navy called the ship a total loss."
+      "narration": "It burned beyond repair, the Navy's vice chief said."
     },
     {
       "source_clip": "assets/wave35/pool_w35_c10/w35c10_08.mp4",
@@ -70,11 +70,11 @@
       "overlay": "card",
       "data": {
         "kicker": "THE NAVY'S VICE CHIEF SAID",
-        "title": "COMPLETELY PREVENTABLE",
-        "sub": "Adm. Bill Lescher, Oct. 2021 • shown: July 14, 2020",
+        "title": "AN UNACCEPTABLE LOSS",
+        "sub": "Adm. William Lescher, House hearing, March 2022 • shown: July 14, 2020",
         "color": "#ffe600"
       },
-      "narration": "A top admiral called it completely preventable."
+      "narration": "He told Congress it was an unacceptable loss."
     },
     {
       "source_clip": "assets/wave35/pool_w35_c10/w35c10_12.mp4",
@@ -83,12 +83,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE NAVY FOUND",
-        "title": "4 CAUSAL FACTORS",
-        "sub": "Crew training and readiness was one, per the Navy • shown: July 13, 2020",
+        "kicker": "HIS DIAGNOSIS",
+        "title": "ORGANIZATIONAL DRIFT",
+        "sub": "And too little oversight from above, per Adm. Lescher (2022) • shown: July 13, 2020",
         "color": "#00e5ff"
       },
-      "narration": "One of four factors, the Navy found: crew training."
+      "narration": "His diagnosis: organizational drift and weak oversight."
     },
     {
       "source_clip": "assets/wave35/pool_w35_c10/w35c10_16.mp4",
