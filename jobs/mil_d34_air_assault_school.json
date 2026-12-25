@@ -13,12 +13,12 @@
     "line1": "10 DAYS.",
     "line2": "OUT OF A BLACK HAWK!",
     "cta": "ROPE OR SLING?",
-    "sub": "12-MILE RUCK IN UNDER 3 HOURS • PER THE ARMY",
+    "sub": "DAY ZERO + 3 PHASES • PER DVIDS",
     "bang": "!!"
   },
   "title": "The Army's 10 Toughest Days",
   "niche": "military",
-  "description": "Aug. 17, 2026, Fort Campbell, Kentucky: students at The Sabalauski Air Assault School rappelled from a UH-60 Black Hawk, per the Army.\nThe 10-day Air Assault School trains Soldiers in air assault operations, sling-load operations and rappelling. According to the Army, day zero includes an obstacle course and a run; phase one covers helicopters, landing zones and hand signals; phase two is sling load; phase three is rappelling, from a tower and then a helicopter. Students must also finish a 12-mile ruck march in under three hours. In one 2023 class at Fort Polk, 152 students started and 92 graduated, and most who were dropped fell out during the phase-two sling-load inspections.\nRappel or sling load: which is harder? Comment ROPE or SLING.\n\nSources: DVIDS video captions 1019123 and 1019904 (Fort Campbell, Aug. 2026), 875132 (course phases, Kuwait, 2023) and 963434; Army.mil, \"41st FAB Soldiers Graduate Air Assault School\" (Aug. 14, 2026); Army.mil, \"Air assault course maximizes Soldiers potential in units\" (Jan. 31, 2023); Army.mil, \"Air Assault! Fort Rucker soldiers complete Army's 10 toughest days\" (Sept. 3, 2026).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Campbell, Kentucky (Aug. 2026, Nov. 2026, May 2024 and July 2022); Camp Buehring, Kuwait (2023); Fort Bliss, Texas (Aug. 2026); Novo Selo, Bulgaria (2025); Schofield Barracks, Hawaii (Sept. 2026).\n\n#airassault #usarmy #blackhawk #rappelling #army #Shorts",
+  "description": "Aug. 17, 2026, Fort Campbell, Kentucky: students at The Sabalauski Air Assault School rappelled from a UH-60 Black Hawk, per DVIDS.\nAir Assault School trains Soldiers in air assault operations, including aircraft orientation, sling load operations and rappelling. Day zero starts with an obstacle course, \"the beginning of the ten toughest days,\" per DVIDS. At one 10-day course in Kuwait in 2023, attended by more than 200 Soldiers, phase 0 was the obstacle course and a four-mile run; phase 1 covered helicopters, weights and measures, landing zones and hand signals; phase 2 was sling load operations, moving cargo bags, water tanks and a Humvee through the air; and phase 3 was rappelling, with and without weapons. Tower rappels in the final phase prepare candidates for the helicopter rappel.\nRappel or sling load: which is harder? Comment ROPE or SLING.\n\nSources: DVIDS video captions 1019123 and 1019904 (Fort Campbell, Aug. 2026), 850203 (Fort Campbell, July 2022), 875132 (Camp Buehring, Kuwait, March 2023), 963434 (Bulgaria, May 2025), 1024607 (Hawaii, Sept. 2026) and 924623 (Week of the Eagles, May 2024).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Campbell, Kentucky (Aug. 2026, Nov. 2026, May 2024 and July 2022); Camp Buehring, Kuwait (2023); Fort Bliss, Texas (Aug. 2026); Novo Selo, Bulgaria (2025); Schofield Barracks, Hawaii (Sept. 2026).\n\n#airassault #usarmy #blackhawk #rappelling #army #Shorts",
   "hashtags": [
     "#airassault",
     "#usarmy",
@@ -98,7 +98,7 @@
       "data": {
         "kicker": "PHASE 1",
         "title": "HELICOPTER OPERATIONS",
-        "sub": "Aircraft, landing zones, hand signals, per the Army • shown: Fort Campbell, Nov. 2026",
+        "sub": "Aircraft, landing zones, hand signals, per DVIDS • shown: Fort Campbell, Nov. 2026",
         "color": "#00e5ff"
       },
       "narration": "Phase one: helicopters, landing zones and hand signals."
@@ -112,10 +112,10 @@
       "data": {
         "kicker": "PHASE 2",
         "title": "SLING LOAD",
-        "sub": "Where most get dropped, per the Army • shown: Fort Bliss, Texas, Aug. 2026",
+        "sub": "Cargo by air, per DVIDS • shown: a trailer, Fort Bliss, Texas, Aug. 2026",
         "color": "#ffe600"
       },
-      "narration": "Phase two, sling-load inspection, is where most get dropped."
+      "narration": "Phase two: sling loads, moving cargo through the air."
     },
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_09.mp4",
@@ -138,12 +138,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE RUCK",
-        "title": "12-MILE RUCK MARCH",
-        "sub": "Under 3 hours, or you're dropped, per the Army • shown: Fort Campbell, May 2024",
+        "kicker": "AT FORT CAMPBELL",
+        "title": "TIMED 12-MILE RUCK",
+        "sub": "Week of the Eagles, 101st Airborne, per DVIDS • shown: May 2024",
         "color": "#00e676"
       },
-      "narration": "Plus a 12-mile ruck march, in under three hours."
+      "narration": "Fort Campbell soldiers also face a timed 12-mile ruck."
     },
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_12.mp4",
@@ -166,13 +166,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "ONE CLASS (2023)",
-        "name": "92 of 152",
-        "fx": "Graduated at Fort Polk, per the Army • shown: Kuwait, 2023",
+        "slot": "ONE COURSE (2023)",
+        "name": "200+",
+        "fx": "Soldiers attended, Camp Buehring, Kuwait, per DVIDS",
         "color": "#ffe600",
         "stat_pct": 60
       },
-      "narration": "One 2023 class: 92 of 152 graduated."
+      "narration": "One 2023 course in Kuwait drew over 200 soldiers."
     },
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_05.mp4",
@@ -182,11 +182,11 @@
       "overlay": "card",
       "data": {
         "kicker": "THE REWARD",
-        "title": "AIR ASSAULT WINGS",
-        "sub": "Graduation, Fort Campbell, Aug. 2026, per the Army",
+        "title": "AIR ASSAULT BADGE",
+        "sub": "Graduation, Fort Campbell, Aug. 2026, per DVIDS",
         "color": "#ff3b30"
       },
-      "narration": "Those who pass earn their air assault wings."
+      "narration": "Those who pass earn the Air Assault badge."
     },
     {
       "source_clip": "assets/wave34/pool_w34_d6/w34d6_02.mp4",
