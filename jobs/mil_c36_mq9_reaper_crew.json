@@ -18,7 +18,7 @@
   },
   "title": "Reaper: A 66-Foot Plane With No One Aboard",
   "niche": "military",
-  "description": "Feb. 9–10, 2026, Creech Air Force Base, Nev.: airmen of the 25th Aircraft Maintenance Squadron ran preflight operations on an MQ-9 Reaper, with a pilot, a sensor operator and maintainers using a ground control station, per DVIDS.\nPer the Air Force, the MQ-9 is a remotely piloted aircraft with a 66-foot wingspan and a range of 1,150 miles. Its remote crew is two people, a pilot and a sensor operator, and the aircraft can be disassembled and loaded into a single container. With Satellite Launch and Recovery, crews can start, taxi, take off and land the Reaper from a geographically separated location, per DVIDS (Nov. 7, 2024).\nFuture or risk? Comment FUTURE or RISK.\n\nSources: U.S. Air Force fact sheet, MQ-9 Reaper (af.mil, current as of January 2025); DVIDS video captions 1005982 (Feb. 9–10, 2026) and 943622 (Nov. 7, 2024).\nFootage: U.S. Air Force and Air National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Creech Air Force Base, Nev. (2024–2026); Springfield, Ohio (March 2024 and March 2025); Shaw Air Force Base, S.C. (Feb. 2024); Twentynine Palms, Calif. (July 2023).\n\n#mq9 #reaper #airforce #usaf #usmilitary #Shorts",
+  "description": "Feb. 9–10, 2026, Creech Air Force Base, Nev.: airmen of the 25th Aircraft Maintenance Squadron ran preflight operations on an MQ-9 Reaper, with a pilot, a sensor operator and maintainers using a ground control station, per DVIDS.\nPer an Air Force fact sheet (Air Combat Command, Sept. 2008), the MQ-9 has a 66-foot wingspan and cruises at around 230 miles per hour. Its remote crew is two people, a pilot and a sensor operator, and each aircraft can be disassembled into main components and loaded into a container. With Satellite Launch and Recovery, crews can start, taxi, take off and land the Reaper from a geographically separated location, per DVIDS (Nov. 7, 2024).\nFuture or risk? Comment FUTURE or RISK.\n\nSources: U.S. Air Force fact sheet, MQ-9 Reaper Unmanned Aircraft System (Air Combat Command, Sept. 2008), as archived by GPO at govinfo.gov; DVIDS video captions 1005982 (Feb. 9–10, 2026) and 943622 (Nov. 7, 2024).\nFootage: U.S. Air Force and Air National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Creech Air Force Base, Nev. (2024–2026); Springfield, Ohio (March 2024 and March 2025); Shaw Air Force Base, S.C. (Feb. 2024); Twentynine Palms, Calif. (July 2023).\n\n#mq9 #reaper #airforce #usaf #usmilitary #Shorts",
   "hashtags": [
     "#mq9",
     "#reaper",
@@ -40,12 +40,12 @@
       "flash": true,
       "overlay": "card",
       "data": {
-        "kicker": "CREECH AFB, NEV. • FEB. 2026",
+        "kicker": "U.S. AIR FORCE",
         "title": "MQ-9 REAPER",
-        "sub": "Preflight, per DVIDS • shown: Shaw AFB, S.C., 2024",
+        "sub": "Shown: Shaw AFB, S.C., Feb. 2024",
         "color": "#ffe600"
       },
-      "narration": "No one aboard: an MQ-9 Reaper gets ready to fly in Nevada."
+      "narration": "No one aboard: this is the MQ-9 Reaper."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c4/w36c4_02.mp4",
@@ -113,7 +113,7 @@
       "data": {
         "kicker": "TAKEOFF",
         "title": "LIKE ANY PLANE",
-        "sub": "Shown: 2024",
+        "sub": "Shown: Springfield, Ohio, 2024",
         "color": "#00e5ff"
       },
       "narration": "It taxis and takes off like any plane."
@@ -153,13 +153,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "RANGE",
-        "name": "1,150 mi",
-        "fx": "Per the Air Force • shown: Springfield, Ohio, 2025",
+        "slot": "CRUISE SPEED",
+        "name": "~230 mph",
+        "fx": "Per the Air Force (2008) • shown: Springfield, Ohio, 2025",
         "color": "#ffe600",
         "stat_pct": 80
       },
-      "narration": "Its range: 1,150 miles, per the Air Force."
+      "narration": "It cruises at about 230 miles per hour."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c4/w36c4_01.mp4",
