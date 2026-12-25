@@ -10,15 +10,15 @@
   "poster": {
     "image": "assets/wave36/posters/mil_c36_lc130_skibird_bg.jpg",
     "kicker": "AIR NATIONAL GUARD · LC-130",
-    "line1": "25-FOOT SKIS",
-    "line2": "AND WHEELS!",
+    "line1": "ONLY 10 IN THE WORLD",
+    "line2": "SKIS AND WHEELS!",
     "cta": "SKIS OR WHEELS?",
     "sub": "",
     "bang": "!!"
   },
   "title": "Skis and Wheels: The LC-130 Skibird",
   "niche": "military",
-  "description": "Aug. 31, 2026, Raven Camp, Greenland: an LC-130H of the New York Air National Guard's 109th Airlift Wing flew takeoffs and landings on a training flight, per DVIDS. The LC-130s are the largest aircraft in the world capable of landing on snow and ice using skis.\nThe LC-130 is designed with skis and wheels, so it can land on snow, ice or a runway, per the National Guard (July 29, 2020).\nPer the National Guard (Jan. 8, 2020), the skis are 25 feet long, weigh 3,000 pounds, and are used to land 75,800-pound LC-130 cargo airplanes on ice and snow; the wing flies missions to Greenland and Antarctica each year. In the 2025–2026 Operation Deep Freeze season, the wing flew 63 missions to Amundsen-Scott South Pole Station, transported 1,086 passengers and moved 2.6 million pounds of cargo, per DVIDS.\nSkis or wheels? Comment SKIS or WHEELS.\n\nSources: DVIDS video caption 1027198 (Aug. 31, 2026); National Guard (nationalguard.mil, Jan. 8, 2020, 25-foot-long skis; July 29, 2020, skis and wheels); DVIDS news 560615 (March 2026, Operation Deep Freeze 2025–2026).\nFootage: Air National Guard and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Raven Camp, Greenland (Aug. 2026); near Cornwallis Island, Nunavut (March 2023); Greenland (2021); Alaska (Feb. 2020); Polar Camp Skiway Team training (March 2023). No Antarctica footage is shown.\n\n#lc130 #skibird #airnationalguard #airforce #usmilitary #Shorts",
+  "description": "Aug. 31, 2026, Raven Camp, Greenland: an LC-130H of the New York Air National Guard's 109th Airlift Wing flew takeoffs and landings on a training flight, per DVIDS. The LC-130s are the largest aircraft in the world capable of landing on snow and ice using skis.\nThere are only 10 LC-130s in the world, all owned by the U.S. Air Force and flown by the 109th Airlift Wing, per the U.S. National Science Foundation. Their retractable skis allow landing on snow and ice as well as on conventional runways, and they carry up to 42,000 pounds of cargo or 92 passengers. The wing operates in Greenland from April to August each year, per DVIDS, and the aircraft support the National Science Foundation in Antarctica. In the 2025–2026 Operation Deep Freeze season, the wing flew 63 missions to Amundsen-Scott South Pole Station, transported 1,086 passengers and moved 2.6 million pounds of cargo, per DVIDS.\nSkis or wheels? Comment SKIS or WHEELS.\n\nSources: DVIDS video captions 1027198 (Aug. 31, 2026) and 824663; U.S. National Science Foundation, Polar Programs, \"USAP in the Sky\" (nsf.gov); GAO/NSIAD-98-108, C-130 fleet (April 21, 1998), via govinfo.gov; DVIDS news 560615 (March 2026, Operation Deep Freeze 2025–2026).\nFootage: Air National Guard and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Raven Camp, Greenland (Aug. 2026); near Cornwallis Island, Nunavut (March 2023); Greenland (2021); Alaska (Feb. 2020); Polar Camp Skiway Team training (March 2023). No Antarctica footage is shown.\n\n#lc130 #skibird #airnationalguard #airforce #usmilitary #Shorts",
   "hashtags": [
     "#lc130",
     "#skibird",
@@ -68,13 +68,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE SKIS",
-        "name": "25 ft",
-        "fx": "They weigh 3,000 lb, per the National Guard (2020) • shown: Greenland, 2021",
+        "slot": "HOW MANY?",
+        "name": "Only 10",
+        "fx": "All owned by the U.S. Air Force, per NSF • shown: Greenland, 2021",
         "color": "#ff3b30",
-        "stat_pct": 70
+        "stat_pct": 30
       },
-      "narration": "The skis are 25 feet long and weigh 3,000 pounds."
+      "narration": "There are only 10 LC-130s, all owned by the Air Force."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c3/w36c3_04.mp4",
@@ -85,7 +85,7 @@
       "data": {
         "kicker": "THE RUNWAY?",
         "title": "GROOMED SNOW",
-        "sub": "Shown: 2023",
+        "sub": "Shown: 109th Airlift Wing skiway team, 2023",
         "color": "#00e676"
       },
       "narration": "No paved runway, just groomed snow."
@@ -127,7 +127,7 @@
       "data": {
         "kicker": "WHERE",
         "title": "GREENLAND + ANTARCTICA",
-        "sub": "Each year, per the National Guard (2020) • shown: Alaska, 2020",
+        "sub": "Per DVIDS and NSF • shown: Alaska, 2020",
         "color": "#ff3b30"
       },
       "narration": "to Greenland and Antarctica every year."
