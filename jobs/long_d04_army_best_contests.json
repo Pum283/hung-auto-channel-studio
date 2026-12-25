@@ -27,7 +27,7 @@
           "type": "clip",
           "source_clip": "assets/wave34/pool_w34_d3/w34d3_05.mp4",
           "clip_offset": 0.0,
-          "label": "Ghillie suits in the mud · U.S. Army Sniper School, Fort Benning, Ga., Jan. 2018 · DVIDS 581286",
+          "label": "Ghillie suits in the mud · U.S. Army Sniper School, Fort Benning, Ga., posted Jan. 2018 · DVIDS 581286",
           "narration": "A sniper crawls through the brush, trying not to be seen.",
           "source": {
             "id": "dvids:581286",
@@ -117,7 +117,7 @@
           "type": "clip",
           "source_clip": "assets/wave34/pool_w34_d3/w34d3_04.mp4",
           "clip_offset": 4.0,
-          "label": "Sniper candidate stalking in a ghillie suit · U.S. Army Sniper School, Fort Benning, Ga., Jan. 2018 · DVIDS 581290",
+          "label": "Sniper candidate stalking in a ghillie suit · U.S. Army Sniper School, Fort Benning, Ga., posted Jan. 2018 · DVIDS 581290",
           "narration": "Start at the Army's Sniper School, at Fort Benning, Georgia.",
           "source": {
             "id": "dvids:581290",
@@ -155,7 +155,7 @@
           "type": "clip",
           "source_clip": "assets/wave34/pool_w34_d3/w34d3_06.mp4",
           "clip_offset": 2.35,
-          "label": "Students weave plants into ghillie suits · U.S. Army Sniper School, Fort Benning, Ga., Jan. 2018 · DVIDS 581282",
+          "label": "Students weave plants into ghillie suits · U.S. Army Sniper School, Fort Benning, Ga., posted Jan. 2018 · DVIDS 581282",
           "narration": "Day two: they build ghillie suits, then crawl through mud in them, to see if the suits hold together.",
           "source": {
             "id": "dvids:581282",
@@ -236,7 +236,7 @@
           "type": "clip",
           "source_clip": "assets/wave34/pool_w34_d3/w34d3_05.mp4",
           "clip_offset": 3.7,
-          "label": "Ghillie suits in the mud · U.S. Army Sniper School, Fort Benning, Ga., Jan. 2018 · DVIDS 581286",
+          "label": "Ghillie suits in the mud · U.S. Army Sniper School, Fort Benning, Ga., posted Jan. 2018 · DVIDS 581286",
           "narration": "In 2017, one failed when sun glinted off his barrel.",
           "source": {
             "id": "dvids:581286",
@@ -861,13 +861,6 @@
             "rows": [
               {
                 "cells": [
-                  "Meals",
-                  "high-quality, nutritious food"
-                ],
-                "cue": "meals"
-              },
-              {
-                "cells": [
                   "Sanitation",
                   "field sanitation, food safety"
                 ],
@@ -893,6 +886,13 @@
                   "maintenance"
                 ],
                 "cue": "maintenance"
+              },
+              {
+                "cells": [
+                  "Meals",
+                  "high-quality, nutritious food"
+                ],
+                "cue": "meals"
               }
             ],
             "reveal": "cue",
@@ -1041,7 +1041,7 @@
           "note": "ĐÃ CÓ: QA 2 25/12 ghi w34d5_19 @3.6, đã xem khung ngang và đo giọng. | QA 2 25/12: @3.6 → @3.5, đo giọng theo máy dựng.",
           "caption": {
             "text": "Strong AND smart",
-            "sub": "1st Lt. Christopher Barrett, 2026 Best Sapper winner",
+            "sub": "1st Lt. Christopher Barrett (not pictured), 2026 winner",
             "source": "Fort Leonard Wood PAO, April 2026",
             "cue": "strong"
           }
