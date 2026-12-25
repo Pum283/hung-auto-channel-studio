@@ -435,7 +435,7 @@
                   "Giá một thẻ",
                   "250.000 Xu Tekniq"
                 ],
-                "cue": "hai trăm năm mươi"
+                "cue": "Một Thẻ Làm Việc"
               },
               {
                 "cells": [
@@ -1098,13 +1098,14 @@
                   "Tầng Lửng Desmoulins",
                   "có cơ hội: Quý Bà Nhỏ, Mô Hình Cá Mập"
                 ],
-                "cue": "Tầng Lửng"
+                "cue": "Hạ được Desmoulins"
               },
               {
                 "cells": [
                   "Tầng Lửng",
                   "Thẻ Mở Khóa thang máy điều hành"
-                ]
+                ],
+                "cue": "Tầng Lửng"
               },
               {
                 "cells": [
@@ -1228,7 +1229,7 @@
                   "Chưa cấp 33 hoặc vốn ít",
                   "vào phe G.T.I., đi săn"
                 ],
-                "cue": "ba mươi ba"
+                "cue": "Chưa tới cấp"
               },
               {
                 "cells": [
