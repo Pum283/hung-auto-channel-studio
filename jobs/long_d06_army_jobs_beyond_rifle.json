@@ -1,0 +1,1180 @@
+{
+  "id": "long_d06_army_jobs_beyond_rifle",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d06",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "More Than Shooters: The Army's Tomb Guards, Dog Vets and Divers",
+  "hashtags": [
+    "usarmy",
+    "armyjobs",
+    "militaryworkingdog"
+  ],
+  "description_intro": "What does the Army need besides people who shoot? Three jobs: guarding the Tomb of the Unknown Soldier, caring for working dogs, and diving.\n\nKey facts\n- The Tomb: the first Unknown was buried at Arlington in 1921. On Nov. 17, 1925, the Army ordered a civilian guard after reports of disrespectful visitors; in March 1926, Fort Myer soldiers took over, at first only in daylight. Firsts: Spc. 4 Fred Moore, the first African American Tomb Guard (1961); Sgt. Heather Lynn Johnsen, the first woman to earn the badge (1996) (U.S. Army, Tomb history).\n- The badge: earned after five phases of testing; considered one of the most challenging badges in the Army. In eleven months, Staff Sgt. Thomas Tavenner did 210 walks and 102 public wreath-layings, more than 111 miles, about the distance to Richmond, Va. A vigil is a 12-hour post, dusk to dawn; an \"ironman\" adds a guard change first. He did 14 vigils, two of them ironman (Arlington National Cemetery historian, DoD, March 2024).\n- Veterinary Corps: commissioned June 3, 1916; serves all branches of the Department of Defense; its top priority is military working dogs (U.S. Army, June 2017). The DoD estimated about 2,300 military working dogs in service (U.S. Army, May 2021).\n- Dog dental care: exams twice a year; a full oral exam charts missing teeth, probes, X-rays, extracts diseased teeth, then cleans and polishes. At Fort Huachuca, handlers help with intubation and anesthesia under supervision, and the clinic trains on a 50-pound mannequin that breathes and bleeds (U.S. Army, Nov. 2022).\n- Root canal: in May 2021, an Army endodontist redid a root canal on Mmontauk, a female Belgian Malinois, so she could keep her natural tooth and bite strength. A human upper canine averages 26.5 mm; hers measured 35 mm from the fracture, at least 45 mm whole (U.S. Army, May 2021).\n- Army divers: more than 90 percent of would-be Army divers fail in the first 14 days. Day one: a 500-yard swim, six pull-ups, a 1.5-mile run in 12:30 or less, and a single-breath swim along the bottom of a 14-foot pool, in uniform. Students who fail feel overwhelmed and stop believing they can continue, the master diver said; trainers teach \"segmenting\": make it to lunch, then dinner, then bedtime. In fiscal 2018, nine passed Phase I at Fort Leonard Wood, Mo.; six finished Phases II and III at the Navy's dive school in Panama City Beach, Fla., earning the 12D Engineer Diver specialty. In the four months after the new mental training began, nine passed Phase I, which had previously taken a whole year (U.S. Army, May 2019). \"Under 10%\": our math.\n\nGuard, vet or diver? Comment GUARD, VET or DIVER.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Army, Tomb of the Unknown Soldier history: https://www.army.mil/tomb/pages/history.html\n- \"Tomb Guard Makes Last Walk and Earns Badge\" (March 2024): https://www.war.gov/News/Feature-Stories/Story/Article/3711183/tomb-guard-makes-last-walk-and-earns-badge/\n- \"Veterinary Corps provides over 100 years of animal care\" (2017): https://www.army.mil/article/188708/veterinary_corps_provides_over_100_years_of_animal_care_for_army_missions_families\n- \"MWDs visit vet for dental wellness\" (2022): https://www.army.mil/article/262438/mwds_visit_vet_for_dental_wellness\n- \"Army dentist roots out problem for military working dog\" (2021): https://www.army.mil/article/246724/army_dentist_roots_out_problem_for_military_working_dog\n- \"R2 training reduces attrition at one of the Army's toughest schools\" (2019): https://www.army.mil/article/220821/r2_training_reduces_attrition_at_one_of_the_armys_toughest_schools\n\nFootage: U.S. Army and Arlington National Cemetery via DVIDS (public domain; use does not imply DoD endorsement). Tomb scenes: Arlington (2021, 2026). Dog scenes: Fort Stewart, Ga.; Wiesbaden and Bavaria, Germany; Camp Humphreys and Camp Walker, South Korea (2026); the first-aid scenes use a training mannequin. Diver scenes: Puget Sound, Wash. (2023); Ford Island, Hawaii (2024, 2025); Panama (2026); Kuwait (2021); Scott Pool, Hawaii (2017). People shown are not those named in the narration. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Not just shooters",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_05.mp4",
+          "clip_offset": 6.5,
+          "label": "86th Engineer Dive Detachment, Puget Sound, Wash., July 2023 · DVIDS 891557",
+          "narration": "Some soldiers go to work by jumping into the water, in full diving gear.",
+          "source": {
+            "id": "dvids:891557",
+            "url": "https://www.dvidshub.net/video/891557",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_05 @6.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_03.mp4",
+          "clip_offset": 7.5,
+          "label": "Sunrise at the Tomb of the Unknown Soldier, March 2026 · DVIDS 1000748",
+          "narration": "Some stand guard at a tomb, all night.",
+          "source": {
+            "id": "dvids:1000748",
+            "url": "https://www.dvidshub.net/video/1000748",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_03 @7.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_06.mp4",
+          "clip_offset": 5.2,
+          "label": "Handler and military working dog, socialization training, Wiesbaden, Germany, Jan. 2026 · DVIDS 996834",
+          "narration": "And some look after soldiers with four legs.",
+          "source": {
+            "id": "dvids:996834",
+            "url": "https://www.dvidshub.net/video/996834",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_06 @5.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "So what does the Army need, besides shooters? Three jobs might surprise you.",
+          "data": {
+            "title": "MORE THAN SHOOTERS",
+            "columns": [
+              "JOB",
+              "WHAT IT IS"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tomb Guard",
+                  "guards the Unknowns, day and night"
+                ],
+                "cue": "three"
+              },
+              {
+                "cells": [
+                  "Dog medical team",
+                  "keeps working dogs fit to work"
+                ],
+                "cue": "jobs"
+              },
+              {
+                "cells": [
+                  "Engineer diver",
+                  "works underwater"
+                ],
+                "cue": "surprise"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Army, Tomb of the Unknown Soldier history; U.S. Army, Veterinary Corps article (June 2017); U.S. Army, Fort Leonard Wood (May 2019)",
+            "kicker": "THREE ARMY JOBS",
+            "widths": [
+              0.9,
+              1.6
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Guarding the Unknowns",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_09.mp4",
+          "clip_offset": 2.9,
+          "label": "Changing of the guard, Tomb of the Unknown Soldier, Oct. 2021 · DVIDS 818200",
+          "narration": "First stop: the Tomb of the Unknown Soldier, at Arlington.",
+          "source": {
+            "id": "dvids:818200",
+            "url": "https://www.dvidshub.net/video/818200",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_09 @2.9, đã xem khung ngang và đo giọng. Nhãn ghi đúng năm."
+        },
+        {
+          "type": "timeline",
+          "narration": "The first Unknown was buried here in 1921. Civilians began guarding it in 1925, and soldiers took over in 1926, at first only by day.",
+          "data": {
+            "title": "WHO GUARDED THE TOMB",
+            "kicker": "THE EARLY YEARS",
+            "items": [
+              {
+                "when": "1921",
+                "text": "an Unknown is laid to rest"
+              },
+              {
+                "when": "1925",
+                "text": "a civilian guard begins"
+              },
+              {
+                "when": "1926",
+                "text": "soldiers take over, daylight only"
+              }
+            ],
+            "focus": 3,
+            "reveal": "all",
+            "source": "U.S. Army, Tomb of the Unknown Soldier history"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_04.mp4",
+          "clip_offset": 2.0,
+          "label": "Changing of the guard, Tomb of the Unknown Soldier, Oct. 2021 · DVIDS 818200",
+          "narration": "Here, at sunrise, a fresh guard comes on duty.",
+          "source": {
+            "id": "dvids:818200",
+            "url": "https://www.dvidshub.net/video/818200",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_04 @2.0, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:3x: ĐỔI LỜI theo Nghiên cứu: câu chỉ huy không có nguyên văn lưu → tả đúng hình (DVIDS 818200 'TUS Sunrise and Changing of the Guard'); giọng 3,22→3,12 s, cảnh 3,72 s"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_01.mp4",
+          "clip_offset": 3.5,
+          "label": "The Old Guard at an Army birthday wreath-laying, Arlington, June 2026 · DVIDS 1010857",
+          "narration": "Serving here is considered a high honor.",
+          "source": {
+            "id": "dvids:1010857",
+            "url": "https://www.dvidshub.net/video/1010857",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_01 @3.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "Earning the badge takes five phases of testing, and it's considered one of the Army's hardest. The firsts: Fred Moore in 1961, and Heather Johnsen, the first woman, in 1996.",
+          "data": {
+            "title": "THE TOMB GUARD BADGE",
+            "columns": [
+              "",
+              "WHAT IT TAKES"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Earned after",
+                  "five phases of testing"
+                ],
+                "cue": "five"
+              },
+              {
+                "cells": [
+                  "Reputation",
+                  "considered one of the Army's hardest"
+                ],
+                "cue": "hardest"
+              },
+              {
+                "cells": [
+                  "1961",
+                  "Fred Moore, first Black Sentinel"
+                ],
+                "cue": "Moore"
+              },
+              {
+                "cells": [
+                  "1996",
+                  "Heather Johnsen, first woman to earn it"
+                ],
+                "cue": "Johnsen"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Arlington National Cemetery historian, DoD (March 2024); U.S. Army, Tomb of the Unknown Soldier history",
+            "kicker": "TOMB OF THE UNKNOWN SOLDIER",
+            "widths": [
+              0.8,
+              1.7
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_02.mp4",
+          "clip_offset": 0.1,
+          "label": "A Tomb Guard on the mat, Tomb of the Unknown Soldier, March 2026 · DVIDS 1000880",
+          "narration": "Then comes the work itself.",
+          "source": {
+            "id": "dvids:1000880",
+            "url": "https://www.dvidshub.net/video/1000880",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_02 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "In eleven months, one Sentinel did 210 walks and 102 wreath-layings. That's over 111 miles on foot, about Arlington to Richmond.",
+          "data": {
+            "title": "111 MILES ON FOOT",
+            "kicker": "ONE TOMB GUARD, 11 MONTHS",
+            "source": "Arlington National Cemetery historian, DoD (March 2024)",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "base",
+                "label": "Arlington",
+                "x": 26,
+                "y": 34,
+                "sub": "210 walks, 102 wreath-layings",
+                "size": 96,
+                "pos": "down",
+                "cue": "walks"
+              },
+              {
+                "id": "r",
+                "kind": "dot",
+                "label": "Richmond",
+                "x": 72,
+                "y": 70,
+                "sub": "Virginia",
+                "size": 80,
+                "pos": "down",
+                "cue": "Richmond"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "r",
+                "shape": "arc",
+                "label": "111+ miles, on foot",
+                "cue": "miles",
+                "dash": true,
+                "lift": 10
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_03.mp4",
+          "clip_offset": 0.7,
+          "label": "Sunrise at the Tomb of the Unknown Soldier, March 2026 · DVIDS 1000748",
+          "narration": "The longest shift is the vigil.",
+          "source": {
+            "id": "dvids:1000748",
+            "url": "https://www.dvidshub.net/video/1000748",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_03 @0.7, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "A vigil is a 12-hour post, dusk to dawn. An ironman adds a guard change first. He did 14 vigils, two of them ironman.",
+          "data": {
+            "title": "VIGIL AND IRONMAN",
+            "columns": [
+              "",
+              "WHAT IT MEANS"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vigil",
+                  "a 12-hour post, dusk to dawn"
+                ],
+                "cue": "vigil"
+              },
+              {
+                "cells": [
+                  "Ironman",
+                  "a guard change, then a vigil"
+                ],
+                "cue": "ironman"
+              },
+              {
+                "cells": [
+                  "Tavenner",
+                  "14 vigils, 2 of them ironman"
+                ],
+                "cue": "He did"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Arlington National Cemetery historian, DoD (March 2024)",
+            "kicker": "THE NIGHT SHIFT",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_09.mp4",
+          "clip_offset": 7.0,
+          "label": "Changing of the guard, Tomb of the Unknown Soldier, Oct. 2021 · DVIDS 818200",
+          "narration": "Night after night, every move the same.",
+          "source": {
+            "id": "dvids:818200",
+            "url": "https://www.dvidshub.net/video/818200",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_09 @7.0, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "A medical team for dogs",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_03.mp4",
+          "clip_offset": 2.45,
+          "label": "Military working dog in shoot house training, Fort Stewart, Ga., May 2026 · DVIDS 1005817",
+          "narration": "Next, the Army's working dogs.",
+          "source": {
+            "id": "dvids:1005817",
+            "url": "https://www.dvidshub.net/video/1005817",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_03 @2.45, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_04.mp4",
+          "clip_offset": 9.4,
+          "label": "Military working dog in shoot house training, Fort Stewart, Ga., May 2026 · DVIDS 1005855",
+          "narration": "They need care, just like soldiers.",
+          "source": {
+            "id": "dvids:1005855",
+            "url": "https://www.dvidshub.net/video/1005855",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_04 @9.2, đã xem khung ngang và đo giọng. | QA 2 25/12 08:4x: @9.2 → @9.4, dừng trước điểm cắt cảnh."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_07.mp4",
+          "clip_offset": 0.0,
+          "label": "Military working dog training, Miesau Army Depot, Germany, Jan. 2026 · DVIDS 994093",
+          "narration": "In 2021, the Pentagon estimated about 2,300.",
+          "source": {
+            "id": "dvids:994093",
+            "url": "https://www.dvidshub.net/video/994093",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_07 @0.1, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:3x: ĐỔI LỜI theo Nghiên cứu: nguyên văn army.mil 246724 (05/2021) 'According to the Department of Defense, there are currently an estimated 2,300 military working dogs in service across the globe'. Giọng 3,24→3,86 s, cảnh 4,46 s: @0.1 hết 4,56 = điểm cắt 4,56 → QA 2 đặt @0.0 (hết 4,46) | QA 2 25/12: @0.1 → @0.0, dừng trước điểm cắt 4,56.",
+          "caption": {
+            "text": "About 2,300 dogs",
+            "sub": "DoD estimate, 2021",
+            "source": "U.S. Army, Dental Health Activity Rhineland-Pfalz (May 2021)",
+            "cue": "2,300"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "The Army's Veterinary Corps dates to June 1916. A century later, it serves every branch of the military.",
+          "data": {
+            "title": "ARMY ANIMAL CARE",
+            "kicker": "U.S. ARMY VETERINARY CORPS",
+            "items": [
+              {
+                "when": "1916",
+                "text": "Veterinary Corps formed, June 3"
+              },
+              {
+                "when": "2017",
+                "text": "over 100 years of animal care"
+              },
+              {
+                "when": "Today",
+                "text": "serves all branches"
+              }
+            ],
+            "focus": 2,
+            "reveal": "all",
+            "source": "U.S. Army, Veterinary Corps article (June 2017)"
+          },
+          "note": "Biên kịch 25/12 07:3x: ĐỔI LỜI theo Nghiên cứu: bỏ mốc 1776/ngựa (Short ngựa D 06/01 cách 10 ngày); mốc 1916 → 2017 → Today; giọng 9,86→6,36 s"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_03.mp4",
+          "clip_offset": 5.46,
+          "label": "Military working dog in shoot house training, Fort Stewart, Ga., May 2026 · DVIDS 1005817",
+          "narration": "Top priority: the working dogs.",
+          "source": {
+            "id": "dvids:1005817",
+            "url": "https://www.dvidshub.net/video/1005817",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_03 @5.46, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_06.mp4",
+          "clip_offset": 8.5,
+          "label": "Handler and military working dog, socialization training, Wiesbaden, Germany, Jan. 2026 · DVIDS 996834",
+          "narration": "That includes their teeth.",
+          "source": {
+            "id": "dvids:996834",
+            "url": "https://www.dvidshub.net/video/996834",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_06 @8.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "Working dogs get exams twice a year. A full dental check: chart, probe, X-ray, extract, then clean and polish.",
+          "data": {
+            "title": "A FULL DENTAL CHECK",
+            "columns": [
+              "STEP",
+              "WHAT HAPPENS"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Chart",
+                  "note any missing teeth"
+                ],
+                "cue": "chart"
+              },
+              {
+                "cells": [
+                  "Probe",
+                  "teeth and gumline"
+                ],
+                "cue": "probe"
+              },
+              {
+                "cells": [
+                  "X-ray",
+                  "teeth and roots"
+                ],
+                "cue": "X-ray"
+              },
+              {
+                "cells": [
+                  "Extract",
+                  "any diseased teeth"
+                ],
+                "cue": "extract"
+              },
+              {
+                "cells": [
+                  "Clean",
+                  "scale and polish the rest"
+                ],
+                "cue": "polish"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Army, Fort Huachuca (Nov. 2022)",
+            "kicker": "EXAMS TWICE A YEAR",
+            "widths": [
+              0.7,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_08.mp4",
+          "clip_offset": 2.0,
+          "label": "Soldiers clean a military working dog's teeth, Camp Humphreys, South Korea, Aug. 2026 · DVIDS 1022176",
+          "narration": "At these checkups, handlers help with the anesthesia and the breathing tube.",
+          "source": {
+            "id": "dvids:1022176",
+            "url": "https://www.dvidshub.net/video/1022176",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_08 @2.0, đã xem khung ngang và đo giọng. Nhãn ghi đúng nơi."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_02.mp4",
+          "clip_offset": 2.9,
+          "label": "Soldiers practice dog first aid on a training mannequin, Camp Walker, South Korea, Aug. 2026 · DVIDS 1017909",
+          "narration": "They train on mannequins too, one that breathes and bleeds.",
+          "source": {
+            "id": "dvids:1017909",
+            "url": "https://www.dvidshub.net/video/1017909",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_02 @2.9, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:3x: ĐỔI LỜI theo Nghiên cứu: nguồn 11/2022 chỉ nói MỘT mô hình 50 lb thở và chảy máu; giọng 3,62→3,31 s, cảnh 3,91 s, @2.9 hết 6,81 < 7,3"
+        },
+        {
+          "type": "compare",
+          "narration": "In 2021, an Army dentist redid a root canal for a dog named Mmontauk. Even from the break, her canine measured 35 millimeters. Whole, it would be at least 45. A human's averages 26.5.",
+          "data": {
+            "title": "ONE DOG'S CANINE TOOTH",
+            "metric": "Length of an upper canine tooth",
+            "unit": "mm",
+            "items": [
+              {
+                "name": "Human",
+                "value": 26.5,
+                "label": "26.5 mm",
+                "note": "average"
+              },
+              {
+                "name": "Mmontauk",
+                "value": 35,
+                "label": "35 mm",
+                "note": "from the break"
+              },
+              {
+                "name": "Mmontauk",
+                "value": 45,
+                "label": "45+ mm",
+                "note": "if whole"
+              }
+            ],
+            "source": "U.S. Army, Dental Health Activity Rhineland-Pfalz (May 2021)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_02.mp4",
+          "clip_offset": 8.0,
+          "label": "Soldiers practice dog first aid on a training mannequin, Camp Walker, South Korea, Aug. 2026 · DVIDS 1017909",
+          "narration": "Why go that far? Because working dogs need their natural teeth, and their full bite strength.",
+          "source": {
+            "id": "dvids:1017909",
+            "url": "https://www.dvidshub.net/video/1017909",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_02 @8.0, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Soldiers who work underwater",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_04.mp4",
+          "clip_offset": 0.1,
+          "label": "569th Dive Detachment salvage dive competition, Ford Island, Hawaii, Feb. 2024 · DVIDS 913955",
+          "narration": "Then there are the Army's divers, and getting in is brutal.",
+          "source": {
+            "id": "dvids:913955",
+            "url": "https://www.dvidshub.net/video/913955",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_04 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "More than 90 percent of would-be Army divers fail in the first 14 days.",
+          "data": {
+            "title": "THE FIRST 14 DAYS",
+            "metric": "Army diver trainees, first two weeks",
+            "unit": "%",
+            "items": [
+              {
+                "name": "Fail",
+                "value": 90,
+                "label": "90%+"
+              },
+              {
+                "name": "Keep going",
+                "value": 10,
+                "label": "under 10%",
+                "note": "our math"
+              }
+            ],
+            "source": "U.S. Army, Fort Leonard Wood (May 2019)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_03.mp4",
+          "clip_offset": 0.1,
+          "label": "Army divers at a dive competition, Ford Island, Hawaii, Feb. 2024 · DVIDS 916334",
+          "narration": "Even day one is a test, in the water and out.",
+          "source": {
+            "id": "dvids:916334",
+            "url": "https://www.dvidshub.net/video/916334",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_03 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "Day one: a 500-yard swim, six pull-ups, a mile and a half in twelve thirty, and a swim along a 14-foot pool's bottom, on one breath.",
+          "data": {
+            "title": "DAY ONE",
+            "columns": [
+              "TEST",
+              "STANDARD"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Swim",
+                  "500 yards"
+                ],
+                "cue": "500"
+              },
+              {
+                "cells": [
+                  "Pull-ups",
+                  "6"
+                ],
+                "cue": "six"
+              },
+              {
+                "cells": [
+                  "Run",
+                  "1.5 miles in 12:30 or less"
+                ],
+                "cue": "mile"
+              },
+              {
+                "cells": [
+                  "One breath",
+                  "across a 14-ft pool, in uniform"
+                ],
+                "cue": "breath"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Army, Fort Leonard Wood (May 2019)",
+            "kicker": "ARMY ENGINEER DIVE SCHOOL",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_03.mp4",
+          "clip_offset": 3.7,
+          "label": "Army divers at a dive competition, Ford Island, Hawaii, Feb. 2024 · DVIDS 916334",
+          "narration": "And that's only day one, before the harder drills begin.",
+          "source": {
+            "id": "dvids:916334",
+            "url": "https://www.dvidshub.net/video/916334",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_03 @3.7, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_04.mp4",
+          "clip_offset": 4.2,
+          "label": "569th Dive Detachment salvage dive competition, Ford Island, Hawaii, Feb. 2024 · DVIDS 913955",
+          "narration": "Then the breath-hold drills get harder.",
+          "source": {
+            "id": "dvids:913955",
+            "url": "https://www.dvidshub.net/video/913955",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_04 @4.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_02.mp4",
+          "clip_offset": 4.9,
+          "label": "569th Dive Detachment salvage dive competition, Ford Island, Hawaii, Oct. 2025 · DVIDS 986219",
+          "narration": "One drill: gear off at the bottom, then back on.",
+          "source": {
+            "id": "dvids:986219",
+            "url": "https://www.dvidshub.net/video/986219",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_02 @4.9, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_01.mp4",
+          "clip_offset": 0.1,
+          "label": "Army and Panama Canal Authority divers train together, Panama, July 2026 · DVIDS 1017240",
+          "narration": "The hard part is staying calm,",
+          "source": {
+            "id": "dvids:1017240",
+            "url": "https://www.dvidshub.net/video/1017240",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 25/12 08:0x: đổi clip sang w33d3_01 @0.1 (đội mũ lặn, Panama), lời chung; đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_06.mp4",
+          "clip_offset": 0.1,
+          "label": "74th Engineer Dive Detachment training, Kuwait, Feb. 2021 · DVIDS 786945",
+          "narration": "even while the body is begging for air.",
+          "source": {
+            "id": "dvids:786945",
+            "url": "https://www.dvidshub.net/video/786945",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_06 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "timeline",
+          "narration": "Those who fail stop believing they can go on, the master diver said. So trainers teach segmenting: just make it to lunch. Then dinner. Then bedtime.",
+          "data": {
+            "title": "SEGMENTING",
+            "kicker": "HOW TRAINEES HANG ON",
+            "items": [
+              {
+                "when": "Lunch",
+                "text": "just make it to lunch"
+              },
+              {
+                "when": "Dinner",
+                "text": "then make it to dinner"
+              },
+              {
+                "when": "Bedtime",
+                "text": "then make it to bedtime"
+              }
+            ],
+            "focus": 1,
+            "reveal": "all",
+            "source": "U.S. Army, Fort Leonard Wood (May 2019)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_06.mp4",
+          "clip_offset": 4.1,
+          "label": "74th Engineer Dive Detachment training, Kuwait, Feb. 2021 · DVIDS 786945",
+          "narration": "Still, few make it all the way.",
+          "source": {
+            "id": "dvids:786945",
+            "url": "https://www.dvidshub.net/video/786945",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_06 @4.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "In fiscal 2018, nine passed Phase One at Fort Leonard Wood, Missouri. Only six finished Phases Two and Three, at the Navy's dive school in Panama City Beach, Florida.",
+          "data": {
+            "title": "THE ROAD TO ARMY DIVER",
+            "kicker": "FISCAL YEAR 2018",
+            "source": "U.S. Army, Fort Leonard Wood (May 2019)",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "base",
+                "label": "Fort Leonard Wood",
+                "x": 24,
+                "y": 30,
+                "sub": "Phase I: 9 passed",
+                "size": 96,
+                "pos": "down",
+                "cue": "nine"
+              },
+              {
+                "id": "b",
+                "kind": "port",
+                "label": "Panama City Beach",
+                "x": 74,
+                "y": 70,
+                "sub": "Phases II-III: 6 finished",
+                "size": 96,
+                "pos": "down",
+                "cue": "six"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "to the Navy's dive school",
+                "cue": "Florida",
+                "lift": 10
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_09.mp4",
+          "clip_offset": 5.9,
+          "label": "7th Engineer Dive Detachment, Scott Pool, Joint Base Pearl Harbor-Hickam, Dec. 2017 · DVIDS 571730",
+          "narration": "Those six earned the Army's engineer diver specialty, 12 Delta.",
+          "source": {
+            "id": "dvids:571730",
+            "url": "https://www.dvidshub.net/video/571730",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 25/12 08:0x: đổi clip sang w33d3_09 @5.9 (đội thợ lặn Lục quân mặc quân phục dưới đáy bể), vì w33d3_01 0–4,8 s là nhân viên Kênh đào Panama; đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_08.mp4",
+          "clip_offset": 3.2,
+          "label": "86th Engineer Dive Detachment, Puget Sound, Wash., July 2023 · DVIDS 891557",
+          "narration": "With the new mental training, nine passed Phase One in just four months, as many as in all of fiscal 2018.",
+          "source": {
+            "id": "dvids:891557",
+            "url": "https://www.dvidshub.net/video/891557",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_08 @3.2, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:3x: ĐỔI LỜI theo Nghiên cứu: CHUYỂN ra sau cảnh 'Those six earned… 12 Delta' và viết lại (army.mil 220821: 'In the four months since they started the R2 training, the course has achieved what previously took an entire year: graduating nine students out of Phase I'; R2 bắt đầu từ tháng 10). Giọng 5,62→5,93 s, cảnh 6,53 s, @3.2 hết 9,73 < 11,55. QA 2 soát lại cảnh liền kề"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_07.mp4",
+          "clip_offset": 0.2,
+          "label": "Army and Panama Canal Authority divers train together, Panama, July 2026 · DVIDS 1017240",
+          "narration": "Every dive needs a team up top, too.",
+          "source": {
+            "id": "dvids:1017240",
+            "url": "https://www.dvidshub.net/video/1017240",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_07 @0.2, đã xem khung ngang và đo giọng. Không ghi chữ 'Army' lên cảnh này."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_07.mp4",
+          "clip_offset": 5.0,
+          "label": "Army and Panama Canal Authority divers train together, Panama, July 2026 · DVIDS 1017240",
+          "narration": "Then, into the water.",
+          "source": {
+            "id": "dvids:1017240",
+            "url": "https://www.dvidshub.net/video/1017240",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_07 @5.0, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_05.mp4",
+          "clip_offset": 0.1,
+          "label": "86th Engineer Dive Detachment, Puget Sound, Wash., July 2023 · DVIDS 891557",
+          "narration": "From then on, much of their work happens underwater.",
+          "source": {
+            "id": "dvids:891557",
+            "url": "https://www.dvidshub.net/video/891557",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d3_05 @0.1, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "So, which job?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_04.mp4",
+          "clip_offset": 0.1,
+          "label": "Military working dog in shoot house training, Fort Stewart, Ga., May 2026 · DVIDS 1005855",
+          "narration": "So, what does the Army need, besides people who shoot?",
+          "source": {
+            "id": "dvids:1005855",
+            "url": "https://www.dvidshub.net/video/1005855",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d1_04 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d2/w33d2_04.mp4",
+          "clip_offset": 7.3,
+          "label": "Changing of the guard, Tomb of the Unknown Soldier, Oct. 2021 · DVIDS 818200",
+          "narration": "A guard who passed five phases of testing.",
+          "source": {
+            "id": "dvids:818200",
+            "url": "https://www.dvidshub.net/video/818200",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w33d2_04 @7.3, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "A medical team that checks dogs' teeth twice a year. And divers from a course most quit within two weeks.",
+          "data": {
+            "title": "THREE JOBS, ONE ARMY",
+            "columns": [
+              "JOB",
+              "WHAT IT TAKES"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tomb Guard",
+                  "five phases of testing"
+                ]
+              },
+              {
+                "cells": [
+                  "Dog medical team",
+                  "exams twice a year, teeth included"
+                ],
+                "cue": "medical"
+              },
+              {
+                "cells": [
+                  "Engineer diver",
+                  "90%+ fail in the first 14 days"
+                ],
+                "cue": "divers"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Arlington National Cemetery historian, DoD (March 2024); U.S. Army, Fort Huachuca (Nov. 2022); U.S. Army, Fort Leonard Wood (May 2019)",
+            "widths": [
+              0.9,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_d1/w33d1_01.mp4",
+          "clip_offset": 0.4,
+          "label": "Soldiers clean a military working dog's teeth, Camp Humphreys, South Korea, Aug. 2026 · DVIDS 1022176",
+          "narration": "Day and night, someone has to do these jobs.",
+          "source": {
+            "id": "dvids:1022176",
+            "url": "https://www.dvidshub.net/video/1022176",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 25/12 09:3x: đổi từ w33d1_05 (vòng tròn ống nhòm đêm, cổng báo dải đen) sang w33d1_01 @0.4, một cảnh liền tới 4,3 s; đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "Which one would you pick? Comment GUARD, VET, or DIVER.",
+          "data": {
+            "title": "YOUR PICK",
+            "kicker": "THREE ARMY JOBS",
+            "source": "Arlington National Cemetery historian, DoD (March 2024); U.S. Army, Fort Huachuca (Nov. 2022); U.S. Army, Fort Leonard Wood (May 2019)",
+            "nodes": [
+              {
+                "id": "g",
+                "kind": "squad",
+                "label": "GUARD",
+                "x": 22,
+                "y": 50,
+                "sub": "Tomb Guard",
+                "size": 104,
+                "pos": "down",
+                "cue": "GUARD"
+              },
+              {
+                "id": "v",
+                "kind": "base",
+                "label": "VET",
+                "x": 50,
+                "y": 50,
+                "sub": "dog medical team",
+                "size": 104,
+                "pos": "down",
+                "cue": "VET"
+              },
+              {
+                "id": "d",
+                "kind": "port",
+                "label": "DIVER",
+                "x": 78,
+                "y": 50,
+                "sub": "engineer diver",
+                "size": 104,
+                "pos": "down",
+                "cue": "DIVER"
+              }
+            ],
+            "paths": [],
+            "note": ""
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:891557",
+      "url": "https://www.dvidshub.net/video/891557",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1000748",
+      "url": "https://www.dvidshub.net/video/1000748",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:996834",
+      "url": "https://www.dvidshub.net/video/996834",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:818200",
+      "url": "https://www.dvidshub.net/video/818200",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1010857",
+      "url": "https://www.dvidshub.net/video/1010857",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1000880",
+      "url": "https://www.dvidshub.net/video/1000880",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1005817",
+      "url": "https://www.dvidshub.net/video/1005817",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1005855",
+      "url": "https://www.dvidshub.net/video/1005855",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:994093",
+      "url": "https://www.dvidshub.net/video/994093",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1022176",
+      "url": "https://www.dvidshub.net/video/1022176",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1017909",
+      "url": "https://www.dvidshub.net/video/1017909",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:913955",
+      "url": "https://www.dvidshub.net/video/913955",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:916334",
+      "url": "https://www.dvidshub.net/video/916334",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:986219",
+      "url": "https://www.dvidshub.net/video/986219",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1017240",
+      "url": "https://www.dvidshub.net/video/1017240",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:786945",
+      "url": "https://www.dvidshub.net/video/786945",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:571730",
+      "url": "https://www.dvidshub.net/video/571730",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "U.S. Army, Tomb of the Unknown Soldier history; U.S. Army, Veterinary Corps article (June 2017); U.S. Army, Fort Leonard Wood (May 2019)",
+    "U.S. Army, Tomb of the Unknown Soldier history",
+    "Arlington National Cemetery historian, DoD (March 2024); U.S. Army, Tomb of the Unknown Soldier history",
+    "Arlington National Cemetery historian, DoD (March 2024)",
+    "U.S. Army, Dental Health Activity Rhineland-Pfalz (May 2021)",
+    "U.S. Army, Veterinary Corps article (June 2017)",
+    "U.S. Army, Fort Huachuca (Nov. 2022)",
+    "U.S. Army, Fort Leonard Wood (May 2019)",
+    "Arlington National Cemetery historian, DoD (March 2024); U.S. Army, Fort Huachuca (Nov. 2022); U.S. Army, Fort Leonard Wood (May 2019)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "U.S. ARMY",
+    "line1": "NOT JUST",
+    "line2": "SHOOTERS",
+    "badge": "",
+    "note": "THIẾU (Biên kịch 25/12): đề xuất nền thợ lặn nhảy xuống nước (w33d3_05 @10 s, DVIDS 891557) hoặc lính gác Mộ in bóng trước mặt trời (w33d2_03 @6 s, DVIDS 1000748; đoạn này Short dùng, chỉ làm nền bìa). Thumbnail chốt."
+  },
+  "sample": false,
+  "description": "What does the Army need besides people who shoot? Three jobs: guarding the Tomb of the Unknown Soldier, caring for working dogs, and diving.\n\nKey facts\n- The Tomb: the first Unknown was buried at Arlington in 1921. On Nov. 17, 1925, the Army ordered a civilian guard after reports of disrespectful visitors; in March 1926, Fort Myer soldiers took over, at first only in daylight. Firsts: Spc. 4 Fred Moore, the first African American Tomb Guard (1961); Sgt. Heather Lynn Johnsen, the first woman to earn the badge (1996) (U.S. Army, Tomb history).\n- The badge: earned after five phases of testing; considered one of the most challenging badges in the Army. In eleven months, Staff Sgt. Thomas Tavenner did 210 walks and 102 public wreath-layings, more than 111 miles, about the distance to Richmond, Va. A vigil is a 12-hour post, dusk to dawn; an \"ironman\" adds a guard change first. He did 14 vigils, two of them ironman (Arlington National Cemetery historian, DoD, March 2024).\n- Veterinary Corps: commissioned June 3, 1916; serves all branches of the Department of Defense; its top priority is military working dogs (U.S. Army, June 2017). The DoD estimated about 2,300 military working dogs in service (U.S. Army, May 2021).\n- Dog dental care: exams twice a year; a full oral exam charts missing teeth, probes, X-rays, extracts diseased teeth, then cleans and polishes. At Fort Huachuca, handlers help with intubation and anesthesia under supervision, and the clinic trains on a 50-pound mannequin that breathes and bleeds (U.S. Army, Nov. 2022).\n- Root canal: in May 2021, an Army endodontist redid a root canal on Mmontauk, a female Belgian Malinois, so she could keep her natural tooth and bite strength. A human upper canine averages 26.5 mm; hers measured 35 mm from the fracture, at least 45 mm whole (U.S. Army, May 2021).\n- Army divers: more than 90 percent of would-be Army divers fail in the first 14 days. Day one: a 500-yard swim, six pull-ups, a 1.5-mile run in 12:30 or less, and a single-breath swim along the bottom of a 14-foot pool, in uniform. Students who fail feel overwhelmed and stop believing they can continue, the master diver said; trainers teach \"segmenting\": make it to lunch, then dinner, then bedtime. In fiscal 2018, nine passed Phase I at Fort Leonard Wood, Mo.; six finished Phases II and III at the Navy's dive school in Panama City Beach, Fla., earning the 12D Engineer Diver specialty. In the four months after the new mental training began, nine passed Phase I, which had previously taken a whole year (U.S. Army, May 2019). \"Under 10%\": our math.\n\nGuard, vet or diver? Comment GUARD, VET or DIVER.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Army, Tomb of the Unknown Soldier history: https://www.army.mil/tomb/pages/history.html\n- \"Tomb Guard Makes Last Walk and Earns Badge\" (March 2024): https://www.war.gov/News/Feature-Stories/Story/Article/3711183/tomb-guard-makes-last-walk-and-earns-badge/\n- \"Veterinary Corps provides over 100 years of animal care\" (2017): https://www.army.mil/article/188708/veterinary_corps_provides_over_100_years_of_animal_care_for_army_missions_families\n- \"MWDs visit vet for dental wellness\" (2022): https://www.army.mil/article/262438/mwds_visit_vet_for_dental_wellness\n- \"Army dentist roots out problem for military working dog\" (2021): https://www.army.mil/article/246724/army_dentist_roots_out_problem_for_military_working_dog\n- \"R2 training reduces attrition at one of the Army's toughest schools\" (2019): https://www.army.mil/article/220821/r2_training_reduces_attrition_at_one_of_the_armys_toughest_schools\n\nFootage: U.S. Army and Arlington National Cemetery via DVIDS (public domain; use does not imply DoD endorsement). Tomb scenes: Arlington (2021, 2026). Dog scenes: Fort Stewart, Ga.; Wiesbaden and Bavaria, Germany; Camp Humphreys and Camp Walker, South Korea (2026); the first-aid scenes use a training mannequin. Diver scenes: Puget Sound, Wash. (2023); Ford Island, Hawaii (2024, 2025); Panama (2026); Kuwait (2021); Scott Pool, Hawaii (2017). People shown are not those named in the narration. Diagrams are not to scale.\n\nSources & credits:\n- DVIDS video (www.dvidshub.net/video/<number>): dvids:891557, dvids:1000748, dvids:996834, dvids:818200, dvids:1010857, dvids:1000880, dvids:1005817, dvids:1005855, dvids:994093, dvids:1022176, dvids:1017909, dvids:913955, dvids:916334, dvids:986219, dvids:1017240, dvids:786945, dvids:571730\n- Data: U.S. Army, Veterinary Corps article (June 2017); U.S. Army, Dental Health Activity Rhineland-Pfalz (May 2021)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
