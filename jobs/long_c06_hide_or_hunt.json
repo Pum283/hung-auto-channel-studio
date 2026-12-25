@@ -1,0 +1,1322 @@
+{
+  "id": "long_c06_hide_or_hunt",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c06",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Hide or Hunt? A Submarine Against the Jet Built to Find It",
+  "hashtags": [
+    "usnavy",
+    "submarine",
+    "p8poseidon"
+  ],
+  "description_intro": "Who has the edge under the sea: a submarine built to disappear, or a jet built to find it?\n\nKey facts\n- The hider: the Navy says its ballistic missile submarines are \"designed specifically for stealth\" and calls them an \"undetectable launch platform.\" Built for extended deterrent patrols, Ohio-class boats have three large-diameter logistics hatches to speed up resupply and maintenance; crew: 15 officers, 144 enlisted. Ohio-class boats can operate 15 or more years between major overhauls (U.S. Navy fact file, SSBN, 2025). Attack submarines are designed to seek and destroy enemy submarines and surface ships (fact file, Attack Submarines).\n- Nuclear power: the Navy says nuclear power gives its submarines speed, endurance, mobility, stealth and payload. Both classes: one reactor, one shaft. Virginia-class speed: 25+ knots (fact files, 2025).\n- No periscope: on Virginia-class submarines, traditional periscopes were replaced by two photonics masts with visible and infrared digital cameras on telescoping arms. The control room moved down one deck, with more room (same fact file).\n- Under the ice: on March 10, 2018, USS Hartford (SSN 768) and USS Connecticut (SSN 22) both surfaced in the Arctic north of Alaska during Ice Exercise (ICEX) 2018. The Navy said the Arctic's unique acoustic environment is compounded by a contoured, reflective ice canopy; Rear Adm. James Pitts said the ice alters how submarines operate, communicate and navigate. A temporary camp on a drifting ice floe about 150 miles off Alaska's northern coast supported the exercise. Firsts: on Aug. 1, 1947, USS Boarfish made the first under-ice transit of an ice floe, in the Chukchi Sea; in 1958, USS Nautilus made the first crossing of the Arctic Ocean beneath the pack ice; the first Arctic surfacing was done by USS Skate in March 1959 (U.S. Navy, March 2018).\n- The hunter: the P-8A Poseidon uses a Boeing 737-800 airframe, 737-900 wings, a weapons bay and pylons, and two CFM56-7B engines of 27,300 lb thrust each; it is built on a commercial assembly line, with military modifications added after final assembly (U.S. Navy fact file, P-8A, 2021). It can reach a search area at dash speeds up to 490 knots, giving it more time on station; crews lay patterns of sonobuoys, listen for the sounds of submarines, then close in and track (All Hands, May 2014).\n- A practice hunt: at the 2014 ASW Fleet Challenge at NAS Jacksonville, Fla., seven aircrews (three P-8A, four P-3C) flew against USS Springfield (SSN 761), acting as the opposing force. An allied crew of Royal Air Force instructors flying a P-8A with Patrol Squadron 30 won; P-8A crews took two of the top three places. A British aircrewman: the submarine never does what you think it will (All Hands, 2014).\n\nHide or hunt? Comment HIDE or HUNT.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Navy fact file, Fleet Ballistic Missile Submarines - SSBN: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169580/fleet-ballistic-missile-submarines-ssbn/\n- U.S. Navy fact file, Attack Submarines - SSN: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169558/attack-submarines-ssn/\n- U.S. Navy, \"Submarines USS Hartford, USS Connecticut Surface Together in the Arctic Circle\" (2018): https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2247502/submarines-uss-hartford-uss-connecticut-surface-together-in-the-arctic-circle/\n- U.S. Navy fact file, P-8A Poseidon: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166300/p-8a-poseidon-multi-mission-maritime-aircraft-mma/\n- All Hands, \"The Navy's Newest Anti-submarine Warfare Asset\" (2014): https://allhands.navy.mil/Stories/Display-Story/Article/1839702/the-navys-newest-anti-submarine-warfare-asset/\n\nFootage: U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Submarine scenes: USS Pennsylvania (2015), USS Wyoming (2017), USS Rhode Island (2019), USS Maine (2020), USS Missouri (2018), USS New Jersey (2024), USS Colorado (2025), USS Indiana (2018), and USS Hartford and USS Connecticut at ICEX 2018. P-8A scenes: Patrol Squadrons 40 and 46 (2024-2026) and a sonobuoy transfer at Kinston, N.C. (2021). The Fleet Challenge scenes do not show USS Springfield. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Hide or hunt?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_12.mp4",
+          "clip_offset": 0.2,
+          "label": "USS Pennsylvania (SSBN 735) off Hawaii, June 2015 · DVIDS 414981",
+          "narration": "A submarine slips beneath the waves, and starts to disappear.",
+          "source": {
+            "id": "dvids:414981",
+            "url": "https://www.dvidshub.net/video/414981",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 414981). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_12 @0.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_13.mp4",
+          "clip_offset": 2.0,
+          "label": "P-8A launch, Patrol Squadron 40, NAS Sigonella, Italy, Oct. 2025 · DVIDS 985606",
+          "narration": "And a jet comes to find it.",
+          "source": {
+            "id": "dvids:985606",
+            "url": "https://www.dvidshub.net/video/985606",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_13 @2.0, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "One side wants to vanish. The other has to find it. So who has the edge: the one hiding, or the one hunting?",
+          "data": {
+            "title": "HIDE OR HUNT?",
+            "kicker": "SUBMARINE VS. SUB HUNTER",
+            "source": "U.S. Navy fact file, Attack Submarines (2025); U.S. Navy fact file, P-8A (2021)",
+            "nodes": [
+              {
+                "id": "p",
+                "kind": "aircraft",
+                "label": "The hunter",
+                "x": 70,
+                "y": 24,
+                "sub": "P-8A Poseidon",
+                "size": 100,
+                "pos": "down",
+                "cue": "find it"
+              },
+              {
+                "id": "s",
+                "kind": "sub",
+                "label": "The hider",
+                "x": 30,
+                "y": 70,
+                "sub": "submarine",
+                "size": 100,
+                "pos": "down",
+                "cue": "vanish"
+              }
+            ],
+            "paths": [
+              {
+                "from": "p",
+                "to": "s",
+                "shape": "arc",
+                "label": "searching",
+                "cue": "edge",
+                "dash": true,
+                "lift": 10
+              }
+            ],
+            "note": "Illustrative, not to scale",
+            "ground": 50,
+            "ground_label": "Sea surface"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_10.mp4",
+          "clip_offset": 0.7,
+          "label": "USS New Jersey (SSN 796) under way, Oct. 2024 · DVIDS 945055",
+          "narration": "To answer that, start under the water, with the hider.",
+          "source": {
+            "id": "dvids:945055",
+            "url": "https://www.dvidshub.net/video/945055",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 945055). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_10 @0.7, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Built to disappear",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_06.mp4",
+          "clip_offset": 2.0,
+          "label": "USS Pennsylvania (SSBN 735) off Hawaii, June 2015 · DVIDS 414981",
+          "narration": "The Navy says its ballistic missile submarines are designed specifically for stealth.",
+          "source": {
+            "id": "dvids:414981",
+            "url": "https://www.dvidshub.net/video/414981",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 414981). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 trưa đổi sang fc27_06 @2.0 để hết lặp hình; đã xem khung và dò điểm cắt."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_13.mp4",
+          "clip_offset": 0.2,
+          "label": "USS Wyoming (SSBN 742), April 2017 · DVIDS 530504",
+          "narration": "It calls them an undetectable launch platform, built to stay hidden at sea.",
+          "source": {
+            "id": "dvids:530504",
+            "url": "https://www.dvidshub.net/video/530504",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530504). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_13 @0.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_08.mp4",
+          "clip_offset": 11.0,
+          "label": "USS Rhode Island (SSBN 740) returns to Kings Bay, Ga., May 2019 · DVIDS 681947",
+          "narration": "They're built for long patrols. Here, USS Rhode Island heads home from one.",
+          "source": {
+            "id": "dvids:681947",
+            "url": "https://www.dvidshub.net/video/681947",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 681947). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_08 @11.0, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:0x: ĐỔI LỜI (Nghiên cứu), clip/offset giữ của QA 2; QA 2 đo lại giọng giúp."
+        },
+        {
+          "type": "table",
+          "narration": "To spend less time in port, Ohio-class boats have three large logistics hatches. Sailors move supply pallets, spare modules, and machinery parts through them fast.",
+          "data": {
+            "title": "THREE BIG HATCHES",
+            "columns": [
+              "",
+              "WHAT THE NAVY SAYS"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Hatches",
+                  "three, large-diameter"
+                ],
+                "cue": "hatches"
+              },
+              {
+                "cells": [
+                  "Through them",
+                  "supply pallets, spare modules"
+                ],
+                "cue": "pallets"
+              },
+              {
+                "cells": [
+                  "Also",
+                  "machinery parts"
+                ],
+                "cue": "machinery"
+              },
+              {
+                "cells": [
+                  "Goal",
+                  "less time in port"
+                ],
+                "cue": "fast"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Navy fact file, SSBN (2025)",
+            "kicker": "OHIO-CLASS SUBMARINES",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_14.mp4",
+          "clip_offset": 8.4,
+          "label": "USS Wyoming (SSBN 742), April 2017 · DVIDS 530504",
+          "narration": "The crew: 15 officers, 144 enlisted.",
+          "source": {
+            "id": "dvids:530504",
+            "url": "https://www.dvidshub.net/video/530504",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530504). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_14 @8.4, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:0x: ĐỔI LỜI (Nghiên cứu), clip/offset giữ của QA 2; QA 2 đo lại giọng giúp. | Biên kịch 25/12 07:5x: 'Its crew' → 'The crew' (Nghiên cứu); nguồn câu: Navy fact file SSBN (lớp Ohio), dòng 'Crew: 15 Officers, 144 Enlisted'."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_09.mp4",
+          "clip_offset": 8.8,
+          "label": "USS Maine (SSBN 741), Aug. 2020 · DVIDS 765150",
+          "narration": "It runs 15-plus years between overhauls.",
+          "source": {
+            "id": "dvids:765150",
+            "url": "https://www.dvidshub.net/video/765150",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 765150). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_09 @8.8, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_02.mp4",
+          "clip_offset": 3.0,
+          "label": "USS Colorado (SSN 788) in dry dock, Pearl Harbor, Sept. 2025 · DVIDS 1001845",
+          "narration": "What keeps it down so long? Nuclear power.",
+          "source": {
+            "id": "dvids:1001845",
+            "url": "https://www.dvidshub.net/video/1001845",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 1001845). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 trưa đổi sang fc27_02 @3.0 để hết lặp hình; đã xem khung và dò điểm cắt."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_03.mp4",
+          "clip_offset": 8.3,
+          "label": "USS Maine (SSBN 741), Aug. 2020 · DVIDS 765150",
+          "narration": "One reactor, one shaft.",
+          "source": {
+            "id": "dvids:765150",
+            "url": "https://www.dvidshub.net/video/765150",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 765150). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_03 @8.3, đã xem khung ngang và đo giọng. Là khoang máy phụ, không phải lò phản ứng: lời không nói 'đây là lò'."
+        },
+        {
+          "type": "layers",
+          "narration": "The Navy says nuclear power gives its submarines speed, endurance, mobility, stealth, and payload.",
+          "data": {
+            "title": "WHAT NUCLEAR POWER BUYS",
+            "kicker": "U.S. NAVY FACT FILE",
+            "center": "REACTOR",
+            "layers": [
+              {
+                "name": "PAYLOAD",
+                "range": ""
+              },
+              {
+                "name": "STEALTH",
+                "range": ""
+              },
+              {
+                "name": "MOBILITY",
+                "range": ""
+              },
+              {
+                "name": "ENDURANCE",
+                "range": ""
+              },
+              {
+                "name": "SPEED",
+                "range": ""
+              }
+            ],
+            "on": "all",
+            "source": "U.S. Navy fact file, Attack Submarines (2025)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_03.mp4",
+          "clip_offset": 0.2,
+          "label": "USS Maine (SSBN 741), Aug. 2020 · DVIDS 765150",
+          "narration": "Inside, it's a sealed world of pipes, valves, and gauges.",
+          "source": {
+            "id": "dvids:765150",
+            "url": "https://www.dvidshub.net/video/765150",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 765150). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_03 @0.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_12.mp4",
+          "clip_offset": 15.1,
+          "label": "USS Pennsylvania (SSBN 735) off Hawaii, June 2015 · DVIDS 414981",
+          "narration": "Then the hider does what it does best: it disappears.",
+          "source": {
+            "id": "dvids:414981",
+            "url": "https://www.dvidshub.net/video/414981",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 414981). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_12 @15.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "But not every Navy sub hides for the same reason: missile subs are built to stay hidden; attack subs, to seek out and destroy enemy subs and ships.",
+          "data": {
+            "title": "TWO JOBS UNDER THE SEA",
+            "kicker": "U.S. NAVY SUBMARINES",
+            "source": "U.S. Navy fact file, SSBN (2025); U.S. Navy fact file, Attack Submarines (2025)",
+            "nodes": [
+              {
+                "id": "b",
+                "kind": "sub",
+                "label": "Missile sub",
+                "x": 30,
+                "y": 60,
+                "sub": "SSBN: stay hidden",
+                "size": 170,
+                "pos": "down",
+                "cue": "missile"
+              },
+              {
+                "id": "a",
+                "kind": "sub",
+                "label": "Attack sub",
+                "x": 70,
+                "y": 60,
+                "sub": "SSN: seek and destroy",
+                "size": 170,
+                "pos": "down",
+                "cue": "attack"
+              }
+            ],
+            "paths": [],
+            "note": "Illustrative, not to scale",
+            "ground": 40,
+            "ground_label": "Sea surface"
+          },
+          "note": "Biên kịch 25/12 07:5x: bỏ câu tuyệt đối 'two kinds of hiders' (còn SSGN) theo Nghiên cứu; đồ họa, không đổi clip."
+        }
+      ]
+    },
+    {
+      "title": "Eyes without a periscope",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_04.mp4",
+          "clip_offset": 4.6,
+          "label": "USS New Jersey (SSN 796) under way, Oct. 2024 · DVIDS 945055",
+          "narration": "But even a hider needs to look around.",
+          "source": {
+            "id": "dvids:945055",
+            "url": "https://www.dvidshub.net/video/945055",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 945055). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_04 @4.6, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "On Virginia-class subs, traditional periscopes were replaced by two photonics masts: digital cameras, visible and infrared, on telescoping arms.",
+          "data": {
+            "title": "NO MORE PERISCOPE",
+            "columns": [
+              "",
+              "VIRGINIA CLASS"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Periscopes",
+                  "replaced"
+                ],
+                "cue": "periscopes"
+              },
+              {
+                "cells": [
+                  "Instead",
+                  "two photonics masts"
+                ],
+                "cue": "photonics"
+              },
+              {
+                "cells": [
+                  "On top",
+                  "visible and infrared cameras"
+                ],
+                "cue": "visible"
+              },
+              {
+                "cells": [
+                  "Arms",
+                  "telescoping"
+                ],
+                "cue": "telescoping"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Navy fact file, Attack Submarines (2025)",
+            "kicker": "U.S. NAVY FACT FILE",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_10.mp4",
+          "clip_offset": 11.7,
+          "label": "USS New Jersey (SSN 796) under way, Oct. 2024 · DVIDS 945055",
+          "narration": "Without periscope tubes, the control room moved down one deck, with more room.",
+          "source": {
+            "id": "dvids:945055",
+            "url": "https://www.dvidshub.net/video/945055",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 945055). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_10 @11.7, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Hiding under the ice",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_11.mp4",
+          "clip_offset": 2.6,
+          "label": "USS Connecticut (SSN 22) surfaces in the Arctic, ICEX, March 2018 · DVIDS 591538",
+          "narration": "Some waters are much harder to search than others, like the Arctic.",
+          "source": {
+            "id": "dvids:591538",
+            "url": "https://www.dvidshub.net/video/591538",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 591538). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_11 @2.6, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_11.mp4",
+          "clip_offset": 7.4,
+          "label": "USS Connecticut (SSN 22) surfaces in the Arctic, ICEX, March 2018 · DVIDS 591538",
+          "narration": "March 2018: USS Connecticut breaks through the Arctic ice.",
+          "source": {
+            "id": "dvids:591538",
+            "url": "https://www.dvidshub.net/video/591538",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 591538). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_11 @7.4, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_05.mp4",
+          "clip_offset": 5.5,
+          "label": "USS Hartford (SSN 768) surfaces in the Arctic, ICEX, March 2018 · DVIDS 591544",
+          "narration": "USS Hartford surfaced too, north of Alaska, for Ice Exercise 2018.",
+          "source": {
+            "id": "dvids:591544",
+            "url": "https://www.dvidshub.net/video/591544",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 591544). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_05 @5.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "A temporary camp on a drifting ice floe, about 150 miles off Alaska's north coast, supported the exercise.",
+          "data": {
+            "title": "ICE CAMP, 2018",
+            "kicker": "ICEX 2018 · NORTH OF ALASKA",
+            "source": "U.S. Navy, ICEX 2018 release (March 2018)",
+            "nodes": [
+              {
+                "id": "d",
+                "kind": "base",
+                "label": "North Slope",
+                "x": 18,
+                "y": 66,
+                "sub": "Alaska",
+                "size": 90,
+                "pos": "down",
+                "cue": "coast"
+              },
+              {
+                "id": "c",
+                "kind": "station",
+                "label": "Ice camp",
+                "x": 66,
+                "y": 34,
+                "sub": "on drifting ice",
+                "size": 96,
+                "pos": "down",
+                "cue": "camp"
+              },
+              {
+                "id": "s",
+                "kind": "sub",
+                "label": "Submarines",
+                "x": 82,
+                "y": 74,
+                "sub": "under the ice",
+                "size": 90,
+                "pos": "down",
+                "cue": "supported"
+              }
+            ],
+            "paths": [
+              {
+                "from": "d",
+                "to": "c",
+                "shape": "arc",
+                "label": "about 150 miles",
+                "cue": "150",
+                "dash": true,
+                "lift": 12
+              },
+              {
+                "from": "c",
+                "to": "s",
+                "shape": "straight",
+                "dash": true
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "The Navy said the Arctic's underwater sound environment is unique, made harder by a contoured, reflective ice canopy overhead.",
+          "data": {
+            "title": "WHY THE ARCTIC IS HARD",
+            "columns": [
+              "",
+              "WHAT THE NAVY SAID"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Sound",
+                  "a unique acoustic environment"
+                ],
+                "cue": "sound"
+              },
+              {
+                "cells": [
+                  "Overhead",
+                  "a contoured, reflective ice canopy"
+                ],
+                "cue": "contoured"
+              },
+              {
+                "cells": [
+                  "Below",
+                  "operating, talking, navigating all change"
+                ],
+                "cue": "overhead"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Navy, ICEX 2018 release (March 2018)",
+            "kicker": "ICEX 2018",
+            "widths": [
+              0.8,
+              1.7
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_20.mp4",
+          "clip_offset": 0.3,
+          "label": "USS Indiana (SSN 789) control room, July 2018 (not in the Arctic) · DVIDS 627423",
+          "narration": "Operating in the ice changes how subs operate, communicate, and navigate, a Navy admiral said.",
+          "source": {
+            "id": "dvids:627423",
+            "url": "https://www.dvidshub.net/video/627423",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 627423). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 trưa đổi sang fc27_20 @0.3 để hết lặp hình; đã xem khung và dò điểm cắt."
+        },
+        {
+          "type": "timeline",
+          "narration": "A submarine first went under Arctic ice in 1947. Nautilus crossed beneath the pack ice in 1958. Skate made the first Arctic surfacing in 1959.",
+          "data": {
+            "title": "UNDER THE ICE",
+            "kicker": "ARCTIC FIRSTS",
+            "items": [
+              {
+                "when": "1947",
+                "text": "first under-ice transit of a floe"
+              },
+              {
+                "when": "1958",
+                "text": "Nautilus crosses under the pack ice"
+              },
+              {
+                "when": "MAR 1959",
+                "text": "Skate: first Arctic surfacing"
+              },
+              {
+                "when": "2018",
+                "text": "Hartford, Connecticut surface"
+              }
+            ],
+            "focus": 3,
+            "reveal": "all",
+            "source": "U.S. Navy, ICEX 2018 release (March 2018)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Enter the hunter",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_09.mp4",
+          "clip_offset": 3.3,
+          "label": "P-8A launch, Patrol Squadron 40, NAS Sigonella, Italy, Oct. 2025 · DVIDS 985606",
+          "narration": "Now, the hunter.",
+          "source": {
+            "id": "dvids:985606",
+            "url": "https://www.dvidshub.net/video/985606",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_09 @3.3, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "The P-8A Poseidon is built on a Boeing 737-800 airframe, with 737-900 wings, plus a weapons bay and pylons.",
+          "data": {
+            "title": "A JET BUILT FROM A 737",
+            "columns": [
+              "",
+              "P-8A POSEIDON"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Airframe",
+                  "Boeing 737-800"
+                ],
+                "cue": "airframe"
+              },
+              {
+                "cells": [
+                  "Wings",
+                  "from the 737-900"
+                ],
+                "cue": "wings"
+              },
+              {
+                "cells": [
+                  "Added",
+                  "weapons bay and pylons"
+                ],
+                "cue": "weapons"
+              },
+              {
+                "cells": [
+                  "Engines",
+                  "2 × 27,300 lb of thrust"
+                ],
+                "cue": "pylons"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Navy fact file, P-8A (2021)",
+            "kicker": "U.S. NAVY FACT FILE",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_02.mp4",
+          "clip_offset": 0.1,
+          "label": "P-8A crew training, Patrol Squadron 46, May 2025 · DVIDS 962846",
+          "narration": "It's built on a commercial assembly line.",
+          "source": {
+            "id": "dvids:962846",
+            "url": "https://www.dvidshub.net/video/962846",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_02 @0.1, đã xem khung ngang và đo giọng. | Biên kịch 25/12 07:0x: ĐỔI LỜI (Nghiên cứu), clip/offset giữ của QA 2; QA 2 đo lại giọng giúp."
+        },
+        {
+          "type": "flight",
+          "narration": "It can dash to a search area at up to 490 knots, so it has more time to search once it's there.",
+          "data": {
+            "title": "GETTING THERE FAST",
+            "kicker": "P-8A DASH SPEED",
+            "source": "All Hands, U.S. Navy (May 2014)",
+            "nodes": [
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Air station",
+                "x": 14,
+                "y": 66,
+                "size": 90,
+                "pos": "down",
+                "cue": "dash"
+              },
+              {
+                "id": "a",
+                "kind": "aircraft",
+                "label": "P-8A",
+                "x": 48,
+                "y": 28,
+                "size": 100,
+                "pos": "down",
+                "cue": "search area"
+              },
+              {
+                "id": "t",
+                "kind": "target",
+                "label": "Search area",
+                "x": 84,
+                "y": 66,
+                "size": 90,
+                "pos": "down",
+                "cue": "more time"
+              }
+            ],
+            "paths": [
+              {
+                "from": "b",
+                "to": "a",
+                "shape": "arc",
+                "lift": 8
+              },
+              {
+                "from": "a",
+                "to": "t",
+                "shape": "arc",
+                "label": "up to 490 knots",
+                "cue": "490",
+                "lift": 8
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_07.mp4",
+          "clip_offset": 2.2,
+          "label": "P-8A, Patrol Squadron 40, NAS Whidbey Island, Wash., July 2026 · DVIDS 1014988",
+          "narration": "Then the real work starts.",
+          "source": {
+            "id": "dvids:1014988",
+            "url": "https://www.dvidshub.net/video/1014988",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_07 @2.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "The crew lays patterns of sonobuoys, listens for the sounds of a submarine, then closes in to track it.",
+          "data": {
+            "title": "A SONOBUOY PATTERN",
+            "kicker": "HOW THE SEARCH WORKS",
+            "source": "All Hands, U.S. Navy (May 2014)",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "aircraft",
+                "label": "P-8A",
+                "x": 50,
+                "y": 16,
+                "size": 90,
+                "pos": "down",
+                "cue": "lays"
+              },
+              {
+                "id": "b1",
+                "kind": "station",
+                "label": "Buoy",
+                "x": 22,
+                "y": 50,
+                "size": 64,
+                "pos": "down",
+                "cue": "patterns"
+              },
+              {
+                "id": "b2",
+                "kind": "station",
+                "label": "Buoy",
+                "x": 50,
+                "y": 50,
+                "size": 64,
+                "pos": "down",
+                "cue": "patterns"
+              },
+              {
+                "id": "b3",
+                "kind": "station",
+                "label": "Buoy",
+                "x": 78,
+                "y": 50,
+                "size": 64,
+                "pos": "down",
+                "cue": "patterns"
+              },
+              {
+                "id": "s",
+                "kind": "sub",
+                "label": "Submarine",
+                "x": 64,
+                "y": 80,
+                "size": 90,
+                "pos": "down",
+                "cue": "listens"
+              }
+            ],
+            "paths": [
+              {
+                "from": "s",
+                "to": "b3",
+                "shape": "arc",
+                "label": "sound",
+                "cue": "listens",
+                "dash": true,
+                "lift": 8
+              },
+              {
+                "from": "a",
+                "to": "s",
+                "shape": "straight",
+                "label": "close in, track",
+                "cue": "track",
+                "dash": true
+              }
+            ],
+            "note": "Illustrative, not to scale",
+            "ground": 42,
+            "ground_label": "Sea surface"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_03.mp4",
+          "clip_offset": 2.3,
+          "label": "Sailors move sonobuoys for P-8s, Kinston, N.C., Aug. 2021 · DVIDS 809931",
+          "narration": "Sailors load sonobuoys first.",
+          "source": {
+            "id": "dvids:809931",
+            "url": "https://www.dvidshub.net/video/809931",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_03 @2.3, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_14.mp4",
+          "clip_offset": 0.1,
+          "label": "P-8A crew training, Patrol Squadron 46, May 2025 · DVIDS 962846",
+          "narration": "Traditional methods, one commander said, done a lot faster.",
+          "source": {
+            "id": "dvids:962846",
+            "url": "https://www.dvidshub.net/video/962846",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_14 @0.1, đã xem khung ngang và đo giọng. Nhãn ghi 'P-8A crew training', không ghi ngoài khơi."
+        }
+      ]
+    },
+    {
+      "title": "A practice hunt",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_08.mp4",
+          "clip_offset": 2.2,
+          "label": "P-8A, Patrol Squadron 46, NAS Sigonella, Italy, Jan. 2024 · DVIDS 910649",
+          "narration": "They practice on real subs.",
+          "source": {
+            "id": "dvids:910649",
+            "url": "https://www.dvidshub.net/video/910649",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_08 @2.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "At the 2014 ASW Fleet Challenge, seven aircrews hunted USS Springfield, a real attack submarine playing the enemy.",
+          "data": {
+            "title": "ASW FLEET CHALLENGE, 2014",
+            "columns": [
+              "",
+              "THE 'RODEO'"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Where",
+                  "NAS Jacksonville, Fla."
+                ],
+                "cue": "2014"
+              },
+              {
+                "cells": [
+                  "Aircrews",
+                  "7: three P-8A, four P-3C"
+                ],
+                "cue": "seven"
+              },
+              {
+                "cells": [
+                  "The target",
+                  "USS Springfield (SSN 761)"
+                ],
+                "cue": "Springfield"
+              },
+              {
+                "cells": [
+                  "Its role",
+                  "playing the enemy"
+                ],
+                "cue": "enemy"
+              }
+            ],
+            "reveal": "cue",
+            "source": "All Hands, U.S. Navy (May 2014)",
+            "kicker": "ANTI-SUBMARINE WARFARE",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_01.mp4",
+          "clip_offset": 7.8,
+          "label": "USS Missouri (SSN 780) at sea, May 2018 · DVIDS 603906",
+          "narration": "Organizers had the sub act the way real submarines behave on deployment.",
+          "source": {
+            "id": "dvids:603906",
+            "url": "https://www.dvidshub.net/video/603906",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 603906). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_01 @7.8, đã xem khung ngang và đo giọng. Hình không phải USS Springfield: nhãn ghi đúng Missouri 2018."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_01.mp4",
+          "clip_offset": 15.6,
+          "label": "USS Missouri (SSN 780) at sea, May 2018 · DVIDS 603906",
+          "narration": "'The submarine never does what you think it will,' a British crewman said.",
+          "source": {
+            "id": "dvids:603906",
+            "url": "https://www.dvidshub.net/video/603906",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 603906). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_01 @15.6, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c8/w34c8_04.mp4",
+          "clip_offset": 0.1,
+          "label": "P-8A launch, Patrol Squadron 40, NAS Sigonella, Italy, Oct. 2025 · DVIDS 985606",
+          "narration": "And the British crew won.",
+          "source": {
+            "id": "dvids:985606",
+            "url": "https://www.dvidshub.net/video/985606",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi w34c8_04 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "The winner: a British crew flying a P-8A with Patrol Squadron 30. P-8s took two of the top three spots.",
+          "data": {
+            "title": "WHO WON",
+            "columns": [
+              "PLACE",
+              "SQUADRON",
+              "AIRCRAFT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1st",
+                  "VP-30, British crew",
+                  "P-8A"
+                ],
+                "hl": true,
+                "cue": "winner"
+              },
+              {
+                "cells": [
+                  "2nd",
+                  "VP-4",
+                  "P-3C"
+                ],
+                "cue": "two"
+              },
+              {
+                "cells": [
+                  "3rd",
+                  "VP-5",
+                  "P-8A"
+                ],
+                "cue": "top three"
+              }
+            ],
+            "reveal": "cue",
+            "source": "All Hands, U.S. Navy (May 2014)",
+            "kicker": "ASW FLEET CHALLENGE 2014",
+            "widths": [
+              0.7,
+              1.5,
+              0.9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "So who has the edge?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_13.mp4",
+          "clip_offset": 12.7,
+          "label": "USS Wyoming (SSBN 742), April 2017 · DVIDS 530504",
+          "narration": "So, hider or hunter: who has the edge?",
+          "source": {
+            "id": "dvids:530504",
+            "url": "https://www.dvidshub.net/video/530504",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530504). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_13 @12.7, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "In speed, it's no contest: up to 490 knots for the jet, 25-plus for an attack submarine.",
+          "data": {
+            "title": "SPEED: HUNTER VS. HIDER",
+            "metric": "Listed top speed",
+            "unit": "knots",
+            "items": [
+              {
+                "name": "P-8A (dash)",
+                "value": 490,
+                "label": "up to 490 knots"
+              },
+              {
+                "name": "Attack sub",
+                "value": 25,
+                "label": "25+ knots",
+                "note": "Virginia class"
+              }
+            ],
+            "source": "All Hands, U.S. Navy (May 2014); U.S. Navy fact file, Attack Submarines (2025)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_06.mp4",
+          "clip_offset": 7.5,
+          "label": "USS Pennsylvania (SSBN 735) off Hawaii, June 2015 · DVIDS 414981",
+          "narration": "But the sub picks where to hide.",
+          "source": {
+            "id": "dvids:414981",
+            "url": "https://www.dvidshub.net/video/414981",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 414981). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_06 @7.7, đã xem khung ngang và đo giọng. | QA 2 25/12 08:4x: @7.7 → @7.5, dừng trước điểm cắt cảnh."
+        },
+        {
+          "type": "table",
+          "narration": "The hunter is faster, and searches with patterns of sonobuoys. The hider is built for stealth.",
+          "data": {
+            "title": "HIDE OR HUNT",
+            "columns": [
+              "",
+              "THE HIDER",
+              "THE HUNTER"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Built for",
+                  "stealth",
+                  "finding submarines"
+                ],
+                "cue": "hunter"
+              },
+              {
+                "cells": [
+                  "Speed",
+                  "25+ knots",
+                  "up to 490 knots"
+                ],
+                "cue": "faster"
+              },
+              {
+                "cells": [
+                  "Method",
+                  "stay out of sight",
+                  "sonobuoy patterns"
+                ],
+                "cue": "patterns"
+              },
+              {
+                "cells": [
+                  "Edge",
+                  "picks where to hide",
+                  "gets there fast"
+                ],
+                "cue": "stealth"
+              }
+            ],
+            "reveal": "cue",
+            "source": "U.S. Navy fact file, SSBN (2025); U.S. Navy fact file, Attack Submarines (2025); All Hands, U.S. Navy (May 2014)",
+            "widths": [
+              0.8,
+              1.2,
+              1.3
+            ]
+          },
+          "note": "Biên kịch 25/12 07:5x: bỏ ', and picks where to hide' để không lặp cảnh 7.3 (Nghiên cứu); cue hàng 4 đổi 'picks' → 'stealth'."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c27/fc27_14.mp4",
+          "clip_offset": 13.3,
+          "label": "USS Wyoming (SSBN 742), April 2017 · DVIDS 530504",
+          "narration": "Two crews, two jobs: one to vanish, one to find.",
+          "source": {
+            "id": "dvids:530504",
+            "url": "https://www.dvidshub.net/video/530504",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530504). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc27_14 @13.3, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "stat",
+          "narration": "If you had to pick a side, which would it be? Tell us in the comments: HIDE, or HUNT.",
+          "data": {
+            "kicker": "SUBMARINE VS. SUB HUNTER",
+            "big": "HIDE OR HUNT?",
+            "label": "Pick a side in the comments",
+            "rows": [
+              {
+                "value": "HIDE",
+                "label": "The submarine: built for stealth, 25+ knots"
+              },
+              {
+                "value": "HUNT",
+                "label": "The P-8A: up to 490 knots, with sonobuoys"
+              }
+            ],
+            "source": "All Hands, U.S. Navy (May 2014); U.S. Navy fact file, Attack Submarines (2025)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:414981",
+      "url": "https://www.dvidshub.net/video/414981",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 414981). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:985606",
+      "url": "https://www.dvidshub.net/video/985606",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:945055",
+      "url": "https://www.dvidshub.net/video/945055",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 945055). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:530504",
+      "url": "https://www.dvidshub.net/video/530504",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 530504). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:681947",
+      "url": "https://www.dvidshub.net/video/681947",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 681947). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:765150",
+      "url": "https://www.dvidshub.net/video/765150",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 765150). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1001845",
+      "url": "https://www.dvidshub.net/video/1001845",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 1001845). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:591538",
+      "url": "https://www.dvidshub.net/video/591538",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 591538). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:591544",
+      "url": "https://www.dvidshub.net/video/591544",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 591544). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:627423",
+      "url": "https://www.dvidshub.net/video/627423",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 627423). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:962846",
+      "url": "https://www.dvidshub.net/video/962846",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1014988",
+      "url": "https://www.dvidshub.net/video/1014988",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:809931",
+      "url": "https://www.dvidshub.net/video/809931",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:910649",
+      "url": "https://www.dvidshub.net/video/910649",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:603906",
+      "url": "https://www.dvidshub.net/video/603906",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 603906). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "U.S. Navy fact file, Attack Submarines (2025); U.S. Navy fact file, P-8A (2021)",
+    "U.S. Navy fact file, SSBN (2025)",
+    "U.S. Navy fact file, Attack Submarines (2025)",
+    "U.S. Navy fact file, SSBN (2025); U.S. Navy fact file, Attack Submarines (2025)",
+    "U.S. Navy, ICEX 2018 release (March 2018)",
+    "U.S. Navy fact file, P-8A (2021)",
+    "All Hands, U.S. Navy (May 2014)",
+    "All Hands, U.S. Navy (May 2014); U.S. Navy fact file, Attack Submarines (2025)",
+    "U.S. Navy fact file, SSBN (2025); U.S. Navy fact file, Attack Submarines (2025); All Hands, U.S. Navy (May 2014)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "U.S. NAVY",
+    "line1": "HIDE",
+    "line2": "OR HUNT?",
+    "badge": "",
+    "note": "Thumbnail 25/12: nền = khung fc27_06 giây 15,5 (DVIDS 414981, tháp USS Pennsylvania SSBN 735 phun bụi nước, Hawaii 2015), dáng tàu ngầm rõ ở cỡ điện thoại; xét 260 khung của 20 clip. Khác bìa Short tàu ngầm (USS Missouri nhìn từ trên) và bìa Short P-8A (chính diện). Không dùng khung phá băng fc27_11 vì quá cận, nhìn nhỏ không ra tàu ngầm. Chữ giữ nguyên của Biên kịch.",
+    "bg_image": "assets/long_thumbs/long_c06_hide_or_hunt_bg.jpg"
+  },
+  "sample": false,
+  "description": "Who has the edge under the sea: a submarine built to disappear, or a jet built to find it?\n\nKey facts\n- The hider: the Navy says its ballistic missile submarines are \"designed specifically for stealth\" and calls them an \"undetectable launch platform.\" Built for extended deterrent patrols, Ohio-class boats have three large-diameter logistics hatches to speed up resupply and maintenance; crew: 15 officers, 144 enlisted. Ohio-class boats can operate 15 or more years between major overhauls (U.S. Navy fact file, SSBN, 2025). Attack submarines are designed to seek and destroy enemy submarines and surface ships (fact file, Attack Submarines).\n- Nuclear power: the Navy says nuclear power gives its submarines speed, endurance, mobility, stealth and payload. Both classes: one reactor, one shaft. Virginia-class speed: 25+ knots (fact files, 2025).\n- No periscope: on Virginia-class submarines, traditional periscopes were replaced by two photonics masts with visible and infrared digital cameras on telescoping arms. The control room moved down one deck, with more room (same fact file).\n- Under the ice: on March 10, 2018, USS Hartford (SSN 768) and USS Connecticut (SSN 22) both surfaced in the Arctic north of Alaska during Ice Exercise (ICEX) 2018. The Navy said the Arctic's unique acoustic environment is compounded by a contoured, reflective ice canopy; Rear Adm. James Pitts said the ice alters how submarines operate, communicate and navigate. A temporary camp on a drifting ice floe about 150 miles off Alaska's northern coast supported the exercise. Firsts: on Aug. 1, 1947, USS Boarfish made the first under-ice transit of an ice floe, in the Chukchi Sea; in 1958, USS Nautilus made the first crossing of the Arctic Ocean beneath the pack ice; the first Arctic surfacing was done by USS Skate in March 1959 (U.S. Navy, March 2018).\n- The hunter: the P-8A Poseidon uses a Boeing 737-800 airframe, 737-900 wings, a weapons bay and pylons, and two CFM56-7B engines of 27,300 lb thrust each; it is built on a commercial assembly line, with military modifications added after final assembly (U.S. Navy fact file, P-8A, 2021). It can reach a search area at dash speeds up to 490 knots, giving it more time on station; crews lay patterns of sonobuoys, listen for the sounds of submarines, then close in and track (All Hands, May 2014).\n- A practice hunt: at the 2014 ASW Fleet Challenge at NAS Jacksonville, Fla., seven aircrews (three P-8A, four P-3C) flew against USS Springfield (SSN 761), acting as the opposing force. An allied crew of Royal Air Force instructors flying a P-8A with Patrol Squadron 30 won; P-8A crews took two of the top three places. A British aircrewman: the submarine never does what you think it will (All Hands, 2014).\n\nHide or hunt? Comment HIDE or HUNT.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Navy fact file, Fleet Ballistic Missile Submarines - SSBN: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169580/fleet-ballistic-missile-submarines-ssbn/\n- U.S. Navy fact file, Attack Submarines - SSN: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169558/attack-submarines-ssn/\n- U.S. Navy, \"Submarines USS Hartford, USS Connecticut Surface Together in the Arctic Circle\" (2018): https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/2247502/submarines-uss-hartford-uss-connecticut-surface-together-in-the-arctic-circle/\n- U.S. Navy fact file, P-8A Poseidon: https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166300/p-8a-poseidon-multi-mission-maritime-aircraft-mma/\n- All Hands, \"The Navy's Newest Anti-submarine Warfare Asset\" (2014): https://allhands.navy.mil/Stories/Display-Story/Article/1839702/the-navys-newest-anti-submarine-warfare-asset/\n\nFootage: U.S. Navy via DVIDS (public domain; use does not imply DoD endorsement). Submarine scenes: USS Pennsylvania (2015), USS Wyoming (2017), USS Rhode Island (2019), USS Maine (2020), USS Missouri (2018), USS New Jersey (2024), USS Colorado (2025), USS Indiana (2018), and USS Hartford and USS Connecticut at ICEX 2018. P-8A scenes: Patrol Squadrons 40 and 46 (2024-2026) and a sonobuoy transfer at Kinston, N.C. (2021). The Fleet Challenge scenes do not show USS Springfield. Diagrams are not to scale.\n\nSources & credits:\n- DVIDS video (www.dvidshub.net/video/<number>): dvids:414981, dvids:985606, dvids:945055, dvids:530504, dvids:681947, dvids:765150, dvids:1001845, dvids:591538, dvids:591544, dvids:627423, dvids:962846, dvids:1014988, dvids:809931, dvids:910649, dvids:603906\n- Data: U.S. Navy, ICEX 2018 release (March 2018)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
