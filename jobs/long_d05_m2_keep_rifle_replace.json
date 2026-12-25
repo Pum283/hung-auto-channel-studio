@@ -1117,7 +1117,7 @@
                   "M4",
                   "the old carbine"
                 ],
-                "cue": "old"
+                "cue": "range"
               },
               {
                 "cells": [
@@ -1211,7 +1211,7 @@
         {
           "type": "clip",
           "source_clip": "assets/wave31/pool_w31_d1/w31d1_01.mp4",
-          "clip_offset": 4.87,
+          "clip_offset": 4.82,
           "label": "5th Squadron, 4th Cavalry Regiment, M2 qualification, Estonia, Dec. 2026 · DVIDS 1033214",
           "narration": "Old isn't the problem. A design that still works gets upgraded.",
           "source": {
@@ -1220,7 +1220,7 @@
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
           },
-          "note": "ĐÃ CÓ: QA 2 26/12 đổi sang w31d1_01 @4.87, mỗi cú quay chỉ dùng một lần trong bài."
+          "note": "ĐÃ CÓ: QA 2 26/12 đổi sang w31d1_01 @4.82, mỗi cú quay chỉ dùng một lần trong bài."
         },
         {
           "type": "stat",
