@@ -335,8 +335,8 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/wave31/pool_w31_d1/w31d1_12.mp4",
-          "clip_offset": 0.1,
+          "source_clip": "assets/wave31/pool_w31_d1/w31d1_05.mp4",
+          "clip_offset": 6.6,
           "label": "U.S. Marines, M2A1 live fire, Sept. 2025 (Marine Corps, not Army) · DVIDS 992450",
           "narration": "The Marines added a flash suppressor.",
           "source": {
@@ -345,7 +345,7 @@
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
           },
-          "note": "ĐÃ CÓ: QA 2 26/12 đổi sang w31d1_12 @0.1 để hết lặp cảnh quay (QA 1 rớt bản 500d8868); đã xem khung."
+          "note": "ĐÃ CÓ: QA 2 26/12 đổi sang w31d1_05 @6.8 (QA 1 rớt bản 0b3b7be2); đã xem khung."
         },
         {
           "type": "compare",
@@ -857,8 +857,8 @@
       "scenes": [
         {
           "type": "clip",
-          "source_clip": "assets/wave30/pool_w30_d2/w30d2_11.mp4",
-          "clip_offset": 6.08,
+          "source_clip": "assets/wave30/pool_w30_d2/w30d2_15.mp4",
+          "clip_offset": 0.0,
           "label": "6.8x51mm terminal ballistics video, with the Army Marksmanship Unit, Feb. 2026 · DVIDS 1004640",
           "narration": "But there was a trade-off.",
           "source": {
@@ -867,7 +867,7 @@
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
           },
-          "note": "ĐÃ CÓ: QA 2 25/12 ghi w30d2_11 @6.08, đã xem khung ngang và đo giọng."
+          "note": "ĐÃ CÓ: QA 2 26/12 đổi sang w30d2_15 @0.0 (QA 1 rớt bản 0b3b7be2); đã xem khung."
         },
         {
           "type": "quote",
