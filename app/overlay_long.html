@@ -334,6 +334,11 @@ function mapLit(d) {            // điểm / khu đang sáng theo data.on
   return r;
 }
 // đặt nhãn cạnh điểm neo, tránh chồng lên nhau / lên biểu tượng / ra ngoài khung (thử phải, trái, dưới, trên, chéo)
+// hộp chạm vòng tròn [cx, cy, R]: 0 = không chạm; chạm → 5000 + 100 × độ lấn (px) — luôn thua mọi chỗ không chạm
+function circHit(b, c) {
+  const dx = Math.max(b[0] - c[0], 0, c[0] - b[2]), dy = Math.max(b[1] - c[1], 0, c[1] - b[3]), d = Math.hypot(dx, dy);
+  return d >= c[2] ? 0 : 5000 + 100 * (c[2] - d);
+}
 function placeLabels(items, obstacles, bounds) {
   const placed = obstacles.slice();
   const ov = (a, b) => Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
@@ -349,12 +354,15 @@ function placeLabels(items, obstacles, bounds) {
     const forced = it.pos && cand(1)[it.pos];
     const order = forced ? [it.pos].concat(ALL.filter(o => o !== it.pos)) : ALL;
     let best = null;
-    search: for (const m of forced ? [1, 1.8] : [1, 1.8, 2.8]) {
+    // nhãn khu (it.avoid): chồng / sát < 6 px nhãn hay ô số khác phạt nặng (× 20) — thà xa thêm một chút theo hướng wave chọn,
+    // còn hơn chạm ô số hay dính nhãn khu bên cạnh (a06 «Phòng điều khiển» / «7 thùng», «Khu Đông» / «Khu trung tâm»)
+    const av = it.avoid || [], pad = av.length ? 6 : 0, wOv = av.length ? 20 : 1;
+    search: for (const m of av.length ? [1, 1.3, 1.6, 2, 2.5] : forced ? [1, 1.8] : [1, 1.8, 2.8]) {
       const C = cand(it.gap * m);
       for (const o of order) {
-        const [x, y] = C[o], box = [x, y, x + w, y + h];
-        const sc = placed.reduce((a, b) => a + ov(box, b), 0) + 4 * outside(box) + (m - 1) * 40 +
-                   (forced && o !== it.pos ? 60 : 0);
+        const [x, y] = C[o], box = [x, y, x + w, y + h], pb = [x - pad, y - pad, x + w + pad, y + h + pad];
+        const sc = wOv * placed.reduce((a, b) => a + ov(pb, b), 0) + 4 * outside(box) + (m - 1) * 40 +
+                   (forced && o !== it.pos ? 60 : 0) + av.reduce((a, c) => a + circHit(box, c), 0);
         if (!best || sc < best.sc) best = {sc, box};
         if (sc === 0 || (m > 1 && sc <= (m - 1) * 40)) break search;
       }
@@ -1174,9 +1182,9 @@ function fitChip(s) {
 function chipRoom(el) {      // el còn phải xuống bao nhiêu px để mực cách đáy nhãn chương ≥ 8 px (âm = dư chỗ; không chồng ngang: −1e9)
   const chip = $('#chip');
   if (!el || !chip || chip.style.display === 'none' || !chip.textContent.trim() || !el.textContent.trim()) return -1e9;
-  const c = chip.getBoundingClientRect(), b = inkBox(el), g = glyphTop(el);
-  if (!b || g == null || b.right <= c.left || b.left >= c.right) return -1e9;
-  return c.bottom + CHIP_GAP - g;
+  const c = chip.getBoundingClientRect(), t = inkTopIn(el, c.left - CHIP_COL, c.right + CHIP_COL);
+  if (!t) return -1e9;
+  return c.bottom + CHIP_GAP - t.eff;
 }
 function footCompare(s) {    // khối thanh + số mốc thước xuống quá mực nguồn − 12 px: đẩy cả khối (tiêu đề, đơn vị, thanh) lên, tới dưới
   // nhãn chương (y 120); còn thiếu thì thu khối thanh cùng tỉ lệ (chiều cao hàng, khoảng cách, chữ, neo mép trên giữa). Không chạm: y như cũ.
@@ -1477,7 +1485,14 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     const items = [];
     LP.forEach((p, k) => { const el = body.querySelector(`.pl[data-l="${k}"]`);
                            if (el) items.push({el, ax: px(p.x), ay: py(p.y), gap: sz(p) / 2 + 9, pos: p.pos}); });
-    zones.forEach((z, k) => items.push({el: body.querySelector(`.zl[data-z="${k}"]`), ax: px(z.x), ay: py(z.y), gap: 13, pos: z.pos}));
+    // nhãn khu nằm DƯỚI dấu: tránh cả vòng sáng khi dấu bật ((sz/2 + 11) × 1,12) + 3 px (a06 Space City: «!» che «Khu Tây»).
+    // Vòng theo bố cục chung LP (cả nhóm cảnh nối liền), nên nhãn không nhảy chỗ giữa các bước.
+    const ring = LP.map(p => [px(p.x), py(p.y), (sz(p) / 2 + 11) * 1.12 + 3]);
+    zones.forEach((z, k) => {
+      const ax = px(z.x), ay = py(z.y);
+      const g = Math.max(13, ...ring.map(c => c[2] + 2 - Math.hypot(c[0] - ax, c[1] - ay)));
+      items.push({el: body.querySelector(`.zl[data-z="${k}"]`), ax, ay, gap: Math.ceil(g), pos: z.pos, avoid: ring});
+    });
     placeLabels(items, obst, bounds);
     // trạng thái sáng / mờ: cảnh này và cảnh trước (khi nối liền)
     const lit = mapLit(d), anyP = lit.p.size > 0;
@@ -1568,13 +1583,62 @@ function drawCaption(s, t) {
 // Đo theo MỰC chữ thật (canvas measureText: tính cả dấu tiếng Việt chồng trên chữ hoa, dấu nặng dưới chân), không theo khung dòng.
 const _cv = document.createElement('canvas').getContext('2d');
 const CHIP_GAP = 8;          // px: mực chữ tiêu đề ↔ đáy nền nhãn chương (#chip) khi chồng ngang (b05 #26 «MÙA», Quản lý 25/12)
-function glyphTop(el) {      // y mực chữ THẬT dòng đầu: hộp Range là hộp font (cao hơn đỉnh chữ hoa ~20 px), dấu Ể/Ỗ cao hơn chữ hoa
+function glyphTop(el) {      // CŨ (khuôn b6d220b4) — ĐẾM HAI LẦN (khung font − mực): chỉ giữ cho khuôn đó ghép khối kiểm (xem inkTopIn)
   const b = inkBox(el); if (!b) return null;
   const cs = getComputedStyle(el), cv = glyphTop.cv || (glyphTop.cv = document.createElement('canvas').getContext('2d'));
   cv.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   const txt = el.textContent.trim(), m = cv.measureText(cs.textTransform === 'uppercase' ? txt.toUpperCase() : txt);
   return b.top + (m.fontBoundingBoxAscent - m.actualBoundingBoxAscent);
 }
+const DK = /[ẤẦẨẪẮẰẲẴẾỀỂỄỐỒỔỖấầẩẫắằẳẵếềểễốồổỗ]/;   // dấu kép trên (mũ / trăng + sắc, huyền, hỏi, ngã): mực cao nhất
+const DK_PAD = 2;            // px lề an toàn cho dòng có dấu kép (font máy kiểm ≠ font cloud ~0,7 px + canvas làm tròn ±1 px)
+const _seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('vi', {granularity: 'grapheme'}) : null;
+const _gp = new Map();       // font|chữ → đỉnh mực từng cột điểm ảnh (px trên đường chân chữ)
+function glyphProf(font, g) {  // vẽ 1 chữ lên canvas ẩn, quét từng cột: đúng cả dấu lệch (sắc / ngã / móc Ơ) như trên khung
+  const k = font + '|' + g; let p = _gp.get(k); if (p) return p;
+  _cv.font = font; const m = _cv.measureText(g);
+  const L = Math.ceil(m.actualBoundingBoxLeft) + 2, W = Math.max(1, L + Math.ceil(m.actualBoundingBoxRight) + 2),
+        A = Math.ceil(m.actualBoundingBoxAscent) + 2, H = Math.max(1, A + Math.ceil(m.actualBoundingBoxDescent) + 2);
+  const cv = glyphProf.cv || (glyphProf.cv = document.createElement('canvas'));
+  cv.width = W; cv.height = H;
+  const x = cv.getContext('2d', {willReadFrequently: true});
+  x.clearRect(0, 0, W, H); x.font = font; x.fillStyle = '#fff'; x.textBaseline = 'alphabetic'; x.fillText(g, L, A);
+  const d = x.getImageData(0, 0, W, H).data, top = new Float32Array(W).fill(NaN);
+  for (let c = 0; c < W; c++) for (let r = 0; r < H; r++) if (d[(r * W + c) * 4 + 3] >= 128) { top[c] = A - r; break; }
+  p = {L, top, fa: m.fontBoundingBoxAscent}; _gp.set(k, p); return p;
+}
+function inkTopIn(el, x0, x1) {  // đỉnh mực THẬT của chữ el trong cột [x0, x1] (từng cột điểm ảnh, như QA đo khung — a02 #13: dấu sắc
+  // «Ớ» cách mép nhãn 24 px thì không tính; #18–21: dấu kép «Ế» ngoài cột nhãn). {top, eff = top − lề dấu kép} — null: không có
+  // mực trong cột. Chỉ phần chữ dưới nhãn mới quan trọng.
+  if (!el) return null;
+  let T = null, E = null;
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  for (let nd = tw.nextNode(); nd; nd = tw.nextNode()) {
+    const txt = nd.nodeValue; if (!txt.trim()) continue;
+    const cs = getComputedStyle(nd.parentElement);
+    if (cs.display === 'none' || cs.visibility === 'hidden') continue;
+    const font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`, up = cs.textTransform === 'uppercase', parts = [];
+    if (_seg) for (const s of _seg.segment(txt)) parts.push([s.index, s.segment]);
+    else { let i = 0; for (const ch of txt) { parts.push([i, ch]); i += ch.length; } }
+    for (const [i, g] of parts) {
+      if (!g.trim()) continue;
+      const rg = document.createRange(); rg.setStart(nd, i); rg.setEnd(nd, i + g.length);
+      const r = [...rg.getClientRects()].find(q => q.width > 0.5 && q.height > 0.5);
+      if (!r || r.right + 20 < x0 || r.left - 20 > x1) continue;
+      const gg = up ? g.toUpperCase() : g, p = glyphProf(font, gg), base = r.top + p.fa, pad = DK.test(gg) ? DK_PAD : 0;
+      // chữ trong trang nằm ở x lẻ (b04 #20 «Ô» 1185,39), canvas vẽ ở x nguyên: lấy thêm 1 cột mỗi bên cho chắc (b04: 7 → ≥ 8 px)
+      const c0 = Math.max(0, Math.floor(x0 - r.left + p.L) - 1), c1 = Math.min(p.top.length - 1, Math.ceil(x1 - r.left + p.L) + 1);
+      for (let c = c0; c <= c1; c++) {
+        const h = p.top[c]; if (h !== h) continue;
+        const y = base - h;
+        if (T == null || y < T) T = y;
+        if (E == null || y - pad < E) E = y - pad;
+      }
+    }
+  }
+  return T == null ? null : {top: T, eff: E};
+}
+const CHIP_COL = 6;          // px: cột nhãn chương nới mỗi bên (dấu sắc / ngã lấn ra ngoài khung chữ)
 const CMP_GAP = 12;          // px: đáy thanh / số mốc thước compare ↔ mực chữ dòng nguồn (b05 4–5 thanh + nguồn 2–3 dòng: chạm)
 const LAY_GAP = 12;          // px: vạch đáy sơ đồ lớp ↔ mực chữ dòng nguồn / câu miễn trừ (b02 cảnh 6 hở ~0 px, Quản lý 25/12)
 function inkBox(el) {
@@ -1696,16 +1760,40 @@ function lcVisible(el, stop) {
   }
   return true;
 }
+function lcZone(s, out) {    // bản đồ: nhãn khu (.zl) chạm đĩa dấu (vòng sáng khi dấu đang sáng) / đè ô số (.pl) = lỗi (a06 25/12)
+  if (s.type !== 'map') return;
+  const L = $('#map'), body = L && $('.body', L); if (!body) return;
+  const TT = `map «${(s.data || {}).title || ''}»`, NMz = el => `«${el.textContent.trim().replace(/\s+/g, ' ').slice(0, 24)}»`;
+  const op = el => { let o = 1; for (let e = el; e && e !== document.body; e = e.parentElement) o *= +getComputedStyle(e).opacity; return o; };
+  const zls = [...body.querySelectorAll(':scope > .zl')].filter(el => lcVisible(el, body) && el.textContent.trim())
+    .map(el => ({el, r: inkBox(el)})).filter(x => x.r);
+  const dots = [...body.querySelectorAll(':scope > .pt')].filter(el => lcVisible(el, body) && op(el) > 0.05).map(el => {
+    const ic = el.querySelector('.ico'), ha = el.querySelector('.halo'), b = (ic || el).getBoundingClientRect();
+    const hb = ha && op(ha) > 0.3 ? ha.getBoundingClientRect() : null;
+    return {cx: (b.left + b.right) / 2, cy: (b.top + b.bottom) / 2, R: Math.max(b.width / 2, hb ? hb.width / 2 : 0)};
+  });
+  const pls = [...body.querySelectorAll(':scope > .pl')].filter(el => lcVisible(el, body) && op(el) > 0.05 && el.textContent.trim());
+  zls.forEach(({el, r}) => {
+    dots.forEach(c => {
+      const dx = Math.max(r.left - c.cx, 0, c.cx - r.right), dy = Math.max(r.top - c.cy, 0, c.cy - r.bottom), d = Math.hypot(dx, dy);
+      if (d < c.R - 0.5) out.push(`${TT}: nhãn khu ${NMz(el)} bị dấu che ${Math.round(c.R - d)} px`);
+    });
+    pls.forEach(p => { const b = p.getBoundingClientRect();
+      const w = Math.min(r.right, b.right) - Math.max(r.left, b.left), h = Math.min(r.bottom, b.bottom) - Math.max(r.top, b.top);
+      if (w > 0.5 && h > 0.5) out.push(`${TT}: nhãn khu ${NMz(el)} đè ô số ${NMz(p)}`); });
+  });
+}
 function lcChip(s, out) {
   const chip = $('#chip'), L = $('#' + s.type);
   if (!L || !chip || !lcVisible(chip, document.body) || !chip.textContent.trim()) return;
   const c = chip.getBoundingClientRect();
   L.querySelectorAll('.title, .gtitle, .gkick, .kicker, .big, .metric').forEach(el => {
     if (!lcVisible(el, L) || !el.textContent.trim()) return;
-    const b = inkBox(el), g = glyphTop(el);
-    if (!b || g == null || b.right <= c.left || b.left >= c.right || b.top > c.bottom + 150) return;
-    if (g - c.bottom < CHIP_GAP - 0.5)
-      out.push(`${s.type}: ${lcNm(el)} cách đáy nhãn chương ${Math.round(g - c.bottom)} px (< ${CHIP_GAP})`);
+    const b = inkBox(el), t = inkTopIn(el, c.left - CHIP_COL, c.right + CHIP_COL);
+    if (!b || !t || b.top > c.bottom + 150) return;
+    const g = t.top, pad = Math.round(t.top - t.eff);
+    if (t.eff - c.bottom < CHIP_GAP - 0.5)
+      out.push(`${s.type}: ${lcNm(el)} cách đáy nhãn chương ${Math.round(g - c.bottom)} px (< ${CHIP_GAP}${pad ? ` + ${pad} lề dấu kép` : ''})`);
   });
 }
 function lcTextRect(el) {               // khung chữ thật (không tính khung div rỗng / đệm)
@@ -1724,6 +1812,7 @@ window.layoutCheck = function () {
   if (lcVisible(dcl, document.body) && dcl.textContent.trim()) zones.push(['câu miễn trừ', dcl.getBoundingClientRect()]);
   if (zones.length === 2 && lcOv(zones[0][1], zones[1][1]) > 0) out.push('câu miễn trừ đè dòng nguồn');
   lcChip(s, out);
+  lcZone(s, out);
   if (LC_TXT[s.type]) { lcText(s, out, zones); return [...new Set(out)].slice(0, 10); }
   if (s.type === 'chapter') {
     const L = $('#chapter'), tr = lcTextRect($('.title', L)), bar = $('.bar', L).getBoundingClientRect();
