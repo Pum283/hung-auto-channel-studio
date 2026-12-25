@@ -1,0 +1,217 @@
+{
+  "id": "mil_c37_hospital_ship_white",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. NAVY • HOSPITAL SHIPS",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF3B30",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave37/posters/mil_c37_hospital_ship_white_bg.jpg",
+    "kicker": "GENEVA CONVENTION II · 1949",
+    "line1": "BY LAW:",
+    "line2": "MUST BE WHITE!",
+    "cta": "ARMED FOR MORE?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Navy Hospital Ships Must Be White",
+  "niche": "military",
+  "description": "Why must Navy hospital ships like USNS Mercy be white? Under the Second Geneva Convention of 1949, all exterior surfaces of a hospital ship shall be white, and one or more dark red crosses, as large as possible, are painted on each side of the hull and on horizontal surfaces, placed for the greatest possible visibility from the sea and from the air (Article 43). Ships that want that protection by night and in reduced visibility must take measures to make their painting and emblems sufficiently apparent.\nIn return, hospital ships whose names and descriptions have been notified may in no circumstances be attacked or captured (Article 22). They may not be used for any military purpose or hamper the movements of combatants (Article 30), and may not possess or use a secret code for their communications (Article 34). Their protection can end only if they are used, outside their humanitarian duties, to commit acts harmful to the enemy, and only after a warning, with a reasonable time limit where appropriate (Article 34). Crews may be armed to keep order and for their own defense or that of the sick and wounded without losing that protection (Article 35).\nShould hospital ships be armed for more than self-defense? Comment YES or NO.\n\nSource: Geneva Convention (II) of 12 August 1949, Articles 22, 30, 34, 35 and 43, ICRC IHL Databases: ihl-databases.icrc.org/en/ihl-treaties/gcii-1949\nFootage: USNS Comfort departing Norfolk (2020, DVIDS 744743), flight operations (2025, DVIDS 967681) and surgery preparation, Grenada (2025, DVIDS 966828); USNS Mercy underway (2023, DVIDS 899734), medical facility (2023, DVIDS 899735) and flight operations (2023, DVIDS 899736). U.S. government footage via DVIDS; appearance does not imply DoD endorsement.\n\n#hospitalship #usnavy #usnsmercy #genevaconvention #usmilitary #Shorts",
+  "hashtags": [
+    "#hospitalship",
+    "#usnavy",
+    "#usnsmercy",
+    "#genevaconvention",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_24.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "USNS COMFORT",
+        "title": "WHITE ON PURPOSE",
+        "sub": "Shown: USNS Comfort leaving Norfolk, 2020",
+        "color": "#ffe600"
+      },
+      "narration": "This hospital ship is painted white on purpose.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_24 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_25.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GENEVA CONVENTION II • 1949",
+        "title": "ALL WHITE OUTSIDE",
+        "sub": "Art. 43 • shown: USNS Mercy underway, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "By wartime law, its whole outside must be white.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_25 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_21.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 43",
+        "title": "DARK RED CROSSES",
+        "sub": "As large as possible • shown: USNS Comfort, 2020",
+        "color": "#ff3b30"
+      },
+      "narration": "Plus dark red crosses, as large as possible.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_21 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_30.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 43",
+        "title": "SEEN FROM SEA + AIR",
+        "sub": "Hull sides + horizontal surfaces • shown: USNS Comfort, 2025",
+        "color": "#00e676"
+      },
+      "narration": "On both sides and on top, seen from sea and air.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_30 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_26.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LOW VISIBILITY",
+        "title": "MARKINGS STAY VISIBLE",
+        "sub": "Art. 43 • shown: USNS Comfort, Norfolk, 2020",
+        "color": "#ff9100"
+      },
+      "narration": "In low visibility, too, the markings must show.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_26 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_27.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 22",
+        "title": "NO ATTACK, NO CAPTURE",
+        "sub": "If notified in advance • shown: Mercy operating room, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "In return, it may never be attacked or captured.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_27 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_28.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 30",
+        "title": "NO MILITARY USE",
+        "sub": "Shown: USNS Comfort, Grenada, 2025",
+        "color": "#ff3b30"
+      },
+      "narration": "But it can't be used for any military purpose.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_28 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_29.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 30",
+        "title": "STAY OUT OF THE WAY",
+        "sub": "\"Shall in no wise hamper\" combatants",
+        "color": "#ffe600"
+      },
+      "narration": "It must never hamper the fighting forces.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_29 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_31.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 34",
+        "title": "NO SECRET CODES",
+        "sub": "For radio or any communications • shown: Comfort, 2025",
+        "color": "#00e5ff"
+      },
+      "narration": "No secret codes on its radios.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_31 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_22.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 35",
+        "title": "ARMED ONLY TO DEFEND",
+        "sub": "To keep order + defend themselves and the wounded",
+        "color": "#00e676"
+      },
+      "narration": "Its crew may carry arms to keep order and defend the wounded.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_22 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_32.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ARTICLE 34",
+        "title": "PROTECTION CAN END",
+        "sub": "If used to harm the enemy, only after a warning",
+        "color": "#ff3b30"
+      },
+      "narration": "Harm the enemy, and that protection can end.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_32 @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave34/pool_w34_c4/w34c4_33.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "ARMED FOR MORE?",
+        "sub": "Comment YES or NO • shown: USNS Comfort, 2020",
+        "color": "#ffe600"
+      },
+      "narration": "Should they be armed for more than self-defense? Comment YES or NO.",
+      "ghi_chu": "QA 2 25/12: tệp dọc w34c4_33 @0.1, đã xem khung."
+    }
+  ]
+}
