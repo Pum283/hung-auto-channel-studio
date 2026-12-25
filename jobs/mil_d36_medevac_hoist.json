@@ -18,7 +18,7 @@
   },
   "title": "Army Medics Drop 160 Feet on a Cable",
   "niche": "military",
-  "description": "June 17, 2026, Ajo, Arizona: a U.S. Army HH-60M Black Hawk medical evacuation crew with Joint Task Force–Southern Border hoisted a civilian contractor off a remote mountainside with no landing zones, per DVIDS. The flight medic called it a 160-foot hoist mission.\nCivilian air and ground teams could not reach the patient. On a hoist, the medic goes in with minimal equipment. In 2025, the Army's Yakima DUSTOFF in Washington rescued over 30 soldiers and 26 civilians, and one of its pilots completed two litter recoveries at over 200 feet in near-zero light, per the Army.\nCable or wait? Comment CABLE or WAIT.\n\nSources: DVIDS news 568466 (June 23, 2026); U.S. Army (army.mil, Nov. 13, 2025, Yakima DUSTOFF); DVIDS video captions 985803 (Nov. 2025) and 967546 (June 2025).\nFootage: U.S. Army and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). The Arizona rescue exists in photos only; all scenes are training: Fort Indiantown Gap, Pa. (Nov. 2025); K Hill, Hungary (June 2025); Oregon (July 2025); Camp Bondsteel, Kosovo (Feb. 2026); Vermont (2022); D.C. National Guard at Davison Army Airfield (Nov. 2023).\n\n#medevac #usarmy #blackhawk #dustoff #army #Shorts",
+  "description": "June 17, 2026, Ajo, Arizona: service members with Joint Task Force–Southern Border hoisted a civilian contractor off a remote mountainside after a medical emergency, per DVIDS. The contractor was supporting border barrier construction in terrain that conventional emergency vehicles could not reach. \"Civilian aeromedical and ground teams were unable to respond due to the remote location of the patient,\" said Master Sgt. Andrew VanMeter, the task force's chief medical noncommissioned officer, who also cited the lack of landing zones.\nOn a hoist, the medic goes in with minimal equipment. \"Executing a 160-foot hoist mission requires a layered approach to training well before the actual mission occurs,\" said flight medic Sgt. 1st Class Christian Castillo. Bad weather near Tucson forced the aircraft to land at an alternate location, where the patient was handed to civilian emergency medical services. For the junior pilot, it was his very first operational flight after finishing training with the unit.\nCable or wait? Comment CABLE or WAIT.\n\nSources: DVIDS news 568466, \"JTF-SB crew executes dramatic 160-foot hoist rescue in Arizona mountains\" (Sgt. 1st Class Alon Humphrey, June 24, 2026); DVIDS video captions 985803 (Nov. 2025), 967546 (June 2025), 999121 (Feb. 2026) and 867049.\nFootage: U.S. Army and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). The Arizona rescue exists in photos only; all scenes are training: Fort Indiantown Gap, Pa. (Nov. 2025); K Hill, Hungary (June 2025); Oregon (July 2025); Camp Bondsteel, Kosovo (Feb. 2026); Vermont (2022); D.C. National Guard at Davison Army Airfield (Nov. 2023).\n\n#medevac #usarmy #blackhawk #dustoff #army #Shorts",
   "hashtags": [
     "#medevac",
     "#usarmy",
@@ -71,7 +71,7 @@
       "data": {
         "kicker": "THE PATIENT",
         "title": "A REMOTE MOUNTAIN",
-        "sub": "Civilian worker, medical emergency • shown: training, Pennsylvania, 2025",
+        "sub": "Civilian contractor, medical emergency, per DVIDS • shown: training, Pennsylvania, 2025",
         "color": "#00e5ff"
       },
       "narration": "A worker needed urgent care on a remote mountain."
@@ -132,7 +132,7 @@
     },
     {
       "source_clip": "assets/wave36/pool_w36_d1/w36d1_08.mp4",
-      "clip_offset": 0.1,
+      "clip_offset": 2.4,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -151,13 +151,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "YAKIMA DUSTOFF • 2025",
-        "name": "26 civilians",
-        "fx": "Plus 30+ soldiers rescued, per the Army • shown: Hungary, 2025",
+        "slot": "THE PREP",
+        "name": "Layered Training",
+        "fx": "Well before the mission, per the flight medic, DVIDS • shown: Hungary, 2025",
         "color": "#ff3b30",
         "stat_pct": 70
       },
-      "narration": "In 2025, one Army unit rescued 26 civilians."
+      "narration": "Hoists take layered training, the medic said."
     },
     {
       "source_clip": "assets/wave36/pool_w36_d1/w36d1_10.mp4",
@@ -166,13 +166,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "ONE PILOT",
-        "name": "200+ ft",
-        "fx": "Two litter hoists, near-zero light, per the Army • shown: Vermont, 2022",
+        "slot": "THE CREW",
+        "name": "1st Flight",
+        "fx": "Junior pilot's first operational flight, per DVIDS • shown: training, Vermont, 2022",
         "color": "#ffe600",
         "stat_pct": 90
       },
-      "narration": "One pilot hoisted from over 200 feet, nearly in the dark."
+      "narration": "It was the junior pilot's first operational flight."
     },
     {
       "source_clip": "assets/wave36/pool_w36_d1/w36d1_11.mp4",
