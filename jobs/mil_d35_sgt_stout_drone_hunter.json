@@ -18,7 +18,7 @@
   },
   "title": "Drone Hunter Named for Medal of Honor Hero",
   "niche": "military",
-  "description": "The Army's M-SHORAD Stryker named SGT Stout fires Stinger missiles; shown first: SGT Stout live fire at Putlos, Germany, Nov. 18, 2025 (DVIDS 986889).\nMay 5, 2026, Fort Hood, Texas: soldiers with 6th Battalion, 56th Air Defense Artillery Regiment fired FIM-92D Stinger missiles from the Maneuver Short-Range Air Defense System (M-SHORAD) Stryker, named SGT Stout.\nPer the U.S. Army, Sgt. Mitchell W. Stout is the only Air Defense Artillery soldier to receive the Medal of Honor. On March 12, 1970, in Vietnam, his searchlight crew position came under heavy enemy mortar fire; Stout grabbed a grenade and ran for the door, but it exploded before he made it out, protecting his fellow soldiers in the bunker.\nTo stop cheap drones: missiles or guns? Comment MISSILE or GUN.\n\nSources: U.S. Army (army.mil story 277291, June 15, 2024); DVIDS 986889, 817606, 1006452, 1001534, 917261, 1005557, 955667.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Putlos, Germany (2021, 2025); Fort Hood, Texas (2026); Grafenwoehr, Germany (2023, 2025, 2026); Fort Drum, N.Y. (2026). The 1970 part uses illustrative modern training footage, not Vietnam footage.\n\n#mshorad #stinger #usarmy #airdefense #medalofhonor #military #Shorts",
+  "description": "The Army's M-SHORAD Stryker named SGT Stout fires Stinger missiles; shown first: SGT Stout live fire at Putlos, Germany, Nov. 18, 2025 (DVIDS 986889).\nMay 5, 2026, Fort Hood, Texas: soldiers with 6th Battalion, 56th Air Defense Artillery Regiment fired FIM-92D Stinger missiles from the Maneuver Short-Range Air Defense System (M-SHORAD) Stryker, named SGT Stout.\nOn June 15, 2024, at the Army's 249th birthday celebration at Fort Belvoir, Virginia, the M-SHORAD Increment 1 was renamed the Sgt. Stout, after Sgt. Mitchell W. Stout, per Task & Purpose; Secretary of the Army Christine Wormuth called him the only Air Defense Artillery Soldier to earn the Medal of Honor. Stout, of Battery C, 1st Battalion, 44th Artillery, was awarded the Medal of Honor posthumously. On March 12, 1970, a North Vietnamese Army sapper company attacked his unit's firing position at Khe Gio Bridge, Vietnam. Stout was in a bunker with members of a searchlight crew when an enemy grenade was thrown inside. He picked it up and started out of the bunker, and it exploded as he reached the door; by shielding its blast, he protected his fellow soldiers, per his citation.\nTo stop cheap drones: missiles or guns? Comment MISSILE or GUN.\n\nSources: Congressional Medal of Honor Society, \"Mitchell William Stout\" (cmohs.org); Nicholas Slayton, \"Army renames air defense system after Medal of Honor recipient,\" Task & Purpose (June 15, 2024); DVIDS 986889, 817606, 1006452, 1001534, 917261, 1005557, 955667.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Putlos, Germany (2021, 2025); Fort Hood, Texas (2026); Grafenwoehr, Germany (2023, 2025, 2026); Fort Drum, N.Y. (2026). The 1970 part uses illustrative modern training footage, not Vietnam footage.\n\n#mshorad #stinger #usarmy #airdefense #medalofhonor #military #Shorts",
   "hashtags": [
     "#mshorad",
     "#stinger",
@@ -71,7 +71,7 @@
       "data": {
         "kicker": "ITS NAME",
         "title": "SGT STOUT",
-        "sub": "Named for Sgt. Mitchell W. Stout • shown: Germany, 2023",
+        "sub": "Named for Sgt. Mitchell W. Stout in 2024, per Task & Purpose • shown: Germany, 2023",
         "color": "#00e676"
       },
       "narration": "And it's named for a Medal of Honor hero."
@@ -85,7 +85,7 @@
       "data": {
         "kicker": "VIETNAM • MARCH 12, 1970",
         "title": "UNDER MORTAR FIRE",
-        "sub": "His searchlight crew came under heavy fire, per the Army • illustrative: training, 2026",
+        "sub": "With a searchlight crew, under heavy fire, per his citation • illustrative: training, 2026",
         "color": "#ff3b30"
       },
       "narration": "In 1970, Sergeant Stout's crew came under mortar fire."
@@ -99,7 +99,7 @@
       "data": {
         "kicker": "THEN",
         "title": "A GRENADE",
-        "sub": "Inside their bunker, per the Army • illustrative: training smoke, 2025",
+        "sub": "Inside their bunker, per his citation • illustrative: training smoke, 2025",
         "color": "#ffe600"
       },
       "narration": "A grenade landed in their bunker."
@@ -113,7 +113,7 @@
       "data": {
         "kicker": "HIS CHOICE",
         "title": "HE GRABBED IT",
-        "sub": "And ran for the door, per the Army • illustrative: training, 2025",
+        "sub": "And ran for the door, per his citation • illustrative: training, 2025",
         "color": "#00e5ff"
       },
       "narration": "He grabbed it and ran for the door."
@@ -127,7 +127,7 @@
       "data": {
         "kicker": "HIS SACRIFICE",
         "title": "HE SAVED HIS MEN",
-        "sub": "Protecting fellow soldiers, per the Army • shown: air defense flag, 2025",
+        "sub": "Protecting fellow soldiers, per his citation • shown: air defense flag, 2025",
         "color": "#00e676"
       },
       "narration": "He never made it out. He saved the men inside."
@@ -141,7 +141,7 @@
       "data": {
         "slot": "MEDAL OF HONOR",
         "name": "The Only One",
-        "fx": "Only Air Defense Artillery soldier to receive it, per the Army • shown: Germany, 2021",
+        "fx": "Only ADA soldier to earn it, per the Army Secretary (2024) • shown: Germany, 2021",
         "color": "#ff3b30",
         "stat_pct": 100
       },
@@ -159,7 +159,7 @@
         "sub": "6th Battalion, 56th ADA Regiment • shown: Fort Hood, 2026",
         "color": "#ffe600"
       },
-      "narration": "Today, air defense soldiers fire from it."
+      "narration": "Today, soldiers fire from the Sergeant Stout."
     },
     {
       "source_clip": "assets/wave35/pool_w35_d5/w35d5_08.mp4",
