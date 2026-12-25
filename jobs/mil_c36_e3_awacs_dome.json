@@ -18,7 +18,7 @@
   },
   "title": "30 Feet Wide: The E-3's Spinning Radar Dome",
   "niche": "military",
-  "description": "Sept. 21, 2026, Bering Sea: a U.S. Air Force E-3 Sentry flew in formation with F-35A jets during aerial refueling in Operation Tundra Merlin, per DVIDS.\nPer the Air Force, the E-3 is a modified Boeing 707/320 with a rotating radar dome 30 feet in diameter and 6 feet thick, held 11 feet above the fuselage by two struts. Its radar permits surveillance from the Earth's surface up into the stratosphere, over land or water, with a range of more than 200 miles for low-flying targets and farther for aircraft at medium to high altitudes.\nPlane or satellite? Comment PLANE or SATELLITE.\n\nSources: U.S. Air Force fact sheet, E-3 Sentry (AWACS) (af.mil); DVIDS video caption 1024427 (Sept. 21, 2026).\nFootage: U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Bering Sea (Sept. 2026); Alaska (2024–2025); Kadena Air Base, Japan (2023–2024).\n\n#e3sentry #awacs #airforce #usaf #usmilitary #Shorts",
+  "description": "Sept. 21, 2026, Bering Sea: a U.S. Air Force E-3 Sentry flew in formation with F-35A jets during aerial refueling in Operation Tundra Merlin, per DVIDS.\nThe E-3's AN/APY-1 look-down radar antenna sits on top of a specially modified Boeing 707, in an elliptical rotodome 30 feet in diameter and 6 feet thick. It gave the Air Force the coverage it wanted to detect and track low-flying targets, and 34 E-3A Sentries entered service, per an Air Force history (2004). E-3s, with their large rotating radar domes, help detect, identify and track enemy threats, per GAO (2005).\nPlane or satellite? Comment PLANE or SATELLITE.\n\nSources: Air Force History and Museums Program, The Limitless Sky: Air Force Science and Technology Contributions to the Nation (2004), via govinfo.gov; GAO, Contract Management: The Air Force Should Improve How It Purchases AWACS Spare Parts (GAO-05-169, Feb. 15, 2005), via govinfo.gov; DVIDS video caption 1024427 (Sept. 21, 2026).\nFootage: U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Bering Sea (Sept. 2026); Alaska (2024–2025); Kadena Air Base, Japan (2023–2024).\n\n#e3sentry #awacs #airforce #usaf #usmilitary #Shorts",
   "hashtags": [
     "#e3sentry",
     "#awacs",
@@ -56,7 +56,7 @@
       "data": {
         "slot": "THE DOME",
         "name": "30 ft wide",
-        "fx": "6 ft thick, per the Air Force • shown: Alaska, 2025",
+        "fx": "6 ft thick, per Air Force history • shown: Alaska, 2025",
         "color": "#00e5ff",
         "stat_pct": 80
       },
@@ -69,13 +69,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "ON STILTS",
-        "name": "11 ft up",
-        "fx": "Two struts, per the Air Force • shown: Alaska, 2024",
+        "slot": "THE SHAPE",
+        "name": "Elliptical",
+        "fx": "On top of a modified 707, per Air Force history • shown: Alaska, 2024",
         "color": "#ff3b30",
         "stat_pct": 40
       },
-      "narration": "Two struts hold it 11 feet above the jet."
+      "narration": "From the side, it's a flat oval, on top of the jet."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c2/w36c2_04.mp4",
@@ -100,7 +100,7 @@
       "data": {
         "kicker": "UNDERNEATH",
         "title": "A BOEING 707",
-        "sub": "Modified 707/320, per the Air Force • shown: Kadena, 2023",
+        "sub": "Specially modified 707, per Air Force history • shown: Kadena, 2023",
         "color": "#ffe600"
       },
       "narration": "Underneath is a modified Boeing 707."
@@ -126,12 +126,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "IT WATCHES",
-        "title": "GROUND TO STRATOSPHERE",
-        "sub": "Per the Air Force • shown: Bering Sea, 2026",
+        "kicker": "OPERATION TUNDRA MERLIN",
+        "title": "OVER THE BERING SEA",
+        "sub": "Sept. 21, 2026, per DVIDS",
         "color": "#ff3b30"
       },
-      "narration": "It watches from the surface up into the stratosphere,"
+      "narration": "Here, it's flying over the Bering Sea."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c2/w36c2_08.mp4",
@@ -140,12 +140,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "ALSO",
-        "title": "LAND OR WATER",
-        "sub": "Per the Air Force",
+        "kicker": "ITS JOB",
+        "title": "DETECT • IDENTIFY • TRACK",
+        "sub": "Per GAO (2005) • shown: Alaska, 2024",
         "color": "#00e676"
       },
-      "narration": "over land or water, per the Air Force."
+      "narration": "Its job: detect, identify and track threats."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c2/w36c2_09.mp4",
@@ -154,13 +154,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "LOW FLIERS",
-        "name": "200+ mi",
-        "fx": "Radar range, per the Air Force • shown: Bering Sea, 2026",
+        "slot": "LOOK-DOWN RADAR",
+        "name": "AN/APY-1",
+        "fx": "To detect and track low fliers, per Air Force history • shown: Bering Sea, 2026",
         "color": "#ffe600",
         "stat_pct": 90
       },
-      "narration": "It can spot low fliers more than 200 miles away,"
+      "narration": "Its look-down radar tracks low fliers."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c2/w36c2_10.mp4",
@@ -169,12 +169,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "HIGHER FLIERS",
-        "title": "EVEN FARTHER",
-        "sub": "Per the Air Force • shown: Kadena, 2023",
+        "kicker": "THE FIRST FLEET",
+        "title": "34 E-3A SENTRIES",
+        "sub": "Entered Air Force service, per Air Force history • shown: Kadena, 2023",
         "color": "#00e5ff"
       },
-      "narration": "and higher fliers even farther."
+      "narration": "In all, 34 E-3As entered service."
     },
     {
       "source_clip": "assets/wave36/pool_w36_c2/w36c2_11.mp4",
