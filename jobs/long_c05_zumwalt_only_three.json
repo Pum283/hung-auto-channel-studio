@@ -1,0 +1,1265 @@
+{
+  "id": "long_c05_zumwalt_only_three",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c05",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "The Navy Wanted 32 Zumwalts. It Built Three.",
+  "hashtags": [
+    "usnavy",
+    "zumwalt",
+    "destroyer"
+  ],
+  "description_intro": "The U.S. Navy once planned to buy up to 32 Zumwalt-class stealth destroyers. It bought three. Why did the program stop at three, and what are the three ships for now?\n\nKey facts\n- Origins: the program began in the mid-1990s as DD-21, was renamed DD(X) in November 2001 and DDG-1000 in April 2006. The first two ships were funded in FY2007 and the third in FY2009 (CRS RL32109, Dec. 2025).\n- Original job: an emphasis on naval surface fire support (supporting forces ashore with naval guns) and operations near shore. Two 155mm Advanced Gun Systems were to fire the rocket-assisted Long-Range Land-Attack Projectile (LRLAP) (CRS).\n- Design: wave-piercing tumblehome hull (sides slope inward as they rise) for reduced detectability; estimated full-load displacement 15,656 tons, versus up to about 9,700 tons for the Navy's Aegis cruisers and destroyers, larger than any Navy destroyer or cruiser since the cruiser Long Beach, procured in FY1957 (CRS). Integrated Power System: the same gas turbines power propulsion, ship's service and combat systems; two 33.6 MW advanced induction motors (U.S. Navy fact file).\n- The shrinking plan: up to 32, then 16 to 24, then 7, finally 3. In July 2008, after two ships had been procured, the Navy said destroyers needed to emphasize open-ocean antisubmarine warfare and countering anti-ship cruise missiles and ballistic missiles, which the DDG-51 design could do adequately at lower cost. Congress approved restarting DDG-51 procurement and bought a third DDG-1000 as the final ship (CRS).\n- Cost: on Feb. 1, 2010, the Navy notified Congress of a Nunn-McCurdy critical cost breach, which it called a mathematical consequence of truncating the program to three ships. About $9.3 billion of R&D spread over three ships came to about $3.1 billion each; program cost per ship rose 86%, 79 points of it from the truncation (CRS). Over 32 ships, R&D would have been about $0.29 billion each: our math. Estimated combined procurement cost: $8,977.1 million in the FY2009 budget, $13,856.9 million in the FY2026 budget, up 54.4% (CRS, Table A-1). About $4.6 billion per ship: our math.\n- The guns: in November 2016 it was reported the Navy would stop procuring LRLAP because its projected unit cost had risen to at least $800,000; in December 2017 the ships' emphasis shifted to surface strike (CRS).\n- New job: USS Zumwalt was commissioned Oct. 15, 2016 (U.S. Navy fact file). On Dec. 19, 2026, it returned to San Diego after a modernization at Ingalls Shipbuilding that began in August 2023; the Navy says its Advanced Gun Systems were removed and replaced with Large Missile Vertical Launch System modules designed to support Conventional Prompt Strike (CPS). The 2023 fact file says the aft gun's space would remain open for future capabilities and calls the class a key enabler in accelerating new warfighting capabilities. Each ship reportedly is to carry four large tubes with three CPS missiles each, 12 per ship (CRS, citing press reports). GAO reported in June 2025 a roughly 24-month delay to the DDG 1000 CPS live-fire demonstration, previously scheduled for 2025 (as quoted by CRS).\n\nExpensive lesson or useful test ship? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Navy fact file, \"Destroyers (DDG 1000)\" (last updated Jan. 5, 2023): https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2391800/destroyers-ddg-1000/\n- Congressional Research Service, \"Navy DDG-51 and DDG-1000 Destroyer Programs: Background and Issues for Congress,\" RL32109 (updated Dec. 5, 2025): https://www.congress.gov/crs-product/RL32109\n- U.S. Navy, Naval Surface Force, U.S. Pacific Fleet, USS Zumwalt returns to San Diego (Dec. 19, 2026): https://www.dvidshub.net/news/581773\n\nFootage: U.S. Navy and DoD via DVIDS (public domain; use does not imply DoD endorsement). Zumwalt footage from 2016-2020 and Dec. 2026; one scene shows sister ship USS Michael Monsoor (DDG 1001); shipyard scenes are general Ingalls Shipbuilding footage; the laser scenes show the Navy's LaWS aboard USS Ponce (2014), not Zumwalt. No footage of a Conventional Prompt Strike launch exists; none is shown. Diagrams are not to scale unless marked.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Why only three?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_02.mp4",
+          "clip_offset": 0.4,
+          "label": "USS Zumwalt returns to San Diego after modernization, Dec. 19, 2026 · DVIDS 1033932",
+          "narration": "December 2026: USS Zumwalt sails back into San Diego, after a three-year modernization.",
+          "source": {
+            "id": "dvids:1033932",
+            "url": "https://www.dvidshub.net/video/1033932",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 1033932). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_02 @0.4, đã xem khung ngang và đo giọng. Cả thân tàu và thượng tầng có ngay giây đầu, đổi đoạn với 5.3."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_01.mp4",
+          "clip_offset": 5.0,
+          "label": "USS Zumwalt returns to San Diego after modernization, Dec. 19, 2026 · DVIDS 1033932",
+          "narration": "It's bigger than any Navy destroyer or cruiser ordered since the 1950s.",
+          "source": {
+            "id": "dvids:1033932",
+            "url": "https://www.dvidshub.net/video/1033932",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 1033932). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_01 @5.0, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "The Navy once planned to buy up to 32 ships like it. It bought three.",
+          "data": {
+            "title": "PLANNED VS. BUILT",
+            "metric": "Zumwalt-class destroyers",
+            "unit": "",
+            "items": [
+              {
+                "name": "Planned",
+                "value": 32,
+                "label": "up to 32",
+                "note": "early Navy plans"
+              },
+              {
+                "name": "Built",
+                "value": 3,
+                "label": "3",
+                "note": "bought FY2007-FY2009"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_17.mp4",
+          "clip_offset": 6.8,
+          "label": "Sister ship USS Michael Monsoor (DDG 1001), Pearl Harbor, June 2022 · DVIDS 848679",
+          "narration": "The second is USS Michael Monsoor. A third ship completes the class.",
+          "source": {
+            "id": "dvids:848679",
+            "url": "https://www.dvidshub.net/video/848679",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 848679). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_17 @6.8, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_19.mp4",
+          "clip_offset": 0.3,
+          "label": "USS Zumwalt arrives at its new homeport, San Diego, Dec. 2016 · DVIDS 498946",
+          "narration": "So why only three? It comes down to a changing world, a growing bill, and guns with nothing to fire.",
+          "source": {
+            "id": "dvids:498946",
+            "url": "https://www.dvidshub.net/video/498946",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 498946). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_19 @0.3, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Built for the shore",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_03.mp4",
+          "clip_offset": 9.6,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
+          "narration": "The idea began in the 1990s, as a destroyer called DD-21.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_03 @9.6, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "timeline",
+          "narration": "It became DD(X) in 2001, and DDG-1000 in 2006. The Navy paid for the first two ships in fiscal 2007, and the last one in fiscal 2009.",
+          "data": {
+            "title": "ONE SHIP, THREE NAMES",
+            "kicker": "FROM DD-21 TO DDG-1000",
+            "items": [
+              {
+                "when": "1990s",
+                "text": "DD-21 program begins"
+              },
+              {
+                "when": "2001",
+                "text": "renamed DD(X)"
+              },
+              {
+                "when": "2006",
+                "text": "renamed DDG-1000"
+              },
+              {
+                "when": "FY2007",
+                "text": "first two ships funded"
+              },
+              {
+                "when": "FY2009",
+                "text": "third and last ship"
+              }
+            ],
+            "focus": 5,
+            "reveal": "all",
+            "source": "CRS RL32109 (Dec. 2025)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_04.mp4",
+          "clip_offset": 4.3,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
+          "narration": "Its job was to fight close to shore, backing up troops on land with its guns.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_04 @4.3, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "It carried two new 155-millimeter guns, built to fire a rocket-assisted guided shell: the Long-Range Land-Attack Projectile.",
+          "data": {
+            "title": "THE ORIGINAL JOB",
+            "kicker": "NAVAL GUNFIRE FOR TROOPS ASHORE",
+            "source": "CRS RL32109 (Dec. 2025)",
+            "nodes": [
+              {
+                "id": "sh",
+                "kind": "ship",
+                "label": "DDG-1000",
+                "x": 12,
+                "y": "ground",
+                "sub": "two 155mm guns",
+                "size": 64,
+                "pos": "up",
+                "cue": "155"
+              },
+              {
+                "id": "tr",
+                "kind": "squad",
+                "label": "Troops ashore",
+                "x": 56,
+                "y": "ground",
+                "size": 58,
+                "pos": "down",
+                "cue": "guns"
+              },
+              {
+                "id": "tg",
+                "kind": "target",
+                "label": "Target inland",
+                "x": 88,
+                "y": "ground",
+                "size": 56,
+                "pos": "down",
+                "cue": "guided"
+              }
+            ],
+            "paths": [
+              {
+                "from": "sh",
+                "to": "tg",
+                "shape": "arc",
+                "tone": "accent",
+                "label": "guided shell (LRLAP)",
+                "cue": "rocket",
+                "lift": 14
+              }
+            ],
+            "note": "Illustrative, not to scale",
+            "ground": 80,
+            "ground_label": "Sea and shore"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_08.mp4",
+          "clip_offset": 11.0,
+          "label": "Forward deck of a Zumwalt-class destroyer, from the bow · 2016 · DVIDS 487705",
+          "narration": "It was also shaped to be hard to detect.",
+          "source": {
+            "id": "dvids:487705",
+            "url": "https://www.dvidshub.net/video/487705",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 487705). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_08 @11.0, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "table",
+          "narration": "Most ships have sides that flare outward as they rise. Zumwalt's slope inward. It's called a tumblehome hull.",
+          "data": {
+            "title": "TWO HULL SHAPES",
+            "columns": [
+              "HULL",
+              "SIDES"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Conventional, flared",
+                  "slope outward as they rise"
+                ],
+                "cue": "flare"
+              },
+              {
+                "cells": [
+                  "Tumblehome (Zumwalt)",
+                  "slope inward as they rise"
+                ],
+                "cue": "inward"
+              },
+              {
+                "cells": [
+                  "Why tumblehome",
+                  "reduced detectability"
+                ],
+                "cue": "tumblehome"
+              }
+            ],
+            "reveal": "cue",
+            "source": "CRS RL32109 (Dec. 2025)",
+            "kicker": "WAVE-PIERCING DESIGN",
+            "widths": [
+              1.0,
+              1.3
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_06.mp4",
+          "clip_offset": 6.0,
+          "label": "USS Zumwalt off Bath, Maine, Sept. 2016 · DVIDS 486101",
+          "narration": "Up close, the hull looks more like a wedge than a warship.",
+          "source": {
+            "id": "dvids:486101",
+            "url": "https://www.dvidshub.net/video/486101",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_06 @6.0, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "It's also huge: about 15,600 tons fully loaded. The Navy's Aegis cruisers and destroyers top out around 9,700.",
+          "data": {
+            "title": "HOW BIG?",
+            "metric": "Full-load displacement",
+            "unit": "tons",
+            "items": [
+              {
+                "name": "DDG-1000",
+                "value": 15656,
+                "label": "about 15,600 t"
+              },
+              {
+                "name": "Aegis cruisers and destroyers",
+                "value": 9700,
+                "label": "up to about 9,700 t"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025)"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "And it runs on electricity. The same gas turbines power its propulsion, its ship systems and its combat systems.",
+          "data": {
+            "title": "ONE POWER PLANT",
+            "kicker": "INTEGRATED POWER SYSTEM",
+            "source": "U.S. Navy fact file (2023)",
+            "nodes": [
+              {
+                "id": "gt",
+                "kind": "station",
+                "label": "Gas turbines",
+                "x": 16,
+                "y": 50,
+                "size": 80,
+                "pos": "down",
+                "cue": "turbines"
+              },
+              {
+                "id": "pr",
+                "kind": "dot",
+                "label": "Propulsion",
+                "x": 72,
+                "y": 24,
+                "sub": "two 33.6 MW motors",
+                "size": 40,
+                "pos": "right",
+                "cue": "propulsion"
+              },
+              {
+                "id": "ss",
+                "kind": "dot",
+                "label": "Ship systems",
+                "x": 72,
+                "y": 50,
+                "size": 40,
+                "pos": "right",
+                "cue": "ship systems"
+              },
+              {
+                "id": "cs",
+                "kind": "dot",
+                "label": "Combat systems",
+                "x": 72,
+                "y": 76,
+                "size": 40,
+                "pos": "right",
+                "cue": "combat"
+              }
+            ],
+            "paths": [
+              {
+                "from": "gt",
+                "to": "pr",
+                "shape": "straight",
+                "tone": "accent",
+                "cue": "propulsion",
+                "arrow": true
+              },
+              {
+                "from": "gt",
+                "to": "ss",
+                "shape": "straight",
+                "tone": "accent",
+                "cue": "ship systems",
+                "arrow": true
+              },
+              {
+                "from": "gt",
+                "to": "cs",
+                "shape": "straight",
+                "tone": "accent",
+                "cue": "combat",
+                "arrow": true
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_14.mp4",
+          "clip_offset": 12.9,
+          "label": "Inside USS Zumwalt: electric induction motor and power cables · 2017 · DVIDS 530239",
+          "narration": "Two electric motors drive the ship. Each is rated at 33.6 megawatts.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_14 @12.9, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_14.mp4",
+          "clip_offset": 9.4,
+          "label": "Inside USS Zumwalt: electric motor · 2017 · DVIDS 530239",
+          "narration": "Almost all of it was new technology.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_14 @9.4, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "A changing world",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_05.mp4",
+          "clip_offset": 14.6,
+          "label": "USS Zumwalt off Bath, Maine, Sept. 2016 · DVIDS 486101",
+          "narration": "But in July 2008, after paying for two ships, the Navy reversed course.",
+          "source": {
+            "id": "dvids:486101",
+            "url": "https://www.dvidshub.net/video/486101",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_05 @14.6, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "Its plans had once called for up to 32 of these ships. That fell to 16 to 24, then seven, and finally three.",
+          "data": {
+            "title": "THE SHRINKING PLAN",
+            "metric": "Planned DDG-1000s",
+            "unit": "",
+            "items": [
+              {
+                "name": "Early plans",
+                "value": 32,
+                "label": "up to 32"
+              },
+              {
+                "name": "Then",
+                "value": 24,
+                "label": "16 to 24"
+              },
+              {
+                "name": "Then",
+                "value": 7,
+                "label": "7"
+              },
+              {
+                "name": "Finally",
+                "value": 3,
+                "label": "3"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025)"
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "The Navy's new priorities: hunting submarines in the open ocean, and stopping anti-ship cruise missiles and ballistic missiles.",
+          "data": {
+            "title": "THE NAVY'S NEW PRIORITIES",
+            "kicker": "JULY 2008",
+            "source": "CRS RL32109 (Dec. 2025)",
+            "base": "none",
+            "places": [
+              {
+                "name": "Destroyer",
+                "kind": "ship",
+                "x": 50,
+                "y": 46,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "name": "Submarines",
+                "sub": "open ocean",
+                "kind": "sub",
+                "x": 18,
+                "y": 62,
+                "size": 90,
+                "pos": "down"
+              },
+              {
+                "name": "Cruise missiles",
+                "sub": "anti-ship",
+                "kind": "target",
+                "x": 80,
+                "y": 30,
+                "size": 90,
+                "pos": "down"
+              },
+              {
+                "name": "Ballistic missiles",
+                "kind": "launcher",
+                "x": 22,
+                "y": 26,
+                "size": 90,
+                "pos": "down"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_07.mp4",
+          "clip_offset": 6.2,
+          "label": "USS Zumwalt enters Pearl Harbor (timelapse), April 2019 · DVIDS 670723",
+          "narration": "The older Arleigh Burke design could do all three well enough, and it was cheaper to buy.",
+          "source": {
+            "id": "dvids:670723",
+            "url": "https://www.dvidshub.net/video/670723",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 670723). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_07 @6.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_09.mp4",
+          "clip_offset": 8.2,
+          "label": "Ingalls Shipbuilding, Pascagoula, Miss., Jan. 2026 (general shipyard footage) · DVIDS 993153",
+          "narration": "Congress agreed. Arleigh Burke production restarted, and a third Zumwalt was bought as the last of its class.",
+          "source": {
+            "id": "dvids:993153",
+            "url": "https://www.dvidshub.net/video/993153",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 993153). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_09 @8.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "Congress's researchers call it an early sign of a bigger shift: from the coast, against countries like Iran and North Korea, to the open ocean, against China and Russia.",
+          "data": {
+            "title": "FROM THE COAST TO THE OPEN OCEAN",
+            "kicker": "HOW NAVY PLANNING SHIFTED",
+            "source": "CRS RL32109 (Dec. 2025)",
+            "nodes": [
+              {
+                "id": "cst",
+                "kind": "port",
+                "label": "Coast",
+                "x": 10,
+                "y": 50,
+                "size": 70,
+                "pos": "down"
+              },
+              {
+                "id": "a",
+                "kind": "ship",
+                "label": "Then: near shore",
+                "x": 32,
+                "y": 50,
+                "sub": "Iran, North Korea",
+                "size": 76,
+                "pos": "down",
+                "cue": "coast"
+              },
+              {
+                "id": "b",
+                "kind": "ship",
+                "label": "Now: open ocean",
+                "x": 82,
+                "y": 50,
+                "sub": "China, Russia",
+                "size": 76,
+                "pos": "down",
+                "cue": "open ocean"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "straight",
+                "tone": "accent",
+                "label": "the shift",
+                "cue": "open ocean",
+                "arrow": true
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The price of three",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_12.mp4",
+          "clip_offset": 6.7,
+          "label": "USS Zumwalt fires an SM-2 missile in a test, Oct. 2020 · DVIDS 770097",
+          "narration": "Stopping at three had its own price.",
+          "source": {
+            "id": "dvids:770097",
+            "url": "https://www.dvidshub.net/video/770097",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 770097). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 trưa đổi sang fc28_12 @6.7 để hết lặp hình; đã xem khung và dò điểm cắt."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_10.mp4",
+          "clip_offset": 10.1,
+          "label": "Ingalls Shipbuilding, Pascagoula, Miss., Jan. 2026 (general shipyard footage) · DVIDS 993153",
+          "narration": "The program had about 9.3 billion dollars of research and development.",
+          "source": {
+            "id": "dvids:993153",
+            "url": "https://www.dvidshub.net/video/993153",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 993153). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_10 @10.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "Spread over three ships, that's about 3.1 billion each. Over 32, it would be under 300 million, by our math.",
+          "data": {
+            "title": "R&D COST PER SHIP",
+            "metric": "Research and development per ship",
+            "unit": "$ billion",
+            "items": [
+              {
+                "name": "Spread over 3 ships",
+                "value": 3.1,
+                "label": "about $3.1B"
+              },
+              {
+                "name": "Over 32 ships",
+                "value": 0.29,
+                "label": "about $0.29B",
+                "note": "our math (9.3 / 32)"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025); 32-ship figure: our math"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_13.mp4",
+          "clip_offset": 8.75,
+          "label": "USS Zumwalt fires an SM-2 missile in a test, Oct. 2020 · DVIDS 770097",
+          "narration": "In 2010, the Navy reported a critical cost breach.",
+          "source": {
+            "id": "dvids:770097",
+            "url": "https://www.dvidshub.net/video/770097",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 770097). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 trưa đổi sang fc28_13 @8.75 để hết lặp hình; đã xem khung và dò điểm cắt."
+        },
+        {
+          "type": "compare",
+          "narration": "Average cost per ship had jumped 86 percent. Seventy-nine points of that came from cutting the buy to three.",
+          "data": {
+            "title": "WHY THE COST JUMPED 86%",
+            "metric": "Rise in program cost per ship",
+            "unit": "points",
+            "items": [
+              {
+                "name": "Cutting to three ships",
+                "value": 79,
+                "label": "79 points"
+              },
+              {
+                "name": "Other causes",
+                "value": 7,
+                "label": "7 points",
+                "note": "mostly more R&D work"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025) (DoD letter, June 2010)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_18.mp4",
+          "clip_offset": 11.5,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
+          "narration": "The Navy called it a mathematical consequence of building only three. And the bill kept growing.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_18 @11.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "compare",
+          "narration": "The estimated cost of all three rose from about nine billion dollars in the 2009 budget, to nearly 13.9 billion in 2026's.",
+          "data": {
+            "title": "COST TO BUILD ALL THREE",
+            "metric": "Estimated procurement cost",
+            "unit": "$ billion",
+            "items": [
+              {
+                "name": "FY2009 budget",
+                "value": 8.98,
+                "label": "$8.98B"
+              },
+              {
+                "name": "FY2026 budget",
+                "value": 13.86,
+                "label": "$13.86B",
+                "note": "+54.4%"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025), from Navy budgets"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_04.mp4",
+          "clip_offset": 0.1,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
+          "narration": "About 4.6 billion a ship, by our math.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_04 @0.1, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "Guns with no shells",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_07.mp4",
+          "clip_offset": 0.1,
+          "label": "USS Zumwalt enters Pearl Harbor (timelapse), April 2019 · DVIDS 670723",
+          "narration": "Then there were the guns.",
+          "source": {
+            "id": "dvids:670723",
+            "url": "https://www.dvidshub.net/video/670723",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 670723). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_07 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "In November 2016, it was reported the Navy would stop buying the guided shells. Each was projected to cost at least 800,000 dollars.",
+          "data": {
+            "title": "TWO GUNS, NO SHELLS",
+            "kicker": "NOVEMBER 2016",
+            "source": "CRS RL32109 (Dec. 2025)",
+            "nodes": [
+              {
+                "id": "sh",
+                "kind": "ship",
+                "label": "DDG-1000",
+                "x": 12,
+                "y": "ground",
+                "sub": "two 155mm guns",
+                "size": 64,
+                "pos": "up",
+                "cue": "November"
+              },
+              {
+                "id": "tg",
+                "kind": "target",
+                "label": "Target",
+                "x": 88,
+                "y": "ground",
+                "size": 56,
+                "pos": "down",
+                "cue": "guided"
+              }
+            ],
+            "paths": [
+              {
+                "from": "sh",
+                "to": "tg",
+                "shape": "arc",
+                "tone": "red",
+                "label": "$800,000+ per shell",
+                "cue": "800,000",
+                "dash": true,
+                "lift": 14
+              }
+            ],
+            "note": "Illustrative, not to scale",
+            "ground": 80,
+            "ground_label": "Sea and shore"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_06.mp4",
+          "clip_offset": 0.1,
+          "label": "USS Zumwalt off Bath, Maine, Sept. 2016 · DVIDS 486101",
+          "narration": "A ship built around two big guns had nothing to fire from them.",
+          "source": {
+            "id": "dvids:486101",
+            "url": "https://www.dvidshub.net/video/486101",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_06 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_03.mp4",
+          "clip_offset": 0.1,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
+          "narration": "In December 2017, its mission shifted to surface strike: missiles against ships, and perhaps targets on land.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_03 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_08.mp4",
+          "clip_offset": 0.1,
+          "label": "Forward deck of a Zumwalt-class destroyer, from the bow · 2016 · DVIDS 487705",
+          "narration": "Its guns were about to go.",
+          "source": {
+            "id": "dvids:487705",
+            "url": "https://www.dvidshub.net/video/487705",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 487705). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_08 @0.1, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "A new job",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Commissioned in 2016. Shells cut the same year. A new mission in 2017. Shipyard in 2023. Back in San Diego, December 2026.",
+          "data": {
+            "title": "ONE SHIP'S STORY",
+            "kicker": "USS ZUMWALT (DDG 1000)",
+            "items": [
+              {
+                "when": "2016",
+                "text": "commissioned"
+              },
+              {
+                "when": "NOV 2016",
+                "text": "shell buying stops"
+              },
+              {
+                "when": "DEC 2017",
+                "text": "new mission: surface strike"
+              },
+              {
+                "when": "AUG 2023",
+                "text": "shipyard modernization"
+              },
+              {
+                "when": "DEC 2026",
+                "text": "back in San Diego"
+              }
+            ],
+            "focus": 5,
+            "reveal": "all",
+            "source": "U.S. Navy fact file (2023); CRS RL32109 (Dec. 2025); U.S. Navy (Dec. 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_01.mp4",
+          "clip_offset": 0.2,
+          "label": "USS Zumwalt returns to San Diego after modernization, Dec. 19, 2026 · DVIDS 1033932",
+          "narration": "The guns came off, and large missile launchers took the front gun's place.",
+          "source": {
+            "id": "dvids:1033932",
+            "url": "https://www.dvidshub.net/video/1033932",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 1033932). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_01 @0.2, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_02.mp4",
+          "clip_offset": 9.8,
+          "label": "USS Zumwalt returns to San Diego after modernization, Dec. 19, 2026 · DVIDS 1033932",
+          "narration": "They're built for the Navy's new hypersonic weapon, Conventional Prompt Strike.",
+          "source": {
+            "id": "dvids:1033932",
+            "url": "https://www.dvidshub.net/video/1033932",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 1033932). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_02 @9.8, đã xem khung ngang và đo giọng. Đổi đoạn với 0.1."
+        },
+        {
+          "type": "flight",
+          "narration": "Reports say each ship is to get four large tubes, each holding three missiles. That's twelve per ship.",
+          "data": {
+            "title": "12 MISSILES PER SHIP",
+            "kicker": "REPORTED PLAN: 4 TUBES x 3",
+            "source": "CRS RL32109 (Dec. 2025) (citing press reports)",
+            "nodes": [
+              {
+                "id": "t1",
+                "kind": "launcher",
+                "label": "Tube 1",
+                "x": 20,
+                "y": 46,
+                "sub": "3 missiles",
+                "size": 80,
+                "pos": "down",
+                "cue": "four"
+              },
+              {
+                "id": "t2",
+                "kind": "launcher",
+                "label": "Tube 2",
+                "x": 40,
+                "y": 46,
+                "sub": "3 missiles",
+                "size": 80,
+                "pos": "down",
+                "cue": "four"
+              },
+              {
+                "id": "t3",
+                "kind": "launcher",
+                "label": "Tube 3",
+                "x": 60,
+                "y": 46,
+                "sub": "3 missiles",
+                "size": 80,
+                "pos": "down",
+                "cue": "three"
+              },
+              {
+                "id": "t4",
+                "kind": "launcher",
+                "label": "Tube 4",
+                "x": 80,
+                "y": 46,
+                "sub": "3 missiles",
+                "size": 80,
+                "pos": "down",
+                "cue": "three"
+              }
+            ],
+            "paths": [],
+            "note": ""
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_18.mp4",
+          "clip_offset": 6.5,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
+          "narration": "The Navy's plan left the rear gun's space open for future systems.",
+          "source": {
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_18 @6.5, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_15.mp4",
+          "clip_offset": 0.1,
+          "label": "Navy Laser Weapon System (LaWS) aboard USS Ponce, 2014, not Zumwalt · DVIDS 421202",
+          "narration": "And its power plant was designed with future high-energy weapons in mind.",
+          "source": {
+            "id": "dvids:421202",
+            "url": "https://www.dvidshub.net/video/421202",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 421202). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_15 @0.1, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_15.mp4",
+          "clip_offset": 8.4,
+          "label": "Navy Laser Weapon System (LaWS) aboard USS Ponce, 2014, not Zumwalt · DVIDS 421202",
+          "narration": "Like this laser, tested on another ship.",
+          "source": {
+            "id": "dvids:421202",
+            "url": "https://www.dvidshub.net/video/421202",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 421202). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_15 @8.4, đã xem khung ngang và đo giọng."
+        },
+        {
+          "type": "flight",
+          "narration": "But the missile is late. A 2025 government report said the live-fire test had slipped about two years.",
+          "data": {
+            "title": "THE TEST SLIPPED",
+            "kicker": "CPS LIVE-FIRE DEMONSTRATION",
+            "source": "GAO-25-107569 (June 2025), quoted by CRS",
+            "nodes": [
+              {
+                "id": "p",
+                "kind": "dot",
+                "label": "Planned",
+                "x": 20,
+                "y": 50,
+                "sub": "2025",
+                "size": 44,
+                "pos": "down",
+                "cue": "late"
+              },
+              {
+                "id": "d",
+                "kind": "target",
+                "label": "Live-fire demo",
+                "x": 80,
+                "y": 50,
+                "sub": "about two years later",
+                "size": 80,
+                "pos": "down",
+                "cue": "slipped"
+              }
+            ],
+            "paths": [
+              {
+                "from": "p",
+                "to": "d",
+                "shape": "straight",
+                "tone": "red",
+                "label": "roughly 24-month delay",
+                "cue": "slipped",
+                "dash": true,
+                "arrow": true
+              }
+            ],
+            "note": ""
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_17.mp4",
+          "clip_offset": 0.1,
+          "label": "Sister ship USS Michael Monsoor (DDG 1001), Pearl Harbor, June 2022 · DVIDS 848679",
+          "narration": "For now, the Navy calls the class a key enabler for speeding up new ways to fight.",
+          "source": {
+            "id": "dvids:848679",
+            "url": "https://www.dvidshub.net/video/848679",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 848679). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_17 @0.1, đã xem khung ngang và đo giọng."
+        }
+      ]
+    },
+    {
+      "title": "So why only three?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "The plan: 32 ships with big guns for the coast. The reality: three, rebuilt for missiles.",
+          "data": {
+            "title": "THE PLAN VS. TODAY",
+            "columns": [
+              "",
+              "THE PLAN",
+              "TODAY"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Ships",
+                  "up to 32",
+                  "3"
+                ],
+                "cue": "plan"
+              },
+              {
+                "cells": [
+                  "Main guns",
+                  "two 155mm guns",
+                  "removed on Zumwalt"
+                ],
+                "cue": "guns"
+              },
+              {
+                "cells": [
+                  "Mission",
+                  "gunfire near shore",
+                  "surface strike"
+                ],
+                "cue": "coast"
+              },
+              {
+                "cells": [
+                  "Big weapon",
+                  "guided shells",
+                  "tubes for hypersonic missiles"
+                ],
+                "cue": "rebuilt"
+              }
+            ],
+            "reveal": "cue",
+            "source": "CRS RL32109 (Dec. 2025); U.S. Navy fact file (2023); U.S. Navy (Dec. 2026)",
+            "widths": [
+              0.8,
+              1.1,
+              1.4
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_c28/fc28_05.mp4",
+          "clip_offset": 0.8,
+          "label": "USS Zumwalt off Bath, Maine, Sept. 2016 · DVIDS 486101",
+          "narration": "Three ships, because the world changed and the bill kept growing.",
+          "source": {
+            "id": "dvids:486101",
+            "url": "https://www.dvidshub.net/video/486101",
+            "credit": "",
+            "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_05 @0.8, đã xem khung ngang và đo giọng. Lùi 0,7 s để thượng tầng vào khung."
+        },
+        {
+          "type": "stat",
+          "narration": "So, an expensive lesson, or a useful test ship for the Navy's next weapons? Tell us in the comments.",
+          "data": {
+            "kicker": "THREE ZUMWALTS",
+            "big": "LESSON OR TEST SHIP?",
+            "label": "Tell us in the comments",
+            "rows": [
+              {
+                "value": "LESSON",
+                "label": "Planned up to 32, built three: about $3.1 billion each"
+              },
+              {
+                "value": "TEST SHIP",
+                "label": "Rebuilt with tubes for hypersonic missiles"
+              }
+            ],
+            "source": "CRS RL32109 (Dec. 2025); U.S. Navy (Dec. 2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:1033932",
+      "url": "https://www.dvidshub.net/video/1033932",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 1033932). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:848679",
+      "url": "https://www.dvidshub.net/video/848679",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 848679). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:498946",
+      "url": "https://www.dvidshub.net/video/498946",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 498946). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:530239",
+      "url": "https://www.dvidshub.net/video/530239",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:487705",
+      "url": "https://www.dvidshub.net/video/487705",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 487705). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:486101",
+      "url": "https://www.dvidshub.net/video/486101",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:670723",
+      "url": "https://www.dvidshub.net/video/670723",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 670723). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:993153",
+      "url": "https://www.dvidshub.net/video/993153",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 993153). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:770097",
+      "url": "https://www.dvidshub.net/video/770097",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 770097). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:421202",
+      "url": "https://www.dvidshub.net/video/421202",
+      "credit": "",
+      "license": "public domain – US gov (DVIDS 421202). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "CRS RL32109 (Dec. 2025)",
+    "U.S. Navy fact file (2023)",
+    "CRS RL32109 (Dec. 2025); 32-ship figure: our math",
+    "CRS RL32109 (Dec. 2025) (DoD letter, June 2010)",
+    "CRS RL32109 (Dec. 2025), from Navy budgets",
+    "U.S. Navy fact file (2023); CRS RL32109 (Dec. 2025); U.S. Navy (Dec. 2026)",
+    "CRS RL32109 (Dec. 2025) (citing press reports)",
+    "GAO-25-107569 (June 2025), quoted by CRS",
+    "CRS RL32109 (Dec. 2025); U.S. Navy fact file (2023); U.S. Navy (Dec. 2026)",
+    "CRS RL32109 (Dec. 2025); U.S. Navy (Dec. 2026)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "U.S. NAVY",
+    "line1": "PLANNED: 32",
+    "line2": "BUILT: 3",
+    "badge": "",
+    "note": "Thumbnail 25/12: nền = khung fc28_04 giây 12,0 (DVIDS 530239, Zumwalt ở cầu cảng, góc thấp, thượng tầng kim tự tháp chiếm nửa phải), chọn trong 258 khung của 15 clip. Không dùng fc28_02 (trùng bìa Short Zumwalt: tàu trước cao ốc San Diego). Số '1000' trên thân mờ dưới chữ (DDG-1000 có trong mô tả). Chữ giữ nguyên của Biên kịch.",
+    "bg_image": "assets/long_thumbs/long_c05_zumwalt_only_three_bg.jpg"
+  },
+  "sample": false,
+  "description": "The U.S. Navy once planned to buy up to 32 Zumwalt-class stealth destroyers. It bought three. Why did the program stop at three, and what are the three ships for now?\n\nKey facts\n- Origins: the program began in the mid-1990s as DD-21, was renamed DD(X) in November 2001 and DDG-1000 in April 2006. The first two ships were funded in FY2007 and the third in FY2009 (CRS RL32109, Dec. 2025).\n- Original job: an emphasis on naval surface fire support (supporting forces ashore with naval guns) and operations near shore. Two 155mm Advanced Gun Systems were to fire the rocket-assisted Long-Range Land-Attack Projectile (LRLAP) (CRS).\n- Design: wave-piercing tumblehome hull (sides slope inward as they rise) for reduced detectability; estimated full-load displacement 15,656 tons, versus up to about 9,700 tons for the Navy's Aegis cruisers and destroyers, larger than any Navy destroyer or cruiser since the cruiser Long Beach, procured in FY1957 (CRS). Integrated Power System: the same gas turbines power propulsion, ship's service and combat systems; two 33.6 MW advanced induction motors (U.S. Navy fact file).\n- The shrinking plan: up to 32, then 16 to 24, then 7, finally 3. In July 2008, after two ships had been procured, the Navy said destroyers needed to emphasize open-ocean antisubmarine warfare and countering anti-ship cruise missiles and ballistic missiles, which the DDG-51 design could do adequately at lower cost. Congress approved restarting DDG-51 procurement and bought a third DDG-1000 as the final ship (CRS).\n- Cost: on Feb. 1, 2010, the Navy notified Congress of a Nunn-McCurdy critical cost breach, which it called a mathematical consequence of truncating the program to three ships. About $9.3 billion of R&D spread over three ships came to about $3.1 billion each; program cost per ship rose 86%, 79 points of it from the truncation (CRS). Over 32 ships, R&D would have been about $0.29 billion each: our math. Estimated combined procurement cost: $8,977.1 million in the FY2009 budget, $13,856.9 million in the FY2026 budget, up 54.4% (CRS, Table A-1). About $4.6 billion per ship: our math.\n- The guns: in November 2016 it was reported the Navy would stop procuring LRLAP because its projected unit cost had risen to at least $800,000; in December 2017 the ships' emphasis shifted to surface strike (CRS).\n- New job: USS Zumwalt was commissioned Oct. 15, 2016 (U.S. Navy fact file). On Dec. 19, 2026, it returned to San Diego after a modernization at Ingalls Shipbuilding that began in August 2023; the Navy says its Advanced Gun Systems were removed and replaced with Large Missile Vertical Launch System modules designed to support Conventional Prompt Strike (CPS). The 2023 fact file says the aft gun's space would remain open for future capabilities and calls the class a key enabler in accelerating new warfighting capabilities. Each ship reportedly is to carry four large tubes with three CPS missiles each, 12 per ship (CRS, citing press reports). GAO reported in June 2025 a roughly 24-month delay to the DDG 1000 CPS live-fire demonstration, previously scheduled for 2025 (as quoted by CRS).\n\nExpensive lesson or useful test ship? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- U.S. Navy fact file, \"Destroyers (DDG 1000)\" (last updated Jan. 5, 2023): https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2391800/destroyers-ddg-1000/\n- Congressional Research Service, \"Navy DDG-51 and DDG-1000 Destroyer Programs: Background and Issues for Congress,\" RL32109 (updated Dec. 5, 2025): https://www.congress.gov/crs-product/RL32109\n- U.S. Navy, Naval Surface Force, U.S. Pacific Fleet, USS Zumwalt returns to San Diego (Dec. 19, 2026): https://www.dvidshub.net/news/581773\n\nFootage: U.S. Navy and DoD via DVIDS (public domain; use does not imply DoD endorsement). Zumwalt footage from 2016-2020 and Dec. 2026; one scene shows sister ship USS Michael Monsoor (DDG 1001); shipyard scenes are general Ingalls Shipbuilding footage; the laser scenes show the Navy's LaWS aboard USS Ponce (2014), not Zumwalt. No footage of a Conventional Prompt Strike launch exists; none is shown. Diagrams are not to scale unless marked.\n\nSources & credits:\n- DVIDS video (www.dvidshub.net/video/<number>): dvids:1033932, dvids:848679, dvids:498946, dvids:530239, dvids:487705, dvids:486101, dvids:670723, dvids:993153, dvids:770097, dvids:421202\n- Data: 32-ship figure: our math; CRS RL32109 (Dec. 2025) (DoD letter, June 2010); CRS RL32109 (Dec. 2025), from Navy budgets; CRS RL32109 (Dec. 2025) (citing press reports); GAO-25-107569 (June 2025), quoted by CRS\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
