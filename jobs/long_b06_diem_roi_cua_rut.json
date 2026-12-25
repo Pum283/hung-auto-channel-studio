@@ -1,0 +1,3248 @@
+{
+  "id": "long_b06_diem_roi_cua_rut",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_b06",
+  "channel_id": "yt_truyen_1",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "45 Điểm Rơi, 19 Cửa Rút: Chuột Rơi Xuống Phải Chạy Bao Xa Mới Thoát?",
+  "hashtags": [
+    "pithichlamchuot",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "lamchuotdf",
+    "DeltaForce"
+  ],
+  "description_intro": "45 điểm rơi, 19 cửa rút trên 3 bản đồ Chiến Dịch của Delta Force: rơi xuống rồi phải chạy bao xa mới tới cửa rút gần nhất? Kênh đo từ tọa độ chính thức, cho dân chuột solo.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách đo: tọa độ điểm rơi và cửa rút lấy từ Map Tool chính thức (tải 24/12/2026). Kênh tự tính khoảng cách đường chim bay từ mỗi điểm rơi tới cửa rút gần nhất; đổi đơn vị tọa độ ra mét là ước tính của kênh, nên mọi số là \"khoảng\". Chạy thật xa hơn vì địa hình, và cửa gần nhất chưa chắc mở trong trận.\n- Tổng 45 điểm rơi = Zero Dam 14 (7 Tây, 7 Đông) + Space City 9 + Layali 22 (11 Nam, 11 Bắc). 19 cửa rút = Zero Dam 8 (chế độ Dễ) + Space City 3 (chế độ Khó) + Layali 8.\n- Zero Dam (Dễ, đủ 8 cửa), tới cửa gần nhất: 9, 31, 46, 98, 106, 106, 107, 137, 162, 176, 181, 188, 209, 244 m; trung vị ~122 m. Ngắn nhất: điểm Tây 101 → cửa thường góc tây ~9 m. Xa nhất: điểm Đông 201 → thang máy ~244 m. Trung bình phía Tây ~115 m, phía Đông ~143 m.\n- Theo Garena VN (bài 22/10/2025): cửa rút thường mỗi trận chỉ xuất hiện ở 1 trong 2 vị trí (ngoài Nhà khách hoặc góc tây); cửa ngẫu nhiên chỉ có ở chế độ Dễ, lúc bật lúc tắt, có khói xanh mới rút được; thang máy kéo được 2 lần (Dễ) / 1 lần (Thường); phải có mặt trong khu thang máy khi hết 4 phút đếm ngược; cửa giới hạn nặng dưới 50 kg (Dễ) / dưới 30 kg (Thường). Kênh đã đối chiếu các thông báo cập nhật Garena VN năm 2026, không thấy thay đổi các số này.\n- Zero Dam, kênh tự tính khi cửa không mở: điểm Tây 101 khi cửa thường mở ở Nhà khách → cửa ngẫu nhiên ~90 m; nếu cửa ngẫu nhiên cũng tắt → cửa trả phí ~355 m. Trường hợp xấu cho từng điểm (cửa thường mở phía xa, cửa ngẫu nhiên tắt): trung vị ~195 m, xa nhất điểm Đông 208 → cửa trả phí ~460 m. Chế độ Thường (6 cửa, không có cửa ngẫu nhiên): trung vị ~162 m.\n- Space City (tọa độ cửa rút theo bộ dữ liệu chế độ Khó của Map Tool): 9 điểm rơi, 3 cửa rút (trực thăng, đường thử xe, tên lửa; theo Map Tool cửa tên lửa là cửa nhiệm vụ). Tới cửa gần nhất: 37, 181, 276, 328, 329, 379, 393, 432, 437 m; trung vị ~329 m; 6/9 điểm rơi hơn 300 m. 8/9 điểm rơi nằm phía bắc cả 3 cửa. Cửa trực thăng là cửa gần nhất của 7/9 điểm rơi. Điểm Nam 301: ~37 m tới cửa tên lửa, ~262 m tới cửa trực thăng.\n- Layali: tới cửa gần nhất 30–300 m, trung vị ~171 m. Ngắn nhất: điểm Nam 115 → cửa tàu ~30 m; xa nhất: điểm Bắc 216 → cửa tàu ~300 m. Trung bình phía Nam ~136 m, phía Bắc ~188 m. Hai cửa xa nhau nhất cách ~1.247 m (~1,25 km).\n- Điểm rơi cách cửa gần nhất dưới 150 m: Zero Dam 8/14, Layali 9/22, Space City 1/9.\n\nBạn hay rơi đâu, rút cửa nào? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki); Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025): https://deltaforce.garena.vn/news/tat-ca/huong-dan-rut-quan-dap-nuoc-zero. Sơ đồ do kênh tự vẽ theo tọa độ Map Tool, không dùng ảnh bản đồ; trên sơ đồ, phía trên là phía bắc.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "45 điểm rơi, 19 cửa rút",
+      "card": false,
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch1.jpg",
+      "scenes": [
+        {
+          "type": "stat",
+          "narration": "Bốn mươi lăm điểm rơi, mười chín cửa rút: rơi xuống rồi phải chạy bao xa mới thoát?",
+          "data": {
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • 3 BẢN ĐỒ",
+            "big": "45",
+            "label": "điểm rơi • 19 cửa rút",
+            "rows": [],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; 14 + 9 + 22 = 45; 8 + 3 + 8 = 19"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Theo Map Tool: Zero Dam mười bốn điểm rơi, Space City chín, Layali hai mươi hai.",
+          "data": {
+            "title": "ĐIỂM RƠI MỖI BẢN ĐỒ",
+            "metric": "Số điểm rơi (số cửa rút trong ngoặc)",
+            "unit": "",
+            "items": [
+              {
+                "name": "Zero Dam (8 cửa)",
+                "value": 14,
+                "label": "14"
+              },
+              {
+                "name": "Space City Khó (3 cửa)",
+                "value": 9,
+                "label": "9"
+              },
+              {
+                "name": "Layali (8 cửa)",
+                "value": 22,
+                "label": "22"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Có điểm rơi cách cửa rút chỉ chín mét, có điểm phải chạy hơn bốn trăm mét.",
+          "data": {
+            "kicker": "TỚI CỬA GẦN NHẤT",
+            "big": "9 m vs 437 m",
+            "label": "Zero Dam ngắn nhất • Space City (Khó) xa nhất (đường chim bay)",
+            "rows": [],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Space City chế độ Khó: tám trên chín điểm rơi ở phía bắc, cả ba cửa ở nam.",
+          "data": {
+            "kicker": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "big": "8/9",
+            "label": "điểm rơi nằm phía bắc cả 3 cửa rút",
+            "rows": [],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Video này đo từng điểm rơi tới cửa gần nhất, rồi so ba bản đồ cho chuột solo.",
+          "data": {
+            "title": "45 ĐIỂM RƠI",
+            "columns": [
+              "BẢN ĐỒ",
+              "ĐIỂM RƠI",
+              "CỬA RÚT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Zero Dam (Dễ)",
+                  "14",
+                  "8"
+                ]
+              },
+              {
+                "cells": [
+                  "Space City (Khó)",
+                  "9",
+                  "3"
+                ]
+              },
+              {
+                "cells": [
+                  "Layali",
+                  "22",
+                  "8"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Đo thế nào?",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch2.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Tọa độ điểm rơi và cửa rút đều lấy từ Map Tool chính thức của Delta Force.",
+          "data": {
+            "title": "ĐO THẾ NÀO?",
+            "columns": [
+              "BƯỚC",
+              "CÁCH LÀM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tọa độ",
+                  "Map Tool chính thức: điểm rơi + cửa rút"
+                ],
+                "cue": "Map Tool"
+              },
+              {
+                "cells": [
+                  "Khoảng cách",
+                  "Đường chim bay tới cửa gần nhất"
+                ]
+              },
+              {
+                "cells": [
+                  "Đơn vị",
+                  "Đổi ra mét: ước tính của kênh"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mỗi điểm rơi, kênh tính khoảng cách đường chim bay tới cửa rút gần nhất.",
+          "data": {
+            "title": "ĐO THẾ NÀO?",
+            "columns": [
+              "BƯỚC",
+              "CÁCH LÀM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tọa độ",
+                  "Map Tool chính thức: điểm rơi + cửa rút"
+                ]
+              },
+              {
+                "cells": [
+                  "Khoảng cách",
+                  "Đường chim bay tới cửa gần nhất"
+                ],
+                "cue": "chim bay"
+              },
+              {
+                "cells": [
+                  "Đơn vị",
+                  "Đổi ra mét: ước tính của kênh"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đơn vị tọa độ đổi ra mét theo ước tính của kênh, nên mọi số đều là khoảng.",
+          "data": {
+            "title": "ĐO THẾ NÀO?",
+            "columns": [
+              "BƯỚC",
+              "CÁCH LÀM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tọa độ",
+                  "Map Tool chính thức: điểm rơi + cửa rút"
+                ]
+              },
+              {
+                "cells": [
+                  "Khoảng cách",
+                  "Đường chim bay tới cửa gần nhất"
+                ]
+              },
+              {
+                "cells": [
+                  "Đơn vị",
+                  "Đổi ra mét: ước tính của kênh"
+                ],
+                "cue": "ước tính"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Chạy thật sẽ xa hơn, vì phải vòng qua tường, đồi và nhà, chưa kể địch.",
+          "data": {
+            "kicker": "ĐỌC SỐ CHO ĐÚNG",
+            "big": "CHIM BAY",
+            "label": "đường chạy thật luôn dài hơn số trong video",
+            "rows": [],
+            "source": "kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Cửa gần nhất trên bản đồ chưa chắc mở trong trận, Zero Dam là ví dụ rõ nhất.",
+          "data": {
+            "kicker": "ĐỌC SỐ CHO ĐÚNG",
+            "big": "CHƯA CHẮC MỞ",
+            "label": "có cửa chỉ mở ở một số trận hoặc lúc bật lúc tắt",
+            "rows": [],
+            "source": "Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Zero Dam: 14 điểm rơi, 8 cửa",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch3.jpg",
+      "scenes": [
+        {
+          "type": "map",
+          "narration": "Zero Dam chế độ Dễ: mười bốn điểm rơi chia hai phía Tây, Đông, và tám cửa rút.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": "all",
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "side": [
+              {
+                "kind": "spawn",
+                "text": "14 điểm rơi: 7 phía Tây, 7 phía Đông"
+              },
+              {
+                "kind": "fixed",
+                "text": "8 cửa rút ở chế độ Dễ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Gần nhất là điểm rơi phía Tây số một không một: cách cửa thường chỉ khoảng chín mét.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              1,
+              19
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "side": [
+              {
+                "kind": "spawn",
+                "text": "Tây 101 → cửa thường góc tây: ~9 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Xa nhất là điểm Đông hai không một: khoảng hai trăm bốn mươi tư mét tới thang máy.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              8,
+              22
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "arrows": [
+              {
+                "from": [
+                  58.8,
+                  35.4
+                ],
+                "to": [
+                  67.9,
+                  7.5
+                ],
+                "text": "~244 m",
+                "bend": 0.15
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Tính cả mười bốn điểm, trung vị khoảng một trăm hai mươi hai mét tới cửa gần nhất.",
+          "data": {
+            "kicker": "ZERO DAM • TRUNG VỊ",
+            "big": "~122 m",
+            "label": "điểm rơi đứng giữa, tới cửa gần nhất",
+            "rows": [
+              {
+                "value": "~9 m",
+                "label": "ngắn nhất"
+              },
+              {
+                "value": "~244 m",
+                "label": "xa nhất"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Phía Tây trung bình khoảng một trăm mười lăm mét, phía Đông khoảng một trăm bốn mươi ba.",
+          "data": {
+            "title": "ZERO DAM • TÂY vs ĐÔNG",
+            "metric": "Trung bình tới cửa gần nhất",
+            "unit": "m",
+            "items": [
+              {
+                "name": "7 điểm phía Tây",
+                "value": 115,
+                "label": "~115 m"
+              },
+              {
+                "name": "7 điểm phía Đông",
+                "value": 143,
+                "label": "~143 m"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Nhưng theo Garena, mỗi trận cửa thường chỉ mở một trong hai chỗ: góc tây hoặc Nhà khách.",
+          "data": {
+            "kicker": "GARENA VN • CỬA RÚT THƯỜNG ZERO DAM",
+            "text": "Một điểm nằm ngoài Nhà khách. Một điểm nằm góc tây bản đồ",
+            "who": "Garena VN",
+            "role": "Hướng dẫn rút quân Đập Nước Zero, 22/10/2025",
+            "source": "Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Trận mở cửa Nhà khách, điểm một không một phải chạy chín mươi mét tới cửa ngẫu nhiên.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              1,
+              20
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "arrows": [
+              {
+                "from": [
+                  6.0,
+                  50.1
+                ],
+                "to": [
+                  15.5,
+                  50.6
+                ],
+                "text": "~90 m",
+                "bend": 0.35
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Cửa ngẫu nhiên lại lúc bật lúc tắt, có khói xanh mới rút được, theo Garena.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": "random",
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "side": [
+              {
+                "kind": "random",
+                "text": "Có khói xanh mới rút được (Garena VN)"
+              },
+              {
+                "kind": "random",
+                "text": "Chỉ có ở chế độ Dễ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Nếu nó cũng tắt, cửa gần kế tiếp là trả phí: khoảng ba trăm năm mươi lăm mét.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              1,
+              15
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "arrows": [
+              {
+                "from": [
+                  6.0,
+                  50.1
+                ],
+                "to": [
+                  42.3,
+                  60.8
+                ],
+                "text": "~355 m",
+                "bend": 0.15
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Zero Dam: khi cửa không mở",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch4.jpg",
+      "scenes": [
+        {
+          "type": "stat",
+          "narration": "Tính trường hợp xấu cho từng điểm: cửa thường mở phía xa, cửa ngẫu nhiên đều tắt.",
+          "data": {
+            "kicker": "ZERO DAM • TRƯỜNG HỢP XẤU",
+            "big": "XẤU NHẤT",
+            "label": "cửa thường mở phía xa • 2 cửa ngẫu nhiên tắt",
+            "rows": [],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính; Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Khi đó trung vị tăng từ một trăm hai mươi hai lên một trăm chín mươi lăm mét.",
+          "data": {
+            "title": "ZERO DAM • TỐT vs XẤU",
+            "metric": "Trung vị tới cửa gần nhất",
+            "unit": "m",
+            "items": [
+              {
+                "name": "Đủ 8 cửa",
+                "value": 122,
+                "label": "~122 m"
+              },
+              {
+                "name": "Trường hợp xấu",
+                "value": 195,
+                "label": "~195 m"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Tệ nhất là điểm Đông hai không tám: khoảng bốn trăm sáu mươi mét tới cửa trả phí.",
+          "data": {
+            "title": "ZERO DAM • CHẾ ĐỘ DỄ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 6.0,
+                "y": 50.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 8.1,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.2,
+                "y": 15.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.5,
+                "y": 9.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.9,
+                "y": 19.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 18.8,
+                "y": 38.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 26.3,
+                "y": 54.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 58.8,
+                "y": 35.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 59.7,
+                "y": 70.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 74.3,
+                "y": 64.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 73.9,
+                "y": 42.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 84.9,
+                "y": 36.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 91.2,
+                "y": 64.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 83.6,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 42.3,
+                "y": 60.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 94.0,
+                "y": 62.1,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 79.8,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 91.5,
+                "y": 27.3,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 6.8,
+                "y": 50.8,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 15.5,
+                "y": 50.6,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 18.4,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "elevator",
+                "label": "",
+                "x": 67.9,
+                "y": 7.5,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              14,
+              15
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí",
+              "elevator": "Thang máy"
+            },
+            "aspect": 1.16,
+            "arrows": [
+              {
+                "from": [
+                  83.6,
+                  90.4
+                ],
+                "to": [
+                  42.3,
+                  60.8
+                ],
+                "text": "~460 m",
+                "bend": 0.15,
+                "text_at": [
+                  52,
+                  84
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Chế độ Thường không có cửa ngẫu nhiên; thang máy chỉ kéo được một lần, Dễ hai lần.",
+          "data": {
+            "title": "DỄ vs THƯỜNG",
+            "columns": [
+              "CỬA",
+              "DỄ",
+              "THƯỜNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "[[random]] Ngẫu nhiên",
+                  "2 vị trí",
+                  "Không có"
+                ],
+                "cue": "ngẫu nhiên"
+              },
+              {
+                "cells": [
+                  "[[elevator]] Thang máy",
+                  "Kéo 2 lần",
+                  "Kéo 1 lần"
+                ],
+                "cue": "thang máy"
+              },
+              {
+                "cells": [
+                  "[[conditional]] Giới hạn nặng",
+                  "Dưới 50 kg",
+                  "Dưới 30 kg"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Cửa giới hạn nặng đòi dưới năm mươi ký ở Dễ, dưới ba mươi ký ở Thường.",
+          "data": {
+            "title": "DỄ vs THƯỜNG",
+            "columns": [
+              "CỬA",
+              "DỄ",
+              "THƯỜNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "[[random]] Ngẫu nhiên",
+                  "2 vị trí",
+                  "Không có"
+                ]
+              },
+              {
+                "cells": [
+                  "[[elevator]] Thang máy",
+                  "Kéo 2 lần",
+                  "Kéo 1 lần"
+                ]
+              },
+              {
+                "cells": [
+                  "[[conditional]] Giới hạn nặng",
+                  "Dưới 50 kg",
+                  "Dưới 30 kg"
+                ],
+                "cue": "giới hạn nặng"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Cửa thang máy còn bắt đứng chờ trong khu vực tới hết bốn phút đếm ngược, theo Garena.",
+          "data": {
+            "kicker": "ZERO DAM • THANG MÁY",
+            "big": "4 phút",
+            "label": "phải có mặt trong khu thang máy khi hết đếm ngược",
+            "rows": [],
+            "source": "Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Bỏ hai cửa ngẫu nhiên, trung vị chế độ Thường khoảng một trăm sáu mươi hai mét.",
+          "data": {
+            "title": "TRUNG VỊ THEO CHẾ ĐỘ",
+            "metric": "Zero Dam, tới cửa gần nhất",
+            "unit": "m",
+            "items": [
+              {
+                "name": "Dễ (8 cửa)",
+                "value": 122,
+                "label": "~122 m"
+              },
+              {
+                "name": "Thường (6 cửa)",
+                "value": 162,
+                "label": "~162 m"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính; Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Space City (Khó): 9 điểm rơi, 3 cửa",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch5.jpg",
+      "scenes": [
+        {
+          "type": "map",
+          "narration": "Space City chín điểm rơi, chỉ ba cửa rút, theo dữ liệu chế độ Khó của Map Tool.",
+          "data": {
+            "title": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 11.1,
+                "y": 41.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.8,
+                "y": 17.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 89.2,
+                "y": 34.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 43.1,
+                "y": 7.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 51.9,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 62.7,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.7,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 79.2,
+                "y": 54.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.3,
+                "y": 90.3,
+                "pos": "down"
+              },
+              {
+                "kind": "lever",
+                "label": "",
+                "x": 52.2,
+                "y": 60.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 73.4,
+                "y": 78.8,
+                "pos": "down"
+              },
+              {
+                "kind": "mission",
+                "label": "",
+                "x": 35.8,
+                "y": 94.0,
+                "pos": "down"
+              }
+            ],
+            "on": "all",
+            "legend": {
+              "spawn": "Điểm rơi",
+              "lever": "Cửa trực thăng",
+              "conditional": "Cửa đường thử xe",
+              "mission": "Cửa tên lửa"
+            },
+            "aspect": 1.0
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Tám điểm rơi nằm phía bắc cả ba cửa; rơi xuống là phải chạy xuống phía nam.",
+          "data": {
+            "title": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 11.1,
+                "y": 41.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.8,
+                "y": 17.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 89.2,
+                "y": 34.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 43.1,
+                "y": 7.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 51.9,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 62.7,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.7,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 79.2,
+                "y": 54.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.3,
+                "y": 90.3,
+                "pos": "down"
+              },
+              {
+                "kind": "lever",
+                "label": "",
+                "x": 52.2,
+                "y": 60.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 73.4,
+                "y": 78.8,
+                "pos": "down"
+              },
+              {
+                "kind": "mission",
+                "label": "",
+                "x": 35.8,
+                "y": 94.0,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              10,
+              11,
+              12
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "lever": "Cửa trực thăng",
+              "conditional": "Cửa đường thử xe",
+              "mission": "Cửa tên lửa"
+            },
+            "aspect": 1.0,
+            "side": [
+              {
+                "kind": "spawn",
+                "text": "8/9 điểm rơi ở phía bắc cả 3 cửa rút"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Trung vị tới cửa gần nhất khoảng ba trăm hai mươi chín mét, gần gấp ba Zero Dam.",
+          "data": {
+            "kicker": "SPACE CITY KHÓ • TRUNG VỊ",
+            "big": "~329 m",
+            "label": "điểm rơi đứng giữa, tới cửa gần nhất (Zero Dam ~122 m)",
+            "rows": [],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Sáu trên chín điểm rơi ở Space City cách cửa gần nhất hơn ba trăm mét.",
+          "data": {
+            "kicker": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "big": "6/9",
+            "label": "điểm rơi cách cửa gần nhất hơn 300 m",
+            "rows": [
+              {
+                "value": "~437 m",
+                "label": "xa nhất"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Cửa trực thăng là cửa gần nhất của bảy điểm rơi; bảy đường rút đổ về một chỗ.",
+          "data": {
+            "title": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 11.1,
+                "y": 41.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.8,
+                "y": 17.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 89.2,
+                "y": 34.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 43.1,
+                "y": 7.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 51.9,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 62.7,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.7,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 79.2,
+                "y": 54.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.3,
+                "y": 90.3,
+                "pos": "down"
+              },
+              {
+                "kind": "lever",
+                "label": "",
+                "x": 52.2,
+                "y": 60.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 73.4,
+                "y": 78.8,
+                "pos": "down"
+              },
+              {
+                "kind": "mission",
+                "label": "",
+                "x": 35.8,
+                "y": 94.0,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              10
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "lever": "Cửa trực thăng",
+              "conditional": "Cửa đường thử xe",
+              "mission": "Cửa tên lửa"
+            },
+            "aspect": 1.0,
+            "side": [
+              {
+                "kind": "lever",
+                "text": "Cửa gần nhất của 7/9 điểm rơi"
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Ngắn nhất là điểm rơi phía Nam: khoảng ba mươi bảy mét tới cửa tên lửa.",
+          "data": {
+            "title": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 11.1,
+                "y": 41.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.8,
+                "y": 17.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 89.2,
+                "y": 34.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 43.1,
+                "y": 7.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 51.9,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 62.7,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.7,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 79.2,
+                "y": 54.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.3,
+                "y": 90.3,
+                "pos": "down"
+              },
+              {
+                "kind": "lever",
+                "label": "",
+                "x": 52.2,
+                "y": 60.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 73.4,
+                "y": 78.8,
+                "pos": "down"
+              },
+              {
+                "kind": "mission",
+                "label": "",
+                "x": 35.8,
+                "y": 94.0,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              9,
+              12
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "lever": "Cửa trực thăng",
+              "conditional": "Cửa đường thử xe",
+              "mission": "Cửa tên lửa"
+            },
+            "aspect": 1.0,
+            "side": [
+              {
+                "kind": "mission",
+                "text": "Nam 301 → cửa tên lửa: ~37 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Còn tới cửa trực thăng, điểm phía Nam phải chạy khoảng hai trăm sáu mươi hai mét.",
+          "data": {
+            "title": "SPACE CITY • CHẾ ĐỘ KHÓ",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 11.1,
+                "y": 41.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 10.8,
+                "y": 17.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 89.2,
+                "y": 34.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 43.1,
+                "y": 7.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 51.9,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 62.7,
+                "y": 23.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.7,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 79.2,
+                "y": 54.6,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.3,
+                "y": 90.3,
+                "pos": "down"
+              },
+              {
+                "kind": "lever",
+                "label": "",
+                "x": 52.2,
+                "y": 60.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 73.4,
+                "y": 78.8,
+                "pos": "down"
+              },
+              {
+                "kind": "mission",
+                "label": "",
+                "x": 35.8,
+                "y": 94.0,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              9,
+              10
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "lever": "Cửa trực thăng",
+              "conditional": "Cửa đường thử xe",
+              "mission": "Cửa tên lửa"
+            },
+            "aspect": 1.0,
+            "arrows": [
+              {
+                "from": [
+                  32.3,
+                  90.3
+                ],
+                "to": [
+                  52.2,
+                  60.3
+                ],
+                "text": "~262 m",
+                "bend": 0.15
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Layali: 22 điểm rơi, 8 cửa",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch6.jpg",
+      "scenes": [
+        {
+          "type": "stat",
+          "narration": "Layali hai mươi hai điểm rơi chia đôi Nam, Bắc, cùng tám cửa rút.",
+          "data": {
+            "kicker": "LAYALI",
+            "big": "22",
+            "label": "điểm rơi • 8 cửa rút",
+            "rows": [
+              {
+                "value": "11",
+                "label": "phía Nam"
+              },
+              {
+                "value": "11",
+                "label": "phía Bắc"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Cửa gần nhất từ ba mươi tới ba trăm mét, trung vị khoảng một trăm bảy mươi mốt.",
+          "data": {
+            "kicker": "LAYALI • TRUNG VỊ",
+            "big": "~171 m",
+            "label": "điểm rơi đứng giữa, tới cửa gần nhất",
+            "rows": [
+              {
+                "value": "~30 m",
+                "label": "ngắn nhất"
+              },
+              {
+                "value": "~300 m",
+                "label": "xa nhất"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Ngắn nhất là một điểm phía Nam cạnh cửa tàu, khoảng ba mươi mét.",
+          "data": {
+            "title": "LAYALI • 11 ĐIỂM RƠI PHÍA NAM",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 72.0,
+                "y": 91.5,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 78.0,
+                "y": 76.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 61.2,
+                "y": 94.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 60.3,
+                "y": 81.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 47.6,
+                "y": 92.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 49.3,
+                "y": 77.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 42.5,
+                "y": 85.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 39.4,
+                "y": 58.0,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 32.4,
+                "y": 68.7,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.3,
+                "y": 53.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 21.0,
+                "y": 58.3,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 79.0,
+                "y": 59.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 58.8,
+                "y": 92.9,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 50.4,
+                "y": 72.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 75.2,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 56.8,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 58.6,
+                "y": 31.9,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 69.9,
+                "y": 9.0,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 31.8,
+                "y": 52.3,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              10,
+              19
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường / cửa tàu",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí"
+            },
+            "aspect": 1.0,
+            "side": [
+              {
+                "kind": "fixed",
+                "text": "Nam 115 → cửa tàu: ~30 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Phía Nam trung bình khoảng một trăm ba mươi sáu mét, phía Bắc một trăm tám mươi tám.",
+          "data": {
+            "title": "LAYALI • NAM vs BẮC",
+            "metric": "Trung bình tới cửa gần nhất",
+            "unit": "m",
+            "items": [
+              {
+                "name": "11 điểm phía Nam",
+                "value": 136,
+                "label": "~136 m"
+              },
+              {
+                "name": "11 điểm phía Bắc",
+                "value": 188,
+                "label": "~188 m"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Phía Bắc có điểm xa nhất, khoảng ba trăm mét; cửa gần nó lại là cửa tàu.",
+          "data": {
+            "title": "LAYALI • 11 ĐIỂM RƠI PHÍA BẮC",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 77.6,
+                "y": 39.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.0,
+                "y": 24.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 69.2,
+                "y": 37.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 60.6,
+                "y": 6.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 50.2,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 54.2,
+                "y": 28.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 50.4,
+                "y": 40.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 42.7,
+                "y": 21.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 39.9,
+                "y": 31.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.2,
+                "y": 43.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 23.4,
+                "y": 33.1,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 79.0,
+                "y": 59.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 58.8,
+                "y": 92.9,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 50.4,
+                "y": 72.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 75.2,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 56.8,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 58.6,
+                "y": 31.9,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 69.9,
+                "y": 9.0,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 31.8,
+                "y": 52.3,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              11,
+              19
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường / cửa tàu",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí"
+            },
+            "aspect": 1.0,
+            "arrows": [
+              {
+                "from": [
+                  23.4,
+                  33.1
+                ],
+                "to": [
+                  31.8,
+                  52.3
+                ],
+                "text": "~300 m",
+                "bend": 0.3,
+                "text_at": [
+                  13,
+                  45
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "map",
+          "narration": "Hai cửa xa nhau nhất ở Layali cách khoảng một nghìn hai trăm bốn mươi bảy mét.",
+          "data": {
+            "title": "LAYALI • 11 ĐIỂM RƠI PHÍA BẮC",
+            "kicker": "ĐIỂM RƠI → CỬA RÚT • SƠ ĐỒ TỰ VẼ",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "zones": [],
+            "points": [
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 77.6,
+                "y": 39.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 75.0,
+                "y": 24.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 69.2,
+                "y": 37.1,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 60.6,
+                "y": 6.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 50.2,
+                "y": 8.4,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 54.2,
+                "y": 28.9,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 50.4,
+                "y": 40.8,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 42.7,
+                "y": 21.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 39.9,
+                "y": 31.2,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 30.2,
+                "y": 43.3,
+                "pos": "down"
+              },
+              {
+                "kind": "spawn",
+                "label": "",
+                "x": 23.4,
+                "y": 33.1,
+                "pos": "down"
+              },
+              {
+                "kind": "paid",
+                "label": "",
+                "x": 79.0,
+                "y": 59.8,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 58.8,
+                "y": 92.9,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 50.4,
+                "y": 72.3,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 75.2,
+                "y": 90.4,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 56.8,
+                "y": 6.0,
+                "pos": "down"
+              },
+              {
+                "kind": "random",
+                "label": "",
+                "x": 58.6,
+                "y": 31.9,
+                "pos": "down"
+              },
+              {
+                "kind": "conditional",
+                "label": "",
+                "x": 69.9,
+                "y": 9.0,
+                "pos": "down"
+              },
+              {
+                "kind": "fixed",
+                "label": "",
+                "x": 31.8,
+                "y": 52.3,
+                "pos": "down"
+              }
+            ],
+            "on": [
+              16,
+              13
+            ],
+            "legend": {
+              "spawn": "Điểm rơi",
+              "fixed": "Cửa thường / cửa tàu",
+              "random": "Cửa ngẫu nhiên",
+              "conditional": "Cửa có điều kiện",
+              "paid": "Cửa trả phí"
+            },
+            "aspect": 1.0,
+            "arrows": [
+              {
+                "from": [
+                  56.8,
+                  6.0
+                ],
+                "to": [
+                  58.8,
+                  92.9
+                ],
+                "text": "~1,25 km",
+                "bend": 0.2,
+                "text_at": [
+                  66,
+                  52
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "So 3 bản đồ",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch7.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Xếp theo trung vị, Zero Dam gần cửa nhất: khoảng một trăm hai mươi hai mét.",
+          "data": {
+            "title": "SO 3 BẢN ĐỒ",
+            "columns": [
+              "BẢN ĐỒ",
+              "TRUNG VỊ",
+              "NGẮN NHẤT",
+              "XA NHẤT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Zero Dam (Dễ)",
+                  "~122 m",
+                  "~9 m",
+                  "~244 m"
+                ],
+                "cue": "Zero Dam"
+              },
+              {
+                "cells": [
+                  "Layali",
+                  "~171 m",
+                  "~30 m",
+                  "~300 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Space City (Khó)",
+                  "~329 m",
+                  "~37 m",
+                  "~437 m"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Layali đứng giữa, một trăm bảy mươi mốt; Space City xa nhất, ba trăm hai mươi chín mét.",
+          "data": {
+            "title": "SO 3 BẢN ĐỒ",
+            "columns": [
+              "BẢN ĐỒ",
+              "TRUNG VỊ",
+              "NGẮN NHẤT",
+              "XA NHẤT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Zero Dam (Dễ)",
+                  "~122 m",
+                  "~9 m",
+                  "~244 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Layali",
+                  "~171 m",
+                  "~30 m",
+                  "~300 m"
+                ],
+                "cue": "Layali"
+              },
+              {
+                "cells": [
+                  "Space City (Khó)",
+                  "~329 m",
+                  "~37 m",
+                  "~437 m"
+                ],
+                "cue": "Space City"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Điểm rơi cách cửa dưới một trăm năm mươi mét: Zero Dam tám, Layali chín, Space City một.",
+          "data": {
+            "title": "DƯỚI 150 m TỚI CỬA",
+            "metric": "Số điểm rơi cách cửa gần nhất dưới 150 m",
+            "unit": "",
+            "items": [
+              {
+                "name": "Zero Dam (14 điểm)",
+                "value": 8,
+                "label": "8/14"
+              },
+              {
+                "name": "Layali (22 điểm)",
+                "value": 9,
+                "label": "9/22"
+              },
+              {
+                "name": "Space City Khó (9 điểm)",
+                "value": 1,
+                "label": "1/9"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Tính theo tỉ lệ: hơn một nửa điểm rơi Zero Dam, chỉ một trên chín ở Space City.",
+          "data": {
+            "kicker": "DƯỚI 150 m TỚI CỬA",
+            "big": "8/14",
+            "label": "điểm rơi Zero Dam (hơn một nửa)",
+            "rows": [
+              {
+                "value": "9/22",
+                "label": "Layali"
+              },
+              {
+                "value": "1/9",
+                "label": "Space City (Khó)"
+              }
+            ],
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Chuột solo rơi đâu?",
+      "nen": "assets/long_nen_chuong/long_b06/long_b06_ch8.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ở Zero Dam, điểm phía Tây gần cửa hơn, nhất là trận cửa thường mở ở góc tây.",
+          "data": {
+            "title": "RƠI ĐÂU GẦN CỬA?",
+            "columns": [
+              "BẢN ĐỒ",
+              "GẦN CỬA HƠN"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Zero Dam",
+                  "Phía Tây: trung bình ~115 m (Đông ~143 m)"
+                ],
+                "cue": "Zero Dam"
+              },
+              {
+                "cells": [
+                  "Layali",
+                  "Phía Nam: trung bình ~136 m (Bắc ~188 m)"
+                ]
+              },
+              {
+                "cells": [
+                  "Space City (Khó)",
+                  "8/9 điểm rơi ở phía bắc cả 3 cửa"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính; Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ở Layali, phía Nam gần cửa hơn; Space City thì rơi đâu cũng phải tính đường về nam.",
+          "data": {
+            "title": "RƠI ĐÂU GẦN CỬA?",
+            "columns": [
+              "BẢN ĐỒ",
+              "GẦN CỬA HƠN"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Zero Dam",
+                  "Phía Tây: trung bình ~115 m (Đông ~143 m)"
+                ]
+              },
+              {
+                "cells": [
+                  "Layali",
+                  "Phía Nam: trung bình ~136 m (Bắc ~188 m)"
+                ],
+                "cue": "Layali"
+              },
+              {
+                "cells": [
+                  "Space City (Khó)",
+                  "8/9 điểm rơi ở phía bắc cả 3 cửa"
+                ],
+                "cue": "Space City"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Nhớ là số đo đường chim bay; chạy thật luôn xa hơn và cửa chưa chắc mở.",
+          "data": {
+            "kicker": "ĐỌC SỐ CHO ĐÚNG",
+            "big": "CHIM BAY",
+            "label": "chưa tính địa hình, địch và cửa có mở hay không",
+            "rows": [],
+            "source": "kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn hay rơi đâu, rút cửa nào? Comment tên bản đồ và cửa rút quen của bạn nhé!",
+          "data": {
+            "kicker": "BẠN THÌ SAO?",
+            "big": "?",
+            "label": "comment: bạn hay rơi đâu, rút cửa nào?",
+            "rows": [],
+            "source": "—"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; 14 + 9 + 22 = 45; 8 + 3 + 8 = 19",
+    "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026",
+    "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+    "kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính",
+    "Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+    "Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026; kênh tự tính từ tọa độ Map Tool: đường chim bay, đổi đơn vị ra mét là ước tính; Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+    "—"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_b06_diem_roi_cua_rut_bg.jpg",
+    "kicker": "ĐIỂM RƠI → CỬA RÚT",
+    "line1": "RƠI ĐÂU",
+    "line2": "GẦN CỬA RÚT NHẤT?",
+    "badge": "",
+    "text_scale": 1.1,
+    "note": "Thumbnail tự vẽ, không tải ảnh, không ảnh bản đồ (Quản lý 24/12). Chữ bản ngắn theo Quản lý 24/12 tối (không lặp tiêu đề). Nền: sơ đồ dù → cửa rút '~9 M' và '~437 M' (cả hai có trong mô tả) (.source.json cạnh ảnh)."
+  },
+  "sample": false,
+  "can_giua": true,
+  "description": "45 điểm rơi, 19 cửa rút trên 3 bản đồ Chiến Dịch của Delta Force: rơi xuống rồi phải chạy bao xa mới tới cửa rút gần nhất? Kênh đo từ tọa độ chính thức, cho dân chuột solo.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách đo: tọa độ điểm rơi và cửa rút lấy từ Map Tool chính thức (tải 24/12/2026). Kênh tự tính khoảng cách đường chim bay từ mỗi điểm rơi tới cửa rút gần nhất; đổi đơn vị tọa độ ra mét là ước tính của kênh, nên mọi số là \"khoảng\". Chạy thật xa hơn vì địa hình, và cửa gần nhất chưa chắc mở trong trận.\n- Tổng 45 điểm rơi = Zero Dam 14 (7 Tây, 7 Đông) + Space City 9 + Layali 22 (11 Nam, 11 Bắc). 19 cửa rút = Zero Dam 8 (chế độ Dễ) + Space City 3 (chế độ Khó) + Layali 8.\n- Zero Dam (Dễ, đủ 8 cửa), tới cửa gần nhất: 9, 31, 46, 98, 106, 106, 107, 137, 162, 176, 181, 188, 209, 244 m; trung vị ~122 m. Ngắn nhất: điểm Tây 101 → cửa thường góc tây ~9 m. Xa nhất: điểm Đông 201 → thang máy ~244 m. Trung bình phía Tây ~115 m, phía Đông ~143 m.\n- Theo Garena VN (bài 22/10/2025): cửa rút thường mỗi trận chỉ xuất hiện ở 1 trong 2 vị trí (ngoài Nhà khách hoặc góc tây); cửa ngẫu nhiên chỉ có ở chế độ Dễ, lúc bật lúc tắt, có khói xanh mới rút được; thang máy kéo được 2 lần (Dễ) / 1 lần (Thường); phải có mặt trong khu thang máy khi hết 4 phút đếm ngược; cửa giới hạn nặng dưới 50 kg (Dễ) / dưới 30 kg (Thường). Kênh đã đối chiếu các thông báo cập nhật Garena VN năm 2026, không thấy thay đổi các số này.\n- Zero Dam, kênh tự tính khi cửa không mở: điểm Tây 101 khi cửa thường mở ở Nhà khách → cửa ngẫu nhiên ~90 m; nếu cửa ngẫu nhiên cũng tắt → cửa trả phí ~355 m. Trường hợp xấu cho từng điểm (cửa thường mở phía xa, cửa ngẫu nhiên tắt): trung vị ~195 m, xa nhất điểm Đông 208 → cửa trả phí ~460 m. Chế độ Thường (6 cửa, không có cửa ngẫu nhiên): trung vị ~162 m.\n- Space City (tọa độ cửa rút theo bộ dữ liệu chế độ Khó của Map Tool): 9 điểm rơi, 3 cửa rút (trực thăng, đường thử xe, tên lửa; theo Map Tool cửa tên lửa là cửa nhiệm vụ). Tới cửa gần nhất: 37, 181, 276, 328, 329, 379, 393, 432, 437 m; trung vị ~329 m; 6/9 điểm rơi hơn 300 m. 8/9 điểm rơi nằm phía bắc cả 3 cửa. Cửa trực thăng là cửa gần nhất của 7/9 điểm rơi. Điểm Nam 301: ~37 m tới cửa tên lửa, ~262 m tới cửa trực thăng.\n- Layali: tới cửa gần nhất 30–300 m, trung vị ~171 m. Ngắn nhất: điểm Nam 115 → cửa tàu ~30 m; xa nhất: điểm Bắc 216 → cửa tàu ~300 m. Trung bình phía Nam ~136 m, phía Bắc ~188 m. Hai cửa xa nhau nhất cách ~1.247 m (~1,25 km).\n- Điểm rơi cách cửa gần nhất dưới 150 m: Zero Dam 8/14, Layali 9/22, Space City 1/9.\n\nBạn hay rơi đâu, rút cửa nào? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki); Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025): https://deltaforce.garena.vn/news/tat-ca/huong-dan-rut-quan-dap-nuoc-zero. Sơ đồ do kênh tự vẽ theo tọa độ Map Tool, không dùng ảnh bản đồ; trên sơ đồ, phía trên là phía bắc.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: Map Tool chính thức (playdeltaforce.com/act/mapswiki), tọa độ tải 24/12/2026"
+}
