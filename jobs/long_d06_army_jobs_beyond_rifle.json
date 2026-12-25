@@ -80,21 +80,21 @@
                   "Tomb Guard",
                   "guards the Unknowns, day and night"
                 ],
-                "cue": "three"
+                "cue": "need"
               },
               {
                 "cells": [
                   "Dog medical team",
                   "keeps working dogs fit to work"
                 ],
-                "cue": "jobs"
+                "cue": "shooters"
               },
               {
                 "cells": [
                   "Engineer diver",
                   "works underwater"
                 ],
-                "cue": "surprise"
+                "cue": "three jobs"
               }
             ],
             "reveal": "cue",
@@ -774,16 +774,18 @@
                 "text": "just make it to lunch"
               },
               {
+                "cue": "dinner",
                 "when": "Dinner",
                 "text": "then make it to dinner"
               },
               {
+                "cue": "bedtime",
                 "when": "Bedtime",
                 "text": "then make it to bedtime"
               }
             ],
-            "focus": 1,
-            "reveal": "all",
+            "focus": 0,
+            "reveal": "cue",
             "source": "U.S. Army, Fort Leonard Wood (May 2019)"
           }
         },
