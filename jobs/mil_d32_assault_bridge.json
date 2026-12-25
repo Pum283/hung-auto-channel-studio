@@ -18,7 +18,7 @@
   },
   "title": "This Tank Carries Its Own Bridge",
   "niche": "military",
-  "description": "March 31, 2026: a Pentagon contract notice listed a $44,978,691 order to DRS Sustainment Systems for 20 more Joint Assault Bridges and spares, with work in West Plains, Missouri, due by March 2027.\nThe Joint Assault Bridge puts the Heavy Assault Scissor Bridge on an M1A1 Abrams hull with M1A2 suspension. According to the Army, the bridge spans 18-plus meters and is rated Military Load Class 115 (124 with caution), so heavy armor can cross gaps, ditches and trenches.\nWould you drive across first? Comment YES or NO.\n\nSources: U.S. Army (army.mil, Dec. 2020); U.S. Department of Defense contract announcements (Mar. 31, 2026).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Joint Assault Bridge scenes: Fort Stewart, Ga. and Fort Bliss, Tex. (2022); National Training Center, Calif. (2025); Hohenfels, Germany (Oct. 2026).\nThumbnail: U.S. Army photo by Cpl. Jeffrey Garland, Operations Group, National Training Center (DVIDS image 9429113, Oct. 5, 2025; public domain).\n\n#jointassaultbridge #abrams #usarmy #combatengineers #tanks #usmilitary #Shorts",
+  "description": "The Joint Assault Bridge is a fully tracked armor engineer vehicle: an M1A1 Abrams chassis with A2 heavy suspension and a hydraulic launcher for the Heavy Assault Scissor Bridge, rated Military Load Class 115 (124 with caution). It was designed to replace the M48/M60 AVLB and the M104 Wolverine, per a U.S. Defense Security Cooperation Agency notice (Romania, Nov. 2024).\nAnother notice (Australia, Feb. 2023) says the bridge crosses wet or dry gaps and keeps pace with Abrams Brigade Combat Team operations. Poland has asked to buy 25 across two notices, Australia 18 and Romania four, alongside 54 M1A2 SEPv3 Abrams.\nWould you drive across first? Comment YES or NO.\n\nSources: U.S. Defense Security Cooperation Agency arms sales notifications in the Federal Register, via govinfo.gov: Transmittal 23-71 (Romania, Nov. 20, 2024), 21-40 (Australia, Feb. 6, 2023), 22-20 (Poland, Sept. 27, 2023) and 22-71 (Poland, Aug. 21, 2024).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Joint Assault Bridge scenes: Fort Stewart, Ga. and Fort Bliss, Tex. (2022); National Training Center, Calif. (2025); Hohenfels, Germany (Oct. 2026).\nThumbnail: U.S. Army photo by Cpl. Jeffrey Garland, Operations Group, National Training Center (DVIDS image 9429113, Oct. 5, 2025; public domain).\n\n#jointassaultbridge #abrams #usarmy #combatengineers #tanks #usmilitary #Shorts",
   "hashtags": [
     "#jointassaultbridge",
     "#abrams",
@@ -71,7 +71,7 @@
       "data": {
         "kicker": "THE BODY",
         "title": "ABRAMS HULL",
-        "sub": "M1A1 hull, M1A2 suspension, per Army • shown: NTC, Calif., 2025",
+        "sub": "M1A1 chassis, A2 heavy suspension, per DSCA • shown: NTC, Calif., 2025",
         "color": "#00e676"
       },
       "narration": "It's built on an M1A1 hull with newer suspension."
@@ -97,13 +97,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "SPAN",
-        "name": "18+ Meters",
-        "fx": "About 60 feet, per the Army • shown: Fort Stewart, 2022",
+        "slot": "IT REPLACES",
+        "name": "M60 AVLB",
+        "fx": "And the M104 Wolverine, per DSCA • shown: Fort Stewart, 2022",
         "color": "#00e5ff",
         "stat_pct": 80
       },
-      "narration": "It spans more than 18 meters."
+      "narration": "It's built to replace old M60 bridge launchers."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d3/w32d3_06.mp4",
@@ -114,7 +114,7 @@
       "data": {
         "slot": "LOAD CLASS",
         "name": "MLC 115",
-        "fx": "Normal; 124 with caution • shown: Fort Bliss, Tex., 2022",
+        "fx": "Normal; 124 with caution, per DSCA • shown: Fort Bliss, Tex., 2022",
         "color": "#ff3b30",
         "stat_pct": 95
       },
@@ -129,10 +129,10 @@
       "data": {
         "kicker": "THE JOB",
         "title": "CROSS THE GAP",
-        "sub": "Ditches, streams and trenches • shown: NTC, Calif., 2025",
+        "sub": "Wet or dry gaps, per DSCA • shown: NTC, Calif., 2025",
         "color": "#00e676"
       },
-      "narration": "Its job: get armor across gaps, ditches and trenches."
+      "narration": "Its job: get armor across wet or dry gaps."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d3/w32d3_08.mp4",
@@ -155,12 +155,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "NEW ORDER • MARCH 2026",
-        "title": "20 MORE • $44.98 MILLION",
-        "sub": "20 bridges + spares, per DoD notice • shown: Fort Stewart, Ga., 2022",
+        "kicker": "ALLIES WANT IT TOO",
+        "title": "POLAND 25 • AUSTRALIA 18",
+        "sub": "Requested, per DSCA notices • shown: Fort Stewart, Ga., 2022",
         "color": "#ffe600"
       },
-      "narration": "In March, the Army ordered 20 more, for about 45 million dollars."
+      "narration": "Poland asked for 25 of them, Australia 18."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d3/w32d3_15.mp4",
@@ -169,12 +169,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "WHO BUILDS IT",
-        "title": "DRS • WEST PLAINS, MO",
-        "sub": "Work due by March 2027 • shown: Germany, Oct. 2026",
+        "kicker": "ROMANIA",
+        "title": "4 JOINT ASSAULT BRIDGES",
+        "sub": "Requested with 54 Abrams, per DSCA • shown: Germany, Oct. 2026",
         "color": "#00e676"
       },
-      "narration": "DRS builds them in West Plains, Missouri."
+      "narration": "Romania asked for four, with 54 new Abrams."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d3/w32d3_16.mp4",
