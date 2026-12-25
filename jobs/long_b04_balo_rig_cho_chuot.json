@@ -53,7 +53,7 @@
           "narration": "Đồ mua được trên chợ gom tối đa sáu mươi ô. Đồ to nhất game cộng lại sáu mươi chín ô.",
           "data": {
             "title": "BALO + RIG TO NHẤT",
-            "metric": "Tổng số ô",
+            "metric": "Tổng cộng",
             "unit": "ô",
             "items": [
               {
@@ -609,7 +609,7 @@
       ]
     },
     {
-      "title": "Balo to: vì sao không có cỡ 31 tới 39?",
+      "title": "Balo to: chợ có cỡ 31 tới 39 không?",
       "nen": "assets/long_nen_chuong/long_b04/long_b04_ch5.jpg",
       "scenes": [
         {
