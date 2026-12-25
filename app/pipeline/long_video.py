@@ -643,6 +643,55 @@ def _cue_missing(narration: str, cue: str) -> bool:
     return bool(str(cue or "").strip()) and RL.cue_time(words, cue) is None
 
 
+# Mức khuôn overlay_long.html vẽ (các .slice(0, N) khi dựng cảnh): dữ liệu dài hơn bị CẮT IM LẶNG — b05 #45 stat 4 ô «4 MÓN» chỉ hiện
+# 3, QA máy 100/100 (Quản lý 25/12) → build ĐỎ + cổng L13 ĐỎ. Đổi khuôn thì đổi bảng này cho khớp.
+KHUON_CAT: dict[str, tuple[tuple[str, int, str], ...]] = {
+    "stat": (("rows", 3, "ô số"),),
+    "compare": (("items", 5, "thanh"),),
+    "timeline": (("items", 6, "mốc"),),
+    "layers": (("layers", 5, "lớp"),),
+    "table": (("columns", 4, "cột"), ("rows", 6, "dòng")),
+    "map": (("zones", 16, "khu"), ("points", 24, "điểm"), ("arrows", 4, "mũi tên"), ("side", 4, "dòng cột chú thích")),
+    "flight": (("nodes", 8, "nút"), ("paths", 6, "đường bay")),
+    "geo": (("places", 12, "địa danh"), ("links", 6, "đường nối"), ("rings", 3, "vòng tầm")),
+    "cycle": (("phases", 5, "pha"),),
+}
+# nhóm cảnh map nối liền (renderer_long.link_scenes) dùng CHUNG một bố cục gộp mọi điểm / mũi tên của nhóm: khuôn vẽ 32 / 4 đầu
+KHUON_CAT_MAP_NHOM = (("points", 32, "điểm"), ("arrows", 4, "mũi tên"))
+
+
+def khuon_cat(chapters: list) -> list[str]:
+    """Cảnh có dữ liệu dài hơn mức khuôn vẽ (KHUON_CAT, KHUON_CAT_MAP_NHOM): khuôn cắt im lặng phần dư → ĐỎ. Số cảnh #idx như lúc
+    dựng (renderer_long.flatten, tính cả thẻ chương). Dùng chung build (validate) và cổng (L13_layout)."""
+    from app import renderer_long as RL
+
+    try:
+        flat = RL.flatten({"chapters": chapters or []})
+    except Exception:  # noqa: BLE001 — loại cảnh lạ: validate đã báo
+        return []
+    out: list[str] = []
+    for s in flat:
+        d = s.get("data") or {}
+        for key, n, what in KHUON_CAT.get(s["type"], ()):
+            v = d.get(key) or []
+            if isinstance(v, list) and len(v) > n:
+                out.append(f"cảnh #{s['idx']} (chương {s['chapter_no']}) {s['type']}: {len(v)} {what} ({key}) > {n} — khuôn chỉ vẽ "
+                           f"{n} đầu, phần dư bị cắt im lặng; bớt hoặc tách cảnh")
+    links = RL.full_links(flat)
+    seen: set[int] = set()
+    for s in flat:
+        lay = (links.get(s["idx"]) or {}).get("map_layout")
+        if s["type"] != "map" or not lay or id(lay) in seen:
+            continue
+        seen.add(id(lay))
+        grp = [x["idx"] for x in flat if (links.get(x["idx"]) or {}).get("map_layout") is lay]
+        for key, n, what in KHUON_CAT_MAP_NHOM:
+            if len(lay.get(key) or []) > n:
+                out.append(f"nhóm cảnh map nối liền #{grp[0]}–#{grp[-1]}: gộp {len(lay[key])} {what} khác nhau > {n} — khuôn chỉ vẽ "
+                           f"{n} đầu (bố cục chung cả nhóm), phần dư bị cắt im lặng; bớt {what} hoặc tách nhóm (đổi tiêu đề / khu)")
+    return out
+
+
 def _check_graphic(t: str, s: dict, q: str, errors: list[str], warns: list[str]) -> None:
     """Kiểm dữ liệu của một cảnh đồ họa (stat/compare/quote/timeline/layers/table/map/flight/geo/cycle)."""
     from app import renderer_long as RL
@@ -1149,6 +1198,7 @@ def validate(data: dict, videos: list[dict], stats: dict | None = None) -> tuple
             warns += w2
         if n and not (RULES["min_scenes"] <= n <= RULES["max_scenes"]):
             warns.append(f"{p} {n} cảnh (cần {RULES['min_scenes']}–{RULES['max_scenes']})")
+        errors += [f"{p} {x}" for x in khuon_cat(chs)]          # dữ liệu dài hơn mức khuôn vẽ (Quản lý 25/12)
         for sid in v.get("short_spinoffs") or []:
             if not get_rec(sid):
                 warns.append(f"{p} short_spinoffs: chưa có video {sid} trong DB")
@@ -1810,23 +1860,48 @@ def visible_bars_16x9(src: dict, W: int, H: int) -> dict:
             "left": max(0.0, src.get("left", 0) - hx) * k, "right": max(0.0, src.get("right", 0) - hx) * k}
 
 
+def _voice_scene_dur(job: dict, s: dict, last: bool, dirs: list[Path], seed: Path | None) -> float | None:
+    """Thời lượng cảnh ĐÚNG như renderer_long.render_segment (R.scene_dur + đuôi câu cuối bài) theo giọng ĐÃ có của câu — bộ đệm
+    dựng / bản nháp / giong_ngang nạp sẵn (tts_nap_dirs) / assets/tts_long (R._known_tts, không bao giờ đọc mới). None = câu
+    chưa có giọng."""
+    from app import renderer_long as R
+
+    narr = s.get("narration") or ""
+    if not str(narr).strip():
+        return R.scene_dur(s, None)
+    voice, rate = job.get("voice") or "", job.get("rate") or R.DEFAULT_RATE
+    tts = next((d for d in (R._known_tts(narr, voice, rate, c, seed) for c in dirs) if d), None)
+    if not tts:
+        return None
+    dur = R.scene_dur(s, tts)
+    if last:                    # câu cuối của bài: lặng ≥ END_TAIL (như render_segment)
+        dur = max(dur, round(R.LEAD + float(tts["duration"]) + R.END_TAIL, 3))
+    return dur
+
+
 def scene_windows(job: dict, meta: dict | None = None) -> list[dict]:
-    """Cảnh quay + đoạn clip dùng: theo mốc dựng thật nếu có, không thì ước lượng từ lời."""
+    """Cảnh quay + đoạn clip dùng: theo mốc dựng thật nếu có (real); chưa dựng thì theo GIỌNG ĐÃ CÓ của câu (_voice_scene_dur —
+    Quản lý 25/12: long_d05 bị chặn dựng oan vì ước theo số từ báo trùng 0,4–1,2 s); câu chưa có giọng mới ước theo số từ (est)."""
     from app import renderer_long as R
 
     real = {}
     if meta:
         for s in meta.get("timeline") or []:
             real[s["idx"]] = s
+    flat = R.flatten(job)
+    vid = str(job.get("id") or "")
+    dirs, seed = tts_nap_dirs(vid), R.tts_seed_dir(vid)
+    seed = seed if seed.is_dir() else None
     out = []
-    for s in R.flatten(job):
+    for s in flat:
         if s["type"] != "clip" or not str(s.get("source_clip") or "").strip():
             continue
         r = real.get(s["idx"])
-        dur = float(r["dur"]) if r else R.estimate_dur(s)
+        vd = None if r else _voice_scene_dur(job, s, s["idx"] == len(flat) - 1, dirs, seed)
+        dur = float(r["dur"]) if r else vd if vd is not None else R.estimate_dur(s)
         out.append({"idx": s["idx"], "chapter_no": s["chapter_no"], "clip": s.get("source_clip") or "",
                     "off": float(s.get("clip_offset") or 0.0), "dur": dur, "t_video": (r or {}).get("t_video"),
-                    "label": s.get("label") or "", "real": bool(r)})
+                    "label": s.get("label") or "", "real": bool(r), "est": not r and vd is None})
     return out
 
 
@@ -2004,6 +2079,7 @@ def reuse_check(job: dict, meta: dict | None = None, rec: dict | None = None, no
     red: list[str] = []
     yel: list[str] = []
     wins = scene_windows(job, meta)
+    _EST_YEL.clear()
     by_clip: dict[str, list[dict]] = {}
     for w in wins:
         by_clip.setdefault(w["clip"], []).append(w)
@@ -2016,8 +2092,13 @@ def reuse_check(job: dict, meta: dict | None = None, rec: dict | None = None, no
         for x, y in zip(ws2, ws2[1:]):
             ov = max(0.0, min(x["off"] + x["dur"], y["off"] + y["dur"]) - max(x["off"], y["off"]))
             if ov > 0.3:
-                hard.append(f"{name}: hai lần dùng trùng đoạn {ov:.1f}s ({x['off']:.1f}s và {y['off']:.1f}s) — lần hai phải "
-                           f"lấy đoạn khác")
+                msg = (f"{name}: hai lần dùng trùng đoạn {ov:.1f}s ({x['off']:.1f}s và {y['off']:.1f}s) — lần hai phải "
+                       f"lấy đoạn khác")
+                if x.get("est") or y.get("est"):    # cảnh chưa có giọng → ước theo số từ: VÀNG, không chặn dựng (dựng xong mốc thật → ĐỎ)
+                    yel.append(msg + " (ước theo số từ — câu chưa có giọng; dựng xong QA máy đo bằng mốc thật)")
+                    _EST_YEL.append(yel[-1])
+                else:
+                    hard.append(msg)
     total = float((meta or {}).get("duration") or 0) or sum(RL.estimate_dur(s) for s in RL.flatten(job))
     mine = _when((rec or {}).get("scheduled_at"))
     pub_at = mine or now
@@ -2090,6 +2171,7 @@ def reuse_check(job: dict, meta: dict | None = None, rec: dict | None = None, no
 
 
 _HARD: list[str] = []
+_EST_YEL: list[str] = []         # trùng đoạn chỉ theo số từ ước (câu chưa có giọng): vàng, preflight in ra, không chặn dựng
 L10_WAIVER_FILE = config.ROOT / "config" / "long_l10_mien.json"
 
 
@@ -2141,6 +2223,8 @@ def preflight(job: dict) -> list[str]:
     red, _ = bars_check(job)
     probs += red
     probs += [f"dùng lại cảnh: {x}" for x in reuse_conflicts(job)]
+    for x in _EST_YEL:
+        log(f"  [{job.get('id')}] vàng, không chặn — dùng lại cảnh: {x}")
     if any(_SHORTS.search(t) for t in [job.get("title") or "", job.get("description") or ""] + job.get("hashtags", [])):
         probs.append("có #Shorts trong tiêu đề/mô tả/hashtag")
     return probs
@@ -2304,8 +2388,9 @@ def gate(vid: str, rec: dict | None = None, job: dict | None = None, meta: dict 
         if p.exists():
             cd = M.probe(p)["dur"]
             if w["off"] + w["dur"] > cd + 0.05:
-                (R if w["real"] else Y)("L9_clip_end", f"{p.name}: dùng {w['off']:.1f}–{w['off'] + w['dur']:.1f}s, clip chỉ "
-                                        f"dài {cd:.1f}s (lặp lại đầu clip)")
+                (Y if w.get("est") else R)("L9_clip_end", f"{p.name}: dùng {w['off']:.1f}–{w['off'] + w['dur']:.1f}s, clip chỉ "
+                                           f"dài {cd:.1f}s (lặp lại đầu clip)" + (" — ước theo số từ, câu chưa có giọng"
+                                                                                   if w.get("est") else ""))
     # L10 dùng lại cảnh
     codes.append("L10_reuse")
     r10, y10, _early = reuse_check(job, meta, rec)
@@ -2355,6 +2440,8 @@ def gate(vid: str, rec: dict | None = None, job: dict | None = None, meta: dict 
             Y("L13_layout", "bản dựng trước 24/12 không ghi khuôn đồ họa: L13 kiểm theo khuôn hiện tại, có thể khác hình trong video")
         for x in layout_check(job, overlay=ov_kiem):
             R("L13_layout", x + tag)
+        for x in khuon_cat(job.get("chapters") or []):        # dữ liệu dài hơn mức khuôn vẽ → khuôn cắt im lặng (Quản lý 25/12)
+            R("L13_layout", x)
     except Exception as e:
         Y("L13_layout", f"chưa kiểm được bố cục đồ họa ({type(e).__name__}: {str(e)[:100]})")
     # thời gian / kịch bản
@@ -2794,6 +2881,13 @@ def selftest() -> list[str]:
     rv = RL.reveal_times({"type": "cycle", "data": cy}, None, 6.0)
     if not rv or len(rv) != 3 or not (rv[0] < rv[1] < rv[2]):
         errs.append(f"diagram_reveal cycle: {rv}")
+    # khuôn cắt im lặng: stat 4 ô (b05 #45) đỏ, 3 ô qua; nhóm map nối liền gộp 5 mũi tên khác nhau đỏ
+    st4 = {"type": "stat", "narration": "x", "data": {"big": "4", "source": "x", "rows": [{"value": "1", "label": "a"}] * 4}}
+    mp = [{"type": "map", "narration": "x", "data": {"title": "M", "source": "x", "points": [{"kind": "spawn", "x": 10, "y": 10}],
+                                                      "arrows": [{"from": [k, 1], "to": [k, 90]} for k in r]}} for r in ((1, 2, 3), (4, 5))]
+    kc = khuon_cat([{"title": "c", "scenes": [st4, {**st4, "data": {**st4["data"], "rows": st4["data"]["rows"][:3]}}] + mp}])
+    if len(kc) != 2 or "#1 " not in kc[0] or "#3–#4" not in kc[1]:
+        errs.append(f"khuon_cat: {kc}")
     if _sheets_from_mp4("x", None, Path("_khong_co")) != [] or SHEET_MP4_COLS * SHEET_MP4_ROWS != 18:
         errs.append("_sheets_from_mp4 không meta phải trả []")
     return errs
