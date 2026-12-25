@@ -1004,13 +1004,9 @@ function textW(el) {         // bề rộng chữ khi để một dòng
   return w;
 }
 function fitScene(s) {
-  const foot = $('#foot'), card = $('#capcard');
-  foot.style.left = ''; foot.style.maxWidth = ''; card.style.bottom = '';
-  // câu miễn trừ (đầu video) và dòng nguồn cùng ở đáy trái (a02/b02 cảnh 0 đè nhau): cảnh có câu miễn trừ → dòng nguồn sang phải nó
-  if (discOn(s) && foot.style.display !== 'none') {
-    const x = Math.round(discRect().right + 28);
-    foot.style.left = x + 'px'; foot.style.maxWidth = Math.max(400, 1860 - x) + 'px';
-  }
+  const card = $('#capcard');
+  card.style.bottom = '';
+  footPlace(s);
   // thẻ chữ trên cảnh quay hiện khi câu miễn trừ còn: đặt trên câu miễn trừ
   if (s.type === 'clip' && s.card && s.card.text && discOn(s) && s.t0 + (+s.card.at || 0) < P.disclaimer.until)
     card.style.bottom = Math.round(1080 - discRect().top + FIT_GAP) + 'px';
@@ -1419,7 +1415,7 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     // chú thích: chỉ các loại có mặt ở CẢNH NÀY (bước 1 chưa có cửa thì chưa ghi loại cửa)
     const kinds = Object.keys(KIND).filter(kd => pts.some(p => p.kind === kd) || side.some(x => x.kind === kd));
     const hasCol = LP.length > 0 || side.length > 0 || !!lay.col, colW = 380;
-    const top = d.kicker || lay.kicker ? 258 : 214, H = 836 - top;
+    const top = d.kicker || lay.kicker ? 258 : 214, H = mapBot(i) - top;   // đáy ≤ 836, trên mực dòng nguồn ≥ LAY_GAP (b06 #12)
     const W = Math.round(Math.min(H * clamp(+d.aspect || 1.8, 1.0, 2.2), hasCol ? 1680 - 60 - colW : 1680));
     const x0 = Math.round((1920 - W - (hasCol ? 60 + colW : 0)) / 2);
     const px = x => x0 + 46 + clamp(+x || 0, 0, 100) / 100 * (W - 92);
@@ -1455,8 +1451,10 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
                               ` style="stroke:var(--accent)"/>`).join('') + '</svg>';
     h += zones.map((z, k) => `<div class="zm" data-z="${k}" style="left:${px(z.x)}px;top:${py(z.y)}px"></div>` +
                              `<div class="zl" data-z="${k}">${esc(z.name)}</div>`).join('');
-    h += LP.map((p, k) => `<div class="pt" data-l="${k}" style="${hid(p)}left:${px(p.x) - sz(p) / 2}px;top:${py(p.y) - sz(p) / 2}px;` +
-                          `width:${sz(p)}px;height:${sz(p)}px"><div class="halo"></div>${ico(p.kind, sz(p))}</div>`).join('');
+    // dấu nhỏ (điểm rơi) vẽ SAU dấu lớn (cửa rút) → nằm TRÊN (b06 #12: cửa che gần hết điểm rơi sát nó). data-l vẫn = chỉ số LP.
+    h += LP.map((p, k) => k).sort((a, b) => sz(LP[b]) - sz(LP[a])).map(k => { const p = LP[k];
+      return `<div class="pt" data-l="${k}" style="${hid(p)}left:${px(p.x) - sz(p) / 2}px;top:${py(p.y) - sz(p) / 2}px;` +
+             `width:${sz(p)}px;height:${sz(p)}px"><div class="halo"></div>${ico(p.kind, sz(p))}</div>`; }).join('');
     h += LP.map((p, k) => p.label ? `<div class="pl" data-l="${k}" style="${hid(p)}">${esc(p.label)}</div>` : '').join('');
     h += arrows.map((a, j) => a.text ? `<div class="atx" data-a="${j}">${esc(a.text)}</div>` : '').join('');
     if (hasCol) {
@@ -1478,7 +1476,8 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
     arrows.forEach((a, j) => {
       const el = body.querySelector(`.atx[data-a="${j}"]`); if (!el) return;
       const r = el.getBoundingClientRect();
-      const x = clamp(a.mx - r.width / 2, bounds[0], bounds[2] - r.width), y = clamp(a.my - r.height / 2, bounds[1], bounds[3] - r.height);
+      const [x, y] = freeSpot(clamp(a.mx - r.width / 2, bounds[0], bounds[2] - r.width), clamp(a.my - r.height / 2, bounds[1],
+                              bounds[3] - r.height), r.width, r.height, obst, bounds);
       el.style.left = x + 'px'; el.style.top = y + 'px';
       obst.push([x - 4, y - 3, x + r.width + 4, y + r.height + 3]);
     });
@@ -1545,12 +1544,8 @@ function build(i) {            // dựng DOM tĩnh của cảnh i (1 lần), ren
   tag.style.display = s.label ? 'block' : 'none';
   tag.textContent = s.label || '';
   const foot = $('#foot');
-  const srcOk = /[\p{L}\p{N}]/u.test(String(d.source || ''));      // nguồn chỉ là "—" / "-": không ghi dòng nguồn
-  const footTxt = [srcOk ? (vi ? 'Nguồn: ' : 'Source: ') + d.source : '', (s.type === 'map' || s.type === 'geo') && d.bg_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') +
-                   d.bg_credit : '', s.nen && s.nen_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') + s.nen_credit : '',
-                   s.type === 'table' && (s.row_imgs || []).some(Boolean) && d.img_credit ? (vi ? 'Ảnh: ' : 'Images: ') + d.img_credit : '',
-                   s._note || ''].filter(Boolean).join('   ·   ');
-  foot.style.display = (GRAPH.includes(s.type) || (s.type === 'chapter' && s.nen)) && footTxt ? 'block' : 'none';
+  const footTxt = footTextOf(s, vi);
+  foot.style.display = footTxt ? 'block' : 'none';
   foot.textContent = footTxt;
   const il = $('#illus'), ilTxt = DGM.includes(s.type) ? dgNote(d, vi) : '';
   il.style.display = ilTxt ? 'block' : 'none';
@@ -1641,6 +1636,82 @@ function inkTopIn(el, x0, x1) {  // đỉnh mực THẬT của chữ el trong c�
 const CHIP_COL = 6;          // px: cột nhãn chương nới mỗi bên (dấu sắc / ngã lấn ra ngoài khung chữ)
 const CMP_GAP = 12;          // px: đáy thanh / số mốc thước compare ↔ mực chữ dòng nguồn (b05 4–5 thanh + nguồn 2–3 dòng: chạm)
 const LAY_GAP = 12;          // px: vạch đáy sơ đồ lớp ↔ mực chữ dòng nguồn / câu miễn trừ (b02 cảnh 6 hở ~0 px, Quản lý 25/12)
+                             //     — cũng là khe viền đáy khung bản đồ (map) ↔ mực dòng nguồn (b06 #12, Quản lý 25/12)
+const MAP_BOT = 836;         // px: đáy khung bản đồ khi dòng nguồn một dòng (mực ~851) — bài cũ nguồn một dòng giữ nguyên hình
+function footTextOf(s, vi) { // chữ dòng nguồn của cảnh s ('' = không hiện dòng nguồn)
+  const d = s.data || {};
+  const srcOk = /[\p{L}\p{N}]/u.test(String(d.source || ''));      // nguồn chỉ là "—" / "-": không ghi dòng nguồn
+  const t = [srcOk ? (vi ? 'Nguồn: ' : 'Source: ') + d.source : '', (s.type === 'map' || s.type === 'geo') && d.bg_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') +
+             d.bg_credit : '', s.nen && s.nen_credit ? (vi ? 'Ảnh nền: ' : 'Background: ') + s.nen_credit : '',
+             s.type === 'table' && (s.row_imgs || []).some(Boolean) && d.img_credit ? (vi ? 'Ảnh: ' : 'Images: ') + d.img_credit : '',
+             s._note || ''].filter(Boolean).join('   ·   ');
+  return (GRAPH.includes(s.type) || (s.type === 'chapter' && s.nen)) ? t : '';
+}
+const MAP_FOOT_W = 1800;     // px: bề ngang dòng nguồn cảnh bản đồ khi rút về một dòng (60 → 1860)
+const MAP_FOOT_MIN = 20;     // px: cỡ chữ nhỏ nhất khi rút (cỡ thường 24)
+function footPlace(s) {      // chỗ / cỡ dòng nguồn (fitScene + mapBot dùng chung)
+  const foot = $('#foot');
+  foot.style.left = ''; foot.style.maxWidth = ''; foot.style.fontSize = ''; foot.style.whiteSpace = '';
+  if (foot.style.display === 'none') return;
+  if (discOn(s)) {           // câu miễn trừ (đầu video) và dòng nguồn cùng ở đáy trái (a02/b02 cảnh 0 đè nhau) → nguồn sang phải nó
+    const x = Math.round(discRect().right + 28);
+    foot.style.left = x + 'px'; foot.style.maxWidth = Math.max(400, 1860 - x) + 'px';
+  } else if (s.type === 'map' && lineTops(foot) > 1) {
+    // bản đồ (b06 #12, a06 #11 #30: nguồn 2 dòng đè viền đáy khung): rút nguồn về MỘT dòng — nới ngang tới 1860, chữ nhỏ dần ≥ 20 px —
+    // để khung bản đồ giữ nguyên cỡ (co khung giữ tỉ lệ thì bề ngang hẹp đi, nhãn chật xếp lại đè nhau: a06 #30). Không vừa → giữ
+    // cỡ chữ thường, khung co theo mapBot.
+    const f0 = parseFloat(getComputedStyle(foot).fontSize) || 24, room = MAP_FOOT_W - 4;
+    foot.style.maxWidth = MAP_FOOT_W + 'px';
+    if (lineTops(foot) <= 1) return;
+    let f = Math.floor(f0 * room / textW(foot));
+    if (f < MAP_FOOT_MIN) return;
+    foot.style.whiteSpace = 'nowrap'; foot.style.fontSize = f + 'px';
+    while (f > MAP_FOOT_MIN && textW(foot) > room) foot.style.fontSize = --f + 'px';
+    if (textW(foot) > room) { foot.style.fontSize = ''; foot.style.whiteSpace = ''; }
+  }
+}
+function mapBot(i) {         // đáy khung bản đồ: trên MỰC dòng nguồn / khung câu miễn trừ ≥ LAY_GAP px, CHUNG cả nhóm cảnh nối liền
+  // (cont / cont_next của renderer_long.link_scenes) → khung không đổi cỡ giữa các bước. Đặt tạm chữ nguồn từng cảnh vào #foot để đo
+  // (như fitScene sẽ đặt), rồi trả #foot như cũ. Nguồn một dòng → 836 như trước (hình không đổi).
+  const sc = P.scenes, foot = $('#foot'), vi = String(P.lang || '').startsWith('vi');
+  let a = i, b = i;
+  while (a > 0 && sc[a].cont && sc[a - 1].type === 'map') a--;
+  while (b < sc.length - 1 && sc[b].cont_next && sc[b + 1].type === 'map') b++;
+  const ks = ['display', 'left', 'maxWidth', 'fontSize', 'whiteSpace'], keep = [foot.textContent, ks.map(k => foot.style[k])];
+  let y = MAP_BOT;
+  for (let j = a; j <= b; j++) {
+    const t = footTextOf(sc[j], vi);
+    foot.textContent = t; foot.style.display = t ? 'block' : 'none'; footPlace(sc[j]);
+    y = Math.min(y, Math.floor(zoneTop(sc[j]) + 8 - LAY_GAP));      // zoneTop = mực nguồn − 8 / khung câu miễn trừ − 12
+  }
+  foot.textContent = keep[0]; ks.forEach((k, n) => { foot.style[k] = keep[1][n]; });
+  return Math.max(MAP_BOT - 200, y);
+}
+function freeSpot(x, y, w, h, obst, bounds) {   // hộp chữ (x, y, w, h) chạm vật cản (dấu, khu) → chỗ trống GẦN NHẤT trong ±120 px
+  const hit = (X, Y) => obst.some(o => X - 4 < o[2] && X + w + 4 > o[0] && Y - 3 < o[3] && Y + h + 3 > o[1]);   // (lề 4 / 3 như cũ)
+  if (!hit(x, y)) return [x, y];
+  let best = null;                     // dò lưới 2 px (b06 #43: chỗ trống gần nhất cách 100 px — dò vòng 60 px không thấy)
+  for (let dx = -120; dx <= 120; dx += 2) for (let dy = -120; dy <= 120; dy += 2) {
+    const X = clamp(x + dx, bounds[0], bounds[2] - w), Y = clamp(y + dy, bounds[1], bounds[3] - h), dd = (X - x) ** 2 + (Y - y) ** 2;
+    if ((!best || dd < best[2]) && !hit(X, Y)) best = [X, Y, dd];
+  }
+  return best ? [best[0], best[1]] : [x, y];
+}
+function lcMapFoot(s, out, zones) {   // viền khung bản đồ / chữ cột chú thích ↔ mực dòng nguồn, khung câu miễn trừ ≥ LAY_GAP px
+  if (s.type !== 'map') return;       // (b06 #12: viền đáy y 836 cắt dòng nguồn 2 dòng — luật chữ/dấu cũ không xét viền khung)
+  const L = $('#map'), pn = L && L.querySelector('.body > .panel'), TT = `map «${(s.data || {}).title || ''}»`;
+  const col = L && L.querySelector('.body > .col');
+  const parts = [[pn, 'viền đáy khung bản đồ', e => e.getBoundingClientRect()], [col, 'chữ cột chú thích', e => inkBox(e)]];
+  parts.forEach(([el, nm, box]) => {
+    if (!el || !lcVisible(el, document.body)) return;
+    const r = box(el); if (!r) return;
+    zones.forEach(([zn, zr]) => {
+      const g = zr.top - r.bottom;
+      if (Math.min(r.right, zr.right) > Math.max(r.left, zr.left) && g < LAY_GAP - 0.5)
+        out.push(`${TT}: ${nm} ${g < 0 ? 'cắt / đè' : 'sát'} ${zn} (cách ${Math.round(g)} px, < ${LAY_GAP})`);
+    });
+  });
+}
 function inkBox(el) {
   if (!el) return null;
   let L0 = 1e9, T = 1e9, R0 = -1e9, B = -1e9;
@@ -1813,6 +1884,7 @@ window.layoutCheck = function () {
   if (zones.length === 2 && lcOv(zones[0][1], zones[1][1]) > 0) out.push('câu miễn trừ đè dòng nguồn');
   lcChip(s, out);
   lcZone(s, out);
+  lcMapFoot(s, out, zones);
   if (LC_TXT[s.type]) { lcText(s, out, zones); return [...new Set(out)].slice(0, 10); }
   if (s.type === 'chapter') {
     const L = $('#chapter'), tr = lcTextRect($('.title', L)), bar = $('.bar', L).getBoundingClientRect();
