@@ -18,7 +18,7 @@
   },
   "title": "Last Line of Defense: The Phalanx Gun",
   "niche": "military",
-  "description": "March 9, 2026, Pacific Ocean: sailors aboard the aircraft carrier USS Nimitz fired the Mark 15 Phalanx Close-In Weapon System (CIWS) in a live-fire exercise.\nPer the Navy, Phalanx is a radar-guided 20 mm Gatling gun system that gives ships an inner, last layer of defense against anti-ship missiles, aircraft and littoral threats that get past other defenses. It can search, detect, track and engage targets on its own. The Block 1B upgrade added an electro-optic sensor for small boats, helicopters and drones. It holds 1,550 rounds. Production began in 1978, and the first system went to sea aboard USS Coral Sea in 1980. The Navy also fields SeaRAM, a close-in system that fires missiles instead.\nGun or missile for the last line? Comment GUN or MISSILE.\n\nSources: U.S. Navy fact files, \"MK 15 - Phalanx Close-In Weapon System (CIWS)\" and \"SeaRAM Close-In Weapon System (CIWS)\"; DVIDS video captions 999179, 999801, 995721, 994248, 971779 and 943751.\nFootage: U.S. Navy and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). All scenes are live-fire training: USS Nimitz (Pacific, Nov. 2024 and March 2026), USS George H.W. Bush (Atlantic, Nov. 2025), USS Milius (Indian Ocean, 2025) and USS Ashland (California coast, Jan. 2026).\nThumbnail: U.S. Navy photo by Petty Officer 2nd Class Timothy Dimal (USS Mustin fires its CIWS, Indian Ocean, Sept. 19, 2026), via DVIDS.\n\n#phalanx #ciws #usnavy #navalweapons #warship #usmilitary #Shorts",
+  "description": "March 9, 2026, Pacific Ocean: sailors aboard the aircraft carrier USS Nimitz fired the Mark 15 Phalanx Close-In Weapon System (CIWS) in a live-fire exercise, per DVIDS.\nPhalanx is a rapid-fire, computer-controlled radar and gun system on a turret, designed to defeat anti-ship missiles, small surface craft, low and slow aircraft, rockets and mortars. It automatically carries out search, detection, threat evaluation, tracking and firing, and fires 20 mm armor-piercing rounds, per U.S. Defense Security Cooperation Agency notices. The Block 1B version added a stabilized thermal imager and video tracker against small, fast boats and low, slow aircraft and helicopters. In 2018 the United Kingdom asked to buy 50 Block 1B Baseline 2 upgrade kits, which convert the radar from analog to digital.\nGun or missile for the last line? Comment GUN or MISSILE.\n\nSources: U.S. Defense Security Cooperation Agency notices in the Federal Register, via govinfo.gov: Transmittal 18-37 (Nov. 8, 2018), 16-05 and 15-27 (Feb. 12, 2016); DVIDS video captions 999179, 999801, 995721, 994248, 971779 and 943751.\nFootage: U.S. Navy and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). All scenes are live-fire training: USS Nimitz (Pacific, Nov. 2024 and March 2026), USS George H.W. Bush (Atlantic, Nov. 2025), USS Milius (Indian Ocean, 2025) and USS Ashland (California coast, Jan. 2026).\nThumbnail: U.S. Navy photo by Petty Officer 2nd Class Timothy Dimal (USS Mustin fires its CIWS, Indian Ocean, Sept. 19, 2026), via DVIDS.\n\n#phalanx #ciws #usnavy #navalweapons #warship #usmilitary #Shorts",
   "hashtags": [
     "#phalanx",
     "#ciws",
@@ -57,7 +57,7 @@
       "data": {
         "kicker": "THE GUN",
         "title": "PHALANX CIWS",
-        "sub": "Mark 15 CIWS, per the Navy • shown: USS Nimitz, Nov. 2024",
+        "sub": "Mark 15 CIWS, per DVIDS • shown: USS Nimitz, Nov. 2024",
         "color": "#ffe600"
       },
       "narration": "It's the Phalanx close-in weapon system."
@@ -70,11 +70,11 @@
       "overlay": "card",
       "data": {
         "kicker": "ITS JOB",
-        "title": "THE LAST LINE OF DEFENSE",
-        "sub": "Vs. missiles and aircraft, per the Navy • shown: USS George H.W. Bush, 2025",
+        "title": "STOP THE MISSILE",
+        "sub": "Vs. anti-ship missiles, per DSCA • shown: USS George H.W. Bush, 2025",
         "color": "#00e5ff"
       },
-      "narration": "Its job: stop incoming missiles that get past other defenses."
+      "narration": "Its job: defeat incoming anti-ship missiles."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c7/w33c7_06.mp4",
@@ -84,11 +84,11 @@
       "overlay": "card",
       "data": {
         "kicker": "THE GUN",
-        "title": "20 MM GATLING",
-        "sub": "M61A1 Gatling gun, per the Navy • shown: USS Nimitz, 2026",
+        "title": "20 MM ROUNDS",
+        "sub": "Armor-piercing, per DSCA • shown: USS Nimitz, 2026",
         "color": "#ffe600"
       },
-      "narration": "It fires 20-millimeter rounds from a Gatling gun."
+      "narration": "It fires 20-millimeter rounds that pierce armor."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c7/w33c7_03.mp4",
@@ -99,7 +99,7 @@
       "data": {
         "kicker": "NO ONE AIMING",
         "title": "IT HUNTS ON ITS OWN",
-        "sub": "Search, detect, track, engage, per the Navy • shown: USS Ashland, 2026",
+        "sub": "Search, track and fire, per DSCA • shown: USS Ashland, 2026",
         "color": "#ff3b30"
       },
       "narration": "It can search, track and fire on its own."
@@ -126,11 +126,11 @@
       "overlay": "card",
       "data": {
         "kicker": "THE UPGRADE",
-        "title": "A CAMERA EYE",
-        "sub": "Block 1B electro-optic sensor, per the Navy • shown: USS Nimitz, 2026",
+        "title": "A THERMAL EYE",
+        "sub": "Block 1B thermal imager, per DSCA • shown: USS Nimitz, 2026",
         "color": "#00e5ff"
       },
-      "narration": "An upgrade added a camera for small boats and drones."
+      "narration": "An upgrade added a thermal camera for small boats."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c7/w33c7_07.mp4",
@@ -139,13 +139,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "THE MAGAZINE",
-        "name": "1,550 Rounds",
-        "fx": "Per the Navy • shown: USS Nimitz, Nov. 2024",
+        "slot": "ALSO STOPS",
+        "name": "Rockets + Mortars",
+        "fx": "Per DSCA • shown: USS Nimitz, Nov. 2024",
         "color": "#ffe600",
         "stat_pct": 80
       },
-      "narration": "It holds 1,550 rounds."
+      "narration": "It also targets rockets and mortars."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c7/w33c7_10.mp4",
@@ -154,12 +154,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "SINCE 1980",
-        "title": "FIRST AT SEA",
-        "sub": "First ship: USS Coral Sea • shown: USS George H.W. Bush, 2025",
+        "kicker": "ALLIES TOO",
+        "title": "UK: 50 UPGRADE KITS",
+        "sub": "Requested, per DSCA (2018) • shown: USS George H.W. Bush, 2025",
         "color": "#00e676"
       },
-      "narration": "It first went to sea in 1980."
+      "narration": "Allies use it too: Britain asked for 50 upgrade kits."
     },
     {
       "source_clip": "assets/wave33/pool_w33_c7/w33c7_03.mp4",
