@@ -377,7 +377,7 @@
           "type": "clip",
           "source_clip": "assets/wave33/pool_w33_d1/w33d1_04.mp4",
           "clip_offset": 9.4,
-          "label": "Military working dog in shoot house training, Fort Stewart, Ga., May 2026 · DVIDS 1005855",
+          "label": "Military working dog, Fort Stewart · DVIDS 1005855",
           "narration": "They need care, just like soldiers.",
           "source": {
             "id": "dvids:1005855",
@@ -791,17 +791,17 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/wave33/pool_w33_d3/w33d3_01.mp4",
-          "clip_offset": 5.3,
-          "label": "Army and Panama Canal Authority divers train together, Panama, July 2026 · DVIDS 1017240",
+          "source_clip": "assets/wave33/pool_w33_d3/w33d3_03.mp4",
+          "clip_offset": 3.45,
+          "label": "Army divers at a dive competition, Ford Island, Hawaii, Feb. 2024 · DVIDS 916334",
           "narration": "Still, few make it all the way.",
           "source": {
-            "id": "dvids:1017240",
-            "url": "https://www.dvidshub.net/video/1017240",
+            "id": "dvids:916334",
+            "url": "https://www.dvidshub.net/video/916334",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
           },
-          "note": "ĐÃ CÓ: QA 2 25/12 chiều ghi w33d3_01 @5.3 để giảm trùng giây gốc với Short; đã xem khung."
+          "note": "QA 2 25/12: đổi w33d3_01 @5,3 (nhãn chương đè mắt người áo xanh) sang w33d3_03 @3,45: thợ lặn dưới nước nhìn từ trên xuống, không mặt người ở hai góc nhãn; Short d33 dùng từ giây 6,5."
         },
         {
           "type": "flight",
