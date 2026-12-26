@@ -11,7 +11,7 @@
   "bgm_volume": 0.1,
   "segment_sec": 75.0,
   "niche": "gaming",
-  "title": "19 Cửa Rút, 5 Kiểu: Cửa Nào Phải Trả Tiền, Cửa Nào Bắt Bỏ Balo?",
+  "title": "11 Cửa Rút, 5 Kiểu: Cửa Nào Phải Trả Tiền, Cửa Nào Bắt Bỏ Balo?",
   "hashtags": [
     "tricklordeltaforce",
     "GarenaDeltaForceVN",
@@ -19,63 +19,63 @@
     "DeltaForce",
     "ZeroDam"
   ],
-  "description_intro": "19 cửa rút trên 3 bản đồ Chiến Dịch của Delta Force, chia 5 kiểu: cửa nào cho rút ngay, cửa nào thu Tekniq, cửa nào bắt bỏ balo, cửa nào bắt chờ tới 4 phút.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách đếm: cửa rút trong Map Tool chính thức (tải 24/12/2026). Zero Dam chế độ Dễ 8 cửa; Space City chế độ Khó 3 cửa (bộ chế độ Thường của Map Tool không có tọa độ cửa rút); Layali 8 cửa (4 bộ dữ liệu, cùng 8 cửa). Tổng 19 = 8 + 3 + 8. Không tính Brakkesh (dữ liệu Map Tool cũ) và AZ3 (Map Tool chưa có). Map Tool ghi 9 tên loại cửa; kênh tự gộp thành 5 kiểu theo cái giá phải trả:\n- Cửa thường (Regular): 4 cửa (Zero Dam 2, Layali 2).\n- Cửa ngẫu nhiên (Chance to activate): 4 cửa (Zero Dam 2, Layali 2).\n- Cửa trả phí (Paid): 2 cửa (Zero Dam 1, Layali 1).\n- Cửa có điều kiện (Conditional, Bagless): 5 cửa (Zero Dam 2, Space City 1, Layali 2; Map Tool không ghi điều kiện của 2 cửa Layali).\n- Cửa phải kích hoạt (Elevator, Train, Pull 2 Levers, Task): 4 cửa (thang máy Zero Dam, tàu Layali, trực thăng và tên lửa Space City).\n\nLuật Zero Dam theo hướng dẫn 10/2025 (Garena VN, bài 22/10/2025). Kênh đã soát các thông báo cập nhật Garena VN tới 24/12/2026, không thấy nhắc lại hay đổi các số này, nên trên hình ghi \"theo hướng dẫn 10/2025\":\n- Cửa thường: mỗi trận chỉ xuất hiện ở 1 trong 2 vị trí (ngoài Nhà khách hoặc góc tây), rút trong 10 giây, không điều kiện.\n- Cửa ngẫu nhiên: chỉ có ở chế độ Dễ (menu chế độ Thường của Map Tool cũng không có mục này); bật/tắt ngẫu nhiên, có khói xanh là đang mở; đặc vụ Trinh Sát xem trạng thái ở điểm có thiết bị trinh sát.\n- Cửa trả phí: mỗi trận 1 cửa, ở rìa bản đồ; 10.000 hợp kim Tekniq (Dễ) / 40.000 (Thường); chờ 30 giây sau khi kích hoạt.\n- Cửa giới hạn cân (đỉnh đập): dưới 50 kg (Dễ) / dưới 30 kg (Thường); đủ điều kiện thì đếm ngược 10 giây. Cửa không balo (đường hầm nối từ Doanh trại): bỏ balo hoàn toàn trước khi kích hoạt.\n- Thang máy: kéo công tắc thang tải hàng, đếm ngược 4 phút, phải có mặt trong khu thang máy khi hết giờ; kéo được 2 lần (Dễ) / 1 lần (Thường), sau đó khóa tới hết trận.\n- Garena gợi ý: solo ưu tiên cửa có điều kiện hoặc ngẫu nhiên; cả đội chọn thang máy hoặc trả phí; cửa thường hợp cả hai.\n\nLuật mới hơn:\n- Cập nhật mùa Ahsarah (11/2025): mọi cửa rút có cơ chế quá tải, chỉ 5 người rút cùng lúc; đông hơn thì ưu tiên theo thứ tự vào khu rút.\n- Thông báo cập nhật mùa 11 (09/2026): cửa tàu chở hàng ở ga Transnova (Layali) mở 1 phút sau khi kéo cần gạt, rút được sau 3 phút (trước đây 5 phút). Space City: 15 phút sau khi trận bắt đầu, 1 công tắc ngẫu nhiên xuất hiện ở Ban Cơ Yếu hoặc Viện Thí Nghiệm; cùng 2 công tắc ở Viện Kiểm Định và Cơ sở Máy ly tâm là 3; kéo 2 bất kỳ thì cửa trực thăng kích hoạt. Công tắc và cửa rút đánh dấu được trong Vùng Nhiễu Sóng trên mọi bản đồ.\n- Kênh tự tính: chờ 30 giây ở cửa trả phí = gấp 3 cửa thường (10 giây); 4 phút = 240 giây.\n\nBạn hay rút cửa nào? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026. Garena VN: Đập Nước Zero – Hướng dẫn rút quân (22/10/2025) https://deltaforce.garena.vn/news/tat-ca/huong-dan-rut-quan-dap-nuoc-zero ; cập nhật mùa Ahsarah (11/2025) https://deltaforce.garena.vn/news/tat-ca/cap-nhat-phien-ban-s7-ahsarah ; thông báo cập nhật mùa 11 (09/2026) https://deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-mua-11 . Sơ đồ do kênh tự vẽ theo tọa độ Map Tool, không dùng ảnh bản đồ; phía trên là phía bắc; tên khu trên sơ đồ dịch từ tên tiếng Anh của Map Tool.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "description_intro": "11 cửa rút trên 2 bản đồ Chiến Dịch của Delta Force (Zero Dam, Space City), chia 5 kiểu: cửa nào cho rút ngay, cửa nào thu Tekniq, cửa nào bắt bỏ balo, cửa nào bắt chờ tới 3 phút.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách đếm: Zero Dam chế độ Dễ 8 cửa (Garena VN 22/10/2025, GameWith 24/12/2026); Space City 3 cửa (GameWith 26/11/2026, trang không chia theo chế độ). Tổng 11 = 8 + 3. Ở Zero Dam, 8 và 6 là tổng cửa trên bản đồ; cửa bạn dùng được còn tùy phía xuất phát (GameWith). Map Tool chính thức (dữ liệu 12/2024) ghi 8 tên loại cửa; kênh tự gộp thành 5 kiểu theo cái giá phải trả:\n- Cửa thường (Regular): 2 cửa (Zero Dam).\n- Cửa ngẫu nhiên (Chance to activate): 2 cửa (Zero Dam, chỉ chế độ Dễ).\n- Cửa trả phí (Paid): 1 cửa (Zero Dam).\n- Cửa có điều kiện (Conditional, Bagless): 3 cửa (Zero Dam 2, Space City 1).\n- Cửa phải kích hoạt (Elevator, Pull 2 Levers, Task): 3 cửa (thang máy Zero Dam, trực thăng và tên lửa Space City).\nZero Dam (Dễ) có đủ 5 kiểu; Space City chỉ 2.\nKhông đếm Layali: Map Tool (12/2024) chưa có khu mới mùa 11; tàu ga Transnova chỉ là ví dụ.\n\nLuật Zero Dam theo hướng dẫn Garena VN 22/10/2025, riêng thang máy theo GameWith:\n- Cửa thường: mỗi trận chỉ xuất hiện ở 1 trong 2 vị trí (ngoài Nhà khách hoặc góc tây), rút trong 10 giây, không điều kiện.\n- Cửa ngẫu nhiên: chỉ có ở chế độ Dễ; bật/tắt ngẫu nhiên, có khói xanh là đang mở; Trinh Sát xem được trạng thái ở điểm có thiết bị trinh sát.\n- Cửa trả phí: mỗi trận 1 cửa; 10.000 hợp kim Tekniq (Dễ) / 40.000 (Thường); chờ 30 giây sau khi kích hoạt.\n- Cửa giới hạn cân (đỉnh đập): tối đa 50 kg (Dễ) / 30 kg (Thường); đủ điều kiện thì đếm ngược 10 giây. Cửa không balo (đường hầm nối từ Doanh trại): bỏ balo hoàn toàn trước khi kích hoạt.\n- Thang máy: kéo công tắc thang tải hàng, đếm ngược 3 phút (GameWith 24/12/2026; Garena 10/2025 ghi 4 phút), phải có mặt trong khu thang máy khi hết giờ; kéo được 2 lần (Dễ) / 1 lần (Thường), rồi khóa tới hết trận.\n- Garena gợi ý: solo ưu tiên cửa có điều kiện hoặc ngẫu nhiên; cả đội chọn thang máy hoặc trả phí; cửa thường hợp cả hai.\n\nLuật mới hơn:\n- Cập nhật mùa Ahsarah (11/2025): mọi cửa rút có cơ chế quá tải, chỉ 5 người rút cùng lúc; đông hơn thì ưu tiên theo thứ tự vào khu rút.\n- Thông báo cập nhật mùa 11 (09/2026): cửa tàu chở hàng ở ga Transnova (Layali) mở 1 phút sau khi kéo cần gạt, rút được sau 3 phút (trước đây 5 phút). Space City: 15 phút sau khi trận bắt đầu, 1 công tắc ngẫu nhiên xuất hiện ở Ban Cơ Yếu hoặc Viện Thí Nghiệm; cùng 2 công tắc ở Viện Kiểm Định và Cơ sở Máy ly tâm là 3; kéo 2 bất kỳ thì cửa trực thăng kích hoạt. Công tắc và cửa rút đánh dấu được trong Vùng Nhiễu Sóng trên mọi bản đồ.\n\nBạn hay rút cửa nào? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: GameWith Zero Dam https://gamewith.jp/deltaforce/471092 (cập nhật 24/12/2026) và Space City https://gamewith.jp/deltaforce/471100 (cập nhật 26/11/2026). Map Tool chính thức (playdeltaforce.com/act/mapswiki, dữ liệu 27/12/2024): chỉ lấy vị trí cửa cho sơ đồ và tên loại cửa. Garena VN: Đập Nước Zero – Hướng dẫn rút quân (22/10/2025) https://deltaforce.garena.vn/news/tat-ca/huong-dan-rut-quan-dap-nuoc-zero ; cập nhật mùa Ahsarah (11/2025) https://deltaforce.garena.vn/news/tat-ca/cap-nhat-phien-ban-s7-ahsarah ; thông báo cập nhật mùa 11 (09/2026) https://deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-mua-11 . Sơ đồ do kênh tự vẽ theo tọa độ Map Tool (12/2024, Space City chưa có khu Bến Cảng), không dùng ảnh bản đồ; tên khu dịch từ tên tiếng Anh của Map Tool.\nDelta Force do TiMi Studio Group / Team Jade phát triển; tên game và thương hiệu thuộc Proxima Beta Pte. Limited hoặc bên cấp phép. Mọi hình trong video và ảnh bìa do kênh tự vẽ.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
   "chapters": [
     {
-      "title": "19 cửa, 5 kiểu",
+      "title": "11 cửa, 5 kiểu",
       "card": false,
       "scenes": [
         {
           "type": "stat",
-          "narration": "Mười chín cửa rút trên ba bản đồ, nhưng chỉ bốn cửa không đòi điều kiện gì: bước vào là rút.",
+          "narration": "Mười một cửa rút trên hai bản đồ, nhưng chỉ hai cửa không đòi điều kiện gì: bước vào là rút.",
           "data": {
-            "kicker": "19 CỬA RÚT • 3 BẢN ĐỒ",
-            "big": "4/19",
+            "kicker": "11 CỬA RÚT • 2 BẢN ĐỒ",
+            "big": "2/11",
             "label": "cửa thường: không tiền, không bỏ đồ, không chờ hên xui",
             "rows": [
               {
-                "value": "15",
+                "value": "9",
                 "label": "cửa còn lại đều đòi một cái giá"
               }
             ],
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; kênh tự xếp 19 cửa thành 5 kiểu"
+            "source": "Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025); GameWith Zero Dam (24/12/2026), Space City (26/11/2026); kênh tự xếp 11 cửa thành 5 kiểu"
           }
         },
         {
           "type": "compare",
-          "narration": "Mười lăm cửa còn lại chia bốn kiểu: cửa hên xui, cửa thu tiền, cửa đòi đồ, và cửa bắt chờ.",
+          "narration": "Chín cửa còn lại chia bốn kiểu: cửa hên xui, cửa thu tiền, cửa đòi đồ, và cửa bắt chờ.",
           "data": {
             "title": "5 KIỂU CỬA RÚT",
-            "metric": "Số cửa trên 3 bản đồ",
+            "metric": "Số cửa trên 2 bản đồ",
             "unit": "",
             "items": [
               {
                 "name": "Thường",
-                "value": 4,
-                "label": "4"
-              },
-              {
-                "name": "Ngẫu nhiên",
-                "value": 4,
-                "label": "4"
-              },
-              {
-                "name": "Trả phí",
                 "value": 2,
                 "label": "2"
               },
               {
+                "name": "Ngẫu nhiên",
+                "value": 2,
+                "label": "2"
+              },
+              {
+                "name": "Trả phí",
+                "value": 1,
+                "label": "1"
+              },
+              {
                 "name": "Có điều kiện",
-                "value": 5,
-                "label": "5"
+                "value": 3,
+                "label": "3"
               },
               {
                 "name": "Phải kích hoạt",
-                "value": 4,
-                "label": "4"
+                "value": 3,
+                "label": "3"
               }
             ],
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; kênh tự xếp 19 cửa thành 5 kiểu"
+            "source": "Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025); GameWith Zero Dam (24/12/2026), Space City (26/11/2026); kênh tự xếp 11 cửa thành 5 kiểu"
           }
         },
         {
@@ -123,7 +123,7 @@
               }
             ],
             "reveal": "cue",
-            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); kênh tự xếp 19 cửa thành 5 kiểu",
+            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); kênh tự xếp 11 cửa thành 5 kiểu",
             "upto": 3
           }
         },
@@ -171,7 +171,7 @@
               }
             ],
             "reveal": "cue",
-            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); Garena VN, thông báo cập nhật mùa 11 (09/2026); kênh tự xếp 19 cửa thành 5 kiểu"
+            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); Garena VN, thông báo cập nhật mùa 11 (09/2026); kênh tự xếp 11 cửa thành 5 kiểu"
           }
         }
       ]
@@ -181,20 +181,20 @@
       "scenes": [
         {
           "type": "table",
-          "narration": "Đếm từ Map Tool chính thức: Zero Dam chế độ Dễ tám cửa, Space City chế độ Khó ba, Layali tám.",
+          "narration": "Theo Garena và GameWith: Zero Dam chế độ Dễ tám cửa, Space City ba.",
           "data": {
-            "title": "19 CỬA TRÊN 3 BẢN ĐỒ",
+            "title": "11 CỬA TRÊN 2 BẢN ĐỒ",
             "columns": [
               "BẢN ĐỒ",
               "CỬA RÚT",
-              "DỮ LIỆU MAP TOOL"
+              "CHẾ ĐỘ • NGUỒN"
             ],
             "rows": [
               {
                 "cells": [
                   "Zero Dam",
                   "8",
-                  "Chế độ Dễ (Thường: 6)"
+                  "Dễ • Garena, GameWith"
                 ],
                 "cue": "Zero Dam"
               },
@@ -202,31 +202,34 @@
                 "cells": [
                   "Space City",
                   "3",
-                  "Chỉ chế độ Khó có tọa độ cửa"
+                  "GameWith, cả bản đồ"
                 ],
                 "cue": "Space City"
-              },
-              {
-                "cells": [
-                  "Layali",
-                  "8",
-                  "4 bộ dữ liệu, cùng 8 cửa"
-                ],
-                "cue": "Layali"
               }
             ],
             "reveal": "cue",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026"
+            "source": "Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025); GameWith Zero Dam (24/12/2026), Space City (26/11/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Video không đếm Layali, vì bản đồ chính thức chưa cập nhật Layali mùa mười một.",
+          "data": {
+            "kicker": "VÌ SAO KHÔNG ĐẾM LAYALI?",
+            "big": "MÙA 11",
+            "label": "Map Tool chưa có Vịnh Yên Bình, Hang Động Sườn Bắc, Bến Cảng Ngầm",
+            "rows": [],
+            "source": "Map Tool chính thức: tệp dữ liệu ghi ngày 27/12/2024, chưa có khu mới mùa 11 (soát 26/12/2026); Garena VN, thông báo cập nhật mùa 11 (09/2026)"
           }
         },
         {
           "type": "table",
-          "narration": "Map Tool ghi chín tên loại cửa; kênh gộp lại thành năm kiểu, theo thứ mà mỗi cửa bắt bạn trả.",
+          "narration": "Map Tool ghi tám tên loại cửa; kênh gộp lại thành năm kiểu, theo thứ mà mỗi cửa bắt bạn trả.",
           "data": {
-            "title": "9 TÊN TRONG MAP TOOL → 5 KIỂU",
+            "title": "8 TÊN TRONG MAP TOOL → 5 KIỂU",
             "columns": [
               "KIỂU",
-              "MAP TOOL GHI"
+              "MAP TOOL GHI (12/2024)"
             ],
             "rows": [
               {
@@ -256,12 +259,32 @@
               {
                 "cells": [
                   "[[elevator]] Phải kích hoạt",
-                  "Elevator • Train • Pull 2 Levers • Task"
+                  "Elevator • Pull 2 Levers • Task"
                 ]
               }
             ],
             "reveal": "all",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; kênh tự xếp 19 cửa thành 5 kiểu"
+            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), dữ liệu 12/2024; kênh tự xếp 11 cửa thành 5 kiểu"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Zero Dam chế độ Dễ có đủ cả năm kiểu; Space City chỉ có hai: cửa đòi đồ và cửa bắt chờ.",
+          "data": {
+            "kicker": "MỖI BẢN ĐỒ CÓ MẤY KIỂU?",
+            "big": "5 vs 2",
+            "label": "kiểu cửa rút: Zero Dam (Dễ) so với Space City",
+            "rows": [
+              {
+                "value": "5",
+                "label": "Zero Dam: đủ 5 kiểu"
+              },
+              {
+                "value": "2",
+                "label": "Space City: có điều kiện, phải kích hoạt"
+              }
+            ],
+            "source": "Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025); GameWith Zero Dam (24/12/2026), Space City (26/11/2026); kênh tự xếp 11 cửa thành 5 kiểu"
           }
         },
         {
@@ -283,7 +306,7 @@
                 "label": "6 cửa"
               }
             ],
-            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); menu chế độ Thường của Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026"
+            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); GameWith Zero Dam (24/12/2026)"
           }
         },
         {
@@ -307,8 +330,8 @@
           "narration": "Zero Dam có hai cửa thường, nhưng mỗi trận chỉ xuất hiện một: ngoài Nhà khách, hoặc góc tây.",
           "data": {
             "title": "ZERO DAM • CHẾ ĐỘ DỄ • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024), kênh tự vẽ; loại và tên cửa: Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025), GameWith Zero Dam (24/12/2026)",
             "zones": [],
             "points": [
               {
@@ -316,7 +339,7 @@
                 "label": "Ngoài Nhà khách",
                 "x": 94.0,
                 "y": 62.1,
-                "pos": "left"
+                "pos": "lu"
               },
               {
                 "kind": "fixed",
@@ -337,7 +360,7 @@
                 "label": "Gần xi măng",
                 "x": 15.5,
                 "y": 50.6,
-                "pos": "up"
+                "pos": "ru"
               },
               {
                 "kind": "paid",
@@ -358,7 +381,7 @@
                 "label": "Hầm Doanh trại",
                 "x": 18.4,
                 "y": 6.0,
-                "pos": "right"
+                "pos": "down"
               },
               {
                 "kind": "elevator",
@@ -398,79 +421,48 @@
         },
         {
           "type": "map",
-          "narration": "Layali cũng có hai cửa thường: giữa hẻm núi ở phía nam, và cao tốc Zero ở phía bắc.",
+          "narration": "Space City thì không có cửa thường nào: cả ba cửa đều đòi một cái giá.",
           "data": {
-            "title": "LAYALI • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
+            "title": "SPACE CITY • 3 CỬA",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024, chưa có khu Bến Cảng), kênh tự vẽ; 3 cửa và điều kiện: GameWith Space City (26/11/2026)",
             "zones": [],
             "points": [
               {
-                "kind": "fixed",
-                "label": "Giữa hẻm núi",
-                "x": 58.8,
-                "y": 92.9,
-                "pos": "left"
-              },
-              {
-                "kind": "fixed",
-                "label": "Cao tốc Zero",
-                "x": 56.8,
-                "y": 6.0,
-                "pos": "down"
-              },
-              {
-                "kind": "random",
-                "label": "Bãi cạn",
-                "x": 50.4,
-                "y": 72.3,
-                "pos": "left"
-              },
-              {
-                "kind": "random",
-                "label": "Con thuyền",
-                "x": 58.6,
-                "y": 31.9,
-                "pos": "left"
-              },
-              {
-                "kind": "paid",
-                "label": "Ven bờ",
-                "x": 79.0,
-                "y": 59.8,
-                "pos": "left"
-              },
-              {
-                "kind": "conditional",
-                "label": "Lối nông trại",
-                "x": 75.2,
-                "y": 90.4,
+                "kind": "lever",
+                "label": "Trực thăng",
+                "x": 52.2,
+                "y": 60.3,
                 "pos": "up"
               },
               {
                 "kind": "conditional",
-                "label": "Thượng nguồn Urm",
-                "x": 69.9,
-                "y": 9.0,
-                "pos": "down"
+                "label": "Đường thử xe",
+                "x": 73.4,
+                "y": 78.8,
+                "pos": "up"
               },
               {
-                "kind": "elevator",
-                "label": "Ga tàu",
-                "x": 31.8,
-                "y": 52.3,
-                "pos": "right"
+                "kind": "mission",
+                "label": "Tên lửa",
+                "x": 35.8,
+                "y": 94.0,
+                "pos": "up"
               }
             ],
-            "on": "fixed",
+            "on": "all",
             "legend": {
-              "fixed": "Cửa thường",
-              "random": "Cửa ngẫu nhiên",
-              "paid": "Cửa trả phí",
-              "conditional": "Có điều kiện (Map Tool)",
-              "elevator": "Cửa tàu"
+              "lever": "Cửa trực thăng (kéo 2 công tắc)",
+              "conditional": "Cửa không balo",
+              "mission": "Cửa nhiệm vụ"
             },
-            "aspect": 1.0
+            "aspect": 1.0,
+            "side": [
+              {
+                "kind": "lever",
+                "text": "0 cửa thường • 3/3 cửa đòi điều kiện"
+              }
+            ]
           }
         },
         {
@@ -516,8 +508,8 @@
           "narration": "Hai cửa ngẫu nhiên ở Zero Dam: một dưới Nhà khách, một gần nhà máy xi măng.",
           "data": {
             "title": "ZERO DAM • CHẾ ĐỘ DỄ • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024), kênh tự vẽ; loại và tên cửa: Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025), GameWith Zero Dam (24/12/2026)",
             "zones": [],
             "points": [
               {
@@ -525,7 +517,7 @@
                 "label": "Ngoài Nhà khách",
                 "x": 94.0,
                 "y": 62.1,
-                "pos": "left"
+                "pos": "lu"
               },
               {
                 "kind": "fixed",
@@ -546,7 +538,7 @@
                 "label": "Gần xi măng",
                 "x": 15.5,
                 "y": 50.6,
-                "pos": "up"
+                "pos": "ru"
               },
               {
                 "kind": "paid",
@@ -567,7 +559,7 @@
                 "label": "Hầm Doanh trại",
                 "x": 18.4,
                 "y": 6.0,
-                "pos": "right"
+                "pos": "down"
               },
               {
                 "kind": "elevator",
@@ -611,80 +603,14 @@
           }
         },
         {
-          "type": "map",
-          "narration": "Layali cũng có hai cửa ngẫu nhiên: ở bãi cạn phía nam, và trên con thuyền phía bắc.",
+          "type": "stat",
+          "narration": "Trong hai bản đồ, cửa ngẫu nhiên chỉ có ở Zero Dam chế độ Dễ; Space City không có.",
           "data": {
-            "title": "LAYALI • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
-            "zones": [],
-            "points": [
-              {
-                "kind": "fixed",
-                "label": "Giữa hẻm núi",
-                "x": 58.8,
-                "y": 92.9,
-                "pos": "left"
-              },
-              {
-                "kind": "fixed",
-                "label": "Cao tốc Zero",
-                "x": 56.8,
-                "y": 6.0,
-                "pos": "down"
-              },
-              {
-                "kind": "random",
-                "label": "Bãi cạn",
-                "x": 50.4,
-                "y": 72.3,
-                "pos": "left"
-              },
-              {
-                "kind": "random",
-                "label": "Con thuyền",
-                "x": 58.6,
-                "y": 31.9,
-                "pos": "left"
-              },
-              {
-                "kind": "paid",
-                "label": "Ven bờ",
-                "x": 79.0,
-                "y": 59.8,
-                "pos": "left"
-              },
-              {
-                "kind": "conditional",
-                "label": "Lối nông trại",
-                "x": 75.2,
-                "y": 90.4,
-                "pos": "up"
-              },
-              {
-                "kind": "conditional",
-                "label": "Thượng nguồn Urm",
-                "x": 69.9,
-                "y": 9.0,
-                "pos": "down"
-              },
-              {
-                "kind": "elevator",
-                "label": "Ga tàu",
-                "x": 31.8,
-                "y": 52.3,
-                "pos": "right"
-              }
-            ],
-            "on": "random",
-            "legend": {
-              "fixed": "Cửa thường",
-              "random": "Cửa ngẫu nhiên",
-              "paid": "Cửa trả phí",
-              "conditional": "Có điều kiện (Map Tool)",
-              "elevator": "Cửa tàu"
-            },
-            "aspect": 1.0
+            "kicker": "CỬA NGẪU NHIÊN • 2 BẢN ĐỒ",
+            "big": "2",
+            "label": "chỉ ở Zero Dam chế độ Dễ • Zero Dam Thường và Space City: 0",
+            "rows": [],
+            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); GameWith Space City (26/11/2026)"
           }
         },
         {
@@ -701,15 +627,15 @@
       ]
     },
     {
-      "title": "Cửa trả phí: trả bằng Tekniq",
+      "title": "Cửa trả phí: trả bằng Tekniq",
       "scenes": [
         {
           "type": "map",
-          "narration": "Mỗi trận chỉ có một cửa trả phí, nằm ở rìa bản đồ; ở Zero Dam là bờ sông.",
+          "narration": "Mỗi trận chỉ có một cửa trả phí; ở Zero Dam, đó là cửa bờ sông.",
           "data": {
             "title": "ZERO DAM • CHẾ ĐỘ DỄ • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024), kênh tự vẽ; loại và tên cửa: Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025), GameWith Zero Dam (24/12/2026)",
             "zones": [],
             "points": [
               {
@@ -717,7 +643,7 @@
                 "label": "Ngoài Nhà khách",
                 "x": 94.0,
                 "y": 62.1,
-                "pos": "left"
+                "pos": "lu"
               },
               {
                 "kind": "fixed",
@@ -738,7 +664,7 @@
                 "label": "Gần xi măng",
                 "x": 15.5,
                 "y": 50.6,
-                "pos": "up"
+                "pos": "ru"
               },
               {
                 "kind": "paid",
@@ -759,7 +685,7 @@
                 "label": "Hầm Doanh trại",
                 "x": 18.4,
                 "y": 6.0,
-                "pos": "right"
+                "pos": "down"
               },
               {
                 "kind": "elevator",
@@ -781,7 +707,7 @@
             "side": [
               {
                 "kind": "paid",
-                "text": "Mỗi trận 1 cửa, ở rìa bản đồ (hướng dẫn 10/2025)"
+                "text": "Mỗi trận 1 cửa (hướng dẫn 10/2025)"
               }
             ]
           }
@@ -831,80 +757,25 @@
           }
         },
         {
-          "type": "map",
-          "narration": "Layali có cửa trả phí ở ven bờ phía đông; Space City chế độ Khó không có cửa thu tiền.",
+          "type": "compare",
+          "narration": "Space City thì không có cửa thu tiền nào, chỉ Zero Dam có.",
           "data": {
-            "title": "LAYALI • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
-            "zones": [],
-            "points": [
+            "title": "CỬA TRẢ PHÍ • 2 BẢN ĐỒ",
+            "metric": "Số cửa trả phí",
+            "unit": "",
+            "items": [
               {
-                "kind": "fixed",
-                "label": "Giữa hẻm núi",
-                "x": 58.8,
-                "y": 92.9,
-                "pos": "left"
+                "name": "Zero Dam (Dễ)",
+                "value": 1,
+                "label": "1 cửa"
               },
               {
-                "kind": "fixed",
-                "label": "Cao tốc Zero",
-                "x": 56.8,
-                "y": 6.0,
-                "pos": "down"
-              },
-              {
-                "kind": "random",
-                "label": "Bãi cạn",
-                "x": 50.4,
-                "y": 72.3,
-                "pos": "left"
-              },
-              {
-                "kind": "random",
-                "label": "Con thuyền",
-                "x": 58.6,
-                "y": 31.9,
-                "pos": "left"
-              },
-              {
-                "kind": "paid",
-                "label": "Ven bờ",
-                "x": 79.0,
-                "y": 59.8,
-                "pos": "left"
-              },
-              {
-                "kind": "conditional",
-                "label": "Lối nông trại",
-                "x": 75.2,
-                "y": 90.4,
-                "pos": "up"
-              },
-              {
-                "kind": "conditional",
-                "label": "Thượng nguồn Urm",
-                "x": 69.9,
-                "y": 9.0,
-                "pos": "down"
-              },
-              {
-                "kind": "elevator",
-                "label": "Ga tàu",
-                "x": 31.8,
-                "y": 52.3,
-                "pos": "right"
+                "name": "Space City",
+                "value": 0,
+                "label": "0 cửa"
               }
             ],
-            "on": "paid",
-            "legend": {
-              "fixed": "Cửa thường",
-              "random": "Cửa ngẫu nhiên",
-              "paid": "Cửa trả phí",
-              "conditional": "Có điều kiện (Map Tool)",
-              "elevator": "Cửa tàu"
-            },
-            "aspect": 1.0
+            "source": "GameWith Space City (26/11/2026): 3 cửa, không có cửa trả phí; Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025)"
           }
         }
       ]
@@ -917,8 +788,8 @@
           "narration": "Zero Dam có hai cửa điều kiện: đỉnh đập đòi balo nhẹ, đường hầm phía tây bắc bắt bỏ balo.",
           "data": {
             "title": "ZERO DAM • CHẾ ĐỘ DỄ • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024), kênh tự vẽ; loại và tên cửa: Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025), GameWith Zero Dam (24/12/2026)",
             "zones": [],
             "points": [
               {
@@ -926,7 +797,7 @@
                 "label": "Ngoài Nhà khách",
                 "x": 94.0,
                 "y": 62.1,
-                "pos": "left"
+                "pos": "lu"
               },
               {
                 "kind": "fixed",
@@ -947,7 +818,7 @@
                 "label": "Gần xi măng",
                 "x": 15.5,
                 "y": 50.6,
-                "pos": "up"
+                "pos": "ru"
               },
               {
                 "kind": "paid",
@@ -968,7 +839,7 @@
                 "label": "Hầm Doanh trại",
                 "x": 18.4,
                 "y": 6.0,
-                "pos": "right"
+                "pos": "down"
               },
               {
                 "kind": "elevator",
@@ -1000,12 +871,12 @@
               {
                 "name": "Chế độ Dễ",
                 "value": 50,
-                "label": "< 50 kg"
+                "label": "tối đa 50 kg"
               },
               {
                 "name": "Chế độ Thường",
                 "value": 30,
-                "label": "< 30 kg"
+                "label": "tối đa 30 kg"
               }
             ],
             "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)"
@@ -1035,11 +906,11 @@
         },
         {
           "type": "map",
-          "narration": "Space City chế độ Khó có một cửa kiểu này: cửa đường thử xe, Map Tool ghi là không balo.",
+          "narration": "Space City có một cửa kiểu này: cửa đường thử xe, GameWith ghi là không đeo balo.",
           "data": {
-            "title": "SPACE CITY • CHẾ ĐỘ KHÓ • 3 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
+            "title": "SPACE CITY • 3 CỬA",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024, chưa có khu Bến Cảng), kênh tự vẽ; 3 cửa và điều kiện: GameWith Space City (26/11/2026)",
             "zones": [],
             "points": [
               {
@@ -1074,90 +945,7 @@
             "side": [
               {
                 "kind": "conditional",
-                "text": "Map Tool: Bagless Extraction Point"
-              }
-            ]
-          }
-        },
-        {
-          "type": "map",
-          "narration": "Layali có hai cửa Map Tool xếp loại có điều kiện, nhưng không ghi điều kiện cụ thể.",
-          "data": {
-            "title": "LAYALI • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
-            "zones": [],
-            "points": [
-              {
-                "kind": "fixed",
-                "label": "Giữa hẻm núi",
-                "x": 58.8,
-                "y": 92.9,
-                "pos": "left"
-              },
-              {
-                "kind": "fixed",
-                "label": "Cao tốc Zero",
-                "x": 56.8,
-                "y": 6.0,
-                "pos": "down"
-              },
-              {
-                "kind": "random",
-                "label": "Bãi cạn",
-                "x": 50.4,
-                "y": 72.3,
-                "pos": "left"
-              },
-              {
-                "kind": "random",
-                "label": "Con thuyền",
-                "x": 58.6,
-                "y": 31.9,
-                "pos": "left"
-              },
-              {
-                "kind": "paid",
-                "label": "Ven bờ",
-                "x": 79.0,
-                "y": 59.8,
-                "pos": "left"
-              },
-              {
-                "kind": "conditional",
-                "label": "Lối nông trại",
-                "x": 75.2,
-                "y": 90.4,
-                "pos": "up"
-              },
-              {
-                "kind": "conditional",
-                "label": "Thượng nguồn Urm",
-                "x": 69.9,
-                "y": 9.0,
-                "pos": "down"
-              },
-              {
-                "kind": "elevator",
-                "label": "Ga tàu",
-                "x": 31.8,
-                "y": 52.3,
-                "pos": "right"
-              }
-            ],
-            "on": "conditional",
-            "legend": {
-              "fixed": "Cửa thường",
-              "random": "Cửa ngẫu nhiên",
-              "paid": "Cửa trả phí",
-              "conditional": "Có điều kiện (Map Tool)",
-              "elevator": "Cửa tàu"
-            },
-            "aspect": 1.0,
-            "side": [
-              {
-                "kind": "conditional",
-                "text": "Map Tool không ghi điều kiện"
+                "text": "GameWith: không đeo balo"
               }
             ]
           }
@@ -1183,8 +971,8 @@
           "narration": "Thang máy công nghiệp ở chân đập phía bắc: kéo công tắc thang tải hàng để kích hoạt.",
           "data": {
             "title": "ZERO DAM • CHẾ ĐỘ DỄ • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024), kênh tự vẽ; loại và tên cửa: Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025), GameWith Zero Dam (24/12/2026)",
             "zones": [],
             "points": [
               {
@@ -1192,7 +980,7 @@
                 "label": "Ngoài Nhà khách",
                 "x": 94.0,
                 "y": 62.1,
-                "pos": "left"
+                "pos": "lu"
               },
               {
                 "kind": "fixed",
@@ -1213,7 +1001,7 @@
                 "label": "Gần xi măng",
                 "x": 15.5,
                 "y": 50.6,
-                "pos": "up"
+                "pos": "ru"
               },
               {
                 "kind": "paid",
@@ -1234,7 +1022,7 @@
                 "label": "Hầm Doanh trại",
                 "x": 18.4,
                 "y": 6.0,
-                "pos": "right"
+                "pos": "down"
               },
               {
                 "kind": "elevator",
@@ -1257,10 +1045,10 @@
         },
         {
           "type": "timeline",
-          "narration": "Kéo xong, đồng hồ đếm ngược bốn phút; hết giờ phải đứng trong khu thang máy mới được rút.",
+          "narration": "Kéo xong, đồng hồ đếm ngược ba phút; hết giờ phải đứng trong khu thang máy mới được rút.",
           "data": {
             "title": "THANG MÁY • ZERO DAM",
-            "kicker": "THEO HƯỚNG DẪN 10/2025",
+            "kicker": "GAMEWITH 24/12/2026",
             "items": [
               {
                 "when": "Bước 1",
@@ -1268,9 +1056,9 @@
                 "cue": "Kéo"
               },
               {
-                "when": "4 phút",
+                "when": "3 phút",
                 "text": "Đồng hồ đếm ngược",
-                "cue": "bốn phút"
+                "cue": "ba phút"
               },
               {
                 "when": "Hết giờ",
@@ -1278,7 +1066,7 @@
                 "cue": "đứng trong"
               }
             ],
-            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+            "source": "GameWith Zero Dam 471092 (cập nhật 24/12/2026); bước kéo công tắc: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
             "reveal": "cue"
           }
         },
@@ -1305,80 +1093,14 @@
           }
         },
         {
-          "type": "map",
-          "narration": "Layali thay thang máy bằng cửa tàu chở hàng ở ga Transnova, phía tây bản đồ.",
+          "type": "stat",
+          "narration": "Ngoài hai bản đồ này, Layali có cửa tàu chở hàng ở ga Transnova; kể làm ví dụ, không tính vào mười một.",
           "data": {
-            "title": "LAYALI • 8 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; Garena VN, thông báo cập nhật mùa 11 (09/2026)",
-            "zones": [],
-            "points": [
-              {
-                "kind": "fixed",
-                "label": "Giữa hẻm núi",
-                "x": 58.8,
-                "y": 92.9,
-                "pos": "left"
-              },
-              {
-                "kind": "fixed",
-                "label": "Cao tốc Zero",
-                "x": 56.8,
-                "y": 6.0,
-                "pos": "down"
-              },
-              {
-                "kind": "random",
-                "label": "Bãi cạn",
-                "x": 50.4,
-                "y": 72.3,
-                "pos": "left"
-              },
-              {
-                "kind": "random",
-                "label": "Con thuyền",
-                "x": 58.6,
-                "y": 31.9,
-                "pos": "left"
-              },
-              {
-                "kind": "paid",
-                "label": "Ven bờ",
-                "x": 79.0,
-                "y": 59.8,
-                "pos": "left"
-              },
-              {
-                "kind": "conditional",
-                "label": "Lối nông trại",
-                "x": 75.2,
-                "y": 90.4,
-                "pos": "up"
-              },
-              {
-                "kind": "conditional",
-                "label": "Thượng nguồn Urm",
-                "x": 69.9,
-                "y": 9.0,
-                "pos": "down"
-              },
-              {
-                "kind": "elevator",
-                "label": "Ga tàu",
-                "x": 31.8,
-                "y": 52.3,
-                "pos": "right"
-              }
-            ],
-            "on": "elevator",
-            "legend": {
-              "fixed": "Cửa thường",
-              "random": "Cửa ngẫu nhiên",
-              "paid": "Cửa trả phí",
-              "conditional": "Có điều kiện (Map Tool)",
-              "elevator": "Cửa tàu"
-            },
-            "aspect": 1.0
+            "kicker": "VÍ DỤ • LAYALI (KHÔNG TÍNH VÀO 11)",
+            "big": "TÀU CHỞ HÀNG",
+            "label": "cửa tàu ở ga Transnova • theo thông báo mùa 11",
+            "rows": [],
+            "source": "Garena VN, thông báo cập nhật mùa 11 (09/2026)"
           }
         },
         {
@@ -1410,11 +1132,11 @@
         },
         {
           "type": "map",
-          "narration": "Ở Space City, cửa trực thăng chỉ mở khi đã kéo đủ hai công tắc, Map Tool ghi rõ.",
+          "narration": "Ở Space City, cửa trực thăng chỉ mở khi đã kéo đủ hai công tắc, GameWith ghi rõ.",
           "data": {
-            "title": "SPACE CITY • CHẾ ĐỘ KHÓ • 3 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
+            "title": "SPACE CITY • 3 CỬA",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024, chưa có khu Bến Cảng), kênh tự vẽ; 3 cửa và điều kiện: GameWith Space City (26/11/2026); Garena VN, thông báo cập nhật mùa 11 (09/2026)",
             "zones": [],
             "points": [
               {
@@ -1449,7 +1171,7 @@
             "side": [
               {
                 "kind": "lever",
-                "text": "Map Tool: Pull 2 Levers"
+                "text": "GameWith: kéo 2 công tắc"
               }
             ]
           }
@@ -1483,11 +1205,11 @@
         },
         {
           "type": "map",
-          "narration": "Cửa thứ ba ở Space City là cửa tên lửa; Map Tool xếp nó vào loại cửa nhiệm vụ.",
+          "narration": "Cửa thứ ba ở Space City là cửa tên lửa; GameWith ghi phải xong nhiệm vụ mới mở.",
           "data": {
-            "title": "SPACE CITY • CHẾ ĐỘ KHÓ • 3 CỬA",
-            "kicker": "CỬA RÚT THEO KIỂU • SƠ ĐỒ TỰ VẼ",
-            "source": "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
+            "title": "SPACE CITY • 3 CỬA",
+            "kicker": "SƠ ĐỒ TỰ VẼ • VỊ TRÍ: MAP TOOL 12/2024",
+            "source": "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024, chưa có khu Bến Cảng), kênh tự vẽ; 3 cửa và điều kiện: GameWith Space City (26/11/2026)",
             "zones": [],
             "points": [
               {
@@ -1522,7 +1244,7 @@
             "side": [
               {
                 "kind": "mission",
-                "text": "Map Tool: Task Extraction Point"
+                "text": "GameWith: xong nhiệm vụ mới mở"
               }
             ]
           }
@@ -1545,11 +1267,11 @@
       "scenes": [
         {
           "type": "compare",
-          "narration": "Tính thời gian chờ ở Zero Dam: cửa thường mười giây, trả phí ba mươi giây, thang máy tới bốn phút.",
+          "narration": "Tính thời gian chờ ở Zero Dam: cửa thường mười giây, trả phí ba mươi giây, thang máy tới ba phút.",
           "data": {
             "title": "THỜI GIAN CHỜ • ZERO DAM",
-            "metric": "Giây chờ (theo hướng dẫn 10/2025)",
-            "unit": "giây",
+            "metric": "Giây chờ (Garena 10/2025; thang máy: GameWith 12/2026)",
+            "unit": "",
             "items": [
               {
                 "name": "Cửa thường",
@@ -1568,11 +1290,11 @@
               },
               {
                 "name": "Thang máy",
-                "value": 240,
-                "label": "4 phút"
+                "value": 180,
+                "label": "3 phút"
               }
             ],
-            "source": "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); kênh tự tính"
+            "source": "cửa thường, đỉnh đập, trả phí: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); thang máy: GameWith Zero Dam 471092 (24/12/2026); kênh tự tính"
           }
         },
         {
@@ -1698,30 +1420,37 @@
   ],
   "sources": [],
   "data_sources": [
-    "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; kênh tự xếp 19 cửa thành 5 kiểu",
-    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); kênh tự xếp 19 cửa thành 5 kiểu",
-    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); Garena VN, thông báo cập nhật mùa 11 (09/2026); kênh tự xếp 19 cửa thành 5 kiểu",
-    "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
-    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); menu chế độ Thường của Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026",
+    "Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025); GameWith Zero Dam (24/12/2026), Space City (26/11/2026); kênh tự xếp 11 cửa thành 5 kiểu",
+    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); kênh tự xếp 11 cửa thành 5 kiểu",
+    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); Garena VN, thông báo cập nhật mùa 11 (09/2026); kênh tự xếp 11 cửa thành 5 kiểu",
+    "Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025); GameWith Zero Dam (24/12/2026), Space City (26/11/2026)",
+    "Map Tool chính thức: tệp dữ liệu ghi ngày 27/12/2024, chưa có khu mới mùa 11 (soát 26/12/2026); Garena VN, thông báo cập nhật mùa 11 (09/2026)",
+    "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), dữ liệu 12/2024; kênh tự xếp 11 cửa thành 5 kiểu",
+    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); GameWith Zero Dam (24/12/2026)",
     "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
-    "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
+    "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024), kênh tự vẽ; loại và tên cửa: Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025), GameWith Zero Dam (24/12/2026)",
+    "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024, chưa có khu Bến Cảng), kênh tự vẽ; 3 cửa và điều kiện: GameWith Space City (26/11/2026)",
     "Garena VN, cập nhật mùa Ahsarah (11/2025)",
+    "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); GameWith Space City (26/11/2026)",
     "theo hướng dẫn 10/2025: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); kênh tự tính",
-    "Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026; Garena VN, thông báo cập nhật mùa 11 (09/2026)",
+    "GameWith Space City (26/11/2026): 3 cửa, không có cửa trả phí; Garena VN, hướng dẫn rút quân Zero Dam (22/10/2025)",
+    "GameWith Zero Dam 471092 (cập nhật 24/12/2026); bước kéo công tắc: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025)",
     "Garena VN, thông báo cập nhật mùa 11 (09/2026)",
+    "Vị trí cửa: Map Tool chính thức (dữ liệu 12/2024, chưa có khu Bến Cảng), kênh tự vẽ; 3 cửa và điều kiện: GameWith Space City (26/11/2026); Garena VN, thông báo cập nhật mùa 11 (09/2026)",
+    "cửa thường, đỉnh đập, trả phí: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); thang máy: GameWith Zero Dam 471092 (24/12/2026); kênh tự tính",
     "—"
   ],
   "short_spinoffs": [],
   "thumbnail": {
     "bg_image": "assets/long_thumbs/long_a08_cua_rut_5_kieu_bg.jpg",
     "kicker": "CỬA RÚT • 5 KIỂU",
-    "line1": "19 CỬA RÚT",
+    "line1": "11 CỬA RÚT",
     "line2": "CỬA NÀO BẮT TRẢ GIÁ?",
     "badge": "",
     "text_scale": 1.1,
-    "note": "Thumbnail tự vẽ 25/12 (không tải ảnh, không ảnh bản đồ, không súng): khung cửa rút phát sáng xanh + 5 biểu tượng loại cửa đúng bộ biểu tượng sơ đồ trong video (thường →, ngẫu nhiên ?, trả phí $, có điều kiện !, thang máy ▲▼); nền không có số. Số trên chữ (19, 5) có trong mô tả (.source.json cạnh ảnh). Bìa đã vẽ: exports/custom_thumbnails/yt_hunghr6_deltaforce/long_a08_cua_rut_5_kieu_custom.jpg."
+    "note": "Thumbnail tự vẽ 25/12 (không tải ảnh, không ảnh bản đồ, không súng): khung cửa rút phát sáng xanh + 5 biểu tượng loại cửa đúng bộ biểu tượng sơ đồ trong video (thường →, ngẫu nhiên ?, trả phí $, có điều kiện !, thang máy ▲▼); nền không có số. Số trên chữ (11, 5) có trong mô tả (.source.json cạnh ảnh). Bìa đã vẽ: exports/custom_thumbnails/yt_hunghr6_deltaforce/long_a08_cua_rut_5_kieu_custom.jpg."
   },
   "sample": false,
   "can_giua": true,
-  "description": "19 cửa rút trên 3 bản đồ Chiến Dịch của Delta Force, chia 5 kiểu: cửa nào cho rút ngay, cửa nào thu Tekniq, cửa nào bắt bỏ balo, cửa nào bắt chờ tới 4 phút.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách đếm: cửa rút trong Map Tool chính thức (tải 24/12/2026). Zero Dam chế độ Dễ 8 cửa; Space City chế độ Khó 3 cửa (bộ chế độ Thường của Map Tool không có tọa độ cửa rút); Layali 8 cửa (4 bộ dữ liệu, cùng 8 cửa). Tổng 19 = 8 + 3 + 8. Không tính Brakkesh (dữ liệu Map Tool cũ) và AZ3 (Map Tool chưa có). Map Tool ghi 9 tên loại cửa; kênh tự gộp thành 5 kiểu theo cái giá phải trả:\n- Cửa thường (Regular): 4 cửa (Zero Dam 2, Layali 2).\n- Cửa ngẫu nhiên (Chance to activate): 4 cửa (Zero Dam 2, Layali 2).\n- Cửa trả phí (Paid): 2 cửa (Zero Dam 1, Layali 1).\n- Cửa có điều kiện (Conditional, Bagless): 5 cửa (Zero Dam 2, Space City 1, Layali 2; Map Tool không ghi điều kiện của 2 cửa Layali).\n- Cửa phải kích hoạt (Elevator, Train, Pull 2 Levers, Task): 4 cửa (thang máy Zero Dam, tàu Layali, trực thăng và tên lửa Space City).\n\nLuật Zero Dam theo hướng dẫn 10/2025 (Garena VN, bài 22/10/2025). Kênh đã soát các thông báo cập nhật Garena VN tới 24/12/2026, không thấy nhắc lại hay đổi các số này, nên trên hình ghi \"theo hướng dẫn 10/2025\":\n- Cửa thường: mỗi trận chỉ xuất hiện ở 1 trong 2 vị trí (ngoài Nhà khách hoặc góc tây), rút trong 10 giây, không điều kiện.\n- Cửa ngẫu nhiên: chỉ có ở chế độ Dễ (menu chế độ Thường của Map Tool cũng không có mục này); bật/tắt ngẫu nhiên, có khói xanh là đang mở; đặc vụ Trinh Sát xem trạng thái ở điểm có thiết bị trinh sát.\n- Cửa trả phí: mỗi trận 1 cửa, ở rìa bản đồ; 10.000 hợp kim Tekniq (Dễ) / 40.000 (Thường); chờ 30 giây sau khi kích hoạt.\n- Cửa giới hạn cân (đỉnh đập): dưới 50 kg (Dễ) / dưới 30 kg (Thường); đủ điều kiện thì đếm ngược 10 giây. Cửa không balo (đường hầm nối từ Doanh trại): bỏ balo hoàn toàn trước khi kích hoạt.\n- Thang máy: kéo công tắc thang tải hàng, đếm ngược 4 phút, phải có mặt trong khu thang máy khi hết giờ; kéo được 2 lần (Dễ) / 1 lần (Thường), sau đó khóa tới hết trận.\n- Garena gợi ý: solo ưu tiên cửa có điều kiện hoặc ngẫu nhiên; cả đội chọn thang máy hoặc trả phí; cửa thường hợp cả hai.\n\nLuật mới hơn:\n- Cập nhật mùa Ahsarah (11/2025): mọi cửa rút có cơ chế quá tải, chỉ 5 người rút cùng lúc; đông hơn thì ưu tiên theo thứ tự vào khu rút.\n- Thông báo cập nhật mùa 11 (09/2026): cửa tàu chở hàng ở ga Transnova (Layali) mở 1 phút sau khi kéo cần gạt, rút được sau 3 phút (trước đây 5 phút). Space City: 15 phút sau khi trận bắt đầu, 1 công tắc ngẫu nhiên xuất hiện ở Ban Cơ Yếu hoặc Viện Thí Nghiệm; cùng 2 công tắc ở Viện Kiểm Định và Cơ sở Máy ly tâm là 3; kéo 2 bất kỳ thì cửa trực thăng kích hoạt. Công tắc và cửa rút đánh dấu được trong Vùng Nhiễu Sóng trên mọi bản đồ.\n- Kênh tự tính: chờ 30 giây ở cửa trả phí = gấp 3 cửa thường (10 giây); 4 phút = 240 giây.\n\nBạn hay rút cửa nào? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026. Garena VN: Đập Nước Zero – Hướng dẫn rút quân (22/10/2025) https://deltaforce.garena.vn/news/tat-ca/huong-dan-rut-quan-dap-nuoc-zero ; cập nhật mùa Ahsarah (11/2025) https://deltaforce.garena.vn/news/tat-ca/cap-nhat-phien-ban-s7-ahsarah ; thông báo cập nhật mùa 11 (09/2026) https://deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-mua-11 . Sơ đồ do kênh tự vẽ theo tọa độ Map Tool, không dùng ảnh bản đồ; phía trên là phía bắc; tên khu trên sơ đồ dịch từ tên tiếng Anh của Map Tool.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: kênh tự xếp 19 cửa thành 5 kiểu; menu chế độ Thường của Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), tải 24/12/2026"
+  "description": "11 cửa rút trên 2 bản đồ Chiến Dịch của Delta Force (Zero Dam, Space City), chia 5 kiểu: cửa nào cho rút ngay, cửa nào thu Tekniq, cửa nào bắt bỏ balo, cửa nào bắt chờ tới 3 phút.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách đếm: Zero Dam chế độ Dễ 8 cửa (Garena VN 22/10/2025, GameWith 24/12/2026); Space City 3 cửa (GameWith 26/11/2026, trang không chia theo chế độ). Tổng 11 = 8 + 3. Ở Zero Dam, 8 và 6 là tổng cửa trên bản đồ; cửa bạn dùng được còn tùy phía xuất phát (GameWith). Map Tool chính thức (dữ liệu 12/2024) ghi 8 tên loại cửa; kênh tự gộp thành 5 kiểu theo cái giá phải trả:\n- Cửa thường (Regular): 2 cửa (Zero Dam).\n- Cửa ngẫu nhiên (Chance to activate): 2 cửa (Zero Dam, chỉ chế độ Dễ).\n- Cửa trả phí (Paid): 1 cửa (Zero Dam).\n- Cửa có điều kiện (Conditional, Bagless): 3 cửa (Zero Dam 2, Space City 1).\n- Cửa phải kích hoạt (Elevator, Pull 2 Levers, Task): 3 cửa (thang máy Zero Dam, trực thăng và tên lửa Space City).\nZero Dam (Dễ) có đủ 5 kiểu; Space City chỉ 2.\nKhông đếm Layali: Map Tool (12/2024) chưa có khu mới mùa 11; tàu ga Transnova chỉ là ví dụ.\n\nLuật Zero Dam theo hướng dẫn Garena VN 22/10/2025, riêng thang máy theo GameWith:\n- Cửa thường: mỗi trận chỉ xuất hiện ở 1 trong 2 vị trí (ngoài Nhà khách hoặc góc tây), rút trong 10 giây, không điều kiện.\n- Cửa ngẫu nhiên: chỉ có ở chế độ Dễ; bật/tắt ngẫu nhiên, có khói xanh là đang mở; Trinh Sát xem được trạng thái ở điểm có thiết bị trinh sát.\n- Cửa trả phí: mỗi trận 1 cửa; 10.000 hợp kim Tekniq (Dễ) / 40.000 (Thường); chờ 30 giây sau khi kích hoạt.\n- Cửa giới hạn cân (đỉnh đập): tối đa 50 kg (Dễ) / 30 kg (Thường); đủ điều kiện thì đếm ngược 10 giây. Cửa không balo (đường hầm nối từ Doanh trại): bỏ balo hoàn toàn trước khi kích hoạt.\n- Thang máy: kéo công tắc thang tải hàng, đếm ngược 3 phút (GameWith 24/12/2026; Garena 10/2025 ghi 4 phút), phải có mặt trong khu thang máy khi hết giờ; kéo được 2 lần (Dễ) / 1 lần (Thường), rồi khóa tới hết trận.\n- Garena gợi ý: solo ưu tiên cửa có điều kiện hoặc ngẫu nhiên; cả đội chọn thang máy hoặc trả phí; cửa thường hợp cả hai.\n\nLuật mới hơn:\n- Cập nhật mùa Ahsarah (11/2025): mọi cửa rút có cơ chế quá tải, chỉ 5 người rút cùng lúc; đông hơn thì ưu tiên theo thứ tự vào khu rút.\n- Thông báo cập nhật mùa 11 (09/2026): cửa tàu chở hàng ở ga Transnova (Layali) mở 1 phút sau khi kéo cần gạt, rút được sau 3 phút (trước đây 5 phút). Space City: 15 phút sau khi trận bắt đầu, 1 công tắc ngẫu nhiên xuất hiện ở Ban Cơ Yếu hoặc Viện Thí Nghiệm; cùng 2 công tắc ở Viện Kiểm Định và Cơ sở Máy ly tâm là 3; kéo 2 bất kỳ thì cửa trực thăng kích hoạt. Công tắc và cửa rút đánh dấu được trong Vùng Nhiễu Sóng trên mọi bản đồ.\n\nBạn hay rút cửa nào? Comment nhé!\n[[CHAPTERS]]\n\nNguồn: GameWith Zero Dam https://gamewith.jp/deltaforce/471092 (cập nhật 24/12/2026) và Space City https://gamewith.jp/deltaforce/471100 (cập nhật 26/11/2026). Map Tool chính thức (playdeltaforce.com/act/mapswiki, dữ liệu 27/12/2024): chỉ lấy vị trí cửa cho sơ đồ và tên loại cửa. Garena VN: Đập Nước Zero – Hướng dẫn rút quân (22/10/2025) https://deltaforce.garena.vn/news/tat-ca/huong-dan-rut-quan-dap-nuoc-zero ; cập nhật mùa Ahsarah (11/2025) https://deltaforce.garena.vn/news/tat-ca/cap-nhat-phien-ban-s7-ahsarah ; thông báo cập nhật mùa 11 (09/2026) https://deltaforce.garena.vn/news/tat-ca/thong-bao-cap-nhat-mua-11 . Sơ đồ do kênh tự vẽ theo tọa độ Map Tool (12/2024, Space City chưa có khu Bến Cảng), không dùng ảnh bản đồ; tên khu dịch từ tên tiếng Anh của Map Tool.\nDelta Force do TiMi Studio Group / Team Jade phát triển; tên game và thương hiệu thuộc Proxima Beta Pte. Limited hoặc bên cấp phép. Mọi hình trong video và ảnh bìa do kênh tự vẽ.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: kênh tự xếp 11 cửa thành 5 kiểu; Map Tool chính thức: tệp dữ liệu ghi ngày 27/12/2024, chưa có khu mới mùa 11 (soát 26/12/2026); Map Tool chính thức Delta Force (playdeltaforce.com/act/mapswiki), dữ liệu 12/2024; cửa thường, đỉnh đập, trả phí: Garena VN, Đập Nước Zero – Hướng dẫn rút quân (22/10/2025); thang máy: GameWith Zero Dam 471092 (24/12/2026)"
 }
