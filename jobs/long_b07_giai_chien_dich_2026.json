@@ -1,0 +1,1904 @@
+{
+  "id": "long_b07_giai_chien_dich_2026",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_b07",
+  "channel_id": "yt_truyen_1",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "150 Triệu Cho Đội Vô Địch: 5 Giải Chiến Dịch Delta Force Việt Nam Bằng Số",
+  "hashtags": [
+    "pithichlamchuot",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "lamchuotdf",
+    "DeltaForce"
+  ],
+  "description_intro": "150 triệu đồng là tiền mặt đội vô địch DFUT Winter 2026 bản PC mang về. Kênh gom 5 giải Chiến Dịch trong các bài Garena VN năm 2026 và so bằng số: tổng thưởng, chia thưởng, thể thức và thuế, phí.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố theo bài Garena VN (ngày trong ngoặc); số cộng, số đếm là kênh tự tính. Video chỉ ghi tên đội.\n- DFUT Winter 2026 (18/07, 28/09): PC + Mobile, tổng 400 triệu (PC 340, Mobile 60). PC: Chillnfree Omega vô địch 150 triệu + 15.000 Delta Ticket/người; Chillnfree Alpha 80 triệu; DF Clown10 40 triệu; hạng 4–6 mỗi đội 20 triệu; FMVP 10 triệu (tự tính: 150 + 80 + 40 + 3 × 20 + 10 = 340). Mobile: Vyage Media Warrior vô địch 30 triệu. Top 2 PC đi Pan-Pacific Operations Cup 2026 Season 2.\n- PC Series 2026 Season I (14/09, 03/11): online, tối đa 30 đội; chung kết 18 đội, nhánh thắng – nhánh thua, Match Point MandelBricks 40 điểm; 25 triệu + 230.000 Delta Ticket; Dream To Future vô địch 12 triệu.\n- Ao Làng Delta Force Moi Loot (21/05): PC, tài khoản do BTC cấp, vòng bảng phát sóng trên kênh Mixi Gaming; 100 triệu: 60 / 30 / 10 (tự tính: 60 ÷ 12 = gấp 5 tiền vô địch PC Series).\n- Cyber Tour Season 1 (27/11): 60 triệu, vòng loại PC tại quán net; kênh đếm 47 vòng loại (TP Hồ Chí Minh 14, Hà Nội 9, Đà Nẵng 6); bài không ghi chia thưởng.\n- Tân Binh Xuất Kích (01/12): giải cho streamer mới, chung kết 03/01/2027; tổng 100 triệu + 90.000 Delta Ticket; vô địch 30 triệu, hạng 2 18, hạng 3 12, hạng 4 9, hạng 5 6, hạng 6 5 (tự tính: 80 triệu ghi trong bài).\n- Open Series Spring 2026 (04/05): Chiến Trường, Mobile, đại đội 20 chính thức + 4 dự bị; 60 triệu: 30 / 15 / 10 / 5.\n- Pan-Pacific Warfare Cup 2026 (20/04): Rex Regum Qeon vô địch 3.000 USD + 150.000 Delta Ticket; mỗi khu vực tối đa 1 suất DFIW (Vũ Hán, 17–21/06), nên suất thứ 3 sang Hostile Response ACE.\n- Cộng (tự tính, theo tổng giải công bố): 5 giải Chiến Dịch 400 + 100 + 100 + 60 + 25 = 685 triệu; thêm Open Series 60 = 745 triệu; chưa tính Delta Ticket, không cộng PWC (USD).\n- Thuế, phí: DFUT Winter và PC Series ghi BTC có quyền khấu trừ trước khi trả; Ao Làng ghi chưa gồm thuế TNCN, công ty chi trả; Tân Binh ghi đã gồm thuế, phí.\n\nBạn muốn xem giải nào nhất? Comment nhé!\n[[CHAPTERS]]\n\nBài gốc: deltaforce.garena.vn/news (tên bài và ngày ở mục nguồn bên dưới). Bảng, thanh so sánh và hình minh họa do kênh tự vẽ; không dùng hình phát sóng giải.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "150 triệu cho đội vô địch",
+      "card": false,
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch1.jpg",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Một trăm năm mươi triệu đồng: đó là tiền mặt đội vô địch DFUT Winter hai không hai sáu bản PC mang về.",
+          "data": {
+            "title": "TIỀN MẶT CHO ĐỘI VÔ ĐỊCH",
+            "metric": "Theo bài Garena VN",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "DFUT Winter PC",
+                "value": 150,
+                "label": "150"
+              },
+              {
+                "name": "Ao Làng Moi Loot",
+                "value": 60,
+                "label": "60"
+              },
+              {
+                "name": "DFUT Winter Mobile",
+                "value": 30,
+                "label": "30"
+              },
+              {
+                "name": "Tân Binh Xuất Kích",
+                "value": 30,
+                "label": "30"
+              },
+              {
+                "name": "PC Series S1",
+                "value": 12,
+                "label": "12"
+              }
+            ],
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cũng là giải Chiến Dịch trên PC, đội vô địch PC Series chỉ nhận mười hai triệu, chưa tới một phần mười hai.",
+          "data": {
+            "title": "TIỀN MẶT CHO ĐỘI VÔ ĐỊCH",
+            "metric": "Theo bài Garena VN",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "DFUT Winter PC",
+                "value": 150,
+                "label": "150"
+              },
+              {
+                "name": "PC Series S1",
+                "value": 12,
+                "label": "12",
+                "note": "12 ÷ 150 = 8% (kênh tự tính)"
+              }
+            ],
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); kênh tự tính"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Kênh gom năm giải Chiến Dịch trong các bài Garena Việt Nam, từ tháng Năm tới chung kết ngày ba tháng Một.",
+          "data": {
+            "title": "5 GIẢI CHIẾN DỊCH • LỊCH",
+            "kicker": "THEO NGÀY TRONG BÀI GARENA VN",
+            "items": [
+              {
+                "when": "21/05/2026",
+                "text": "Ao Làng Moi Loot khởi tranh",
+                "cue": "Garena Việt Nam"
+              },
+              {
+                "when": "18/07/2026",
+                "text": "DFUT Winter 2026 khởi tranh"
+              },
+              {
+                "when": "22/09/2026",
+                "text": "PC Series S1 vào trận"
+              },
+              {
+                "when": "05/12/2026",
+                "text": "Cyber Tour: vòng loại đầu"
+              },
+              {
+                "when": "09/12/2026",
+                "text": "Tân Binh Xuất Kích: vòng bảng"
+              },
+              {
+                "when": "03/01/2027",
+                "text": "Chung kết Tân Binh Xuất Kích",
+                "cue": "ba tháng Một"
+              }
+            ],
+            "reveal": "step",
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+            "focus": 6
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tổng thưởng công bố chênh nhau rất xa: DFUT bốn trăm triệu, Ao Làng và Tân Binh mỗi giải một trăm triệu.",
+          "data": {
+            "title": "5 GIẢI CHIẾN DỊCH 2026",
+            "columns": [
+              "GIẢI",
+              "TỔNG THƯỞNG",
+              "NỀN TẢNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "DFUT Winter 2026",
+                  "400 triệu",
+                  "PC + Mobile"
+                ],
+                "cue": "DFUT"
+              },
+              {
+                "cells": [
+                  "Ao Làng Moi Loot",
+                  "100 triệu",
+                  "PC"
+                ],
+                "cue": "Ao Làng"
+              },
+              {
+                "cells": [
+                  "Tân Binh Xuất Kích",
+                  "100 triệu + 90.000 DT",
+                  "PC"
+                ],
+                "cue": "Tân Binh"
+              },
+              {
+                "cells": [
+                  "Cyber Tour Season 1",
+                  "60 triệu",
+                  "PC, quán net"
+                ]
+              },
+              {
+                "cells": [
+                  "PC Series 2026 Season I",
+                  "25 triệu + 230.000 DT",
+                  "PC"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Cyber Tour sáu mươi triệu, còn PC Series hai mươi lăm triệu nhưng phát nhiều Delta Ticket nhất.",
+          "data": {
+            "title": "5 GIẢI CHIẾN DỊCH 2026",
+            "columns": [
+              "GIẢI",
+              "TỔNG THƯỞNG",
+              "NỀN TẢNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "DFUT Winter 2026",
+                  "400 triệu",
+                  "PC + Mobile"
+                ]
+              },
+              {
+                "cells": [
+                  "Ao Làng Moi Loot",
+                  "100 triệu",
+                  "PC"
+                ]
+              },
+              {
+                "cells": [
+                  "Tân Binh Xuất Kích",
+                  "100 triệu + 90.000 DT",
+                  "PC"
+                ]
+              },
+              {
+                "cells": [
+                  "Cyber Tour Season 1",
+                  "60 triệu",
+                  "PC, quán net"
+                ],
+                "cue": "Cyber"
+              },
+              {
+                "cells": [
+                  "PC Series 2026 Season I",
+                  "25 triệu + 230.000 DT",
+                  "PC"
+                ],
+                "cue": "PC Series"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "DFUT Winter 2026: 400 triệu",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch2.jpg",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "DFUT Winter hai không hai sáu có tổng thưởng bốn trăm triệu, Garena gọi là mức kỷ lục: PC ba trăm bốn mươi, Mobile sáu mươi.",
+          "data": {
+            "title": "DFUT WINTER 2026 • 400 TRIỆU",
+            "metric": "Tổng thưởng theo nền tảng",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "PC",
+                "value": 340,
+                "label": "340"
+              },
+              {
+                "name": "Mobile",
+                "value": 60,
+                "label": "60"
+              }
+            ],
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026)"
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Theo Garena, đây là mùa DFUT đầu tiên có cả PC lẫn Mobile, thi chế độ Chiến Dịch, chung kết đánh offline trên sân khấu.",
+          "data": {
+            "kicker": "GARENA VN • DFUT WINTER 2026",
+            "text": "Đây chính là mùa giải DFUT đầu tiên quy tụ cả hai nền tảng PC và Mobile",
+            "who": "Garena VN",
+            "role": "Bài khởi tranh DFUT Winter 2026, 18/07/2026",
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mỗi tiểu đội đăng ký tối đa ba người chính và một dự bị; mỗi người chỉ đánh cho một đại đội suốt mùa.",
+          "data": {
+            "title": "MỘT TIỂU ĐỘI DFUT",
+            "kicker": "LUẬT ĐĂNG KÝ",
+            "center": "TIỂU ĐỘI",
+            "layers": [
+              {
+                "name": "3 CHÍNH",
+                "range": "thành viên chính thức"
+              },
+              {
+                "name": "1 DỰ BỊ",
+                "range": "thành viên dự bị"
+              }
+            ],
+            "on": "all",
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bản PC: Chillnfree Omega vô địch, nhận một trăm năm mươi triệu và mười lăm nghìn Delta Ticket mỗi người.",
+          "data": {
+            "title": "DFUT WINTER 2026 • PC",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Chillnfree Omega",
+                  "150 triệu",
+                  "15.000/người"
+                ],
+                "cue": "vô địch"
+              },
+              {
+                "cells": [
+                  "2",
+                  "Chillnfree Alpha",
+                  "80 triệu",
+                  "10.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "DF Clown10",
+                  "40 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "4–6",
+                  "3 đội, mỗi đội 20 triệu (tên trong mô tả)",
+                  "20 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "7–12",
+                  "6 đội (Hội Người Già … Stress n Chained)",
+                  "—",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "FMVP",
+                  "Tuyển thủ xuất sắc nhất chung kết",
+                  "10 triệu",
+                  "—"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+            "upto": 1,
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đội về hạng nhì cũng mang tên Chillnfree: Chillnfree Alpha tám mươi triệu; hạng ba được bốn mươi triệu.",
+          "data": {
+            "title": "DFUT WINTER 2026 • PC",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Chillnfree Omega",
+                  "150 triệu",
+                  "15.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "Chillnfree Alpha",
+                  "80 triệu",
+                  "10.000/người"
+                ],
+                "cue": "hạng nhì"
+              },
+              {
+                "cells": [
+                  "3",
+                  "DF Clown10",
+                  "40 triệu",
+                  "5.000/người"
+                ],
+                "cue": "hạng ba"
+              },
+              {
+                "cells": [
+                  "4–6",
+                  "3 đội, mỗi đội 20 triệu (tên trong mô tả)",
+                  "20 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "7–12",
+                  "6 đội (Hội Người Già … Stress n Chained)",
+                  "—",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "FMVP",
+                  "Tuyển thủ xuất sắc nhất chung kết",
+                  "10 triệu",
+                  "—"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+            "upto": 3,
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Hạng tư tới sáu mỗi đội hai mươi triệu; từ hạng bảy tới mười hai chỉ có Delta Ticket, không có tiền mặt.",
+          "data": {
+            "title": "DFUT WINTER 2026 • PC",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Chillnfree Omega",
+                  "150 triệu",
+                  "15.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "Chillnfree Alpha",
+                  "80 triệu",
+                  "10.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "DF Clown10",
+                  "40 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "4–6",
+                  "3 đội, mỗi đội 20 triệu (tên trong mô tả)",
+                  "20 triệu",
+                  "5.000/người"
+                ],
+                "cue": "hạng tư"
+              },
+              {
+                "cells": [
+                  "7–12",
+                  "6 đội (Hội Người Già … Stress n Chained)",
+                  "—",
+                  "5.000/người"
+                ],
+                "cue": "bảy"
+              },
+              {
+                "cells": [
+                  "FMVP",
+                  "Tuyển thủ xuất sắc nhất chung kết",
+                  "10 triệu",
+                  "—"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+            "upto": 5,
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tuyển thủ xuất sắc nhất chung kết được thêm mười triệu; cộng cả bảng vừa đúng ba trăm bốn mươi triệu.",
+          "data": {
+            "title": "DFUT WINTER 2026 • PC",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Chillnfree Omega",
+                  "150 triệu",
+                  "15.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "Chillnfree Alpha",
+                  "80 triệu",
+                  "10.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "DF Clown10",
+                  "40 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "4–6",
+                  "3 đội, mỗi đội 20 triệu (tên trong mô tả)",
+                  "20 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "7–12",
+                  "6 đội (Hội Người Già … Stress n Chained)",
+                  "—",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "FMVP",
+                  "Tuyển thủ xuất sắc nhất chung kết",
+                  "10 triệu",
+                  "—"
+                ],
+                "cue": "xuất"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); kênh tự tính: 150 + 80 + 40 + 3 × 20 + 10 = 340",
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bản Mobile chạy mùa đầu tiên: Vyage Media Warrior vô địch, ba mươi triệu; cả bảng Mobile là sáu mươi triệu.",
+          "data": {
+            "title": "DFUT WINTER 2026 • MOBILE",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Vyage Media Warrior",
+                  "30 triệu",
+                  "15.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "Vyage ZD",
+                  "15 triệu",
+                  "10.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "Golden Victory",
+                  "10 triệu",
+                  "5.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "FMVP",
+                  "Tuyển thủ xuất sắc nhất chung kết",
+                  "5 triệu",
+                  "—"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); kênh tự tính: 30 + 15 + 10 + 5 = 60",
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Hai đội Chillnfree còn giành hai suất đại diện Việt Nam đi Pan-Pacific Operations Cup, giải tranh vé tới Delta Force Invitational.",
+          "data": {
+            "title": "ĐƯỜNG LÊN QUỐC TẾ",
+            "kicker": "THEO BÀI GARENA VN",
+            "items": [
+              {
+                "when": "DFUT Winter 2026",
+                "text": "Top 2 PC: Chillnfree Omega, Chillnfree Alpha",
+                "cue": "Chillnfree"
+              },
+              {
+                "when": "Pan-Pacific",
+                "text": "Operations Cup 2026 Season 2",
+                "cue": "Operations"
+              },
+              {
+                "when": "DFI",
+                "text": "Delta Force Invitational",
+                "cue": "Invitational"
+              }
+            ],
+            "reveal": "step",
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+            "focus": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "PC Series: thể thức MandelBrick",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch3.jpg",
+      "scenes": [
+        {
+          "type": "cycle",
+          "narration": "PC Series hai không hai sáu Season I đấu online: đăng ký bảy ngày, vòng bảng mười ngày, chung kết ba tuần.",
+          "data": {
+            "title": "PC SERIES 2026 SEASON I",
+            "kicker": "14/09 → 30/10/2026 • SỐ NGÀY: KÊNH TỰ TÍNH",
+            "source": "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); kênh tự tính",
+            "note": "",
+            "unit": "ngày",
+            "axis_label": "",
+            "phases": [
+              {
+                "name": "Đăng ký",
+                "value": 7,
+                "unit": "ngày",
+                "label": "7 NGÀY",
+                "cue": "đăng"
+              },
+              {
+                "name": "Vòng bảng",
+                "value": 10,
+                "unit": "ngày",
+                "label": "10 NGÀY",
+                "cue": "vòng"
+              },
+              {
+                "name": "Chung kết",
+                "value": 21,
+                "unit": "ngày",
+                "label": "21 NGÀY",
+                "cue": "chung"
+              }
+            ],
+            "repeat": 1,
+            "loop": false
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tối đa ba mươi đội đá vòng tròn hai lượt; mười tám đội vào chung kết, đánh theo nhánh thắng, nhánh thua.",
+          "data": {
+            "title": "PC SERIES • TỪ 30 ĐỘI",
+            "kicker": "THỂ THỨC",
+            "center": "VÔ ĐỊCH",
+            "layers": [
+              {
+                "name": "18 ĐỘI",
+                "range": "chung kết, hai nhánh"
+              },
+              {
+                "name": "30 ĐỘI",
+                "range": "vòng bảng (tối đa): vòng tròn hai lượt"
+              }
+            ],
+            "on": "all",
+            "source": "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Thể thức có tên Match Point MandelBricks: vòng bảng lấy mốc hai mươi lăm điểm, chung kết mốc bốn mươi điểm.",
+          "data": {
+            "title": "MATCH POINT MANDELBRICKS",
+            "metric": "Mốc điểm theo bài Garena VN",
+            "unit": "điểm",
+            "items": [
+              {
+                "name": "Vòng bảng",
+                "value": 25,
+                "label": "25"
+              },
+              {
+                "name": "Chung kết",
+                "value": 40,
+                "label": "40"
+              }
+            ],
+            "source": "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)"
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Còn MandelBrick, theo hướng dẫn Chiến Dịch của Garena, là tên chiếc hộp mà đặc vụ nào cũng muốn có.",
+          "data": {
+            "kicker": "GARENA VN • HƯỚNG DẪN CHIẾN DỊCH",
+            "text": "Hộp MandelBrick – thứ mà đặc vụ nào cũng muốn có được",
+            "who": "Garena VN",
+            "role": "Những điều cần biết trước khi tham gia Chiến Dịch, 17/07/2025",
+            "source": "Garena VN, Những điều cần biết trước khi tham gia Chiến Dịch (17/07/2025)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mỗi trận vòng bảng tối đa bốn ván, chung kết tối đa bảy ván; luật chi tiết nằm trong rulebook của giải.",
+          "data": {
+            "title": "PC SERIES • MỖI TRẬN",
+            "columns": [
+              "VÒNG",
+              "SỐ VÁN TỐI ĐA",
+              "MỐC ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vòng bảng",
+                  "4 ván",
+                  "25 điểm"
+                ],
+                "cue": "bốn"
+              },
+              {
+                "cells": [
+                  "Chung kết",
+                  "7 ván",
+                  "40 điểm"
+                ],
+                "cue": "bảy"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)",
+            "widths": [
+              34,
+              33,
+              33
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Dream To Future vô địch PC Series, nhận mười hai triệu và mười nghìn Delta Ticket mỗi người.",
+          "data": {
+            "title": "PC SERIES 2026 S1 • KẾT QUẢ",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Dream To Future",
+                  "12 triệu",
+                  "10.000/người"
+                ],
+                "cue": "vô địch"
+              },
+              {
+                "cells": [
+                  "2",
+                  "Only Operation",
+                  "5 triệu",
+                  "8.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "Như Ngọc Beauty",
+                  "3 triệu",
+                  "5.000/người"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, tổng kết PC Series 2026 Season I (03/11/2026)",
+            "upto": 1,
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Only Operation hạng nhì, năm triệu; Như Ngọc Beauty hạng ba, đội từng đứng thứ tám ở DFUT Winter.",
+          "data": {
+            "title": "PC SERIES 2026 S1 • KẾT QUẢ",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Dream To Future",
+                  "12 triệu",
+                  "10.000/người"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "Only Operation",
+                  "5 triệu",
+                  "8.000/người"
+                ],
+                "cue": "hạng nhì"
+              },
+              {
+                "cells": [
+                  "3",
+                  "Như Ngọc Beauty",
+                  "3 triệu",
+                  "5.000/người"
+                ],
+                "cue": "hạng ba"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+            "upto": 3,
+            "widths": [
+              12,
+              44,
+              20,
+              24
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cả giải chỉ hai mươi lăm triệu tiền mặt, nhưng phát hai trăm ba mươi nghìn Delta Ticket cho mười lăm đội.",
+          "data": {
+            "title": "PC SERIES • 230.000 DELTA TICKET",
+            "metric": "Delta Ticket theo nhóm hạng (cả đội)",
+            "unit": "",
+            "items": [
+              {
+                "name": "Hạng 1",
+                "value": 40000,
+                "label": "40.000"
+              },
+              {
+                "name": "Hạng 2",
+                "value": 32000,
+                "label": "32.000"
+              },
+              {
+                "name": "Hạng 3–6",
+                "value": 80000,
+                "label": "80.000"
+              },
+              {
+                "name": "Hạng 7–15",
+                "value": 78000,
+                "label": "78.000"
+              }
+            ],
+            "source": "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ao Làng Moi Loot: 100 triệu",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch4.jpg",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Ao Làng Delta Force Moi Loot, khởi tranh tháng Năm, có một trăm triệu: nhất sáu mươi, nhì ba mươi, ba mười.",
+          "data": {
+            "title": "AO LÀNG MOI LOOT • 100 TRIỆU",
+            "metric": "Tiền mặt theo giải",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "Nhất",
+                "value": 60,
+                "label": "60"
+              },
+              {
+                "name": "Nhì",
+                "value": 30,
+                "label": "30"
+              },
+              {
+                "name": "Ba",
+                "value": 10,
+                "label": "10"
+              }
+            ],
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026)"
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Tên giải đã nói lên chất giải: Garena rủ các đội nhanh tay lập đội và luyện kỹ năng nhặt đồ.",
+          "data": {
+            "kicker": "GARENA VN • AO LÀNG MOI LOOT",
+            "text": "Hãy nhanh tay lập đội, luyện tập kỹ năng \"nhặt đồ\"",
+            "who": "Garena VN",
+            "role": "Bài khởi tranh Ao Làng Moi Loot, 21/05/2026",
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Giải đánh chế độ Chiến Dịch trên PC, tuyển thủ dùng tài khoản cá nhân do ban tổ chức cung cấp.",
+          "data": {
+            "title": "AO LÀNG MOI LOOT • THÔNG TIN",
+            "columns": [
+              "MỤC",
+              "CHI TIẾT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Chế độ / nền tảng",
+                  "Chiến Dịch / PC"
+                ],
+                "cue": "Chiến"
+              },
+              {
+                "cells": [
+                  "Tài khoản",
+                  "Tài khoản cá nhân do BTC cung cấp"
+                ],
+                "cue": "tài"
+              },
+              {
+                "cells": [
+                  "Vòng bảng",
+                  "Phát sóng độc quyền trên kênh Mixi Gaming"
+                ]
+              },
+              {
+                "cells": [
+                  "Người xem",
+                  "Mã quà tặng thả ngẫu nhiên khi phát sóng"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026)",
+            "upto": 2,
+            "widths": [
+              30,
+              70
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Toàn bộ vòng bảng phát sóng độc quyền trên kênh Mixi Gaming, người xem còn được thả mã quà tặng.",
+          "data": {
+            "title": "AO LÀNG MOI LOOT • THÔNG TIN",
+            "columns": [
+              "MỤC",
+              "CHI TIẾT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Chế độ / nền tảng",
+                  "Chiến Dịch / PC"
+                ]
+              },
+              {
+                "cells": [
+                  "Tài khoản",
+                  "Tài khoản cá nhân do BTC cung cấp"
+                ]
+              },
+              {
+                "cells": [
+                  "Vòng bảng",
+                  "Phát sóng độc quyền trên kênh Mixi Gaming"
+                ],
+                "cue": "Mixi"
+              },
+              {
+                "cells": [
+                  "Người xem",
+                  "Mã quà tặng thả ngẫu nhiên khi phát sóng"
+                ],
+                "cue": "quà"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026)",
+            "widths": [
+              30,
+              70
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Giải nhất Ao Làng sáu mươi triệu, gấp năm lần đội vô địch PC Series, dù là giải giao lưu.",
+          "data": {
+            "title": "AO LÀNG vs PC SERIES",
+            "metric": "Tiền mặt cho đội nhất",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "Ao Làng Moi Loot",
+                "value": 60,
+                "label": "60"
+              },
+              {
+                "name": "PC Series S1",
+                "value": 12,
+                "label": "12",
+                "note": "60 ÷ 12 = 5 (kênh tự tính)"
+              }
+            ],
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); kênh tự tính"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cyber Tour: vòng loại ở quán net",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch5.jpg",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Delta Force Cyber Tour Season một có sáu mươi triệu, và vòng loại đặt ngay tại các quán net.",
+          "data": {
+            "title": "CYBER TOUR • MỖI CUỐI TUẦN",
+            "metric": "Số vòng loại (kênh đếm trong bài Garena)",
+            "unit": "",
+            "items": [
+              {
+                "name": "05–06/12",
+                "value": 9,
+                "label": "9"
+              },
+              {
+                "name": "12–13/12",
+                "value": 11,
+                "label": "11"
+              },
+              {
+                "name": "19–20/12",
+                "value": 19,
+                "label": "19"
+              },
+              {
+                "name": "26–27/12",
+                "value": 8,
+                "label": "8"
+              }
+            ],
+            "source": "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); kênh tự tính"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Kênh đếm trong bài Garena được bốn mươi bảy vòng loại, rải trong bốn cuối tuần tháng Mười Hai.",
+          "data": {
+            "title": "CYBER TOUR • MỖI CUỐI TUẦN",
+            "metric": "Số vòng loại (kênh đếm trong bài Garena)",
+            "unit": "",
+            "items": [
+              {
+                "name": "05–06/12",
+                "value": 9,
+                "label": "9"
+              },
+              {
+                "name": "12–13/12",
+                "value": 11,
+                "label": "11"
+              },
+              {
+                "name": "19–20/12",
+                "value": 19,
+                "label": "19"
+              },
+              {
+                "name": "26–27/12",
+                "value": 8,
+                "label": "8"
+              }
+            ],
+            "source": "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); kênh tự tính: 9 + 11 + 19 + 8 = 47"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Thành phố Hồ Chí Minh nhiều nhất, mười bốn vòng loại; Hà Nội chín, Đà Nẵng sáu.",
+          "data": {
+            "title": "VÒNG LOẠI THEO NƠI",
+            "metric": "Số vòng loại, theo cột tỉnh trong bài Garena (kênh đếm)",
+            "unit": "",
+            "items": [
+              {
+                "name": "TP Hồ Chí Minh",
+                "value": 14,
+                "label": "14"
+              },
+              {
+                "name": "Hà Nội",
+                "value": 9,
+                "label": "9"
+              },
+              {
+                "name": "Đà Nẵng",
+                "value": 6,
+                "label": "6"
+              },
+              {
+                "name": "Hưng Yên + Lâm Đồng",
+                "value": 8,
+                "label": "4 + 4"
+              },
+              {
+                "name": "Nơi khác",
+                "value": 10,
+                "label": "10"
+              }
+            ],
+            "source": "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); kênh tự tính"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mọi vòng loại đều là Chiến Dịch trên PC; mỗi quán số suất có hạn, đăng ký theo từng quán.",
+          "data": {
+            "title": "CYBER TOUR • MỘT VÒNG LOẠI",
+            "columns": [
+              "MỤC",
+              "CHI TIẾT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Chế độ",
+                  "Chiến Dịch"
+                ],
+                "cue": "Chiến"
+              },
+              {
+                "cells": [
+                  "Thiết bị",
+                  "PC tại quán net / campus"
+                ],
+                "cue": "PC"
+              },
+              {
+                "cells": [
+                  "Suất",
+                  "Có hạn ở mỗi quán"
+                ],
+                "cue": "suất"
+              },
+              {
+                "cells": [
+                  "Đăng ký",
+                  "Theo từng quán, từng ngày"
+                ],
+                "cue": "đăng"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026)",
+            "widths": [
+              30,
+              70
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Garena gọi đây là chuỗi giải dành riêng cho hệ thống Cyber; bài không ghi sáu mươi triệu chia thế nào.",
+          "data": {
+            "kicker": "GARENA VN • CYBER TOUR SEASON 1",
+            "text": "chuỗi giải đấu dành riêng cho hệ thống Cyber",
+            "who": "Garena VN",
+            "role": "Bài mở đăng ký vòng loại, 27/11/2026",
+            "source": "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tân Binh Xuất Kích: cho streamer mới",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch6.jpg",
+      "scenes": [
+        {
+          "type": "quote",
+          "narration": "Tân Binh Xuất Kích là giải dành riêng cho streamer mới; Garena công bố tổng giải một trăm triệu và chín mươi nghìn Delta Ticket.",
+          "data": {
+            "kicker": "GARENA VN • TÂN BINH XUẤT KÍCH",
+            "text": "giải đấu dành riêng cho các streamer mới của cộng đồng Garena Delta Force",
+            "who": "Garena VN",
+            "role": "Bài khởi tranh, 01/12/2026",
+            "source": "Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Vòng bảng từ chín tới mười một tháng Mười Hai, playoff mười tám tới hai mươi, chung kết tổng ngày ba tháng Một.",
+          "data": {
+            "title": "TÂN BINH XUẤT KÍCH • LỘ TRÌNH",
+            "kicker": "CHIẾN DỊCH • PC • ONLINE",
+            "items": [
+              {
+                "when": "01/12/2026",
+                "text": "Khởi tranh"
+              },
+              {
+                "when": "09–11/12",
+                "text": "Vòng bảng",
+                "cue": "Vòng"
+              },
+              {
+                "when": "18–20/12",
+                "text": "Vòng playoff",
+                "cue": "playoff"
+              },
+              {
+                "when": "03/01/2027",
+                "text": "Chung kết tổng",
+                "cue": "chung"
+              }
+            ],
+            "reveal": "step",
+            "source": "Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+            "focus": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Vô địch nhận ba mươi triệu cùng ba mươi chín nghìn Delta Ticket; hạng nhì mười tám triệu, hạng ba mười hai.",
+          "data": {
+            "title": "TÂN BINH • 6 HẠNG CÓ THƯỞNG",
+            "columns": [
+              "HẠNG",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "30 triệu",
+                  "39.000"
+                ],
+                "cue": "Vô"
+              },
+              {
+                "cells": [
+                  "2",
+                  "18 triệu",
+                  "21.000"
+                ],
+                "cue": "hạng nhì"
+              },
+              {
+                "cells": [
+                  "3",
+                  "12 triệu",
+                  "12.000"
+                ],
+                "cue": "hạng ba"
+              },
+              {
+                "cells": [
+                  "4",
+                  "9 triệu",
+                  "9.000"
+                ]
+              },
+              {
+                "cells": [
+                  "5",
+                  "6 triệu",
+                  "6.000"
+                ]
+              },
+              {
+                "cells": [
+                  "6",
+                  "5 triệu",
+                  "3.000"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+            "upto": 3,
+            "widths": [
+              20,
+              40,
+              40
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Hạng tư tới sáu nhận chín, sáu và năm triệu; Delta Ticket của sáu hạng cộng đủ chín mươi nghìn.",
+          "data": {
+            "title": "TÂN BINH • 6 HẠNG CÓ THƯỞNG",
+            "columns": [
+              "HẠNG",
+              "TIỀN MẶT",
+              "DELTA TICKET"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "30 triệu",
+                  "39.000"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "18 triệu",
+                  "21.000"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "12 triệu",
+                  "12.000"
+                ]
+              },
+              {
+                "cells": [
+                  "4",
+                  "9 triệu",
+                  "9.000"
+                ],
+                "cue": "tư"
+              },
+              {
+                "cells": [
+                  "5",
+                  "6 triệu",
+                  "6.000"
+                ],
+                "cue": "sáu"
+              },
+              {
+                "cells": [
+                  "6",
+                  "5 triệu",
+                  "3.000"
+                ],
+                "cue": "năm"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); kênh tự tính: 39 + 21 + 12 + 9 + 6 + 3 = 90 nghìn",
+            "widths": [
+              20,
+              40,
+              40
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Chiến Trường cũng có giải",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch7.jpg",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Không chỉ Chiến Dịch: Open Series Spring hai không hai sáu là giải Chiến Trường trên Mobile, sáu mươi triệu.",
+          "data": {
+            "title": "CHIẾN DỊCH vs CHIẾN TRƯỜNG",
+            "columns": [
+              "GIẢI",
+              "CHẾ ĐỘ",
+              "ĐỘI HÌNH"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "DFUT Winter, PC Series",
+                  "Chiến Dịch",
+                  "Tiểu đội: 3 chính + 1 dự bị"
+                ],
+                "cue": "Chiến Dịch"
+              },
+              {
+                "cells": [
+                  "Open Series Spring 2026",
+                  "Chiến Trường (Warfare), Mobile",
+                  "Đại đội: 20 chính + 4 dự bị"
+                ],
+                "cue": "Open"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Open Series Chiến Trường Mobile (04/05/2026)",
+            "widths": [
+              32,
+              30,
+              38
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Giải nhất ba mươi triệu, nhì mười lăm, ba mười, tư năm triệu, cộng đủ sáu mươi triệu.",
+          "data": {
+            "title": "OPEN SERIES • MOBILE",
+            "metric": "Tiền mặt theo giải",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "Nhất",
+                "value": 30,
+                "label": "30"
+              },
+              {
+                "name": "Nhì",
+                "value": 15,
+                "label": "15"
+              },
+              {
+                "name": "Ba",
+                "value": 10,
+                "label": "10"
+              },
+              {
+                "name": "Tư",
+                "value": 5,
+                "label": "5"
+              }
+            ],
+            "source": "Garena VN, Open Series Chiến Trường Mobile (04/05/2026); kênh tự tính: 30 + 15 + 10 + 5 = 60"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đội hình khác hẳn: mỗi đại đội Chiến Trường tới hai mươi người chính và bốn dự bị, mỗi trận thay tối đa bốn.",
+          "data": {
+            "title": "MỘT ĐẠI ĐỘI OPEN SERIES",
+            "kicker": "LUẬT ĐĂNG KÝ",
+            "center": "ĐẠI ĐỘI",
+            "layers": [
+              {
+                "name": "20 CHÍNH",
+                "range": "thành viên chính thức (tối đa)"
+              },
+              {
+                "name": "4 DỰ BỊ",
+                "range": "thành viên dự bị (tối đa)"
+              }
+            ],
+            "on": "all",
+            "source": "Garena VN, Open Series Chiến Trường Mobile (04/05/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ở khu vực, Pan-Pacific Warfare Cup hai không hai sáu thuộc về Rex Regum Qeon: ba nghìn đô và một trăm năm mươi nghìn Delta Ticket.",
+          "data": {
+            "title": "PAN-PACIFIC WARFARE CUP 2026",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "THƯỞNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vô địch",
+                  "Rex Regum Qeon (RRQ)",
+                  "3.000 USD + 150.000 DT"
+                ],
+                "cue": "Rex"
+              },
+              {
+                "cells": [
+                  "Á quân",
+                  "Toxido Esports",
+                  "2.000 USD + 130.000 DT"
+                ]
+              },
+              {
+                "cells": [
+                  "Quý quân",
+                  "Space-1",
+                  "1.500 USD + 100.000 DT"
+                ]
+              },
+              {
+                "cells": [
+                  "Hạng 4",
+                  "Hostile Response ACE",
+                  "1.300 USD + 80.000 DT"
+                ]
+              },
+              {
+                "cells": [
+                  "Hạng 5–6",
+                  "USB Corporation, Squad Game",
+                  "1.100 USD + 50.000 DT"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, RRQ vô địch Pan-Pacific Warfare Cup (20/04/2026)",
+            "upto": 1,
+            "widths": [
+              18,
+              38,
+              44
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Toxido Esports á quân, Space-1 quý quân, Hostile Response ACE hạng tư. Chữ Warfare là tên tiếng Anh của Chiến Trường.",
+          "data": {
+            "title": "PAN-PACIFIC WARFARE CUP 2026",
+            "columns": [
+              "HẠNG",
+              "ĐỘI",
+              "THƯỞNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vô địch",
+                  "Rex Regum Qeon (RRQ)",
+                  "3.000 USD + 150.000 DT"
+                ]
+              },
+              {
+                "cells": [
+                  "Á quân",
+                  "Toxido Esports",
+                  "2.000 USD + 130.000 DT"
+                ],
+                "cue": "Toxido"
+              },
+              {
+                "cells": [
+                  "Quý quân",
+                  "Space-1",
+                  "1.500 USD + 100.000 DT"
+                ],
+                "cue": "Space"
+              },
+              {
+                "cells": [
+                  "Hạng 4",
+                  "Hostile Response ACE",
+                  "1.300 USD + 80.000 DT"
+                ],
+                "cue": "Hostile"
+              },
+              {
+                "cells": [
+                  "Hạng 5–6",
+                  "USB Corporation, Squad Game",
+                  "1.100 USD + 50.000 DT"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, RRQ vô địch Pan-Pacific Warfare Cup (20/04/2026); Garena VN, Open Series Chiến Trường Mobile (04/05/2026) (Chiến Trường = Warfare)",
+            "widths": [
+              18,
+              38,
+              44
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Mỗi khu vực chỉ được một suất, nên Space-1 nhường vé đi Vũ Hán cho Hostile Response ACE.",
+          "data": {
+            "title": "PWC → DFIW VŨ HÁN (17–21/06)",
+            "kicker": "3 ĐẠI DIỆN PAN-PACIFIC, THEO GARENA VN",
+            "items": [
+              {
+                "when": "Vô địch",
+                "text": "Rex Regum Qeon: vé DFIW"
+              },
+              {
+                "when": "Á quân",
+                "text": "Toxido Esports: vé DFIW"
+              },
+              {
+                "when": "Quý quân",
+                "text": "Space-1: cùng khu vực Toxido",
+                "cue": "Space"
+              },
+              {
+                "when": "Hạng 4",
+                "text": "Hostile Response ACE: nhận suất",
+                "cue": "Hostile"
+              }
+            ],
+            "reveal": "step",
+            "source": "Garena VN, RRQ vô địch Pan-Pacific Warfare Cup (20/04/2026)",
+            "focus": 4
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cộng lại bằng số",
+      "nen": "assets/long_nen_chuong/long_b07/long_b07_ch8.jpg",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Cộng tổng thưởng năm giải Chiến Dịch Garena công bố, kênh tự tính được sáu trăm tám mươi lăm triệu đồng.",
+          "data": {
+            "title": "5 GIẢI: TỔNG THƯỞNG",
+            "metric": "Tiền mặt Garena công bố; tổng 685: kênh tự tính",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "DFUT Winter 2026",
+                "value": 400,
+                "label": "400"
+              },
+              {
+                "name": "Ao Làng Moi Loot",
+                "value": 100,
+                "label": "100"
+              },
+              {
+                "name": "Tân Binh Xuất Kích",
+                "value": 100,
+                "label": "100"
+              },
+              {
+                "name": "Cyber Tour S1",
+                "value": 60,
+                "label": "60"
+              },
+              {
+                "name": "PC Series S1",
+                "value": 25,
+                "label": "25"
+              }
+            ],
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); kênh tự tính"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Thêm sáu mươi triệu của Open Series Chiến Trường Mobile thì thành bảy trăm bốn mươi lăm triệu, chưa tính Delta Ticket.",
+          "data": {
+            "title": "CỘNG CẢ CHIẾN TRƯỜNG (TỰ TÍNH)",
+            "metric": "Tiền mặt; PWC trả bằng USD nên không cộng",
+            "unit": "triệu",
+            "items": [
+              {
+                "name": "5 giải Chiến Dịch",
+                "value": 685,
+                "label": "685"
+              },
+              {
+                "name": "+ Open Series Mobile",
+                "value": 745,
+                "label": "745",
+                "note": "685 + 60 (kênh tự tính)"
+              }
+            ],
+            "source": "Garena VN, Open Series Chiến Trường Mobile (04/05/2026); kênh tự tính"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tiền về tay cũng khác: bài DFUT và PC Series ghi ban tổ chức có quyền khấu trừ thuế, phí trước khi trả.",
+          "data": {
+            "title": "THUẾ, PHÍ: BÀI GARENA GHI",
+            "columns": [
+              "GIẢI",
+              "GARENA GHI"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "DFUT Winter, PC Series",
+                  "Có quyền khấu trừ thuế, phí trước khi trả"
+                ],
+                "cue": "DFUT"
+              },
+              {
+                "cells": [
+                  "Ao Làng Moi Loot",
+                  "Chưa gồm thuế TNCN; công ty chịu thuế, phí"
+                ]
+              },
+              {
+                "cells": [
+                  "Tân Binh Xuất Kích",
+                  "Đã gồm thuế, phí; có quyền khấu trừ"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)",
+            "upto": 1,
+            "widths": [
+              30,
+              70
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bài Ao Làng ghi công ty chi trả thuế, phí; bài Tân Binh ghi giải thưởng đã gồm thuế, phí.",
+          "data": {
+            "title": "THUẾ, PHÍ: BÀI GARENA GHI",
+            "columns": [
+              "GIẢI",
+              "GARENA GHI"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "DFUT Winter, PC Series",
+                  "Có quyền khấu trừ thuế, phí trước khi trả"
+                ]
+              },
+              {
+                "cells": [
+                  "Ao Làng Moi Loot",
+                  "Chưa gồm thuế TNCN; công ty chịu thuế, phí"
+                ],
+                "cue": "Ao"
+              },
+              {
+                "cells": [
+                  "Tân Binh Xuất Kích",
+                  "Đã gồm thuế, phí; có quyền khấu trừ"
+                ],
+                "cue": "Tân"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+            "widths": [
+              30,
+              70
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn muốn xem giải nào nhất: DFUT bốn trăm triệu, Ao Làng nhặt đồ, hay Tân Binh của streamer mới? Comment nhé!",
+          "data": {
+            "kicker": "BẠN THÌ SAO?",
+            "big": "XEM GIẢI NÀO?",
+            "label": "Comment lựa chọn của bạn",
+            "rows": [
+              {
+                "value": "DFUT",
+                "label": "400 triệu, PC + Mobile"
+              },
+              {
+                "value": "AO LÀNG",
+                "label": "100 triệu, giải nhặt đồ"
+              },
+              {
+                "value": "TÂN BINH",
+                "label": "100 triệu, cho streamer mới"
+              }
+            ],
+            "source": "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026)",
+    "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); kênh tự tính",
+    "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+    "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+    "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+    "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026)",
+    "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+    "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); kênh tự tính: 150 + 80 + 40 + 3 × 20 + 10 = 340",
+    "Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); kênh tự tính: 30 + 15 + 10 + 5 = 60",
+    "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+    "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); kênh tự tính",
+    "Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)",
+    "Garena VN, Những điều cần biết trước khi tham gia Chiến Dịch (17/07/2025)",
+    "Garena VN, tổng kết PC Series 2026 Season I (03/11/2026)",
+    "Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026)",
+    "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026)",
+    "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); kênh tự tính",
+    "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); kênh tự tính",
+    "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); kênh tự tính: 9 + 11 + 19 + 8 = 47",
+    "Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026)",
+    "Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)",
+    "Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); kênh tự tính: 39 + 21 + 12 + 9 + 6 + 3 = 90 nghìn",
+    "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Open Series Chiến Trường Mobile (04/05/2026)",
+    "Garena VN, Open Series Chiến Trường Mobile (04/05/2026); kênh tự tính: 30 + 15 + 10 + 5 = 60",
+    "Garena VN, Open Series Chiến Trường Mobile (04/05/2026)",
+    "Garena VN, RRQ vô địch Pan-Pacific Warfare Cup (20/04/2026)",
+    "Garena VN, RRQ vô địch Pan-Pacific Warfare Cup (20/04/2026); Garena VN, Open Series Chiến Trường Mobile (04/05/2026) (Chiến Trường = Warfare)",
+    "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); kênh tự tính",
+    "Garena VN, Open Series Chiến Trường Mobile (04/05/2026); kênh tự tính",
+    "Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026)",
+    "Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_b07_giai_chien_dich_2026_bg.jpg",
+    "kicker": "5 GIẢI CHIẾN DỊCH 2026",
+    "line1": "150 TRIỆU",
+    "line2": "CHO ĐỘI VÔ ĐỊCH",
+    "badge": "",
+    "text_scale": 1.2,
+    "note": "Thumbnail tự vẽ 25/12 (không tải ảnh, không hình phát sóng, không logo đội, không súng): cúp vàng + 4 cột tiền mặt cho đội vô địch DFUT 150 • AO LÀNG 60 • TÂN BINH 30 • PC SERIES 12 (triệu đồng, gốc 0, tỉ lệ đúng; không có Cyber Tour vì bài không ghi cách chia). Mọi số và tên giải có trong mô tả (.source.json cạnh ảnh). Bìa đã vẽ: exports/custom_thumbnails/yt_truyen_1/long_b07_giai_chien_dich_2026_custom.jpg."
+  },
+  "sample": false,
+  "can_giua": true,
+  "description": "150 triệu đồng là tiền mặt đội vô địch DFUT Winter 2026 bản PC mang về. Kênh gom 5 giải Chiến Dịch trong các bài Garena VN năm 2026 và so bằng số: tổng thưởng, chia thưởng, thể thức và thuế, phí.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố theo bài Garena VN (ngày trong ngoặc); số cộng, số đếm là kênh tự tính. Video chỉ ghi tên đội.\n- DFUT Winter 2026 (18/07, 28/09): PC + Mobile, tổng 400 triệu (PC 340, Mobile 60). PC: Chillnfree Omega vô địch 150 triệu + 15.000 Delta Ticket/người; Chillnfree Alpha 80 triệu; DF Clown10 40 triệu; hạng 4–6 mỗi đội 20 triệu; FMVP 10 triệu (tự tính: 150 + 80 + 40 + 3 × 20 + 10 = 340). Mobile: Vyage Media Warrior vô địch 30 triệu. Top 2 PC đi Pan-Pacific Operations Cup 2026 Season 2.\n- PC Series 2026 Season I (14/09, 03/11): online, tối đa 30 đội; chung kết 18 đội, nhánh thắng – nhánh thua, Match Point MandelBricks 40 điểm; 25 triệu + 230.000 Delta Ticket; Dream To Future vô địch 12 triệu.\n- Ao Làng Delta Force Moi Loot (21/05): PC, tài khoản do BTC cấp, vòng bảng phát sóng trên kênh Mixi Gaming; 100 triệu: 60 / 30 / 10 (tự tính: 60 ÷ 12 = gấp 5 tiền vô địch PC Series).\n- Cyber Tour Season 1 (27/11): 60 triệu, vòng loại PC tại quán net; kênh đếm 47 vòng loại (TP Hồ Chí Minh 14, Hà Nội 9, Đà Nẵng 6); bài không ghi chia thưởng.\n- Tân Binh Xuất Kích (01/12): giải cho streamer mới, chung kết 03/01/2027; tổng 100 triệu + 90.000 Delta Ticket; vô địch 30 triệu, hạng 2 18, hạng 3 12, hạng 4 9, hạng 5 6, hạng 6 5 (tự tính: 80 triệu ghi trong bài).\n- Open Series Spring 2026 (04/05): Chiến Trường, Mobile, đại đội 20 chính thức + 4 dự bị; 60 triệu: 30 / 15 / 10 / 5.\n- Pan-Pacific Warfare Cup 2026 (20/04): Rex Regum Qeon vô địch 3.000 USD + 150.000 Delta Ticket; mỗi khu vực tối đa 1 suất DFIW (Vũ Hán, 17–21/06), nên suất thứ 3 sang Hostile Response ACE.\n- Cộng (tự tính, theo tổng giải công bố): 5 giải Chiến Dịch 400 + 100 + 100 + 60 + 25 = 685 triệu; thêm Open Series 60 = 745 triệu; chưa tính Delta Ticket, không cộng PWC (USD).\n- Thuế, phí: DFUT Winter và PC Series ghi BTC có quyền khấu trừ trước khi trả; Ao Làng ghi chưa gồm thuế TNCN, công ty chi trả; Tân Binh ghi đã gồm thuế, phí.\n\nBạn muốn xem giải nào nhất? Comment nhé!\n[[CHAPTERS]]\n\nBài gốc: deltaforce.garena.vn/news (tên bài và ngày ở mục nguồn bên dưới). Bảng, thanh so sánh và hình minh họa do kênh tự vẽ; không dùng hình phát sóng giải.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: Garena VN, Chillnfree Omega vô địch DFUT Winter 2026 (28/09/2026); Garena VN, Ao Làng Delta Force Moi Loot khởi tranh (21/05/2026); Garena VN, Tân Binh Xuất Kích khởi tranh (01/12/2026); Garena VN, tổng kết PC Series 2026 Season I (03/11/2026); Garena VN, DFUT Winter 2026 chính thức khởi tranh (18/07/2026); Garena VN, PC Series 2026 Season I khởi tranh (14/09/2026); Garena VN, Cyber Tour Season 1 mở đăng ký vòng loại (27/11/2026); kênh tự tính: 150 + 80 + 40 + 3 × 20 + 10 = 340; kênh tự tính: 30 + 15 + 10 + 5 = 60; Garena VN, Những điều cần biết trước khi tham gia Chiến Dịch (17/07/2025); kênh tự tính: 9 + 11 + 19 + 8 = 47; kênh tự tính: 39 + 21 + 12 + 9 + 6 + 3 = 90 nghìn; Garena VN, RRQ vô địch Pan-Pacific Warfare Cup (20/04/2026); Garena VN, Open Series Chiến Trường Mobile (04/05/2026) (Chiến Trường = Warfare)"
+}
