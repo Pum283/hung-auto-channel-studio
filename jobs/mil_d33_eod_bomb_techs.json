@@ -1,0 +1,207 @@
+{
+  "id": "mil_d33_eod_bomb_techs",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • EOD",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave33/posters/mil_d33_eod_bomb_techs_bg.jpg",
+    "kicker": "U.S. ARMY · EOD",
+    "line1": "ROBOTS, X-RAYS",
+    "line2": "AND BLAST SUITS!",
+    "cta": "ROBOT OR HANDS?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "How Army Bomb Techs Disarm Explosives",
+  "niche": "military",
+  "description": "In Army bomb-disposal training, explosive ordnance disposal (EOD) soldiers use robots, portable X-ray systems and bomb suits, then disruptors, to identify and render safe simulated devices, as in 52nd EOD training at Fort Bragg, N.C., in April 2026, per DVIDS.\nArmy EOD soldiers are trained to safely identify, disarm and dispose of hazardous explosive devices. Per the Army, the 20th CBRNE Command is home to 75% of the Army's active-duty EOD technicians. Teams also train in tunnels, where confined spaces magnify blast overpressure, and alongside partner armies.\nRobot or human hands? Comment ROBOT or HANDS.\n\nSources: U.S. Army, DVIDS video captions 1001607, 938891, 1007966, 1005602, 995732 and 1004290.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes are 2026 Army EOD training footage (Fort Bragg, North Carolina; Germany; Tunisia); the opening blast and the robot, bomb-suit and hands scenes are from 52nd Ordnance Group training (2026).\n\n#eod #explosiveordnancedisposal #usarmy #armyrobots #bombtech #usmilitary #Shorts",
+  "hashtags": [
+    "#eod",
+    "#explosiveordnancedisposal",
+    "#usarmy",
+    "#armyrobots",
+    "#bombtech",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_29.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY EOD • 2026",
+        "title": "REAL BLAST",
+        "sub": "Shown: 52nd Ordnance Group (EOD) B-roll, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "Army bomb techs set off real explosions."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_30.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET",
+        "title": "EOD",
+        "sub": "Explosive ordnance disposal • per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "They're called EOD: explosive ordnance disposal."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_41.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE JOB",
+        "title": "IDENTIFY, DISARM, DISPOSE",
+        "sub": "Hazardous explosive devices • per the Army",
+        "color": "#ff3b30"
+      },
+      "narration": "Their job: identify, disarm and dispose of explosives."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_21.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TOOLS",
+        "title": "ROBOTS",
+        "sub": "Shown: 52nd Ordnance Group training, 2026",
+        "color": "#00e676"
+      },
+      "narration": "In training, they use robots,"
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_22.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TOOLS",
+        "title": "PORTABLE X-RAY",
+        "sub": "To identify simulated devices • per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "portable X-ray systems,"
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_23.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE GEAR",
+        "title": "BOMB SUITS",
+        "sub": "Shown: 52nd Ordnance Group training, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "and bomb suits."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_24.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FINISH",
+        "title": "RENDER IT SAFE",
+        "sub": "Disruptors neutralize simulated devices • per the Army",
+        "color": "#ff3b30"
+      },
+      "narration": "Disruptors then render the device safe."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_32.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ONE COMMAND",
+        "name": "75% of EOD Techs",
+        "fx": "Active-duty Army EOD, 20th CBRNE Command • per the Army",
+        "color": "#00e676",
+        "stat_pct": 75
+      },
+      "narration": "One command holds 75% of the Army's active EOD techs."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_39.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GERMANY • FEB. 8, 2026",
+        "title": "TUNNEL TRAINING",
+        "sub": "Confined spaces magnify blast pressure • per the Army",
+        "color": "#00e5ff"
+      },
+      "narration": "They even train in tunnels, where blasts hit harder."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_42.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TUNISIA • APRIL 24, 2026",
+        "title": "WITH PARTNER ARMIES",
+        "sub": "African Lion 2026 • 734th Ordnance Disposal Co.",
+        "color": "#ffe600"
+      },
+      "narration": "And they train with partner armies."
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_27.mp4",
+      "clip_offset": 0.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE BIG QUESTION",
+        "title": "ROBOT OR HUMAN?",
+        "sub": "Shown: 52nd Ordnance Group training, 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "So who should do the close work?"
+    },
+    {
+      "source_clip": "assets/wave33/pool_w33_d6/w33d6_40.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR VERDICT",
+        "title": "ROBOT OR HANDS?",
+        "sub": "Comment ROBOT or HANDS below",
+        "color": "#00e676"
+      },
+      "narration": "Robot or human hands? Comment ROBOT or HANDS?"
+    }
+  ]
+}
