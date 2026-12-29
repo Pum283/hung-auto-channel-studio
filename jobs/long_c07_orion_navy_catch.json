@@ -1,0 +1,1169 @@
+{
+  "id": "long_c07_orion_navy_catch",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c07",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Mach 35 to Inside a Warship: How Orion Gets Home",
+  "hashtags": [
+    "usnavy",
+    "nasa",
+    "artemis"
+  ],
+  "description_intro": "How does the U.S. Navy catch a spacecraft coming back from the Moon? It doesn't lift Orion out of the sea. It brings it inside the ship.\n\nKey facts\n- Re-entry (Artemis II, April 10, 2026): Orion reached the atmosphere at 7:53 p.m. EDT, 400,000 feet up, at 35 times the speed of sound; a blackout of about six minutes followed. Drogue parachutes deployed at 23,400 feet, the three main parachutes at 5,400 feet, slowing it to under 200 feet per second. Splashdown: 8:07 p.m. EDT off San Diego (NASA Artemis II blog).\n- The ship: a Navy amphibious ship with a well deck at the waterline, which lets boats dock with the ship (NASA).\n- Ships: USS Portland (Artemis I, Dec. 2022), USS John P. Murtha (Artemis II, April 2026), USS Somerset (LPD 25) for Underway Recovery Test 12 (March 2025).\n- Practice: URT-9 (Nov. 2021); URT-10 (Aug. 2023), the first for crewed Artemis II; URT-11 (Feb. 2024), crew in survival suits; URT-12 (March 2025) aboard USS Somerset (NASA; U.S. Navy).\n- Artemis I: splashdown at 9:40 a.m. PST, Dec. 11, 2022, west of Baja California; about two hours of tests by mission control; Orion secured in USS Portland's well deck about five hours after splashdown. The team also went after the forward bay cover and main parachutes (NASA).\n- The catch: Navy divers attach a connection collar and a winch line; four tending lines go to attachment points; the winch pulls Orion over a specially designed cradle; the well deck is drained and the capsule secured (NASA, 2025-2026).\n- Artemis II crew: boats approached at 8:12 p.m.; the crew was out at 9:34 p.m. onto an inflatable raft called the front porch, hoisted into helicopters at 9:56 and aboard USS John P. Murtha at 9:58 for medical checks. Orion was secured in the well deck at 4:27 a.m. (about 8 h 20 min after splashdown, our math) (NASA Artemis II blog).\n\nDiver or crew? Comment DIVER or CREW.\n\n[[CHAPTERS]]\n\nLinks\n- NASA, Artemis II re-entry live updates (April 10, 2026): https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/\n- NASA, Artemis I: Orion secured inside USS Portland (Dec. 11, 2022): https://www.nasa.gov/blogs/missions/2022/12/11/artemis-i-update-orion-secured-inside-uss-portland-ahead-of-return-to-shore/\n- NASA, Orion Recovery: https://www.nasa.gov/humans-in-space/exploration-ground-systems/orion-recovery/\n- NASA, training for Orion water recovery, URT-12 (March 31, 2025): https://www.nasa.gov/missions/nasa-trains-for-orion-water-recovery-ahead-of-artemis-ii-launch/\n\nFootage: NASA and U.S. Navy (URT-12) via the NASA Image and Video Library; use does not imply NASA or DoD endorsement. Splashdown scenes: Artemis I (Dec. 2022) and Artemis II (April 2026); recovery: USS Portland (2022); practice and test capsules: URT-9 (2021), URT-10 (2023), crew module test article (2023), URT-12 (2025). Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Mach 35 to a warship",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_01.mp4",
+          "label": "Artemis II splashdown, Pacific Ocean off San Diego, April 10, 2026 · NASA",
+          "narration": "April 10, 2026: a capsule with four astronauts drops into the Pacific.",
+          "source": {
+            "id": "nasa:KSC-20260410-MH-JBP01-0001-Artemis_II_Splashdown_GSS_Visual_60fps-M19183",
+            "url": "https://images.nasa.gov/details/KSC-20260410-MH-JBP01-0001-Artemis_II_Splashdown_GSS_Visual_60fps-M19183",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_02.mp4",
+          "label": "Artemis I's Orion inside USS Portland, Dec. 2022, shown as an example · NASA",
+          "narration": "By morning, the capsule itself is inside a Navy warship.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "flight",
+          "narration": "Not on its deck: inside it, in a dock at the waterline. So how do you catch something coming back from the Moon?",
+          "data": {
+            "title": "FROM THE MOON TO A WARSHIP",
+            "kicker": "ARTEMIS II, APRIL 2026",
+            "source": "NASA (2026); NASA, Orion Recovery page",
+            "nodes": [
+              {
+                "id": "o",
+                "kind": "dot",
+                "label": "Orion",
+                "x": 16,
+                "y": 30,
+                "sub": "crew capsule",
+                "size": 90,
+                "pos": "down",
+                "cue": "Moon"
+              },
+              {
+                "id": "s",
+                "kind": "port",
+                "label": "Well deck",
+                "x": 78,
+                "y": 66,
+                "sub": "a dock inside the ship",
+                "size": 96,
+                "pos": "down",
+                "cue": "dock"
+              }
+            ],
+            "paths": [
+              {
+                "from": "o",
+                "to": "s",
+                "shape": "arc",
+                "label": "splashdown → recovery",
+                "cue": "catch"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_03.mp4",
+          "label": "Artemis I Orion under parachutes, Dec. 11, 2022 · NASA",
+          "narration": "Start with how fast it comes home.",
+          "source": {
+            "id": "nasa:KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        }
+      ]
+    },
+    {
+      "title": "Falling from the Moon",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "At 7:53 p.m., Orion hit the atmosphere 400,000 feet up, at 35 times the speed of sound.",
+          "data": {
+            "title": "RE-ENTRY",
+            "kicker": "ARTEMIS II (EDT)",
+            "center": "35×",
+            "on": "all",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "layers": [
+              {
+                "name": "TIME",
+                "range": "7:53 p.m."
+              },
+              {
+                "name": "HEIGHT",
+                "range": "400,000 feet"
+              },
+              {
+                "name": "SPEED",
+                "range": "35× the speed of sound"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Then, about six minutes of radio blackout.",
+          "data": {
+            "title": "COMING HOME",
+            "kicker": "ARTEMIS II RE-ENTRY (EDT)",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "items": [
+              {
+                "when": "7:53 PM",
+                "text": "400,000 ft up, 35× the speed of sound"
+              },
+              {
+                "when": "BLACKOUT",
+                "text": "about 6 minutes, plasma around the capsule"
+              },
+              {
+                "when": "8:07 PM",
+                "text": "splashdown"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "At that moment, it was still about 1,956 miles from its splashdown site.",
+          "data": {
+            "title": "STILL FAR AWAY",
+            "kicker": "ENTRY INTERFACE, 7:53 P.M.",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "nodes": [
+              {
+                "id": "e",
+                "kind": "target",
+                "label": "Entry",
+                "x": 14,
+                "y": 26,
+                "sub": "400,000 ft",
+                "size": 80,
+                "pos": "down",
+                "cue": "moment"
+              },
+              {
+                "id": "s",
+                "kind": "port",
+                "label": "Splashdown",
+                "x": 82,
+                "y": 70,
+                "sub": "off San Diego",
+                "size": 90,
+                "pos": "down",
+                "cue": "splashdown"
+              }
+            ],
+            "paths": [
+              {
+                "from": "e",
+                "to": "s",
+                "shape": "arc",
+                "label": "about 1,956 statute miles",
+                "cue": "1,956"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Then the parachutes: drogues at 23,400 feet, then three main chutes at 5,400 feet, down to under 200 feet per second.",
+          "data": {
+            "title": "THE PARACHUTES",
+            "kicker": "ARTEMIS II",
+            "columns": [
+              "STAGE",
+              "WHAT HAPPENED"
+            ],
+            "reveal": "cue",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Drogue chutes",
+                  "deployed at 23,400 ft, 8:03 p.m."
+                ],
+                "cue": "drogues"
+              },
+              {
+                "cells": [
+                  "Main chutes",
+                  "three, at 5,400 ft, 8:04 p.m."
+                ],
+                "cue": "three main"
+              },
+              {
+                "cells": [
+                  "Speed",
+                  "under 200 ft per second"
+                ],
+                "cue": "200"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_04.mp4",
+          "label": "Artemis I Orion under its main parachutes, Dec. 11, 2022 · NASA",
+          "narration": "Under its three main parachutes, it drifts down.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "compare",
+          "narration": "All told, it slows from about 25,000 miles per hour to about 20 at splashdown.",
+          "data": {
+            "title": "SLOWING DOWN",
+            "metric": "Speed",
+            "unit": "mph",
+            "source": "NASA, Orion Recovery page (Artemis I)",
+            "items": [
+              {
+                "name": "Hitting the atmosphere",
+                "value": 25000,
+                "label": "~25,000 mph"
+              },
+              {
+                "name": "Splashdown",
+                "value": 20,
+                "label": "~20 mph"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "8:07 p.m.: splashdown, off San Diego.",
+          "data": {
+            "title": "SPLASHDOWN",
+            "kicker": "ARTEMIS II, APRIL 10, 2026",
+            "center": "8:07 P.M.",
+            "on": "all",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "layers": [
+              {
+                "name": "TIME",
+                "range": "8:07 p.m. EDT"
+              },
+              {
+                "name": "PLACE",
+                "range": "Pacific, off San Diego"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "A ship with a dock inside",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_05.mp4",
+          "label": "Navy ship during Underway Recovery Test 10, 2023 · NASA",
+          "narration": "Waiting nearby: a Navy amphibious ship.",
+          "source": {
+            "id": "nasa:KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "url": "https://images.nasa.gov/details/KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 1.6
+        },
+        {
+          "type": "table",
+          "narration": "It has a well deck at the waterline, built so boats can dock inside the ship.",
+          "data": {
+            "title": "A DOCK INSIDE A SHIP",
+            "kicker": "NAVY AMPHIBIOUS SHIP",
+            "columns": [
+              "",
+              "PER NASA"
+            ],
+            "reveal": "cue",
+            "source": "NASA, Orion Recovery page",
+            "widths": [
+              0.8,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Well deck",
+                  "at the waterline"
+                ],
+                "cue": "well deck"
+              },
+              {
+                "cells": [
+                  "Built for",
+                  "boats to dock with the ship"
+                ],
+                "cue": "boats"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_06.mp4",
+          "label": "Flight deck of USS Portland, Dec. 2022 · NASA",
+          "narration": "Each mission has had its own ship.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB01-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB01-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "table",
+          "narration": "Artemis I came home on USS Portland in 2022. Artemis II, on USS John P. Murtha in 2026. A 2025 practice run used USS Somerset.",
+          "data": {
+            "title": "THE RECOVERY SHIPS",
+            "kicker": "NAVY AMPHIBIOUS SHIPS",
+            "columns": [
+              "MISSION",
+              "SHIP"
+            ],
+            "reveal": "cue",
+            "source": "NASA (2022, 2025, 2026)",
+            "widths": [
+              1.0,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Artemis I",
+                  "USS Portland · Dec. 2022"
+                ],
+                "cue": "Portland"
+              },
+              {
+                "cells": [
+                  "Artemis II",
+                  "USS John P. Murtha · April 2026"
+                ],
+                "cue": "Murtha"
+              },
+              {
+                "cells": [
+                  "Practice (URT-12)",
+                  "USS Somerset (LPD 25) · March 2025"
+                ],
+                "cue": "Somerset"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_07.mp4",
+          "label": "Astronaut Shannon Walker releases a weather balloon aboard USS Portland, Dec. 10, 2022 · NASA",
+          "narration": "Before Artemis I landed, astronaut Shannon Walker launched a weather balloon from Portland's deck.",
+          "source": {
+            "id": "nasa:KSC-20221210-MH-GEB01-0001-Artemis_1_Orion_Recovery_Balloon_Release-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221210-MH-GEB01-0001-Artemis_1_Orion_Recovery_Balloon_Release-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 2.5
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_08.mp4",
+          "label": "Recovery team inside USS Portland, Dec. 2022 · NASA",
+          "narration": "NASA's recovery team sails with its Defense Department partners.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "Why the Navy? Its amphibious ships carry helicopters, launch and recover small boats, and have medical care on board.",
+          "data": {
+            "title": "WHY THE NAVY",
+            "kicker": "PER THE U.S. NAVY",
+            "columns": [
+              "",
+              "WHAT THE SHIPS CAN DO"
+            ],
+            "reveal": "cue",
+            "source": "U.S. Navy video caption, URT-12 (March 2025)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Helicopters",
+                  "embark them"
+                ],
+                "cue": "helicopters"
+              },
+              {
+                "cells": [
+                  "Small boats",
+                  "launch and recover them"
+                ],
+                "cue": "small boats"
+              },
+              {
+                "cells": [
+                  "Medical care",
+                  "advanced onboard facilities"
+                ],
+                "cue": "medical"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Practice in the Pacific",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_09.mp4",
+          "label": "Test capsule and boats, Underway Recovery Test 10, 2023 · NASA",
+          "narration": "They don't wing it. They practice at sea.",
+          "source": {
+            "id": "nasa:KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "url": "https://images.nasa.gov/details/KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "timeline",
+          "narration": "Underway Recovery Test 9 came in 2021. Test 10, in 2023, was the first for crewed Artemis II.",
+          "data": {
+            "title": "UNDERWAY RECOVERY TESTS",
+            "kicker": "PRACTICE IN THE PACIFIC",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA (2021, 2023, 2025)",
+            "items": [
+              {
+                "when": "URT-9",
+                "text": "November 2021"
+              },
+              {
+                "when": "URT-10",
+                "text": "Aug. 1, 2023, off San Diego: first for Artemis II"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In Test 11, in 2024, its astronauts wore survival suits. Test 12 followed in 2025.",
+          "data": {
+            "title": "MORE PRACTICE",
+            "kicker": "PRACTICE IN THE PACIFIC",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA (2021, 2023, 2025)",
+            "items": [
+              {
+                "when": "URT-11",
+                "text": "Feb. 2024: Artemis II crew in survival suits"
+              },
+              {
+                "when": "URT-12",
+                "text": "March 2025, USS Somerset"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_10.mp4",
+          "label": "Artemis II Underway Recovery Test 10, off San Diego, 2023 · NASA",
+          "narration": "Test 10 brought in the Navy and the Air Force, off San Diego.",
+          "source": {
+            "id": "nasa:KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "url": "https://images.nasa.gov/details/KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_11.mp4",
+          "label": "Orion crew module test article, turn basin testing, Kennedy Space Center, Jan. 2023 · NASA",
+          "narration": "In early 2023, they trained with a test capsule, the crew module test article.",
+          "source": {
+            "id": "nasa:KSC-20230130-MH-GEB01-0001-Orion_CMTA_Turn_Basin_Testing-3322004",
+            "url": "https://images.nasa.gov/details/KSC-20230130-MH-GEB01-0001-Orion_CMTA_Turn_Basin_Testing-3322004",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 1
+        },
+        {
+          "type": "layers",
+          "narration": "Test 12 brought sailors from USS Somerset, Explosive Ordnance Disposal Group 1, and Helicopter Sea Combat Squadron 23.",
+          "data": {
+            "title": "WHO PRACTICED",
+            "kicker": "URT-12, MARCH 2025",
+            "center": "URT-12",
+            "on": "all",
+            "source": "U.S. Navy video caption, URT-12 (March 2025)",
+            "layers": [
+              {
+                "name": "SOMERSET",
+                "range": "USS Somerset (LPD 25)"
+              },
+              {
+                "name": "EOD GROUP",
+                "range": "EOD Group 1"
+              },
+              {
+                "name": "HSC-23",
+                "range": "\"Wildcards\" helicopters"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_12.mp4",
+          "label": "Boats at the well deck, Underway Recovery Test 12, March 2025 · U.S. Navy",
+          "narration": "Astronauts joined in, moving from a mock capsule to the ship.",
+          "source": {
+            "id": "nasa:KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "url": "https://images.nasa.gov/details/KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_13.mp4",
+          "label": "Test capsule inside USS Somerset, Underway Recovery Test 12, March 2025 · U.S. Navy",
+          "narration": "That test took a week at sea off California.",
+          "source": {
+            "id": "nasa:KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "url": "https://images.nasa.gov/details/KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        }
+      ]
+    },
+    {
+      "title": "The catch",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_14.mp4",
+          "label": "Artemis I Orion afloat, Dec. 11, 2022 · NASA",
+          "narration": "Back to the real thing: December 11, 2022, west of Baja California.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "timeline",
+          "narration": "Artemis I splashed down at 9:40 a.m. Pacific time. Mission control ran tests for about two hours.",
+          "data": {
+            "title": "ARTEMIS I, DEC. 11, 2022",
+            "kicker": "THE FIRST CATCH",
+            "focus": 1,
+            "reveal": "all",
+            "source": "NASA (Dec. 2022)",
+            "items": [
+              {
+                "when": "9:40 AM PST",
+                "text": "splashdown, west of Baja California"
+              },
+              {
+                "when": "~2 HOURS",
+                "text": "mission control runs tests"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "About five hours after splashdown, Orion was secured in the ship.",
+          "data": {
+            "title": "SECURED",
+            "kicker": "ARTEMIS I, DEC. 11, 2022",
+            "center": "~5 HOURS",
+            "on": "all",
+            "source": "NASA (Dec. 2022)",
+            "layers": [
+              {
+                "name": "AFTER",
+                "range": "splashdown"
+              },
+              {
+                "name": "WHERE",
+                "range": "the well deck"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_15.mp4",
+          "label": "Navy divers approach Orion, Dec. 11, 2022 · NASA",
+          "narration": "Navy divers head out in small boats.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "Divers fit a collar to the capsule, attach a cable called the winch line, and add four tending lines.",
+          "data": {
+            "title": "LINES ON THE CAPSULE",
+            "kicker": "NAVY DIVERS",
+            "columns": [
+              "PART",
+              "JOB"
+            ],
+            "reveal": "cue",
+            "source": "NASA (March 2025; April 2026)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Collar",
+                  "a connection collar on the spacecraft"
+                ],
+                "cue": "collar"
+              },
+              {
+                "cells": [
+                  "Winch line",
+                  "pulls Orion into the ship"
+                ],
+                "cue": "winch line"
+              },
+              {
+                "cells": [
+                  "Tending lines",
+                  "four, to attachment points"
+                ],
+                "cue": "four tending"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_23.mp4",
+          "label": "Artemis I Orion inside USS Portland's well deck, Dec. 2022 · NASA",
+          "narration": "Then a winch pulls Orion into the ship.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_17.mp4",
+          "label": "Sailors haul a line, Underway Recovery Test 12, March 2025 · U.S. Navy",
+          "narration": "Inside, sailors pull lines by hand to line it up with its stand.",
+          "source": {
+            "id": "nasa:KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "url": "https://images.nasa.gov/details/KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "timeline",
+          "narration": "It settles above a specially designed cradle. Then the well deck is drained, and the capsule is secured.",
+          "data": {
+            "title": "INSIDE THE WELL DECK",
+            "kicker": "THE LAST STEPS",
+            "focus": 4,
+            "reveal": "all",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "items": [
+              {
+                "when": "TOW",
+                "text": "winch line pulls Orion in"
+              },
+              {
+                "when": "CRADLE",
+                "text": "positioned above the cradle"
+              },
+              {
+                "when": "DRAIN",
+                "text": "water drained from the well deck"
+              },
+              {
+                "when": "SECURE",
+                "text": "capsule secured"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "They also go after parts dropped during landing, like the main parachutes.",
+          "data": {
+            "title": "WHAT ELSE THEY PICK UP",
+            "kicker": "ARTEMIS I, PER NASA",
+            "center": "PARTS",
+            "on": "all",
+            "source": "NASA (Dec. 2022)",
+            "layers": [
+              {
+                "name": "COVER",
+                "range": "forward bay cover"
+              },
+              {
+                "name": "CHUTES",
+                "range": "three main parachutes"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "With a crew inside",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "With astronauts aboard, the order changes. April 10, 2026.",
+          "data": {
+            "title": "THE ORDER CHANGES",
+            "kicker": "ARTEMIS II, APRIL 10, 2026",
+            "center": "CREW FIRST",
+            "on": "all",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "layers": [
+              {
+                "name": "FIRST",
+                "range": "the four astronauts"
+              },
+              {
+                "name": "LATER",
+                "range": "the capsule"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "8:12 p.m.: boats approach. 9:34: the crew is out. 9:56: helicopters lift them. 9:58: they're aboard USS John P. Murtha.",
+          "data": {
+            "title": "GETTING THE CREW OUT",
+            "kicker": "ARTEMIS II (EDT)",
+            "focus": 4,
+            "reveal": "all",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "items": [
+              {
+                "when": "8:12 PM",
+                "text": "inflatable boats approach"
+              },
+              {
+                "when": "9:34 PM",
+                "text": "crew extracted"
+              },
+              {
+                "when": "9:56 PM",
+                "text": "hoisted into helicopters"
+              },
+              {
+                "when": "9:58 PM",
+                "text": "aboard USS John P. Murtha"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_18.mp4",
+          "label": "Recovery rehearsal with a test capsule, from NASA's 'How To Recover a Spacecraft' (2026) · NASA",
+          "narration": "They first step onto an inflatable raft, nicknamed the front porch.",
+          "source": {
+            "id": "nasa:jsc2026m000090_How_To_Recover_A_Spacecraft_260415",
+            "url": "https://images.nasa.gov/details/jsc2026m000090_How_To_Recover_A_Spacecraft_260415",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_19.mp4",
+          "label": "Navy helicopter on deck, Underway Recovery Test 10, 2023 · NASA",
+          "narration": "On the ship, they get medical checks in the medical bay.",
+          "source": {
+            "id": "nasa:KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "url": "https://images.nasa.gov/details/KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 1.5
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_20.mp4",
+          "label": "Test capsule on its stand, Underway Recovery Test 12, March 2025 · U.S. Navy",
+          "narration": "Orion was secured in the well deck at 4:27 a.m.",
+          "source": {
+            "id": "nasa:KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "url": "https://images.nasa.gov/details/KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "compare",
+          "narration": "By our math: the crew was on the ship in under two hours. The capsule took more than eight.",
+          "data": {
+            "title": "CREW FIRST, CAPSULE LATER",
+            "metric": "Hours after splashdown",
+            "unit": "h",
+            "source": "NASA Artemis II blog (April 10, 2026); our math",
+            "items": [
+              {
+                "name": "Crew aboard the ship",
+                "value": 1.85,
+                "label": "1 h 51 min",
+                "note": "8:07 → 9:58 p.m."
+              },
+              {
+                "name": "Orion secured",
+                "value": 8.33,
+                "label": "8 h 20 min",
+                "note": "8:07 p.m. → 4:27 a.m."
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Then the ship heads for Naval Base San Diego, where engineers take Orion off.",
+          "data": {
+            "title": "BACK TO PORT",
+            "kicker": "USS JOHN P. MURTHA",
+            "source": "NASA Artemis II blog (April 10, 2026)",
+            "nodes": [
+              {
+                "id": "p",
+                "kind": "dot",
+                "label": "Splashdown site",
+                "x": 22,
+                "y": 64,
+                "sub": "Pacific, off San Diego",
+                "size": 86,
+                "pos": "down",
+                "cue": "ship"
+              },
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Naval Base San Diego",
+                "x": 74,
+                "y": 34,
+                "sub": "Orion comes off here",
+                "size": 96,
+                "pos": "down",
+                "cue": "San Diego"
+              }
+            ],
+            "paths": [
+              {
+                "from": "p",
+                "to": "b",
+                "shape": "arc",
+                "label": "USS John P. Murtha",
+                "cue": "heads"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        }
+      ]
+    },
+    {
+      "title": "So how do you catch a spacecraft?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_21.mp4",
+          "label": "Artemis I Orion with recovery boats, Dec. 2022 · NASA",
+          "narration": "So, how does the Navy catch a spacecraft?",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "It doesn't lift it out of the sea. It lets it in: divers, a winch line, a cradle, and a well deck at the waterline.",
+          "data": {
+            "title": "HOW TO CATCH ORION",
+            "kicker": "NAVY + NASA",
+            "columns": [
+              "",
+              "ITS JOB"
+            ],
+            "reveal": "cue",
+            "source": "NASA (2022–2026)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Divers",
+                  "in small boats"
+                ],
+                "cue": "divers"
+              },
+              {
+                "cells": [
+                  "Winch line",
+                  "pulls the capsule in"
+                ],
+                "cue": "winch line"
+              },
+              {
+                "cells": [
+                  "Cradle",
+                  "specially designed"
+                ],
+                "cue": "cradle"
+              },
+              {
+                "cells": [
+                  "Well deck",
+                  "at the waterline, then drained"
+                ],
+                "cue": "well deck"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_orion/orion_22.mp4",
+          "label": "Artemis I Orion seen from USS Portland, Dec. 2022 · NASA",
+          "narration": "For Artemis I, the whole catch took about five hours.",
+          "source": {
+            "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "stat",
+          "narration": "Which job would you take: diver on the winch line, or astronaut in the capsule? Comment DIVER or CREW.",
+          "data": {
+            "kicker": "ORION RECOVERY",
+            "big": "DIVER OR CREW?",
+            "label": "Comment your pick",
+            "source": "NASA (2022–2026)",
+            "rows": [
+              {
+                "value": "DIVER",
+                "label": "Attach the winch line and four tending lines"
+              },
+              {
+                "value": "CREW",
+                "label": "Splash down at about 20 mph under parachutes"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:KSC-20260410-MH-JBP01-0001-Artemis_II_Splashdown_GSS_Visual_60fps-M19183",
+      "url": "https://images.nasa.gov/details/KSC-20260410-MH-JBP01-0001-Artemis_II_Splashdown_GSS_Visual_60fps-M19183",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+      "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491",
+      "url": "https://images.nasa.gov/details/KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+      "url": "https://images.nasa.gov/details/KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20221208-MH-GEB01-0001-Artemis_1_Orion_Recovery-3312491",
+      "url": "https://images.nasa.gov/details/KSC-20221208-MH-GEB01-0001-Artemis_1_Orion_Recovery-3312491",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20221210-MH-GEB01-0001-Artemis_1_Orion_Recovery_Balloon_Release-3312491",
+      "url": "https://images.nasa.gov/details/KSC-20221210-MH-GEB01-0001-Artemis_1_Orion_Recovery_Balloon_Release-3312491",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20230130-MH-GEB01-0001-Orion_CMTA_Turn_Basin_Testing-3322004",
+      "url": "https://images.nasa.gov/details/KSC-20230130-MH-GEB01-0001-Orion_CMTA_Turn_Basin_Testing-3322004",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+      "url": "https://images.nasa.gov/details/KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:jsc2026m000090_How_To_Recover_A_Spacecraft_260415",
+      "url": "https://images.nasa.gov/details/jsc2026m000090_How_To_Recover_A_Spacecraft_260415",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "NASA (2026); NASA, Orion Recovery page",
+    "NASA Artemis II blog (April 10, 2026)",
+    "NASA, Orion Recovery page (Artemis I)",
+    "NASA, Orion Recovery page",
+    "NASA (2022, 2025, 2026)",
+    "U.S. Navy video caption, URT-12 (March 2025)",
+    "NASA (2021, 2023, 2025)",
+    "NASA (Dec. 2022)",
+    "NASA (March 2025; April 2026)",
+    "NASA Artemis II blog (April 10, 2026); our math",
+    "NASA (2022–2026)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "",
+    "line1": "MACH 35",
+    "line2": "TO A WARSHIP?",
+    "badge": "",
+    "note": "Biên kịch 30/12: chữ đề xuất; Thiết kế chọn nền (capsule trong well deck hoặc lúc chạm nước)."
+  },
+  "sample": false,
+  "description": "How does the U.S. Navy catch a spacecraft coming back from the Moon? It doesn't lift Orion out of the sea. It brings it inside the ship.\n\nKey facts\n- Re-entry (Artemis II, April 10, 2026): Orion reached the atmosphere at 7:53 p.m. EDT, 400,000 feet up, at 35 times the speed of sound; a blackout of about six minutes followed. Drogue parachutes deployed at 23,400 feet, the three main parachutes at 5,400 feet, slowing it to under 200 feet per second. Splashdown: 8:07 p.m. EDT off San Diego (NASA Artemis II blog).\n- The ship: a Navy amphibious ship with a well deck at the waterline, which lets boats dock with the ship (NASA).\n- Ships: USS Portland (Artemis I, Dec. 2022), USS John P. Murtha (Artemis II, April 2026), USS Somerset (LPD 25) for Underway Recovery Test 12 (March 2025).\n- Practice: URT-9 (Nov. 2021); URT-10 (Aug. 2023), the first for crewed Artemis II; URT-11 (Feb. 2024), crew in survival suits; URT-12 (March 2025) aboard USS Somerset (NASA; U.S. Navy).\n- Artemis I: splashdown at 9:40 a.m. PST, Dec. 11, 2022, west of Baja California; about two hours of tests by mission control; Orion secured in USS Portland's well deck about five hours after splashdown. The team also went after the forward bay cover and main parachutes (NASA).\n- The catch: Navy divers attach a connection collar and a winch line; four tending lines go to attachment points; the winch pulls Orion over a specially designed cradle; the well deck is drained and the capsule secured (NASA, 2025-2026).\n- Artemis II crew: boats approached at 8:12 p.m.; the crew was out at 9:34 p.m. onto an inflatable raft called the front porch, hoisted into helicopters at 9:56 and aboard USS John P. Murtha at 9:58 for medical checks. Orion was secured in the well deck at 4:27 a.m. (about 8 h 20 min after splashdown, our math) (NASA Artemis II blog).\n\nDiver or crew? Comment DIVER or CREW.\n\n[[CHAPTERS]]\n\nLinks\n- NASA, Artemis II re-entry live updates (April 10, 2026): https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/\n- NASA, Artemis I: Orion secured inside USS Portland (Dec. 11, 2022): https://www.nasa.gov/blogs/missions/2022/12/11/artemis-i-update-orion-secured-inside-uss-portland-ahead-of-return-to-shore/\n- NASA, Orion Recovery: https://www.nasa.gov/humans-in-space/exploration-ground-systems/orion-recovery/\n- NASA, training for Orion water recovery, URT-12 (March 31, 2025): https://www.nasa.gov/missions/nasa-trains-for-orion-water-recovery-ahead-of-artemis-ii-launch/\n\nFootage: NASA and U.S. Navy (URT-12) via the NASA Image and Video Library; use does not imply NASA or DoD endorsement. Splashdown scenes: Artemis I (Dec. 2022) and Artemis II (April 2026); recovery: USS Portland (2022); practice and test capsules: URT-9 (2021), URT-10 (2023), crew module test article (2023), URT-12 (2025). Diagrams are not to scale.\n\nSources & credits:\n- nasa:KSC-20260410-MH-JBP01-0001-Artemis_II_Splashdown_GSS_Visual_60fps-M19183 | https://images.nasa.gov/details/KSC-20260410-MH-JBP01-0001-Artemis_II_Splashdown_GSS_Visual_60fps-M19183\n- nasa:KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491 | https://images.nasa.gov/details/KSC-20221208-MH-GEB02-0001-Artemis_1_Orion_Recovery-3312491\n- nasa:KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491 | https://images.nasa.gov/details/KSC-20221211-MH-AMD01-0001-Artemis_1_Orion_Splash_Down-3312491\n- nasa:KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348 | https://images.nasa.gov/details/KSC-20230725-MH-FMX01-0001-Artemis_2_Underway_Recovery_Test_10-3335348\n- nasa:KSC-20221208-MH-GEB01-0001-Artemis_1_Orion_Recovery-3312491 | https://images.nasa.gov/details/KSC-20221208-MH-GEB01-0001-Artemis_1_Orion_Recovery-3312491\n- nasa:KSC-20221210-MH-GEB01-0001-Artemis_1_Orion_Recovery_Balloon_Release-3312491 | https://images.nasa.gov/details/KSC-20221210-MH-GEB01-0001-Artemis_1_Orion_Recovery_Balloon_Release-3312491\n- nasa:KSC-20230130-MH-GEB01-0001-Orion_CMTA_Turn_Basin_Testing-3322004 | https://images.nasa.gov/details/KSC-20230130-MH-GEB01-0001-Orion_CMTA_Turn_Basin_Testing-3322004\n- nasa:KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874 | https://images.nasa.gov/details/KSC-20250330-MH-END01-0001-Underway_Recovery_Test_12-WON_M12874\n- nasa:jsc2026m000090_How_To_Recover_A_Spacecraft_260415 | https://images.nasa.gov/details/jsc2026m000090_How_To_Recover_A_Spacecraft_260415\n- Data: NASA, Orion Recovery page (Artemis I); U.S. Navy video caption, URT-12 (March 2025)"
+}
