@@ -39,9 +39,9 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/fix_c28/fc28_13.mp4",
-          "clip_offset": 1.2,
-          "label": "USS Zumwalt fires an SM-2 missile, Oct. 2020 · DVIDS 770097",
+          "source_clip": "assets/fix_c28/fc28_13_cham.mp4",
+          "clip_offset": 0.05,
+          "label": "USS Zumwalt fires an SM-2 missile, Oct. 2020 (slowed) · DVIDS 770097",
           "narration": "It's about 50 percent bigger than the Arleigh Burkes of its day.",
           "source": {
             "id": "dvids:770097",
@@ -883,17 +883,17 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/fix_c28/fc28_06.mp4",
-          "clip_offset": 0.1,
-          "label": "USS Zumwalt off Bath, Maine, Sept. 2016 · DVIDS 486101",
+          "source_clip": "assets/fix_c28/fc28_12_cham.mp4",
+          "clip_offset": 0.05,
+          "label": "USS Zumwalt fires an SM-2 missile, Oct. 2020 (slowed) · DVIDS 770097",
           "narration": "Ironically, it would now have few ships to fire from.",
           "source": {
-            "id": "dvids:486101",
-            "url": "https://www.dvidshub.net/video/486101",
+            "id": "dvids:770097",
+            "url": "https://www.dvidshub.net/video/770097",
             "credit": "",
-            "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+            "license": "public domain – US gov (DVIDS 770097). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
           },
-          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_06 @0.1, đã xem khung ngang và đo giọng."
+          "note": "QA 2 30/12: thay cú quay lặp 486101."
         },
         {
           "type": "clip",
@@ -1176,17 +1176,17 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/fix_c28/fc28_05.mp4",
-          "clip_offset": 0.8,
-          "label": "USS Zumwalt off Bath, Maine, Sept. 2016 · DVIDS 486101",
+          "source_clip": "assets/fix_c28/fc28_18.mp4",
+          "clip_offset": 6.6,
+          "label": "USS Zumwalt (DDG 1000) · 2017 · DVIDS 530239",
           "narration": "Three ships, because the world changed and the bill kept growing.",
           "source": {
-            "id": "dvids:486101",
-            "url": "https://www.dvidshub.net/video/486101",
+            "id": "dvids:530239",
+            "url": "https://www.dvidshub.net/video/530239",
             "credit": "",
-            "license": "public domain – US gov (DVIDS 486101). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+            "license": "public domain – US gov (DVIDS 530239). Trang DVIDS ghi PUBLIC DOMAIN; ghi credit; hình DoD không hàm ý DoD bảo trợ."
           },
-          "note": "ĐÃ CÓ: QA 2 25/12 ghi fc28_05 @0.8, đã xem khung ngang và đo giọng. Lùi 0,7 s để thượng tầng vào khung."
+          "note": "QA 2 30/12: thay cú quay lặp 486101."
         },
         {
           "type": "stat",
