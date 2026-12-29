@@ -1,0 +1,1320 @@
+{
+  "id": "long_c09_sails_vs_jets",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c09",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "A 1797 Frigate and an F-35 Ship: Same Navy, 217 Years Apart",
+  "hashtags": [
+    "usnavy",
+    "ussconstitution",
+    "f35"
+  ],
+  "description_intro": "Two commissioned U.S. Navy warships, 217 years apart: USS Constitution, launched in 1797, and the America class, which entered the fleet in 2014. How do they compare?\n\nKey facts\n- USS Constitution: built in Boston and launched on the third attempt on October 21, 1797; 204 feet overall, 2,200 tons, 42,710 square feet of sail, better than 13 knots; a crew of 450–500 men; storage for 48,000 gallons of fresh water and six months' provisions, including 8,000 gallons of rum; usual armament 32 24-pound long guns and 20 32-pound carronades; Paul Revere supplied copper bolts and spikes; by the 1970s an estimated 85–90% of her original material had been replaced (NPS National Register nomination). She is the oldest commissioned warship afloat in the world, and her cannon fires daily at 8 a.m. and sunset (NPS). Undefeated in battle, she destroyed or captured 33 enemy vessels and serves as America's Ship of State (DVIDS, 2026). In the War of 1812 she defeated four British frigates in three engagements (NPS).\n- America class: 844 feet long, 106 feet wide, more than 44,000 tons, 20 stories from keel to deckhouse, a flight deck of more than two acres; two main turbines give 70,000 shaft horsepower, plus an electric auxiliary propulsion system; about five years to build from 216 structural units and 170 erection lifts, with 1,000 miles of electrical cable; a typical air combat element lists 5 F-35Bs, 12 MV-22 Ospreys, 4 CH-53Es, 4 AH-1Zs, 2 UH-1Ys and 2 MH-60Ss; defenses include .50 caliber guns, Phalanx, Sea Sparrow, RAM and decoy launchers (HII). America (LHA 6) was delivered April 10, 2014, makes more than 20 knots, carries a crew of more than 1,000, and was built without a well deck, with a bigger hangar, more aviation maintenance space and more aviation fuel (HII). She can embark more than 1,600 Marines and moved her homeport to San Diego in September 2025 after six years in Sasebo, Japan (DVIDS, 2025).\n\nSails or jets? Comment SAILS or JETS.\n\n[[CHAPTERS]]\n\nLinks\n- NPS, Boston National Historical Park, USS Constitution: https://www.nps.gov/bost/learn/historyculture/ussconst.htm\n- NPS, National Register of Historic Places nomination, U.S.S. Constitution: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000789_text\n- HII, America-Class (LHA 6): https://www.hii.com/products/america-class\n- HII, Ingalls delivers America (LHA 6), April 10, 2014: https://www.hii.com/news/photo-release-ingalls-shipbuilding-delivers-amphibious-assault-ship-america-lha-6\n- DVIDS: https://www.dvidshub.net\n\nFootage: U.S. Navy, U.S. Marine Corps and U.S. Coast Guard via DVIDS; use does not imply DoD endorsement. Flight-deck scenes show USS Tripoli (LHA 7), America's sister ship. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Two warships, one Navy",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+          "label": "F-35B lands on USS Tripoli (LHA 7), June 2026 · U.S. Navy",
+          "narration": "An F-35B drops straight down onto a U.S. Navy warship.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+            "url": "https://www.dvidshub.net/video/1011011",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c5/w33c5_10_kv.mp4",
+          "label": "Cannon salute from USS Constitution, Boston, Aug. 2025 · U.S. Marine Corps",
+          "narration": "In Boston Harbor, another Navy warship fires a cannon salute.",
+          "source": {
+            "id": "assets/wave33/pool_w33_c5/w33c5_10.mp4",
+            "url": "https://www.dvidshub.net/video/974635",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "layers",
+          "narration": "Both are commissioned U.S. Navy ships. One was launched in 1797. The other is from a class that entered the fleet in 2014.",
+          "data": {
+            "title": "SAME NAVY",
+            "kicker": "TWO COMMISSIONED SHIPS",
+            "center": "217 YEARS",
+            "on": "all",
+            "source": "NPS, National Register nomination: USS Constitution; HII, delivery release (April 10, 2014)",
+            "layers": [
+              {
+                "name": "1797",
+                "range": "USS Constitution launched"
+              },
+              {
+                "name": "2014",
+                "range": "USS America delivered"
+              },
+              {
+                "name": "GAP",
+                "range": "217 years"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "USS Constitution is the oldest commissioned warship afloat in the world. USS America leads a class built around aircraft.",
+          "data": {
+            "title": "MEET THE TWO SHIPS",
+            "kicker": "PER NPS, DVIDS AND HII",
+            "columns": [
+              "",
+              "SHIP"
+            ],
+            "reveal": "cue",
+            "source": "NPS, Boston National Historical Park; DVIDS 984141 (2025)",
+            "widths": [
+              0.8,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Oldest",
+                  "USS Constitution, launched 1797"
+                ],
+                "cue": "oldest"
+              },
+              {
+                "cells": [
+                  "2014 class",
+                  "USS America (LHA 6), lead ship"
+                ],
+                "cue": "America"
+              },
+              {
+                "cells": [
+                  "Built for",
+                  "sail and cannon / aircraft"
+                ],
+                "cue": "aircraft"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Size",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Start with size. USS America is nearly three football fields long.",
+          "data": {
+            "title": "START WITH SIZE",
+            "kicker": "USS AMERICA (LHA 6), PER HII",
+            "center": "LHA 6",
+            "on": "all",
+            "source": "HII, America-Class (LHA 6)",
+            "layers": [
+              {
+                "name": "SHIP",
+                "range": "USS America (LHA 6)"
+              },
+              {
+                "name": "LENGTH",
+                "range": "nearly three football fields"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Constitution measures 204 feet overall. America-class ships measure 844 feet, more than four times longer.",
+          "data": {
+            "title": "LENGTH",
+            "metric": "Overall length",
+            "unit": "ft",
+            "source": "NPS, National Register nomination: USS Constitution; HII, America-Class (LHA 6)",
+            "items": [
+              {
+                "name": "USS Constitution (1797)",
+                "value": 204,
+                "label": "204 ft"
+              },
+              {
+                "name": "America class (2014)",
+                "value": 844,
+                "label": "844 ft"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Constitution displaced 2,200 tons when launched. An America-class ship displaces more than 44,000 tons, about twenty times as much.",
+          "data": {
+            "title": "WEIGHT",
+            "metric": "Displacement",
+            "unit": "tons",
+            "source": "NPS, National Register nomination: USS Constitution; HII, America-Class (LHA 6)",
+            "items": [
+              {
+                "name": "USS Constitution (1797)",
+                "value": 2200,
+                "label": "2,200 tons"
+              },
+              {
+                "name": "America class",
+                "value": 44000,
+                "label": "44,000+ tons"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c5/w33c5_12.mp4",
+          "label": "USS Constitution's masts, Boston, June 2026 · U.S. Navy",
+          "narration": "When built, Constitution's mainmast stood 220 feet, cut from solid white pine.",
+          "source": {
+            "id": "assets/wave33/pool_w33_c5/w33c5_12.mp4",
+            "url": "https://www.dvidshub.net/video/1012797",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.5
+        },
+        {
+          "type": "table",
+          "narration": "The America class is 106 feet wide, and 20 stories high from keel to deckhouse.",
+          "data": {
+            "title": "AMERICA BY THE NUMBERS",
+            "kicker": "PER HII",
+            "columns": [
+              "",
+              "AMERICA CLASS"
+            ],
+            "reveal": "cue",
+            "source": "HII, America-Class (LHA 6)",
+            "widths": [
+              0.8,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Width",
+                  "106 feet"
+                ],
+                "cue": "106"
+              },
+              {
+                "cells": [
+                  "Height",
+                  "20 stories, keel to deckhouse"
+                ],
+                "cue": "20 stories"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Its flight deck covers more than two acres.",
+          "data": {
+            "title": "THE FLIGHT DECK",
+            "kicker": "AMERICA CLASS, PER HII",
+            "center": "2+ ACRES",
+            "on": "all",
+            "source": "HII, America-Class (LHA 6)",
+            "layers": [
+              {
+                "name": "SHIP",
+                "range": "America class"
+              },
+              {
+                "name": "DECK",
+                "range": "more than two acres"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Built by hand, built in blocks",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "In 1794, Congress authorized six frigates. Constitution was built in Boston, and launched on the third attempt, on October 21, 1797.",
+          "data": {
+            "title": "A FRIGATE FOR A NEW NAVY",
+            "kicker": "USS CONSTITUTION",
+            "focus": 3,
+            "reveal": "all",
+            "source": "NPS, National Register nomination: USS Constitution; NPS, Boston National Historical Park",
+            "items": [
+              {
+                "when": "1794",
+                "text": "Congress authorizes six frigates"
+              },
+              {
+                "when": "1794",
+                "text": "construction starts at Hartt's shipyard, Boston"
+              },
+              {
+                "when": "OCT. 21, 1797",
+                "text": "launched, on the third attempt"
+              },
+              {
+                "when": "1798",
+                "text": "first cruise"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Her timber came from states from Maine to Georgia. Paul Revere supplied her copper bolts and spikes.",
+          "data": {
+            "title": "WHAT SHE WAS MADE OF",
+            "kicker": "USS CONSTITUTION, 1790s",
+            "columns": [
+              "PART",
+              "MATERIAL"
+            ],
+            "reveal": "cue",
+            "source": "NPS, National Register nomination: USS Constitution",
+            "widths": [
+              0.8,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Hull timber",
+                  "live oak, white oak, red cedar, pine, locust"
+                ],
+                "cue": "timber"
+              },
+              {
+                "cells": [
+                  "From",
+                  "Maine to Georgia"
+                ],
+                "cue": "Maine"
+              },
+              {
+                "cells": [
+                  "Metal fittings",
+                  "copper bolts and spikes, Paul Revere"
+                ],
+                "cue": "Paul Revere"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c5/w33c5_03_kv.mp4",
+          "label": "Aboard USS Constitution, Boston, Aug. 2025 · U.S. Marine Corps",
+          "narration": "She was rebuilt many times.",
+          "source": {
+            "id": "assets/wave33/pool_w33_c5/w33c5_03.mp4",
+            "url": "https://www.dvidshub.net/video/974635",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        },
+        {
+          "type": "layers",
+          "narration": "By the 1970s, 85 to 90 percent of her original material had been replaced.",
+          "data": {
+            "title": "REBUILT",
+            "kicker": "USS CONSTITUTION, PER NPS",
+            "center": "85–90%",
+            "on": "all",
+            "source": "NPS, National Register nomination: USS Constitution",
+            "layers": [
+              {
+                "name": "BY",
+                "range": "the 1970s"
+              },
+              {
+                "name": "REPLACED",
+                "range": "85 to 90 percent of the original"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "An America-class ship takes about five years to build.",
+          "data": {
+            "title": "BUILD TIME",
+            "kicker": "AMERICA CLASS, PER HII",
+            "center": "~5 YEARS",
+            "on": "all",
+            "source": "HII, America-Class (LHA 6)",
+            "layers": [
+              {
+                "name": "SHIP",
+                "range": "America class"
+              },
+              {
+                "name": "BUILD",
+                "range": "about five years"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "It goes together from 216 structural units and 170 lifts, with 1,000 miles of electrical cable.",
+          "data": {
+            "title": "BUILT IN BLOCKS",
+            "kicker": "AMERICA CLASS, PER HII",
+            "columns": [
+              "",
+              "AMERICA CLASS"
+            ],
+            "reveal": "cue",
+            "source": "HII, America-Class (LHA 6)",
+            "widths": [
+              0.9,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Structural units",
+                  "216"
+                ],
+                "cue": "216"
+              },
+              {
+                "cells": [
+                  "Erection lifts",
+                  "170"
+                ],
+                "cue": "170"
+              },
+              {
+                "cells": [
+                  "Electrical cable",
+                  "1,000 miles"
+                ],
+                "cue": "1,000 miles"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ingalls Shipbuilding delivered USS America in April 2014, in Pascagoula, Mississippi.",
+          "data": {
+            "title": "DELIVERED",
+            "kicker": "USS AMERICA (LHA 6), PER HII",
+            "center": "APRIL 2014",
+            "on": "all",
+            "source": "HII, delivery release (April 10, 2014)",
+            "layers": [
+              {
+                "name": "BUILDER",
+                "range": "Ingalls Shipbuilding"
+              },
+              {
+                "name": "WHERE",
+                "range": "Pascagoula, Miss."
+              },
+              {
+                "name": "DATE",
+                "range": "April 10, 2014"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+          "label": "USS America sails under the Golden Gate Bridge, Oct. 6, 2014 · U.S. Navy",
+          "narration": "That October, under the Golden Gate Bridge.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+            "url": "https://www.dvidshub.net/video/365793",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 4.75
+        }
+      ]
+    },
+    {
+      "title": "Wind and turbines",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+          "label": "USS Constitution under sail, Boston Harbor · DVIDS",
+          "narration": "Constitution runs on wind: 42,710 square feet of canvas, close to an acre.",
+          "source": {
+            "id": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+            "url": "https://www.dvidshub.net/video/959985",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.5
+        },
+        {
+          "type": "compare",
+          "narration": "That gave her better than 13 knots. The America class makes more than 20 knots, on gas turbines.",
+          "data": {
+            "title": "TOP SPEED",
+            "metric": "Speed",
+            "unit": "knots",
+            "source": "NPS, National Register nomination: USS Constitution; HII, delivery release (April 10, 2014)",
+            "items": [
+              {
+                "name": "USS Constitution: 13+ knots",
+                "value": 13,
+                "label": "13+ kn"
+              },
+              {
+                "name": "America class: 20+ knots",
+                "value": 20,
+                "label": "20+ kn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Two main turbines give 70,000 shaft horsepower. America also has a separate electric drive, designed for fuel efficiency.",
+          "data": {
+            "title": "WHAT DRIVES THEM",
+            "kicker": "SAIL VS TURBINE",
+            "center": "POWER",
+            "on": "all",
+            "source": "HII, America-Class (LHA 6); NPS, National Register nomination: USS Constitution",
+            "layers": [
+              {
+                "name": "SAILS",
+                "range": "42,710 sq ft of canvas"
+              },
+              {
+                "name": "TURBINES",
+                "range": "2 main, 70,000 shp"
+              },
+              {
+                "name": "AUX DRIVE",
+                "range": "electric motors, saves fuel"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "On the old ship, sail power still takes people. Sailors train to climb the rigging.",
+          "data": {
+            "title": "SAIL POWER",
+            "kicker": "USS CONSTITUTION, PER DVIDS",
+            "center": "BY HAND",
+            "on": "all",
+            "source": "DVIDS 1012803 (June 2026)",
+            "layers": [
+              {
+                "name": "POWER",
+                "range": "sails, worked by people"
+              },
+              {
+                "name": "TRAINING",
+                "range": "sailors climb the masts"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Today, she gets underway only for special occasions.",
+          "data": {
+            "title": "UNDERWAY TODAY",
+            "kicker": "USS CONSTITUTION, PER NPS",
+            "center": "RARE",
+            "on": "all",
+            "source": "NPS, Boston National Historical Park",
+            "layers": [
+              {
+                "name": "WHEN",
+                "range": "special occasions only"
+              },
+              {
+                "name": "HOME",
+                "range": "Charlestown Navy Yard"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Tugboats help her down to Castle Island, where the crew fires a salute, then turns back.",
+          "data": {
+            "title": "A SHORT CRUISE",
+            "kicker": "BOSTON HARBOR, PER NPS",
+            "source": "NPS, Boston National Historical Park",
+            "nodes": [
+              {
+                "id": "y",
+                "kind": "base",
+                "label": "Charlestown Navy Yard",
+                "x": 22,
+                "y": 30,
+                "sub": "home berth",
+                "size": 90,
+                "pos": "down",
+                "cue": "Tugboats"
+              },
+              {
+                "id": "c",
+                "kind": "dot",
+                "label": "Castle Island",
+                "x": 76,
+                "y": 66,
+                "sub": "cannon salute",
+                "size": 84,
+                "pos": "down",
+                "cue": "Castle Island"
+              }
+            ],
+            "paths": [
+              {
+                "from": "y",
+                "to": "c",
+                "shape": "arc",
+                "label": "with tugboats",
+                "cue": "help"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Who sails them",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Constitution sailed with 450 to 500 men.",
+          "data": {
+            "title": "HER CREW",
+            "kicker": "USS CONSTITUTION, PER NPS",
+            "center": "450–500",
+            "on": "all",
+            "source": "NPS, National Register nomination: USS Constitution",
+            "layers": [
+              {
+                "name": "SHIP",
+                "range": "USS Constitution"
+              },
+              {
+                "name": "CREW",
+                "range": "450 to 500 men"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "America-class ships carry a crew of more than a thousand, plus more than 1,600 Marines.",
+          "data": {
+            "title": "WHO IS ABOARD",
+            "kicker": "THEN AND NOW",
+            "columns": [
+              "",
+              "PEOPLE"
+            ],
+            "reveal": "cue",
+            "source": "HII, delivery release (April 10, 2014); DVIDS 984141 (2025)",
+            "widths": [
+              0.9,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "America class: crew",
+                  "more than 1,000"
+                ],
+                "cue": "carry"
+              },
+              {
+                "cells": [
+                  "America: Marines",
+                  "more than 1,600"
+                ],
+                "cue": "1,600"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+          "label": "USS America's crew man the rails, San Francisco, Oct. 2014 · U.S. Navy",
+          "narration": "Her crew lines the rails.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+            "url": "https://www.dvidshub.net/video/365793",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 9.15
+        },
+        {
+          "type": "table",
+          "narration": "For her crew, Constitution's casks held 48,000 gallons of fresh water, and six months of provisions, including 8,000 gallons of rum.",
+          "data": {
+            "title": "SIX MONTHS AT SEA",
+            "kicker": "USS CONSTITUTION",
+            "columns": [
+              "",
+              "STORED ABOARD"
+            ],
+            "reveal": "cue",
+            "source": "NPS, National Register nomination: USS Constitution",
+            "widths": [
+              0.9,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Fresh water",
+                  "48,000 gallons"
+                ],
+                "cue": "48,000"
+              },
+              {
+                "cells": [
+                  "Provisions",
+                  "six months"
+                ],
+                "cue": "six months"
+              },
+              {
+                "cells": [
+                  "Rum",
+                  "8,000 gallons"
+                ],
+                "cue": "rum"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Constitution's crew today are active-duty sailors. They give free tours, and the ship serves as America's Ship of State.",
+          "data": {
+            "title": "CONSTITUTION TODAY",
+            "kicker": "PER DVIDS AND NPS",
+            "center": "TODAY",
+            "on": "all",
+            "source": "DVIDS 1008795 (2026); NPS, Boston National Historical Park",
+            "layers": [
+              {
+                "name": "CREW",
+                "range": "active-duty U.S. Navy sailors"
+              },
+              {
+                "name": "TOURS",
+                "range": "free to visitors"
+              },
+              {
+                "name": "ROLE",
+                "range": "America's Ship of State"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Guns",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Constitution's sailors still fire her guns, for salutes.",
+          "data": {
+            "title": "STILL FIRING",
+            "kicker": "USS CONSTITUTION, PER NPS",
+            "center": "SALUTES",
+            "on": "all",
+            "source": "NPS, Boston National Historical Park; DVIDS 1008795 (2026)",
+            "layers": [
+              {
+                "name": "WHO",
+                "range": "active-duty sailors"
+              },
+              {
+                "name": "WHEN",
+                "range": "8 a.m. and sunset"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "In battle, her usual armament was 32 long guns firing 24-pound shot, and 20 short carronades firing 32-pound shot.",
+          "data": {
+            "title": "HER GUNS",
+            "kicker": "USS CONSTITUTION, USUAL ARMAMENT",
+            "columns": [
+              "GUN",
+              "DETAILS"
+            ],
+            "reveal": "cue",
+            "source": "NPS, National Register nomination: USS Constitution",
+            "widths": [
+              1.0,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "32 long guns, 24-pound",
+                  "5,600 lb each, range 1,200 yards"
+                ],
+                "cue": "long guns"
+              },
+              {
+                "cells": [
+                  "20 carronades, 32-pound",
+                  "2,200 lb each, range 400 yards"
+                ],
+                "cue": "carronades"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "She was undefeated in battle, destroying or capturing 33 enemy vessels. In the War of 1812, she beat four British frigates in three engagements.",
+          "data": {
+            "title": "HER RECORD",
+            "kicker": "PER DVIDS AND NPS",
+            "columns": [
+              "",
+              "RECORD"
+            ],
+            "reveal": "cue",
+            "source": "DVIDS 1008795 (2026); NPS, Boston National Historical Park",
+            "widths": [
+              0.9,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "In battle",
+                  "undefeated"
+                ],
+                "cue": "undefeated"
+              },
+              {
+                "cells": [
+                  "Enemy vessels",
+                  "33 destroyed or captured"
+                ],
+                "cue": "33"
+              },
+              {
+                "cells": [
+                  "War of 1812",
+                  "4 British frigates, 3 engagements"
+                ],
+                "cue": "1812"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "America's own guns and missiles are for defense: machine guns, Phalanx, Sea Sparrow, Rolling Airframe Missiles, and decoys.",
+          "data": {
+            "title": "AMERICA'S DEFENSES",
+            "kicker": "PER HII",
+            "center": "DEFENSE",
+            "on": "all",
+            "source": "HII, America-Class (LHA 6)",
+            "layers": [
+              {
+                "name": "GUNS",
+                "range": ".50 caliber, Phalanx"
+              },
+              {
+                "name": "MISSILES",
+                "range": "Sea Sparrow, RAM"
+              },
+              {
+                "name": "DECOYS",
+                "range": "decoy launchers"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+          "label": "F-35B on USS Tripoli (LHA 7), June 2026 · U.S. Navy",
+          "narration": "Its real punch takes off from the deck.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+            "url": "https://www.dvidshub.net/video/1011020",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 10.85
+        }
+      ]
+    },
+    {
+      "title": "Wings on deck",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_06_kv.mp4",
+          "label": "F-35B short takeoff, USS Tripoli, April 2026 · U.S. Navy",
+          "narration": "An F-35B rolls down the deck and takes off.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_06.mp4",
+            "url": "https://www.dvidshub.net/video/1003186",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 4.9
+        },
+        {
+          "type": "table",
+          "narration": "With a typical air combat element, HII lists 5 F-35Bs, 12 Ospreys, and 12 helicopters of four types.",
+          "data": {
+            "title": "A TYPICAL AIR GROUP",
+            "kicker": "AMERICA CLASS, PER HII",
+            "columns": [
+              "AIRCRAFT",
+              "NUMBER"
+            ],
+            "reveal": "cue",
+            "source": "HII, America-Class (LHA 6)",
+            "widths": [
+              1.3,
+              0.8
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "F-35B Lightning II",
+                  "5"
+                ],
+                "cue": "typical"
+              },
+              {
+                "cells": [
+                  "MV-22 Osprey",
+                  "12"
+                ],
+                "cue": "Ospreys"
+              },
+              {
+                "cells": [
+                  "CH-53E Super Sea Stallion",
+                  "4"
+                ],
+                "cue": "helicopters"
+              },
+              {
+                "cells": [
+                  "AH-1Z Viper",
+                  "4"
+                ],
+                "cue": "helicopters"
+              },
+              {
+                "cells": [
+                  "UH-1Y Venom",
+                  "2"
+                ],
+                "cue": "helicopters"
+              },
+              {
+                "cells": [
+                  "MH-60S (search and rescue)",
+                  "2"
+                ],
+                "cue": "types"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_02.mp4",
+          "label": "F-35B deck landing qualifications, USS Tripoli, Dec. 2024 · U.S. Marine Corps",
+          "narration": "A jet hovers over the deck, then settles onto its spot.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_02.mp4",
+            "url": "https://www.dvidshub.net/video/946904",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 5.1
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+          "label": "F-35B on USS Tripoli, June 2026 · U.S. Navy",
+          "narration": "USS America was the first of her class built without a well deck.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+            "url": "https://www.dvidshub.net/video/1011020",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.8
+        },
+        {
+          "type": "layers",
+          "narration": "Instead, she got a bigger hangar, more aviation maintenance space, more storage for parts, and more aviation fuel.",
+          "data": {
+            "title": "BUILT FOR AIRCRAFT",
+            "kicker": "USS AMERICA (LHA 6), PER HII",
+            "center": "LHA 6",
+            "on": "all",
+            "source": "HII, delivery release (April 10, 2014); HII, America-Class (LHA 6)",
+            "layers": [
+              {
+                "name": "HANGAR",
+                "range": "enlarged hangar deck"
+              },
+              {
+                "name": "UPKEEP",
+                "range": "more maintenance space"
+              },
+              {
+                "name": "FUEL",
+                "range": "more aviation fuel"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+          "label": "F-35B taxis on USS Tripoli, June 2026 · U.S. Navy",
+          "narration": "Crews taxi the jets across a deck of more than two acres.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+            "url": "https://www.dvidshub.net/video/1011011",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 5.9
+        },
+        {
+          "type": "layers",
+          "narration": "Constitution had no deck for aircraft, only masts and rigging.",
+          "data": {
+            "title": "NO FLIGHT DECK",
+            "kicker": "USS CONSTITUTION, 1797",
+            "center": "SAIL",
+            "on": "all",
+            "source": "NPS, National Register nomination: USS Constitution",
+            "layers": [
+              {
+                "name": "AIRCRAFT",
+                "range": "none"
+              },
+              {
+                "name": "TOPSIDE",
+                "range": "masts and rigging"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Then and now",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "In 2025, America came home to San Diego, ending six years based in Sasebo, Japan.",
+          "data": {
+            "title": "A NEW HOMEPORT",
+            "kicker": "USS AMERICA, SEPT. 2025",
+            "source": "DVIDS 984141 (2025)",
+            "nodes": [
+              {
+                "id": "s",
+                "kind": "base",
+                "label": "Sasebo, Japan",
+                "x": 18,
+                "y": 40,
+                "sub": "6 years forward-deployed",
+                "size": 90,
+                "pos": "down",
+                "cue": "Sasebo"
+              },
+              {
+                "id": "d",
+                "kind": "base",
+                "label": "San Diego",
+                "x": 82,
+                "y": 46,
+                "sub": "new homeport, Sept. 2025",
+                "size": 90,
+                "pos": "down",
+                "cue": "San Diego"
+              }
+            ],
+            "paths": [
+              {
+                "from": "s",
+                "to": "d",
+                "shape": "arc",
+                "label": "across the Pacific",
+                "cue": "home"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave30/pool_w30_c2/w30c2_09.mp4",
+          "label": "USS America enters San Diego, Sept. 25, 2025 · U.S. Navy",
+          "narration": "A tug leads her into port.",
+          "source": {
+            "id": "assets/wave30/pool_w30_c2/w30c2_09.mp4",
+            "url": "https://www.dvidshub.net/video/984141",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 2.65
+        },
+        {
+          "type": "table",
+          "narration": "Side by side: 204 feet against 844, sails against turbines, cannon against jets.",
+          "data": {
+            "title": "217 YEARS APART",
+            "kicker": "SIDE BY SIDE",
+            "columns": [
+              "",
+              "1797",
+              "2014"
+            ],
+            "reveal": "cue",
+            "source": "NPS, National Register nomination: USS Constitution; HII, America-Class (LHA 6); HII, delivery release (April 10, 2014)",
+            "widths": [
+              0.8,
+              1.0,
+              1.2
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Length",
+                  "204 ft",
+                  "844 ft"
+                ],
+                "cue": "204"
+              },
+              {
+                "cells": [
+                  "Power",
+                  "sails, 13+ knots",
+                  "turbines, 20+ knots"
+                ],
+                "cue": "turbines"
+              },
+              {
+                "cells": [
+                  "Fights with",
+                  "52 guns",
+                  "F-35Bs, Ospreys, helicopters"
+                ],
+                "cue": "jets"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "And Constitution is still in commission. Visitors can hear her cannon fire every day, at 8 a.m. and at sunset.",
+          "data": {
+            "title": "STILL IN COMMISSION",
+            "kicker": "USS CONSTITUTION, PER NPS",
+            "center": "1797",
+            "on": "all",
+            "source": "NPS, Boston National Historical Park",
+            "layers": [
+              {
+                "name": "8 A.M.",
+                "range": "cannon fires"
+              },
+              {
+                "name": "SUNSET",
+                "range": "cannon fires again"
+              },
+              {
+                "name": "HOME",
+                "range": "Charlestown Navy Yard"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Which would you serve on: the 1797 frigate, or the jet carrier? Comment SAILS or JETS.",
+          "data": {
+            "kicker": "USS CONSTITUTION VS AMERICA CLASS",
+            "big": "SAILS OR JETS?",
+            "label": "Comment your pick",
+            "source": "NPS, National Register nomination: USS Constitution; HII, America-Class (LHA 6)",
+            "rows": [
+              {
+                "value": "SAILS",
+                "label": "42,710 sq ft of canvas, 52 guns, undefeated"
+              },
+              {
+                "value": "JETS",
+                "label": "844 feet, 5 F-35Bs, 12 Ospreys"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+      "url": "https://www.dvidshub.net/video/1011011",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave33/pool_w33_c5/w33c5_10.mp4",
+      "url": "https://www.dvidshub.net/video/974635",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave33/pool_w33_c5/w33c5_12.mp4",
+      "url": "https://www.dvidshub.net/video/1012797",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave33/pool_w33_c5/w33c5_03.mp4",
+      "url": "https://www.dvidshub.net/video/974635",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+      "url": "https://www.dvidshub.net/video/365793",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+      "url": "https://www.dvidshub.net/video/959985",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+      "url": "https://www.dvidshub.net/video/1011020",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave30/pool_w30_c2/w30c2_06.mp4",
+      "url": "https://www.dvidshub.net/video/1003186",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave30/pool_w30_c2/w30c2_02.mp4",
+      "url": "https://www.dvidshub.net/video/946904",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "assets/wave30/pool_w30_c2/w30c2_09.mp4",
+      "url": "https://www.dvidshub.net/video/984141",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "NPS, National Register nomination: USS Constitution; HII, delivery release (April 10, 2014)",
+    "NPS, Boston National Historical Park; DVIDS 984141 (2025)",
+    "HII, America-Class (LHA 6)",
+    "NPS, National Register nomination: USS Constitution; HII, America-Class (LHA 6)",
+    "NPS, National Register nomination: USS Constitution; NPS, Boston National Historical Park",
+    "NPS, National Register nomination: USS Constitution",
+    "HII, delivery release (April 10, 2014)",
+    "HII, America-Class (LHA 6); NPS, National Register nomination: USS Constitution",
+    "DVIDS 1012803 (June 2026)",
+    "NPS, Boston National Historical Park",
+    "HII, delivery release (April 10, 2014); DVIDS 984141 (2025)",
+    "DVIDS 1008795 (2026); NPS, Boston National Historical Park",
+    "NPS, Boston National Historical Park; DVIDS 1008795 (2026)",
+    "HII, delivery release (April 10, 2014); HII, America-Class (LHA 6)",
+    "DVIDS 984141 (2025)",
+    "NPS, National Register nomination: USS Constitution; HII, America-Class (LHA 6); HII, delivery release (April 10, 2014)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "",
+    "line1": "1797 VS 2014",
+    "line2": "SAME NAVY?",
+    "badge": "",
+    "note": "Thiết kế 30/12: nền = khung w30c2_03 giây 1,0 (DVIDS 1011011, F-35B trên USS Tripoli LHA 7, cùng lớp America; bìa không ghi tên tàu), cắt cho máy bay lệch phải, chữ trên đảo chỉ huy tối. text_scale 1.3 vì 1.6 làm '2014' đè đuôi máy bay. Bìa: exports/custom_thumbnails/yt_us_mil_4/long_c09_sails_vs_jets_custom.jpg (md5 69b02b10).",
+    "bg_image": "assets/long_thumbs/long_c09_sails_vs_jets_bg.jpg",
+    "text_scale": 1.3
+  },
+  "sample": false,
+  "description": "Two commissioned U.S. Navy warships, 217 years apart: USS Constitution, launched in 1797, and the America class, which entered the fleet in 2014. How do they compare?\n\nKey facts\n- USS Constitution: built in Boston and launched on the third attempt on October 21, 1797; 204 feet overall, 2,200 tons, 42,710 square feet of sail, better than 13 knots; a crew of 450–500 men; storage for 48,000 gallons of fresh water and six months' provisions, including 8,000 gallons of rum; usual armament 32 24-pound long guns and 20 32-pound carronades; Paul Revere supplied copper bolts and spikes; by the 1970s an estimated 85–90% of her original material had been replaced (NPS National Register nomination). She is the oldest commissioned warship afloat in the world, and her cannon fires daily at 8 a.m. and sunset (NPS). Undefeated in battle, she destroyed or captured 33 enemy vessels and serves as America's Ship of State (DVIDS, 2026). In the War of 1812 she defeated four British frigates in three engagements (NPS).\n- America class: 844 feet long, 106 feet wide, more than 44,000 tons, 20 stories from keel to deckhouse, a flight deck of more than two acres; two main turbines give 70,000 shaft horsepower, plus an electric auxiliary propulsion system; about five years to build from 216 structural units and 170 erection lifts, with 1,000 miles of electrical cable; a typical air combat element lists 5 F-35Bs, 12 MV-22 Ospreys, 4 CH-53Es, 4 AH-1Zs, 2 UH-1Ys and 2 MH-60Ss; defenses include .50 caliber guns, Phalanx, Sea Sparrow, RAM and decoy launchers (HII). America (LHA 6) was delivered April 10, 2014, makes more than 20 knots, carries a crew of more than 1,000, and was built without a well deck, with a bigger hangar, more aviation maintenance space and more aviation fuel (HII). She can embark more than 1,600 Marines and moved her homeport to San Diego in September 2025 after six years in Sasebo, Japan (DVIDS, 2025).\n\nSails or jets? Comment SAILS or JETS.\n\n[[CHAPTERS]]\n\nLinks\n- NPS, Boston National Historical Park, USS Constitution: https://www.nps.gov/bost/learn/historyculture/ussconst.htm\n- NPS, National Register of Historic Places nomination, U.S.S. Constitution: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000789_text\n- HII, America-Class (LHA 6): https://www.hii.com/products/america-class\n- HII, Ingalls delivers America (LHA 6), April 10, 2014: https://www.hii.com/news/photo-release-ingalls-shipbuilding-delivers-amphibious-assault-ship-america-lha-6\n- DVIDS: https://www.dvidshub.net\n\nFootage: U.S. Navy, U.S. Marine Corps and U.S. Coast Guard via DVIDS; use does not imply DoD endorsement. Flight-deck scenes show USS Tripoli (LHA 7), America's sister ship. Diagrams are not to scale.\n\nSources & credits:\n- assets/wave30/pool_w30_c2/w30c2_03.mp4 | https://www.dvidshub.net/video/1011011\n- assets/wave33/pool_w33_c5/w33c5_10.mp4 | https://www.dvidshub.net/video/974635\n- assets/wave33/pool_w33_c5/w33c5_12.mp4 | https://www.dvidshub.net/video/1012797\n- assets/wave33/pool_w33_c5/w33c5_03.mp4 | https://www.dvidshub.net/video/974635\n- assets/wave30/pool_w30_c2/w30c2_01.mp4 | https://www.dvidshub.net/video/365793\n- assets/wave33/pool_w33_c5/w33c5_01.mp4 | https://www.dvidshub.net/video/959985\n- assets/wave30/pool_w30_c2/w30c2_10.mp4 | https://www.dvidshub.net/video/1011020\n- assets/wave30/pool_w30_c2/w30c2_06.mp4 | https://www.dvidshub.net/video/1003186\n- assets/wave30/pool_w30_c2/w30c2_02.mp4 | https://www.dvidshub.net/video/946904\n- assets/wave30/pool_w30_c2/w30c2_09.mp4 | https://www.dvidshub.net/video/984141\n- Data: HII, delivery release (April 10, 2014); DVIDS 984141 (2025); DVIDS 1012803 (June 2026); DVIDS 1008795 (2026)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
