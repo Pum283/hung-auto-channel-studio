@@ -1,0 +1,209 @@
+{
+  "id": "mil_c36_pool_c_ch53k_lifts_jets",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "U.S. MARINES • CH-53K",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave36/posters/mil_c36_pool_c_ch53k_lifts_jets_bg.jpg",
+    "kicker": "U.S. MARINES · CH-53K",
+    "line1": "IT CARRIES",
+    "line2": "A JET!",
+    "cta": "CREW OR DRONE?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "A Marine Helicopter Hauls a Retired Jet",
+  "niche": "military",
+  "description": "Nov. 18, 2026, Virginia: a Marine CH-53K King Stallion of Marine Heavy Helicopter Squadron 461 carried a retired Navy jet as an external load from Naval Support Facility Dahlgren to Marine Corps Air Facility Quantico, per DVIDS. DVIDS captions of the same mission name the jet as an A-6 Intruder and as an EA-6B Prowler.\nPer the Marine Corps (April 2022, when the CH-53K reached initial operational capability), it can carry up to 27,000 pounds out to 110 nautical miles at higher altitudes and in hotter climates, where the CH-53E would be limited to a 9,628-pound external load. Its engine produces 57% more horsepower with 63% fewer parts than its predecessor.\nA giant crewed helicopter, or cargo drones? Comment CREW or DRONE.\n\nSources: DVIDS video captions 1030932 and 1030347 (Nov. 18, 2026), 972217 (July 30, 2025) 1011710 (June 17, 2026) and 1016198 (July 21, 2026); DVIDS news 419188 (Marine Corps, April 2022).\nFootage: U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Dahlgren to Quantico, Va. (Nov. 2026); Key West, Fla. (July 2025); USS Arlington and USS Kearsarge (June 2026); Montana (July 2026).\nPhoto: CH-53E, Vieques, Puerto Rico, April 20, 1984, DoD photo via U.S. National Archives (NAID 6408899).\n\n#ch53k #kingstallion #usmc #helicopter #usmilitary #Shorts",
+  "hashtags": [
+    "#ch53k",
+    "#kingstallion",
+    "#usmc",
+    "#helicopter",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_05.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "VIRGINIA • NOV. 18, 2026",
+        "title": "A JET UNDER A HELICOPTER",
+        "sub": "HMH-461, per DVIDS",
+        "color": "#ffe600"
+      },
+      "narration": "A Marine helicopter hauls a retired Navy jet beneath it."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_02.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MEET THE",
+        "title": "CH-53K KING STALLION",
+        "sub": "U.S. Marine Corps heavy-lift helicopter",
+        "color": "#00e5ff"
+      },
+      "narration": "It's the CH-53K King Stallion."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_03.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE TRIP",
+        "title": "DAHLGREN → QUANTICO",
+        "sub": "Virginia, per DVIDS",
+        "color": "#ff3b30"
+      },
+      "narration": "The trip: Dahlgren to Quantico, Virginia."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_04.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "HOT AND HIGH",
+        "name": "27,000 lb",
+        "fx": "Max load, per the Marine Corps (2022)",
+        "color": "#00e676",
+        "stat_pct": 90
+      },
+      "narration": "In heat and high altitude, it can carry 27,000 pounds,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_01.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "CARRIED OUT TO",
+        "name": "110 nm",
+        "fx": "Nautical miles, per the Marine Corps (2022)",
+        "color": "#ffe600",
+        "stat_pct": 70
+      },
+      "narration": "out to 110 nautical miles."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_nara/nara_6408899.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "OLD CH-53E",
+        "name": "9,628 lb",
+        "fx": "Same conditions, per the Marine Corps (2022) • shown: CH-53E, 1984",
+        "color": "#ff3b30",
+        "stat_pct": 32
+      },
+      "narration": "The old CH-53E: 9,628 pounds.",
+      "ghi_chu": "QA 2 25/12: ảnh NARA 6408899 làm clip dọc @0.1, đã xem khung."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_07.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "HORSEPOWER",
+        "name": "+57%",
+        "fx": "vs. its predecessor, per the Marine Corps",
+        "color": "#00e5ff",
+        "stat_pct": 80
+      },
+      "narration": "Its engine: 57% more horsepower,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_08.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "ENGINE PARTS",
+        "name": "−63%",
+        "fx": "Fewer parts, per the Marine Corps",
+        "color": "#00e676",
+        "stat_pct": 40
+      },
+      "narration": "with 63% fewer parts."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ALSO LIFTS",
+        "title": "A JLTV TRUCK",
+        "sub": "Shown: Key West, Fla., July 2025",
+        "color": "#ffe600"
+      },
+      "narration": "It lifts trucks like this JLTV,"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_10.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AT SEA",
+        "title": "SHIP TO SHIP",
+        "sub": "USS Arlington to USS Kearsarge, June 2026, per DVIDS",
+        "color": "#00e5ff"
+      },
+      "narration": "and ferries Marines from one ship to another."
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_11.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "stamp",
+      "data": {
+        "text": "CREW OR DRONE?",
+        "color": "#ff3b30"
+      },
+      "narration": "A giant crewed helicopter, or cargo drones?"
+    },
+    {
+      "source_clip": "assets/wave36/pool_w36_c5/w36c5_12.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PICK A SIDE",
+        "title": "CREW OR DRONE?",
+        "sub": "Comment CREW or DRONE",
+        "color": "#00e676"
+      },
+      "narration": "Comment CREW or DRONE?"
+    }
+  ]
+}
