@@ -1,0 +1,1709 @@
+{
+  "id": "long_a01_sung_re_vs_sung_dat",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a01",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "Súng Rẻ Có Thắng Súng Đắt? Đắt Gấp 3–5 Lần, Nhanh Hơn 0,03 Giây",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "K416",
+    "AKM",
+    "ZeroDam"
+  ],
+  "description_intro": "Súng rẻ có thắng súng đắt trong Delta Force? So K416 với AKM khi gặp giáp vàng (độ bền 125, đạn vàng), TTK theo GameWith cập nhật 22/12/2026; giá chợ deltaforcetools.gg 29/12/2026 16:30. Mọi giá và chỉ số là chế độ Chiến Dịch (Operations), bản PC.\n\nCâu trả lời ngắn: giá súng không quyết định ai gục trước. Thứ quyết định là cấp đạn so với cấp giáp.\n- Giá chợ K416 gấp 3,2–4,8 lần AKM qua 12 điểm giá ngày 29/12/2026, mà gặp giáp vàng chỉ hạ địch nhanh hơn 0,03 giây (0,27 so với 0,30 giây, GameWith 22/12).\n- Đạn xanh dương (cấp 3) bắn giáp tím (cấp 4): cùng súng mà chậm hơn 42–67% (GameWith 22/12).\n- Một viên đạn cấp 5 đắt gấp 3,2–5,7 lần viên cấp 4; 100 viên M995 khoảng 460K (460.200), hơn cả bộ rẻ khoảng 225K (224.989).\n- Bộ rẻ (SG552, giáp Warrior và mũ D6 cấp 4, 100 viên M855A1) 224.989; bộ đắt (K416, giáp Heavy Assault và mũ H09 cấp 5, 100 viên M995) 1.452.951, gấp khoảng 6,5 lần. Chết trong map là mất hết đồ mang vào, trừ hộp an toàn (Garena).\n- Giáp cấp 6 Titan bền 150, hơn MK-2 cấp 4 (110) khoảng 36% (phép tính của kênh), đổi lại ngắm −12%, chạy −8%. Mũ cấp 6 H70 bền 55, bằng mũ cấp 4 D6 (wiki chính thức).\n\nBạn vào Zero Dam bằng bộ nào? Comment 1 (bộ rẻ) hoặc 2 (bộ đắt) nhé!\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[CHAPTERS]]\n\nNguồn số liệu\n- Giá chợ: deltaforcetools.gg/auction-house (súng, giáp, mũ, đạn), đọc 30/12/2026, điểm giá cuối 29/12/2026 16:30 giờ Việt Nam; biểu đồ giá 29/12/2026, 12 điểm 12:28–23:43 giờ trang. Giá chợ đổi theo giờ, xem lại trong game trước khi mua.\n- Chỉ số súng và TTK: GameWith, trang 475460 (SG552), 475887 (AKM), 475462 (K416), 475455 (M7), phần Chiến Dịch, cập nhật 22/12/2026. K416 sát thương 32 theo bản vá S12 chính thức (GameWith còn ghi 31).\n- Luật xuyên giáp, độ bền và phạt chạy/ngắm của giáp, mũ: wiki chính thức playdeltaforce.com/act/officialwiki (trang Gear), đọc 23/12/2026.\n- Luật chết mất đồ, 6 cấp màu, ví dụ KC-17: Garena, \"Operations Mode 101\" (20/02/2026).\n- Trailer: \"Delta Force | Operations Map Reveal Trailer - AZ3\", kênh Delta Force Game.\n\n[[SOURCES]]\nHình game © TiMi Studio Group / Team Jade.",
+  "chapters": [
+    {
+      "title": "Súng đắt có đáng tiền?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Cầm khẩu AKM giá mềm này vào trận, bạn có thua người cầm súng đắt?",
+          "data": {
+            "title": "AKM GẶP K416",
+            "kicker": "GIÁ CHỢ 29/12 16:30",
+            "center": "AI GỤC?",
+            "on": "all",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "AKM",
+                "range": "51.062, giá mềm"
+              },
+              {
+                "name": "K416",
+                "range": "191.064, đắt gấp 3–5"
+              },
+              {
+                "name": "CÂU HỎI",
+                "range": "ai gục trước?"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "K416 đắt gấp ba tới năm lần AKM, tùy giờ bạn mua trên chợ.",
+          "data": {
+            "title": "Giá súng trần trên chợ",
+            "metric": "Giá chợ",
+            "unit": "",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "items": [
+              {
+                "name": "AKM",
+                "value": 51062,
+                "label": "51.062"
+              },
+              {
+                "name": "K416",
+                "value": 191064,
+                "label": "191.064"
+              }
+            ]
+          },
+          "caption": {
+            "text": "GIÁ GẤP 3–5 LẦN AKM",
+            "sub": "giá chợ deltaforcetools, 12 điểm ngày 29/12: ×3,2 tới ×4,8",
+            "source": "deltaforcetools.gg, biểu đồ giá 29/12/2026, 12 điểm 12:28–23:43 giờ trang"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Vậy mà gặp giáp vàng, theo GameWith ngày hai mươi hai tháng mười hai, K416 chỉ nhanh hơn AKM không phẩy không ba giây.",
+          "data": {
+            "title": "TTK: giáp vàng 125 + đạn vàng",
+            "metric": "Thời gian hạ gục",
+            "unit": "giây",
+            "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "items": [
+              {
+                "name": "K416",
+                "value": 0.27,
+                "label": "0,27 s",
+                "note": "đắt gấp 3–5"
+              },
+              {
+                "name": "AKM",
+                "value": 0.3,
+                "label": "0,30 s",
+                "note": "chậm hơn 0,03 s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy tiền chênh mua được gì? Nói trước: thứ quyết định ai gục trước là cấp đạn so với cấp giáp, không phải giá súng.",
+          "data": {
+            "kicker": "TRẢ LỜI TRƯỚC",
+            "big": "ĐẠN > GIÁ",
+            "label": "cấp đạn so với cấp giáp quyết định ai gục trước",
+            "rows": [],
+            "source": "Garena, Operations Mode 101 (20/02/2026); Wiki chính thức playdeltaforce.com (23/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bộ rẻ và bộ đắt chênh bao nhiêu?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "So cho công bằng: ráp hai bộ đủ súng, giáp, mũ và một trăm viên đạn.",
+          "data": {
+            "title": "HAI BỘ ĐỒ",
+            "kicker": "SO CHO CÔNG BẰNG",
+            "center": "1 BỘ",
+            "on": "all",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "SÚNG",
+                "range": "SG552 · K416"
+              },
+              {
+                "name": "GIÁP",
+                "range": "cấp 4 · cấp 5"
+              },
+              {
+                "name": "MŨ",
+                "range": "cấp 4 · cấp 5"
+              },
+              {
+                "name": "ĐẠN",
+                "range": "100 viên cấp 4 · cấp 5"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bộ rẻ: SG552, giáp cấp bốn, mũ cấp bốn, đạn cấp bốn. Tổng khoảng hai trăm hai lăm nghìn.",
+          "data": {
+            "title": "BỘ RẺ (giá súng trần)",
+            "columns": [
+              "MÓN",
+              "TÊN",
+              "GIÁ"
+            ],
+            "rows": [
+              [
+                "Súng",
+                "SG552",
+                "21.844"
+              ],
+              [
+                "Giáp cấp 4",
+                "Warrior (Like New)",
+                "83.438"
+              ],
+              [
+                "Mũ cấp 4",
+                "D6 (Like New)",
+                "39.607"
+              ],
+              [
+                "100 viên cấp 4",
+                "5.56 M855A1",
+                "80.100"
+              ],
+              [
+                "TỔNG",
+                "",
+                "224.989"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bộ đắt: K416, giáp, mũ và đạn cấp năm. Tổng khoảng một triệu rưỡi, gấp sáu phẩy năm lần.",
+          "data": {
+            "title": "BỘ ĐẮT (giá súng trần)",
+            "columns": [
+              "MÓN",
+              "TÊN",
+              "GIÁ"
+            ],
+            "rows": [
+              [
+                "Súng",
+                "K416",
+                "191.064"
+              ],
+              [
+                "Giáp cấp 5",
+                "Heavy Assault (New)",
+                "421.306"
+              ],
+              [
+                "Mũ cấp 5",
+                "H09 (New)",
+                "380.381"
+              ],
+              [
+                "100 viên cấp 5",
+                "5.56 M995",
+                "460.200"
+              ],
+              [
+                "TỔNG",
+                "",
+                "1.452.951 (≈ ×6,5)"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Và trong Chiến Dịch, chết là mất.",
+          "data": {
+            "title": "CHẾT LÀ MẤT",
+            "kicker": "CHẾ ĐỘ CHIẾN DỊCH",
+            "center": "CHIẾN DỊCH",
+            "on": "all",
+            "source": "Garena, Operations Mode 101 (20/02/2026)",
+            "layers": [
+              {
+                "name": "VÀO MAP",
+                "range": "mang đồ của bạn"
+              },
+              {
+                "name": "GỤC",
+                "range": "mất đồ mang vào"
+              },
+              {
+                "name": "RÚT",
+                "range": "mang đồ về"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo hướng dẫn của Garena, chết trong map là mất hết đồ mang vào, trừ hộp an toàn.",
+          "data": {
+            "title": "CHẾT TRONG MAP",
+            "kicker": "THEO HƯỚNG DẪN CỦA GARENA",
+            "columns": [
+              "",
+              "KẾT QUẢ"
+            ],
+            "reveal": "cue",
+            "source": "Garena, Operations Mode 101 (20/02/2026)",
+            "widths": [
+              1.0,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Chết trong map",
+                  "mất hết đồ mang vào"
+                ],
+                "cue": "chết"
+              },
+              {
+                "cells": [
+                  "Hộp an toàn",
+                  "không mất"
+                ],
+                "cue": "hộp an toàn"
+              }
+            ]
+          },
+          "caption": {
+            "text": "CHẾT = MẤT HẾT ĐỒ",
+            "sub": "trừ đồ trong hộp an toàn • Garena, 20/02/2026",
+            "source": "Garena, Operations Mode 101 (20/02/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Nghĩa là chết một lần với bộ đắt bằng mất sáu, bảy bộ rẻ.",
+          "data": {
+            "kicker": "CHẾT 1 LẦN",
+            "big": "1 = 6–7",
+            "label": "1 bộ đắt bằng 6–7 bộ rẻ",
+            "rows": [],
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ai rút được thì mang đồ về. Ai gục thì làm lại từ đầu.",
+          "data": {
+            "title": "RÚT HAY GỤC",
+            "kicker": "CHIẾN DỊCH",
+            "columns": [
+              "",
+              "KẾT QUẢ"
+            ],
+            "reveal": "cue",
+            "source": "Garena, Operations Mode 101 (20/02/2026)",
+            "widths": [
+              1.0,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Rút được",
+                  "mang đồ về"
+                ],
+                "cue": "rút"
+              },
+              {
+                "cells": [
+                  "Gục",
+                  "làm lại từ đầu"
+                ],
+                "cue": "gục"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy chênh bao nhiêu? Khoảng sáu, bảy lần, và đó là số đồ bạn đem ra cược mỗi trận.",
+          "data": {
+            "kicker": "TRẢ LỜI",
+            "big": "×6–7",
+            "label": "chết 1 lần với bộ đắt = mất 6–7 bộ rẻ",
+            "rows": [],
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng đắt có bắn đau hơn không?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Súng đắt có bắn đau hơn không? Nhìn khẩu AKM này trước.",
+          "data": {
+            "title": "AKM",
+            "kicker": "GAMEWITH, CHIẾN DỊCH",
+            "center": "AKM",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "GIÁ",
+                "range": "51.062, rẻ thứ hai"
+              },
+              {
+                "name": "SÁT THƯƠNG",
+                "range": "40, cao nhất 4 khẩu"
+              },
+              {
+                "name": "GIÁP",
+                "range": "sát thương giáp 42"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo GameWith, AKM có sát thương và sát thương giáp cao nhất trong bốn khẩu, dù rẻ thứ hai.",
+          "data": {
+            "title": "4 KHẨU, CHIẾN DỊCH",
+            "columns": [
+              "SÚNG",
+              "GIÁ CHỢ",
+              "SÁT THƯƠNG",
+              "SÁT THƯƠNG GIÁP"
+            ],
+            "rows": [
+              [
+                "SG552",
+                "21.844",
+                "25",
+                "34"
+              ],
+              {
+                "cells": [
+                  "AKM",
+                  "51.062",
+                  "40",
+                  "42"
+                ],
+                "cue": "AKM"
+              },
+              [
+                "K416",
+                "191.064",
+                "32*",
+                "35"
+              ],
+              [
+                "M7",
+                "304.569",
+                "38",
+                "40"
+              ]
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; *K416 32 theo bản vá S12 chính thức; Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Giá đi lên, sát thương không theo: khẩu đắt gấp ba tới năm lần AKM mà mỗi viên chỉ ba mươi hai.",
+          "data": {
+            "title": "Giá tăng, sát thương không tăng",
+            "metric": "Sát thương mỗi viên",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; K416 32 theo bản vá S12 chính thức; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "items": [
+              {
+                "name": "SG552",
+                "value": 25,
+                "label": "25",
+                "note": "37K"
+              },
+              {
+                "name": "AKM",
+                "value": 40,
+                "label": "40",
+                "note": "54K • cao nhất"
+              },
+              {
+                "name": "K416",
+                "value": 32,
+                "label": "32",
+                "note": "265K"
+              },
+              {
+                "name": "M7",
+                "value": 38,
+                "label": "38",
+                "note": "299K • đắt nhất"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "K416 bù lại bằng tốc bắn: tám trăm tám mươi phát mỗi phút.",
+          "data": {
+            "title": "4 KHẨU, CHIẾN DỊCH (tiếp)",
+            "columns": [
+              "SÚNG",
+              "PHÁT/PHÚT",
+              "BĂNG",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              [
+                "SG552",
+                "906",
+                "20",
+                "35 m"
+              ],
+              [
+                "AKM",
+                "600",
+                "30",
+                "40 m"
+              ],
+              {
+                "cells": [
+                  "K416",
+                  "880",
+                  "30",
+                  "27 m"
+                ],
+                "cue": "K416"
+              },
+              [
+                "M7",
+                "649",
+                "20",
+                "50 m"
+              ]
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhưng tầm tối ưu của K416 lại ngắn nhất: hai mươi bảy mét.",
+          "data": {
+            "title": "K416",
+            "kicker": "GAMEWITH, CHIẾN DỊCH",
+            "center": "K416",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "GIÁ",
+                "range": "191.064"
+              },
+              {
+                "name": "TỐC BẮN",
+                "range": "880 phát/phút"
+              },
+              {
+                "name": "TẦM TỐI ƯU",
+                "range": "27 m, ngắn nhất"
+              }
+            ]
+          },
+          "caption": {
+            "text": "TẦM TỐI ƯU 27 M",
+            "sub": "ngắn nhất trong 4 khẩu • GameWith 22/12",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "cue": "hai"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Còn M7, khẩu đắt nhất ở đây, lại bắn xa nhất: năm mươi mét.",
+          "data": {
+            "title": "M7",
+            "kicker": "GAMEWITH, CHIẾN DỊCH",
+            "center": "M7",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "GIÁ",
+                "range": "304.569, đắt nhất"
+              },
+              {
+                "name": "SÁT THƯƠNG",
+                "range": "38"
+              },
+              {
+                "name": "TẦM TỐI ƯU",
+                "range": "50 m, xa nhất"
+              }
+            ]
+          },
+          "caption": {
+            "text": "TẦM TỐI ƯU 50 M",
+            "sub": "xa nhất trong 4 khẩu • GameWith 22/12",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "cue": "năm"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Xếp theo tầm: K416 hai mươi bảy mét, SG552 ba lăm, AKM bốn mươi, M7 năm mươi.",
+          "data": {
+            "title": "Đắt nhất chưa chắc bắn xa nhất",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "items": [
+              {
+                "name": "K416",
+                "value": 27,
+                "label": "27 m",
+                "note": "giá ×3–5 AKM"
+              },
+              {
+                "name": "SG552",
+                "value": 35,
+                "label": "35 m",
+                "note": "rẻ nhất"
+              },
+              {
+                "name": "AKM",
+                "value": 40,
+                "label": "40 m",
+                "note": ""
+              },
+              {
+                "name": "M7",
+                "value": 50,
+                "label": "50 m",
+                "note": "đắt nhất"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trong trận thật, đứng đúng tầm của súng mình quan trọng hơn giá.",
+          "data": {
+            "title": "ĐỨNG ĐÚNG TẦM",
+            "kicker": "TẦM TỐI ƯU, GAMEWITH",
+            "center": "TẦM",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "layers": [
+              {
+                "name": "GẦN",
+                "range": "K416: 27 m"
+              },
+              {
+                "name": "VỪA",
+                "range": "SG552: 35 m · AKM: 40 m"
+              },
+              {
+                "name": "XA",
+                "range": "M7: 50 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy súng đắt có bắn đau hơn? Không. Giá không đi theo sát thương.",
+          "data": {
+            "kicker": "TRẢ LỜI",
+            "big": "KHÔNG",
+            "label": "giá không đi theo sát thương",
+            "rows": [
+              {
+                "value": "40",
+                "label": "AKM, rẻ thứ hai"
+              },
+              {
+                "value": "32",
+                "label": "K416, đắt gấp 3–5"
+              }
+            ],
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Thứ gì quyết định ai gục trước?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Vậy thứ gì quyết định ai gục trước? Câu trả lời nằm ở đạn và giáp.",
+          "data": {
+            "title": "AI GỤC TRƯỚC?",
+            "kicker": "ĐẠN VÀ GIÁP",
+            "center": "AI GỤC?",
+            "on": "all",
+            "source": "Garena, Operations Mode 101 (20/02/2026); Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "ĐẠN",
+                "range": "cấp đạn bạn dùng"
+              },
+              {
+                "name": "GIÁP",
+                "range": "cấp giáp địch mặc"
+              },
+              {
+                "name": "GIÁ SÚNG",
+                "range": "không quyết định"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo Garena, đồ có sáu cấp theo màu, từ xám tới đỏ. Giáp và đạn cùng màu thì cùng cấp.",
+          "data": {
+            "title": "6 CẤP ĐỒ",
+            "columns": [
+              "CẤP",
+              "MÀU"
+            ],
+            "rows": [
+              [
+                "1",
+                "Xám"
+              ],
+              [
+                "2",
+                "Xanh lá"
+              ],
+              [
+                "3",
+                "Xanh dương"
+              ],
+              [
+                "4",
+                "Tím"
+              ],
+              [
+                "5",
+                "Vàng"
+              ],
+              [
+                "6",
+                "Đỏ"
+              ]
+            ],
+            "reveal": "all",
+            "source": "Garena, Operations Mode 101 (20/02/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Giáp chặn đạn thấp cấp hơn nó, chặn một phần đạn cùng cấp, và không chặn được đạn cao hơn.",
+          "data": {
+            "title": "GIÁP CẤP 5 (VÀNG) GẶP ĐẠN…",
+            "columns": [
+              "ĐẠN",
+              "KẾT QUẢ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Cấp 1–4",
+                  "Bị chặn"
+                ],
+                "cue": "thấp"
+              },
+              {
+                "cells": [
+                  "Cấp 5",
+                  "Chặn một phần"
+                ],
+                "cue": "cùng"
+              },
+              {
+                "cells": [
+                  "Cấp 6",
+                  "Không chặn được"
+                ],
+                "cue": "cao"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026), trang Heavy Assault Vest"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đó là nguyên văn trên wiki chính thức, ở trang giáp Heavy Assault cấp năm.",
+          "data": {
+            "title": "NGUỒN CỦA LUẬT",
+            "kicker": "WIKI CHÍNH THỨC",
+            "center": "WIKI",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "TRANG",
+                "range": "giáp Heavy Assault"
+              },
+              {
+                "name": "CẤP",
+                "range": "5 (vàng)"
+              },
+              {
+                "name": "ĐỘ BỀN",
+                "range": "125"
+              }
+            ]
+          },
+          "caption": {
+            "text": "CHẶN ĐẠN DƯỚI CẤP 5",
+            "sub": "\"Blocks ammo below penetration Lv.5\"",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Ví dụ trong chính hướng dẫn của Garena: KC-17 bắn đạn cấp một, gặp giáp cấp một, mỗi viên trừ mười bảy máu.",
+          "data": {
+            "kicker": "KC-17 + ĐẠN CẤP 1 • GIÁP CẤP 1",
+            "big": "−17 MÁU",
+            "label": "mỗi viên: giáp giảm 50% của 34 sát thương",
+            "rows": [],
+            "source": "Garena, Operations Mode 101 (20/02/2026), mục 3.2"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Gặp giáp cấp hai, máu đứng yên cho tới khi giáp vỡ.",
+          "data": {
+            "kicker": "KC-17 + ĐẠN CẤP 1 • GIÁP CẤP 2",
+            "big": "0 MÁU",
+            "label": "đạn thấp hơn cấp giáp: không trừ máu tới khi giáp vỡ",
+            "rows": [],
+            "source": "Garena, Operations Mode 101 (20/02/2026), mục 3.2"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ngược lại, theo Garena, đạn cấp cao đánh mạnh hơn vào cả máu lẫn giáp.",
+          "data": {
+            "title": "ĐẠN CẤP CAO",
+            "kicker": "THEO GARENA",
+            "columns": [
+              "",
+              "ĐẠN CẤP CAO"
+            ],
+            "reveal": "cue",
+            "source": "Garena, Operations Mode 101 (20/02/2026)",
+            "widths": [
+              1.0,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Máu",
+                  "trừ mạnh hơn"
+                ],
+                "cue": "đạn"
+              },
+              {
+                "cells": [
+                  "Giáp",
+                  "trừ mạnh hơn"
+                ],
+                "cue": "giáp"
+              }
+            ]
+          },
+          "caption": {
+            "text": "ĐẠN CẤP CAO MẠNH HƠN",
+            "sub": "vào cả máu lẫn giáp • Garena, Operations Mode 101",
+            "source": "Garena, Operations Mode 101 (20/02/2026)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nên trước khi so súng, hãy so đạn của bạn với giáp của địch.",
+          "data": {
+            "title": "SO ĐẠN VỚI GIÁP",
+            "kicker": "ĐẠN BẠN · GIÁP ĐỊCH",
+            "center": "SO",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "ĐẠN < GIÁP",
+                "range": "bị chặn"
+              },
+              {
+                "name": "ĐẠN = GIÁP",
+                "range": "chặn một phần"
+              },
+              {
+                "name": "ĐẠN > GIÁP",
+                "range": "không chặn được"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy thứ quyết định là cấp đạn so với cấp giáp, không phải giá súng.",
+          "data": {
+            "kicker": "TRẢ LỜI",
+            "big": "ĐẠN vs GIÁP",
+            "label": "cấp đạn so với cấp giáp, không phải giá súng",
+            "rows": [],
+            "source": "Garena, Operations Mode 101 (20/02/2026); Wiki chính thức playdeltaforce.com (23/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Đổi đạn hay đổi súng?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Muốn hạ địch nhanh hơn: nên đổi đạn, hay đổi súng?",
+          "data": {
+            "title": "ĐỔI GÌ?",
+            "kicker": "MUỐN HẠ NHANH HƠN",
+            "center": "?",
+            "on": "all",
+            "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "layers": [
+              {
+                "name": "ĐỔI SÚNG",
+                "range": "giữ đạn, đổi khẩu"
+              },
+              {
+                "name": "ĐỔI ĐẠN",
+                "range": "giữ súng, thay đạn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng đạn vàng, gặp giáp vàng, bốn khẩu chỉ cách nhau từ không phẩy hai bảy tới không phẩy ba bảy giây.",
+          "data": {
+            "title": "Đổi súng: đạn vàng → giáp vàng 125",
+            "metric": "TTK",
+            "unit": "giây",
+            "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "items": [
+              {
+                "name": "K416",
+                "value": 0.27,
+                "label": "0,27 s",
+                "note": ""
+              },
+              {
+                "name": "AKM",
+                "value": 0.3,
+                "label": "0,30 s",
+                "note": ""
+              },
+              {
+                "name": "SG552",
+                "value": 0.33,
+                "label": "0,33 s",
+                "note": ""
+              },
+              {
+                "name": "M7",
+                "value": 0.37,
+                "label": "0,37 s",
+                "note": "0,28 s với nòng SL"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn bắn đạn xanh dương vào giáp tím, cùng khẩu đó chậm hơn bốn mươi hai tới sáu mươi bảy phần trăm.",
+          "data": {
+            "title": "Đổi đạn: cùng súng, đạn thấp hơn giáp",
+            "columns": [
+              "SÚNG",
+              "ĐẠN VÀNG → GIÁP VÀNG",
+              "ĐẠN XANH → GIÁP TÍM",
+              "CHẬM HƠN"
+            ],
+            "rows": [
+              [
+                "SG552",
+                "0,33 s",
+                "0,47 s",
+                "+42%"
+              ],
+              [
+                "AKM",
+                "0,30 s",
+                "0,50 s",
+                "+67%"
+              ],
+              [
+                "K416",
+                "0,27 s",
+                "0,42 s",
+                "+56%"
+              ]
+            ],
+            "reveal": "step",
+            "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Lạ ở chỗ giáp tím yếu hơn giáp vàng. Nhưng đạn xanh thấp hơn cấp giáp tím, nên hạ lâu hơn.",
+          "data": {
+            "kicker": "GIÁP YẾU HƠN MÀ LÂU GỤC HƠN",
+            "big": "+42–67%",
+            "label": "đạn cấp 3 vào giáp cấp 4: dưới cấp, không xuyên",
+            "rows": [
+              {
+                "value": "110",
+                "label": "độ bền giáp tím MK-2"
+              },
+              {
+                "value": "125",
+                "label": "độ bền giáp vàng"
+              }
+            ],
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026); TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đổi súng chỉ xê dịch vài phần trăm giây. Đổi đạn thì khác hẳn.",
+          "data": {
+            "title": "ĐỔI SÚNG HAY ĐỔI ĐẠN",
+            "kicker": "TTK, GAMEWITH",
+            "columns": [
+              "",
+              "CHÊNH LỆCH"
+            ],
+            "reveal": "cue",
+            "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "widths": [
+              1.0,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đổi súng",
+                  "0,27–0,37 s"
+                ],
+                "cue": "đổi súng"
+              },
+              {
+                "cells": [
+                  "Đổi đạn",
+                  "chậm hơn 42–67%"
+                ],
+                "cue": "đổi đạn"
+              }
+            ]
+          },
+          "caption": {
+            "text": "ĐỔI SÚNG: 0,27–0,37 S",
+            "sub": "đổi đạn thấp hơn giáp: chậm hơn 42–67% • GameWith",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhưng đạn tốt mới là chỗ ngốn tiền nhất.",
+          "data": {
+            "title": "ĐẠN NGỐN TIỀN",
+            "kicker": "5.56, GIÁ CHỢ",
+            "center": "ĐẠN",
+            "on": "all",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "1 VIÊN",
+                "range": "M855A1 801 · M995 4.602"
+              },
+              {
+                "name": "100 VIÊN",
+                "range": "M995: 460.200"
+              },
+              {
+                "name": "CẢ BỘ RẺ",
+                "range": "224.989"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Một viên cấp năm đắt gấp từ ba phẩy hai tới năm phẩy bảy lần viên cấp bốn, tùy cỡ đạn.",
+          "data": {
+            "title": "GIÁ MỘT VIÊN ĐẠN",
+            "columns": [
+              "CỠ ĐẠN",
+              "CẤP 4",
+              "CẤP 5",
+              "GẤP"
+            ],
+            "rows": [
+              [
+                "5.56x45",
+                "M855A1 801",
+                "M995 4.602",
+                "×5,7"
+              ],
+              [
+                "7.62x39",
+                "BP 1.051",
+                "AP 5.496",
+                "×5,2"
+              ],
+              [
+                "6.8x51",
+                "FMJ 1.709",
+                "Hybrid 5.549",
+                "×3,2"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Một trăm viên M995 đã khoảng bốn trăm sáu mươi nghìn, đắt hơn cả bộ rẻ.",
+          "data": {
+            "title": "Đạn tốt ngốn tiền nhất",
+            "metric": "Giá",
+            "unit": "đồng",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "items": [
+              {
+                "name": "100 viên M995",
+                "value": 460200,
+                "label": "460.200",
+                "note": "cấp 5"
+              },
+              {
+                "name": "Cả bộ rẻ",
+                "value": 224989,
+                "label": "224.989",
+                "note": "súng + giáp + mũ + đạn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đạn tốt giúp hạ nhanh, nhưng mỗi băng là một khoản tiền.",
+          "data": {
+            "title": "MỖI BĂNG K416",
+            "kicker": "TÍNH TỪ GIÁ 1 VIÊN",
+            "center": "1 BĂNG",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "BĂNG K416",
+                "range": "30 viên"
+              },
+              {
+                "name": "VIÊN M995",
+                "range": "4.602"
+              },
+              {
+                "name": "1 BĂNG",
+                "range": "≈ 138.060"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy đổi đạn hay đổi súng? Đổi đạn. Nhưng đạn mới là chỗ ngốn tiền.",
+          "data": {
+            "kicker": "TRẢ LỜI",
+            "big": "ĐỔI ĐẠN",
+            "label": "nhưng đạn là chỗ ngốn tiền nhất",
+            "rows": [],
+            "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Giáp cấp 6 mua được gì?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Còn giáp cấp sáu, loại cao cấp nhất, mua được gì?",
+          "data": {
+            "title": "CẤP 6",
+            "kicker": "CAO NHẤT, MÀU ĐỎ",
+            "center": "CẤP 6",
+            "on": "all",
+            "source": "Garena, Operations Mode 101 (20/02/2026); Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "MÀU",
+                "range": "đỏ, cấp cao nhất"
+              },
+              {
+                "name": "TITAN",
+                "range": "giáp, độ bền 150"
+              },
+              {
+                "name": "H70",
+                "range": "mũ, độ bền 55"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo wiki chính thức, giáp cấp bốn bền tám mươi tới một trăm mười, giáp vàng một trăm hai lăm.",
+          "data": {
+            "title": "GIÁP: ĐỘ BỀN VÀ ĐỘ NẶNG",
+            "columns": [
+              "GIÁP",
+              "CẤP",
+              "ĐỘ BỀN",
+              "NGẮM / CHẠY"
+            ],
+            "rows": [
+              [
+                "Warrior",
+                "4",
+                "80",
+                "−5% / −5%"
+              ],
+              [
+                "MK-2 Tactical",
+                "4",
+                "110",
+                "−5% / −5%"
+              ],
+              [
+                "Heavy Assault",
+                "5",
+                "125",
+                "−10% / −5%"
+              ],
+              [
+                "HA-2 Ballistic",
+                "6",
+                "115",
+                "−1% / −3%"
+              ],
+              [
+                "Titan",
+                "6",
+                "150",
+                "−12% / −8%"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Giáp cấp sáu Titan bền nhất: một trăm năm mươi, hơn giáp cấp bốn tốt nhất ba mươi sáu phần trăm.",
+          "data": {
+            "title": "GIÁP: ĐỘ BỀN VÀ ĐỘ NẶNG",
+            "columns": [
+              "GIÁP",
+              "CẤP",
+              "ĐỘ BỀN",
+              "NGẮM / CHẠY"
+            ],
+            "rows": [
+              [
+                "Warrior",
+                "4",
+                "80",
+                "−5% / −5%"
+              ],
+              [
+                "MK-2 Tactical",
+                "4",
+                "110",
+                "−5% / −5%"
+              ],
+              [
+                "Heavy Assault",
+                "5",
+                "125",
+                "−10% / −5%"
+              ],
+              [
+                "HA-2 Ballistic",
+                "6",
+                "115",
+                "−1% / −3%"
+              ],
+              [
+                "Titan",
+                "6",
+                "150",
+                "−12% / −8%"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026); +36% là phép tính của kênh",
+            "upto": 5
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đổi lại, Titan làm bạn ngắm chậm hơn mười hai phần trăm, chạy chậm hơn tám phần trăm.",
+          "data": {
+            "title": "TITAN: CÁI GIÁ",
+            "kicker": "WIKI CHÍNH THỨC",
+            "columns": [
+              "",
+              "TITAN (CẤP 6)"
+            ],
+            "reveal": "cue",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "widths": [
+              1.0,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Ngắm",
+                  "chậm hơn 12%"
+                ],
+                "cue": "ngắm"
+              },
+              {
+                "cells": [
+                  "Chạy",
+                  "chậm hơn 8%"
+                ],
+                "cue": "chạy"
+              }
+            ]
+          },
+          "caption": {
+            "text": "−12% NGẮM • −8% CHẠY",
+            "sub": "Titan Vest, cấp 6 • wiki chính thức",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Mũ còn lạ hơn: mũ cấp sáu H70 bền đúng bằng mũ cấp bốn D6, năm mươi lăm.",
+          "data": {
+            "title": "Độ bền mũ",
+            "metric": "Độ bền",
+            "unit": "",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "items": [
+              {
+                "name": "D6 (cấp 4)",
+                "value": 55,
+                "label": "55",
+                "note": ""
+              },
+              {
+                "name": "H09 (cấp 5)",
+                "value": 45,
+                "label": "45",
+                "note": ""
+              },
+              {
+                "name": "H70 (cấp 6)",
+                "value": 55,
+                "label": "55",
+                "note": "bằng mũ cấp 4"
+              },
+              {
+                "name": "GT5 (cấp 6)",
+                "value": 60,
+                "label": "60",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cấp sáu mua quyền chặn đạn thấp hơn nó, chứ không mua gấp đôi độ bền.",
+          "data": {
+            "title": "CẤP 6 MUA GÌ",
+            "kicker": "WIKI CHÍNH THỨC",
+            "center": "CẤP 6",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "CHẶN ĐẠN",
+                "range": "cấp 1–5"
+              },
+              {
+                "name": "ĐỘ BỀN",
+                "range": "Titan 150, hơn 110: +36%"
+              },
+              {
+                "name": "MŨ H70",
+                "range": "55, bằng D6 cấp 4"
+              }
+            ]
+          },
+          "caption": {
+            "text": "+36% ĐỘ BỀN",
+            "sub": "Titan 150 vs MK-2 110 • wiki chính thức",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mà mặc nặng thì chạy chậm, ngắm chậm.",
+          "data": {
+            "title": "MẶC NẶNG",
+            "kicker": "NGẮM / CHẠY, WIKI",
+            "center": "NẶNG",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "CẤP 4",
+                "range": "Warrior: −5% / −5%"
+              },
+              {
+                "name": "CẤP 5",
+                "range": "Heavy Assault: −10% / −5%"
+              },
+              {
+                "name": "CẤP 6",
+                "range": "Titan: −12% / −8%"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Vậy giáp cấp sáu mua được gì? Quyền chặn đạn thấp hơn, đổi lại chậm hơn.",
+          "data": {
+            "kicker": "TRẢ LỜI",
+            "big": "CHẶN ĐẠN",
+            "label": "chặn đạn thấp hơn cấp 6, đổi lại chạy và ngắm chậm hơn",
+            "rows": [],
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vậy súng rẻ thắng súng đắt khi nào?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Vậy súng rẻ thắng súng đắt khi nào? Khi ba điều cùng đúng.",
+          "data": {
+            "title": "BA ĐIỀU",
+            "kicker": "SÚNG RẺ THẮNG KHI",
+            "center": "3",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026); GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "1",
+                "range": "đạn ≥ cấp giáp địch"
+              },
+              {
+                "name": "2",
+                "range": "đúng tầm tối ưu"
+              },
+              {
+                "name": "3",
+                "range": "đủ bộ dự phòng"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Một: đạn của bạn ít nhất bằng cấp giáp địch. Hai: đánh trong tầm tối ưu của súng mình.",
+          "data": {
+            "title": "SÚNG RẺ THẮNG KHI…",
+            "columns": [
+              "#",
+              "SÚNG RẺ THẮNG KHI"
+            ],
+            "rows": [
+              [
+                "1",
+                "Đạn của bạn ≥ cấp giáp địch"
+              ],
+              [
+                "2",
+                "Địch trong tầm tối ưu của súng bạn"
+              ],
+              [
+                "3",
+                "Còn đủ bộ dự phòng (1 bộ đắt = 6–7 bộ rẻ)"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026); GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ba: còn đủ bộ dự phòng để thua vài trận mà không cháy túi.",
+          "data": {
+            "title": "SÚNG RẺ THẮNG KHI…",
+            "columns": [
+              "#",
+              "SÚNG RẺ THẮNG KHI"
+            ],
+            "rows": [
+              [
+                "1",
+                "Đạn của bạn ≥ cấp giáp địch"
+              ],
+              [
+                "2",
+                "Địch trong tầm tối ưu của súng bạn"
+              ],
+              [
+                "3",
+                "Còn đủ bộ dự phòng (1 bộ đắt = 6–7 bộ rẻ)"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026); GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "upto": 3
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Súng đắt chỉ thật sự đáng khi địch dùng đạn thấp hơn cấp giáp của bạn.",
+          "data": {
+            "title": "KHI NÀO ĐỒ ĐẮT ĐÁNG?",
+            "kicker": "WIKI CHÍNH THỨC",
+            "center": "ĐÁNG",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026)",
+            "layers": [
+              {
+                "name": "ĐẠN ĐỊCH",
+                "range": "thấp hơn giáp bạn"
+              },
+              {
+                "name": "GIÁP BẠN",
+                "range": "chặn được"
+              },
+              {
+                "name": "LÚC ĐÓ",
+                "range": "đồ đắt đáng tiền"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tóm lại: gấp ba tới năm lần tiền, chỉ nhanh hơn không phẩy không ba giây. Đạn thấp hơn giáp thì chậm hơn tới sáu mươi bảy phần trăm.",
+          "data": {
+            "title": "TÓM LẠI 4 CON SỐ",
+            "columns": [
+              "CON SỐ",
+              "Ý NGHĨA"
+            ],
+            "rows": [
+              [
+                "×3–5 giá",
+                "K416 vs AKM, giáp vàng: chỉ nhanh hơn 0,03 s"
+              ],
+              [
+                "+42–67%",
+                "đạn thấp hơn cấp giáp: hạ lâu hơn"
+              ],
+              [
+                "×3,2–5,7",
+                "giá 1 viên đạn cấp 5 so với cấp 4"
+              ],
+              [
+                "1 = 6–7",
+                "1 bộ đắt bằng 6–7 bộ rẻ"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30; TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đạn cấp năm đắt gấp tới gần sáu lần. Và một bộ đắt bằng sáu, bảy bộ rẻ.",
+          "data": {
+            "title": "TÓM LẠI 4 CON SỐ",
+            "columns": [
+              "CON SỐ",
+              "Ý NGHĨA"
+            ],
+            "rows": [
+              [
+                "×3–5 giá",
+                "K416 vs AKM, giáp vàng: chỉ nhanh hơn 0,03 s"
+              ],
+              [
+                "+42–67%",
+                "đạn thấp hơn cấp giáp: hạ lâu hơn"
+              ],
+              [
+                "×3,2–5,7",
+                "giá 1 viên đạn cấp 5 so với cấp 4"
+              ],
+              [
+                "1 = 6–7",
+                "1 bộ đắt bằng 6–7 bộ rẻ"
+              ]
+            ],
+            "reveal": "step",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30; TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "upto": 4
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vậy kết luận: súng rẻ thắng khi đạn đủ cấp và bạn còn nhiều bộ dự phòng.",
+          "data": {
+            "title": "KẾT LUẬN",
+            "kicker": "SÚNG RẺ THẮNG KHI",
+            "center": "RẺ",
+            "on": "all",
+            "source": "Wiki chính thức playdeltaforce.com (23/12/2026); Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "ĐẠN",
+                "range": "đủ cấp"
+              },
+              {
+                "name": "DỰ PHÒNG",
+                "range": "nhiều bộ"
+              },
+              {
+                "name": "SÚNG RẺ",
+                "range": "thắng"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Giá chợ đổi theo giờ, nên trước khi mua, hãy xem lại giá trong game.",
+          "data": {
+            "title": "XEM LẠI GIÁ",
+            "kicker": "GIÁ CHỢ ĐỔI THEO GIỜ",
+            "center": "GIÁ",
+            "on": "all",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+            "layers": [
+              {
+                "name": "ĐIỂM GIÁ",
+                "range": "29/12/2026 16:30"
+              },
+              {
+                "name": "NGUỒN",
+                "range": "deltaforcetools.gg"
+              },
+              {
+                "name": "MUA",
+                "range": "xem lại giá trong game"
+              }
+            ]
+          },
+          "caption": {
+            "text": "GIÁ ĐỔI THEO GIỜ",
+            "sub": "giá dft 29/12 • TTK GameWith 22/12 • wiki • Garena",
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30; GameWith (Chiến Dịch), cập nhật 22/12/2026; Wiki chính thức playdeltaforce.com (23/12/2026); Garena, Operations Mode 101 (20/02/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Còn bạn, vào Zero Dam bằng bộ nào? Comment một là bộ rẻ, hai là bộ đắt.",
+          "data": {
+            "kicker": "BẠN CHỌN BỘ NÀO?",
+            "big": "1 hay 2?",
+            "label": "comment 1 (bộ rẻ) hoặc 2 (bộ đắt)",
+            "rows": [
+              {
+                "value": "1",
+                "label": "bộ rẻ ~225K"
+              },
+              {
+                "value": "2",
+                "label": "bộ đắt ~1,5 triệu"
+              }
+            ],
+            "source": "Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+    "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+    "Garena, Operations Mode 101 (20/02/2026); Wiki chính thức playdeltaforce.com (23/12/2026)",
+    "Garena, Operations Mode 101 (20/02/2026)",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; *K416 32 theo bản vá S12 chính thức; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; K416 32 theo bản vá S12 chính thức; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+    "Wiki chính thức playdeltaforce.com (23/12/2026), trang Heavy Assault Vest",
+    "Wiki chính thức playdeltaforce.com (23/12/2026)",
+    "Garena, Operations Mode 101 (20/02/2026), mục 3.2",
+    "Wiki chính thức playdeltaforce.com (23/12/2026); TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+    "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+    "Wiki chính thức playdeltaforce.com (23/12/2026); +36% là phép tính của kênh",
+    "Wiki chính thức playdeltaforce.com (23/12/2026); GameWith (Chiến Dịch), cập nhật 22/12/2026; Giá chợ deltaforcetools.gg, 29/12/2026 16:30",
+    "Wiki chính thức playdeltaforce.com (23/12/2026); GameWith (Chiến Dịch), cập nhật 22/12/2026",
+    "Giá chợ deltaforcetools.gg, 29/12/2026 16:30; TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
+    "Wiki chính thức playdeltaforce.com (23/12/2026); Giá chợ deltaforcetools.gg, 29/12/2026 16:30"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_a01/k416_official.png",
+    "kicker": "K416 vs AKM",
+    "line1": "ĐẮT GẤP 3–5 LẦN",
+    "line2": "NHANH HƠN 0,03 GIÂY?",
+    "badge": "",
+    "note": "THIẾU: ảnh K416 chính chủ (Săn nguồn tải). Ý: đồng hồ bấm giờ '0,03s' bên trái, chữ 'ĐÁNG TIỀN?'."
+  },
+  "sample": false,
+  "description": "Súng rẻ có thắng súng đắt trong Delta Force? So K416 với AKM khi gặp giáp vàng (độ bền 125, đạn vàng), TTK theo GameWith cập nhật 22/12/2026; giá chợ deltaforcetools.gg 29/12/2026 16:30. Mọi giá và chỉ số là chế độ Chiến Dịch (Operations), bản PC.\n\nCâu trả lời ngắn: giá súng không quyết định ai gục trước. Thứ quyết định là cấp đạn so với cấp giáp.\n- Giá chợ K416 gấp 3,2–4,8 lần AKM qua 12 điểm giá ngày 29/12/2026, mà gặp giáp vàng chỉ hạ địch nhanh hơn 0,03 giây (0,27 so với 0,30 giây, GameWith 22/12).\n- Đạn xanh dương (cấp 3) bắn giáp tím (cấp 4): cùng súng mà chậm hơn 42–67% (GameWith 22/12).\n- Một viên đạn cấp 5 đắt gấp 3,2–5,7 lần viên cấp 4; 100 viên M995 khoảng 460K (460.200), hơn cả bộ rẻ khoảng 225K (224.989).\n- Bộ rẻ (SG552, giáp Warrior và mũ D6 cấp 4, 100 viên M855A1) 224.989; bộ đắt (K416, giáp Heavy Assault và mũ H09 cấp 5, 100 viên M995) 1.452.951, gấp khoảng 6,5 lần. Chết trong map là mất hết đồ mang vào, trừ hộp an toàn (Garena).\n- Giáp cấp 6 Titan bền 150, hơn MK-2 cấp 4 (110) khoảng 36% (phép tính của kênh), đổi lại ngắm −12%, chạy −8%. Mũ cấp 6 H70 bền 55, bằng mũ cấp 4 D6 (wiki chính thức).\n\nBạn vào Zero Dam bằng bộ nào? Comment 1 (bộ rẻ) hoặc 2 (bộ đắt) nhé!\n\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[CHAPTERS]]\n\nNguồn số liệu\n- Giá chợ: deltaforcetools.gg/auction-house (súng, giáp, mũ, đạn), đọc 30/12/2026, điểm giá cuối 29/12/2026 16:30 giờ Việt Nam; biểu đồ giá 29/12/2026, 12 điểm 12:28–23:43 giờ trang. Giá chợ đổi theo giờ, xem lại trong game trước khi mua.\n- Chỉ số súng và TTK: GameWith, trang 475460 (SG552), 475887 (AKM), 475462 (K416), 475455 (M7), phần Chiến Dịch, cập nhật 22/12/2026. K416 sát thương 32 theo bản vá S12 chính thức (GameWith còn ghi 31).\n- Luật xuyên giáp, độ bền và phạt chạy/ngắm của giáp, mũ: wiki chính thức playdeltaforce.com/act/officialwiki (trang Gear), đọc 23/12/2026.\n- Luật chết mất đồ, 6 cấp màu, ví dụ KC-17: Garena, \"Operations Mode 101\" (20/02/2026).\n- Trailer: \"Delta Force | Operations Map Reveal Trailer - AZ3\", kênh Delta Force Game.\n\nNguồn hình và số liệu:\n- Số liệu: Wiki chính thức playdeltaforce.com (23/12/2026), trang Heavy Assault Vest; Garena, Operations Mode 101 (20/02/2026), mục 3.2\nHình game © TiMi Studio Group / Team Jade."
+}
