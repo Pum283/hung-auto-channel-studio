@@ -84,7 +84,7 @@
       "data": {
         "slot": "HOT AND HIGH",
         "name": "27,000 lb",
-        "fx": "Max load, per the Marine Corps (2022)",
+        "fx": "Hot-and-high load, per the Marine Corps (2022)",
         "color": "#00e676",
         "stat_pct": 90
       },
