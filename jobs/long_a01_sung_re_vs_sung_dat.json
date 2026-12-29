@@ -63,8 +63,7 @@
                 "label": "ai gục trước?",
                 "arrow": false
               }
-            ],
-            "note": "Minh họa"
+            ]
           }
         },
         {
@@ -822,10 +821,6 @@
               {
                 "name": "CẤP",
                 "range": "5 (vàng)"
-              },
-              {
-                "name": "ĐỘ BỀN",
-                "range": "125"
               }
             ]
           },
@@ -1008,7 +1003,7 @@
           "type": "compare",
           "narration": "Cùng đạn vàng, gặp giáp vàng, bốn khẩu chỉ cách nhau từ không phẩy hai bảy tới không phẩy ba bảy giây.",
           "data": {
-            "title": "Đổi súng: đạn vàng → giáp vàng 125",
+            "title": "Đổi súng: đạn vàng → giáp vàng",
             "metric": "TTK",
             "unit": "giây",
             "source": "TTK theo GameWith (Chiến Dịch), cập nhật 22/12/2026",
