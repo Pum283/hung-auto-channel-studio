@@ -18,7 +18,7 @@
   },
   "title": "Golden Knights Fall at 120 MPH in Formation",
   "niche": "military",
-  "description": "October 2026, Fort Bliss, Texas: the U.S. Army Parachute Team, the Golden Knights, flew a hybrid mass formation during a freefall demonstration at the Amigo Airshow, combining belly-to-earth formation skydiving with vertical freefall.\nPer the U.S. Army, Golden Knights can jump from 12,500 feet, and jumpers fall at about 120 miles per hour.\nReal combat skill, or a recruiting show? Comment SKILL or SHOW.\n\nSources: DVIDS video captions 1027516 (Oct. 25, 2026), 1027410 (Oct. 24, 2026), 1026666 (Oct. 16, 2026), 1005329 (May 2026) and 1029029 (Nov. 7, 2026); U.S. Army (army.mil story 189345, 2017).\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Bliss, Texas (Oct. 2026); Minden, Nevada (Oct. 2026); Louisville, Kentucky (May 2026); Florida (Nov. 2026).\n\n#goldenknights #usarmy #skydiving #parachute #military #Shorts",
+  "description": "October 2026, Fort Bliss, Texas: the U.S. Army Parachute Team, the Golden Knights, flew a hybrid mass formation during a freefall demonstration at the Amigo Airshow, combining belly-to-earth formation skydiving with vertical freefall.\nOn July 28, 2026, in Frederick, Md., Golden Knights exited the aircraft at 12,500 feet and fell at speeds up to 120 miles per hour, per DVIDS. The FAA's Guide for Aviation Medical Examiners puts freefall below 10,000 feet at approximately 120 to 180 mph, depending on body position.\nReal combat skill, or a recruiting show? Comment SKILL or SHOW.\n\nSources: DVIDS video captions 1027516 (Oct. 25, 2026), 1027410 (Oct. 24, 2026), 1026666 (Oct. 16, 2026), 1005329 (May 2026) and 1029029 (Nov. 7, 2026); DVIDS photo 9839254 (July 28, 2026, Golden Knights Tandem Team); FAA, Guide for Aviation Medical Examiners, II.4.7 Skydiving.\nFootage: U.S. Army via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Fort Bliss, Texas (Oct. 2026); Minden, Nevada (Oct. 2026); Louisville, Kentucky (May 2026); Florida (Nov. 2026).\n\n#goldenknights #usarmy #skydiving #parachute #military #Shorts",
   "hashtags": [
     "#goldenknights",
     "#usarmy",
@@ -45,7 +45,7 @@
         "sub": "Amigo Airshow • Oct. 2026, per DVIDS",
         "color": "#ffe600"
       },
-      "narration": "Falling at 120 mph, they lock into one formation."
+      "narration": "At up to 120 mph, they hold one formation."
     },
     {
       "source_clip": "assets/wave35/pool_w35_d3/w35d3_10.mp4",
@@ -70,7 +70,7 @@
       "data": {
         "slot": "JUMP ALTITUDE",
         "name": "12,500 Feet",
-        "fx": "Per the U.S. Army • shown: Fort Bliss, Oct. 2026",
+        "fx": "A Golden Knights jump, per DVIDS • shown: Fort Bliss, Oct. 2026",
         "color": "#00e676",
         "stat_pct": 85
       },
@@ -84,12 +84,12 @@
       "overlay": "attachment",
       "data": {
         "slot": "FREEFALL SPEED",
-        "name": "120 MPH",
-        "fx": "Per the U.S. Army • shown: Minden, Nev., Oct. 2026",
+        "name": "Up to 120 MPH",
+        "fx": "Per DVIDS (July 2026) • shown: Minden, Nev., Oct. 2026",
         "color": "#ff3b30",
         "stat_pct": 95
       },
-      "narration": "And fall at about 120 mph, per the Army."
+      "narration": "And fall at up to 120 mph, per DVIDS."
     },
     {
       "source_clip": "assets/wave35/pool_w35_d3/w35d3_05.mp4",
