@@ -1,0 +1,1235 @@
+{
+  "id": "long_c10_x15_b52_drop",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c10",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "One B-52 Dropped This Rocket Plane 140 Times",
+  "hashtags": [
+    "x15",
+    "nasa",
+    "aviation"
+  ],
+  "description_intro": "One B-52 launched 140 flights of the X-15, a rocket plane that started every flight hanging under a bomber's wing and reached Mach 6.7.\n\nKey facts\n- Records: the X-15 set the world's unofficial speed and altitude records: 4,520 mph (Mach 6.7) on Oct. 3, 1967, flown by Air Force pilot Pete Knight, and 354,200 feet on Aug. 22, 1963, with NASA pilot Joseph Walker at the controls (NASA).\n- How a flight worked: a B-52 air-launched the X-15 at about 45,000 feet and over 500 mph; the XLR-99 engine could produce up to 57,000 pounds of thrust for 80 to 120 seconds; then the X-15 glided back, usually at about 200 mph, and landed on skids on dry lakebeds, mainly Rogers Dry Lake next to Edwards (NASA). Its outer skin was Inconel X, a nickel-chrome alloy, and pilots' heart rates often ran 145 to 185 beats per minute in flight (NASA).\n- The program: two B-52s carried X-15s; B-52 number 008 launched 140 flights (NASA). Twelve pilots flew it: five from NASA, five from the Air Force, one from the Navy and one from North American Aviation; Neil Armstrong flew seven flights (NASA). The first glide flight was June 8, 1959 (Scott Crossfield); the three X-15s flew 199 times (NASA Facts); William Dana flew the final flight on Oct. 24, 1968, his 16th, after the NB-52A leveled its wings at about 45,000 feet; a 200th flight never took place (NASA). Air Force pilot Michael Adams died on Nov. 15, 1967, when his X-15 entered a spin and crashed (NASA). The program produced more than 760 research reports (NASA).\n- X-43A: the unpiloted, 12-foot-long X-43A was released from a B-52B at 40,000 feet; it reached Mach 9.6 on Nov. 16, 2004, flying about 7,000 mph at about 110,000 feet, a world speed record for an air-breathing vehicle. NASA notes the highest speed for a rocket-powered airplane is still the X-15's Mach 6.7 (NASA).\n\nWould you ride it? Comment YES or NO.\n\n[[CHAPTERS]]\n\nLinks\n- NASA, X-15 Hypersonic Research Program: https://www.nasa.gov/reference/x-15/\n- NASA Facts FS-2002-09-052 DFRC: https://www.nasa.gov/wp-content/uploads/2021/09/120306main_fs-052-dfrc.pdf\n- NASA, Final flight of the X-15: https://www.nasa.gov/news-release/final-flight-of-the-x-15-left-a-legacy-of-success/\n- NASA, B-52 launch aircraft: https://www.nasa.gov/reference/b-52/\n- NASA, X-43A Hyper-X: https://www.nasa.gov/reference/x-43a/\n- NASA, Guinness recognizes X-43A record: https://www.nasa.gov/news-release/guinness-recognizes-nasas-x-43a-scramjet-speed-record/\n\nFootage: \"X-15 Research Flight Tests, Edwards AFB,\" U.S. Air Force film, National Archives (342-USAF-41070A); NASA footage and photo E60-6308 via the NASA Image and Video Library. Film scenes show X-15 test flights, not the specific record flights named. Use does not imply NASA or DoD endorsement. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Dropped from a bomber",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_01.mp4",
+          "label": "B-52 takes off carrying the X-15 · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "A B-52 bomber lifts off the runway, with a black rocket plane under its right wing.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 1",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_10.mp4",
+          "label": "X-15 under the wing of a B-52 · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "The rocket plane is the X-15.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 10",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        },
+        {
+          "type": "layers",
+          "narration": "NASA says the X-15 set the world's unofficial speed record: 4,520 miles per hour, Mach 6.7, on October 3, 1967.",
+          "data": {
+            "title": "THE RECORD",
+            "kicker": "X-15, PER NASA",
+            "center": "MACH 6.7",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "SPEED",
+                "range": "4,520 mph (Mach 6.7)"
+              },
+              {
+                "name": "DATE",
+                "range": "Oct. 3, 1967"
+              },
+              {
+                "name": "PILOT",
+                "range": "Air Force pilot Pete Knight"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_06.mp4",
+          "label": "X-15 under the B-52's wing, above the clouds · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "And it started every flight hanging under a bomber.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 6",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        }
+      ]
+    },
+    {
+      "title": "How a flight worked",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "The B-52 carried it to about 45,000 feet, at over 500 miles per hour. Then it let go.",
+          "data": {
+            "title": "THE DROP",
+            "kicker": "AIR LAUNCH, PER NASA",
+            "columns": [
+              "",
+              "AT RELEASE"
+            ],
+            "reveal": "cue",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "widths": [
+              0.9,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Altitude",
+                  "about 45,000 feet"
+                ],
+                "cue": "45,000"
+              },
+              {
+                "cells": [
+                  "Speed",
+                  "over 500 mph"
+                ],
+                "cue": "500"
+              },
+              {
+                "cells": [
+                  "Carrier",
+                  "a B-52"
+                ],
+                "cue": "let go"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_07.mp4",
+          "label": "X-15 under the wing before release · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "Before the drop, vapor streams from the rocket plane.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 7",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 3
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_13.mp4",
+          "label": "X-15 falls away from the B-52 · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "Then it falls away from the wing.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 13",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "layers",
+          "narration": "Its XLR-99 engine could make up to 57,000 pounds of thrust.",
+          "data": {
+            "title": "THE ENGINE",
+            "kicker": "XLR-99, PER NASA",
+            "center": "57,000 LB",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "ENGINE",
+                "range": "XLR-99"
+              },
+              {
+                "name": "THRUST",
+                "range": "up to 57,000 lb"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "But it burned for only 80 to 120 seconds. After that, the X-15 was a glider.",
+          "data": {
+            "title": "THE BURN",
+            "kicker": "PER NASA",
+            "center": "80–120 S",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "BURN",
+                "range": "80 to 120 seconds"
+              },
+              {
+                "name": "THEN",
+                "range": "unpowered glide"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_14.mp4",
+          "label": "X-15 rocket trail · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "The engine lights, and a trail of smoke climbs away.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 14",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 4.5
+        },
+        {
+          "type": "compare",
+          "narration": "From a release speed of about 500 miles per hour, the X-15 could reach 4,520, about nine times faster.",
+          "data": {
+            "title": "DROP SPEED VS RECORD",
+            "metric": "Speed",
+            "unit": "mph",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "items": [
+              {
+                "name": "At release from the B-52",
+                "value": 500,
+                "label": "~500 mph"
+              },
+              {
+                "name": "X-15 record, 1967",
+                "value": 4520,
+                "label": "4,520 mph"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Height, too. It dropped from about 45,000 feet. Its highest flight reached 354,200 feet, in August 1963.",
+          "data": {
+            "title": "DROP HEIGHT VS RECORD",
+            "metric": "Altitude",
+            "unit": "ft",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "items": [
+              {
+                "name": "Release altitude",
+                "value": 45000,
+                "label": "~45,000 ft"
+              },
+              {
+                "name": "X-15 record, Aug. 22, 1963",
+                "value": 354200,
+                "label": "354,200 ft"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "NASA pilot Joseph Walker flew that one. Its outer skin was Inconel X, a nickel-chrome alloy.",
+          "data": {
+            "title": "HIGHEST FLIGHT",
+            "kicker": "AUG. 22, 1963, PER NASA",
+            "center": "354,200 FT",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "PILOT",
+                "range": "NASA pilot Joseph Walker"
+              },
+              {
+                "name": "RECORD",
+                "range": "unofficial altitude record"
+              },
+              {
+                "name": "SKIN",
+                "range": "Inconel X, nickel-chrome"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The mothership",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_11.mp4",
+          "label": "B-52 nose and cockpit windows · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "The carrier was a B-52.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 11",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        },
+        {
+          "type": "table",
+          "narration": "Two B-52s carried X-15s. One of them, number 008, launched 140 of the program's 199 flights.",
+          "data": {
+            "title": "THE MOTHERSHIP",
+            "kicker": "PER NASA",
+            "columns": [
+              "",
+              "B-52"
+            ],
+            "reveal": "cue",
+            "source": "NASA, B-52 launch aircraft",
+            "widths": [
+              0.9,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Used for X-15",
+                  "two B-52s"
+                ],
+                "cue": "two"
+              },
+              {
+                "cells": [
+                  "Number 008",
+                  "launched 140 flights"
+                ],
+                "cue": "140"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_12.mp4",
+          "label": "B-52 nose next to the X-15 · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "The rocket plane rode close beside its fuselage.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 12",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_09.mp4",
+          "label": "B-52 engines in flight · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "Under the wing, the bomber's engines did the climbing.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 9",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_08.mp4",
+          "label": "X-15 nose with a chase plane below · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "A chase jet flew alongside.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 8",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "flight",
+          "narration": "The plan for each flight: drop from the B-52, burn the rocket, glide back without power, and land on a dry lake.",
+          "data": {
+            "title": "ONE FLIGHT",
+            "kicker": "X-15, PER NASA",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "nodes": [
+              {
+                "id": "d",
+                "kind": "dot",
+                "label": "Drop",
+                "x": 16,
+                "y": 46,
+                "sub": "about 45,000 ft",
+                "size": 80,
+                "pos": "down",
+                "cue": "drop"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "Rocket burn",
+                "x": 50,
+                "y": 18,
+                "sub": "80 to 120 s",
+                "size": 80,
+                "pos": "down",
+                "cue": "rocket"
+              },
+              {
+                "id": "l",
+                "kind": "base",
+                "label": "Dry lake",
+                "x": 84,
+                "y": 70,
+                "sub": "glide, usually 200 mph",
+                "size": 90,
+                "pos": "down",
+                "cue": "dry lake"
+              }
+            ],
+            "paths": [
+              {
+                "from": "d",
+                "to": "b",
+                "shape": "arc",
+                "label": "climb",
+                "cue": "burn"
+              },
+              {
+                "from": "b",
+                "to": "l",
+                "shape": "arc",
+                "label": "unpowered glide",
+                "cue": "glide"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Landing on skids",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_02.mp4",
+          "label": "X-15 glides low over a dry lakebed · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "After the burn, it glided home, usually at around 200 miles per hour.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 2",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "table",
+          "narration": "Its main landing gear had skids, not wheels, so every landing was on a dry lakebed.",
+          "data": {
+            "title": "LANDING",
+            "kicker": "PER NASA",
+            "columns": [
+              "",
+              "X-15"
+            ],
+            "reveal": "cue",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "widths": [
+              0.9,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Main gear",
+                  "skids"
+                ],
+                "cue": "skids"
+              },
+              {
+                "cells": [
+                  "Runway",
+                  "dry lakebeds"
+                ],
+                "cue": "dry lakebed"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The main one: Rogers Dry Lake, next to Edwards.",
+          "data": {
+            "title": "MAIN SITE",
+            "kicker": "PER NASA",
+            "center": "ROGERS",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "LAKE",
+                "range": "Rogers Dry Lake"
+              },
+              {
+                "name": "NEXT TO",
+                "range": "Edwards"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_05.mp4",
+          "label": "X-15 touches down on a lakebed · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "The skids touch down, and dust streams behind.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 5",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 4.5
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_15.mp4",
+          "label": "X-15 landing, seen from a chase plane · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "Seen from above, its shadow races it across the lake.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 15",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 1.5
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_03.mp4",
+          "label": "X-15 on the lakebed after landing · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "Then it rolls to a stop on the lakebed.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 3",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3
+        },
+        {
+          "type": "layers",
+          "narration": "NASA says the pilots' heart rates often ran from 145 to 185 beats per minute in flight.",
+          "data": {
+            "title": "THE PILOT'S PULSE",
+            "kicker": "PER NASA",
+            "center": "145–185",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "LOW",
+                "range": "145 beats per minute"
+              },
+              {
+                "name": "HIGH",
+                "range": "185 beats per minute"
+              },
+              {
+                "name": "WHEN",
+                "range": "during flight"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Twelve pilots, 199 flights",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "In total, twelve pilots flew it.",
+          "data": {
+            "title": "TWELVE PILOTS",
+            "kicker": "PER NASA",
+            "center": "12",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "AIRCRAFT",
+                "range": "X-15"
+              },
+              {
+                "name": "PILOTS",
+                "range": "12 in total"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Five from NASA, five from the Air Force, one from the Navy, and one from the builder, North American Aviation.",
+          "data": {
+            "title": "WHERE THEY CAME FROM",
+            "kicker": "PER NASA",
+            "columns": [
+              "FROM",
+              "PILOTS"
+            ],
+            "reveal": "cue",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "widths": [
+              1.3,
+              0.8
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "NASA",
+                  "5"
+                ],
+                "cue": "NASA"
+              },
+              {
+                "cells": [
+                  "Air Force",
+                  "5"
+                ],
+                "cue": "Air Force"
+              },
+              {
+                "cells": [
+                  "Navy",
+                  "1"
+                ],
+                "cue": "Navy"
+              },
+              {
+                "cells": [
+                  "North American Aviation",
+                  "1"
+                ],
+                "cue": "North American"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_16.mp4",
+          "label": "Neil Armstrong with the X-15's ball-nose sensor, 1960 · NASA",
+          "narration": "One NASA pilot was Neil Armstrong.",
+          "source": {
+            "id": "nasa:E60-6308 (AFRC, 1960)",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0
+        },
+        {
+          "type": "layers",
+          "narration": "Neil Armstrong flew the X-15 seven times, years before he walked on the Moon.",
+          "data": {
+            "title": "NEIL ARMSTRONG",
+            "kicker": "X-15 PILOT, PER NASA",
+            "center": "7",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "AGENCY",
+                "range": "NASA"
+              },
+              {
+                "name": "X-15",
+                "range": "7 flights"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "The first glide flight came on June 8, 1959. The speed record came in 1967. William Dana flew the last flight on October 24, 1968.",
+          "data": {
+            "title": "TEN YEARS OF FLIGHTS",
+            "kicker": "X-15, PER NASA",
+            "focus": 4,
+            "reveal": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "items": [
+              {
+                "when": "JUNE 8, 1959",
+                "text": "first glide flight, Scott Crossfield"
+              },
+              {
+                "when": "AUG. 22, 1963",
+                "text": "354,200 ft, Joseph Walker"
+              },
+              {
+                "when": "OCT. 3, 1967",
+                "text": "Mach 6.7, Pete Knight"
+              },
+              {
+                "when": "OCT. 24, 1968",
+                "text": "final flight, William Dana"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "There were three X-15s. Together, they flew 199 times.",
+          "data": {
+            "title": "199 FLIGHTS",
+            "kicker": "PER NASA FACTS",
+            "center": "199",
+            "on": "all",
+            "source": "NASA Facts FS-2002-09-052",
+            "layers": [
+              {
+                "name": "AIRCRAFT",
+                "range": "three X-15s"
+              },
+              {
+                "name": "FLIGHTS",
+                "range": "199 in total"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_04.mp4",
+          "label": "B-52 takes off over the desert · U.S. Air Force film, NARA 342-USAF-41070A",
+          "narration": "Many flights began the same way: on the runway, under a bomber's wing.",
+          "source": {
+            "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 4",
+            "url": "https://catalog.archives.gov/id/69876",
+            "credit": "",
+            "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        }
+      ]
+    },
+    {
+      "title": "The cost and the end",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "It was dangerous. On November 15, 1967, Air Force pilot Michael Adams died when his X-15 entered a spin and crashed.",
+          "data": {
+            "title": "NOV. 15, 1967",
+            "kicker": "PER NASA",
+            "center": "LOSS",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "PILOT",
+                "range": "Michael Adams"
+              },
+              {
+                "name": "CAUSE",
+                "range": "spin, then crash"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Flight 199 was the last. A 200th flight never took place, and the program soon ended.",
+          "data": {
+            "title": "THE LAST FLIGHT",
+            "kicker": "PER NASA",
+            "columns": [
+              "",
+              "FINAL FLIGHT"
+            ],
+            "reveal": "cue",
+            "source": "NASA, Final flight of the X-15; NASA, X-15 Hypersonic Research Program",
+            "widths": [
+              0.9,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Flight",
+                  "199th"
+                ],
+                "cue": "199"
+              },
+              {
+                "cells": [
+                  "Date",
+                  "Oct. 24, 1968"
+                ],
+                "cue": "last"
+              },
+              {
+                "cells": [
+                  "200th flight",
+                  "never took place"
+                ],
+                "cue": "200th"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "On that last flight, the NB-52A leveled its wings at about 45,000 feet. It was William Dana's 16th X-15 flight.",
+          "data": {
+            "title": "THE FINAL DROP",
+            "kicker": "OCT. 24, 1968, PER NASA",
+            "center": "199TH",
+            "on": "all",
+            "source": "NASA, Final flight of the X-15",
+            "layers": [
+              {
+                "name": "MOTHERSHIP",
+                "range": "NB-52A, wings level"
+              },
+              {
+                "name": "ALTITUDE",
+                "range": "about 45,000 ft"
+              },
+              {
+                "name": "PILOT",
+                "range": "William Dana, 16th flight"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "It left more than 760 research reports behind.",
+          "data": {
+            "title": "WHAT IT LEFT",
+            "kicker": "PER NASA",
+            "center": "760+",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program; NASA, Final flight of the X-15",
+            "layers": [
+              {
+                "name": "REPORTS",
+                "range": "more than 760"
+              },
+              {
+                "name": "FLIGHTS",
+                "range": "199"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Faster, without a pilot",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_17.mp4",
+          "label": "NASA's B-52B with the X-43A and its Pegasus booster · NASA",
+          "narration": "Decades later, NASA dropped another X-plane from a B-52.",
+          "source": {
+            "id": "nasa:X-43A Flight 3 20 Year Retrospective (AFRC, 2025)",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "The X-43A was a 12-foot-long research vehicle with no pilot. It was released from a B-52B at 40,000 feet.",
+          "data": {
+            "title": "X-43A",
+            "kicker": "PER NASA",
+            "columns": [
+              "",
+              "X-43A"
+            ],
+            "reveal": "cue",
+            "source": "NASA, Guinness recognizes X-43A record; NASA, X-43A Hyper-X",
+            "widths": [
+              0.9,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Length",
+                  "12 feet"
+                ],
+                "cue": "12-foot"
+              },
+              {
+                "cells": [
+                  "Pilot",
+                  "none"
+                ],
+                "cue": "no pilot"
+              },
+              {
+                "cells": [
+                  "Release",
+                  "B-52B, 40,000 ft"
+                ],
+                "cue": "40,000"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_x15/x15_18.mp4",
+          "label": "X-43A's Pegasus booster ignites after release · NASA (X-43A Flight 3 retrospective, 2025)",
+          "narration": "A rocket boosted it to speed.",
+          "source": {
+            "id": "nasa:X-43A Flight 3 20 Year Retrospective (AFRC, 2025)",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 3.6
+        },
+        {
+          "type": "layers",
+          "narration": "On November 16, 2004, it hit Mach 9.6.",
+          "data": {
+            "title": "X-43A",
+            "kicker": "NOV. 16, 2004, PER NASA",
+            "center": "MACH 9.6",
+            "on": "all",
+            "source": "NASA, X-43A Hyper-X",
+            "layers": [
+              {
+                "name": "VEHICLE",
+                "range": "X-43A, no pilot"
+              },
+              {
+                "name": "SPEED",
+                "range": "Mach 9.6"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "NASA notes the fastest rocket-powered airplane is still the X-15, at Mach 6.7.",
+          "data": {
+            "title": "TWO X-PLANES",
+            "metric": "Top speed",
+            "unit": "Mach",
+            "source": "NASA, X-43A Hyper-X",
+            "items": [
+              {
+                "name": "X-15 (rocket plane, 1967)",
+                "value": 6.7,
+                "label": "Mach 6.7"
+              },
+              {
+                "name": "X-43A (air-breathing, 2004)",
+                "value": 9.6,
+                "label": "Mach 9.6"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The X-43A flew at about 7,000 miles per hour at 110,000 feet: a world speed record for an air-breathing vehicle.",
+          "data": {
+            "title": "AIR-BREATHING RECORD",
+            "kicker": "X-43A, PER NASA",
+            "center": "~7,000 MPH",
+            "on": "all",
+            "source": "NASA, X-43A Hyper-X",
+            "layers": [
+              {
+                "name": "SPEED",
+                "range": "about 7,000 mph"
+              },
+              {
+                "name": "ALTITUDE",
+                "range": "about 110,000 ft"
+              },
+              {
+                "name": "RECORD",
+                "range": "air-breathing vehicle"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "So how did the X-15 do it?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "So how did the X-15 hit Mach 6.7? A bomber gave it a head start.",
+          "data": {
+            "title": "THE HEAD START",
+            "kicker": "X-15, PER NASA",
+            "center": "B-52",
+            "on": "all",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "layers": [
+              {
+                "name": "CARRIER",
+                "range": "a B-52 bomber"
+              },
+              {
+                "name": "RESULT",
+                "range": "Mach 6.7, 4,520 mph"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "It dropped at 45,000 feet, burned its rocket for about two minutes, and glided home to land on skids.",
+          "data": {
+            "title": "THE RECIPE",
+            "kicker": "PER NASA",
+            "columns": [
+              "STEP",
+              "HOW"
+            ],
+            "reveal": "cue",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "widths": [
+              0.8,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1. Drop",
+                  "from a B-52 at ~45,000 ft"
+                ],
+                "cue": "45,000"
+              },
+              {
+                "cells": [
+                  "2. Burn",
+                  "rocket for 80–120 seconds"
+                ],
+                "cue": "rocket"
+              },
+              {
+                "cells": [
+                  "3. Glide",
+                  "home, land on skids"
+                ],
+                "cue": "skids"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Would you ride a rocket plane dropped from a bomber? Comment YES or NO.",
+          "data": {
+            "kicker": "X-15",
+            "big": "YES OR NO?",
+            "label": "Comment your answer",
+            "source": "NASA, X-15 Hypersonic Research Program",
+            "rows": [
+              {
+                "value": "YES",
+                "label": "4,520 mph, Mach 6.7"
+              },
+              {
+                "value": "NO",
+                "label": "heart rates of 145 to 185 bpm"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 1",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 10",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 6",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 7",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 13",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 14",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 11",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 12",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 9",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 8",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 2",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 5",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 15",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 3",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nasa:E60-6308 (AFRC, 1960)",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nara:342-USAF-41070A r11 (NAID 69876), cảnh 4",
+      "url": "https://catalog.archives.gov/id/69876",
+      "credit": "",
+      "license": "Phim của Không quân Mỹ tại NARA, public domain; ghi credit."
+    },
+    {
+      "id": "nasa:X-43A Flight 3 20 Year Retrospective (AFRC, 2025)",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "NASA, X-15 Hypersonic Research Program",
+    "NASA, B-52 launch aircraft",
+    "NASA Facts FS-2002-09-052",
+    "NASA, Final flight of the X-15; NASA, X-15 Hypersonic Research Program",
+    "NASA, Final flight of the X-15",
+    "NASA, X-15 Hypersonic Research Program; NASA, Final flight of the X-15",
+    "NASA, Guinness recognizes X-43A record; NASA, X-43A Hyper-X",
+    "NASA, X-43A Hyper-X"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "",
+    "line1": "140 DROPS",
+    "line2": "ONE B-52",
+    "badge": "",
+    "note": "Thiết kế 30/12: nền = x15_r11_1541.30_1561.70.mp4 giây 5,0 (X-15 treo dưới B-52; NARA 342-USAF-41070A r11, NAID 69876). Khung X-15 rời máy bị tối, chìm ở cỡ điện thoại nên không dùng. Bìa: exports/custom_thumbnails/yt_us_mil_4/long_c10_x15_b52_drop_custom.jpg (md5 15399cd3).",
+    "bg_image": "assets/long_thumbs/long_c10_x15_b52_drop_bg.jpg",
+    "text_scale": 1.3
+  },
+  "sample": false,
+  "description": "One B-52 launched 140 flights of the X-15, a rocket plane that started every flight hanging under a bomber's wing and reached Mach 6.7.\n\nKey facts\n- Records: the X-15 set the world's unofficial speed and altitude records: 4,520 mph (Mach 6.7) on Oct. 3, 1967, flown by Air Force pilot Pete Knight, and 354,200 feet on Aug. 22, 1963, with NASA pilot Joseph Walker at the controls (NASA).\n- How a flight worked: a B-52 air-launched the X-15 at about 45,000 feet and over 500 mph; the XLR-99 engine could produce up to 57,000 pounds of thrust for 80 to 120 seconds; then the X-15 glided back, usually at about 200 mph, and landed on skids on dry lakebeds, mainly Rogers Dry Lake next to Edwards (NASA). Its outer skin was Inconel X, a nickel-chrome alloy, and pilots' heart rates often ran 145 to 185 beats per minute in flight (NASA).\n- The program: two B-52s carried X-15s; B-52 number 008 launched 140 flights (NASA). Twelve pilots flew it: five from NASA, five from the Air Force, one from the Navy and one from North American Aviation; Neil Armstrong flew seven flights (NASA). The first glide flight was June 8, 1959 (Scott Crossfield); the three X-15s flew 199 times (NASA Facts); William Dana flew the final flight on Oct. 24, 1968, his 16th, after the NB-52A leveled its wings at about 45,000 feet; a 200th flight never took place (NASA). Air Force pilot Michael Adams died on Nov. 15, 1967, when his X-15 entered a spin and crashed (NASA). The program produced more than 760 research reports (NASA).\n- X-43A: the unpiloted, 12-foot-long X-43A was released from a B-52B at 40,000 feet; it reached Mach 9.6 on Nov. 16, 2004, flying about 7,000 mph at about 110,000 feet, a world speed record for an air-breathing vehicle. NASA notes the highest speed for a rocket-powered airplane is still the X-15's Mach 6.7 (NASA).\n\nWould you ride it? Comment YES or NO.\n\n[[CHAPTERS]]\n\nLinks\n- NASA, X-15 Hypersonic Research Program: https://www.nasa.gov/reference/x-15/\n- NASA Facts FS-2002-09-052 DFRC: https://www.nasa.gov/wp-content/uploads/2021/09/120306main_fs-052-dfrc.pdf\n- NASA, Final flight of the X-15: https://www.nasa.gov/news-release/final-flight-of-the-x-15-left-a-legacy-of-success/\n- NASA, B-52 launch aircraft: https://www.nasa.gov/reference/b-52/\n- NASA, X-43A Hyper-X: https://www.nasa.gov/reference/x-43a/\n- NASA, Guinness recognizes X-43A record: https://www.nasa.gov/news-release/guinness-recognizes-nasas-x-43a-scramjet-speed-record/\n\nFootage: \"X-15 Research Flight Tests, Edwards AFB,\" U.S. Air Force film, National Archives (342-USAF-41070A); NASA footage and photo E60-6308 via the NASA Image and Video Library. Film scenes show X-15 test flights, not the specific record flights named. Use does not imply NASA or DoD endorsement. Diagrams are not to scale.\n\nSources & credits:\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 1 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 10 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 6 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 7 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 13 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 14 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 11 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 12 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 9 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 8 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 2 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 5 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 15 | https://catalog.archives.gov/id/69876\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 3 | https://catalog.archives.gov/id/69876\n- nasa:E60-6308 (AFRC, 1960)\n- nara:342-USAF-41070A r11 (NAID 69876), cảnh 4 | https://catalog.archives.gov/id/69876\n- nasa:X-43A Flight 3 20 Year Retrospective (AFRC, 2025)"
+}
