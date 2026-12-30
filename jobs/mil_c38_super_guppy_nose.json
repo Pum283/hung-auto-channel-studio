@@ -1,0 +1,204 @@
+{
+  "id": "mil_c38_super_guppy_nose",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NASA CARGO • SUPER GUPPY",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_c38_super_guppy_nose_bg.jpg",
+    "kicker": "NASA SUPER GUPPY",
+    "line1": "BUILT FROM",
+    "line2": "A 1950s C-97!",
+    "cta": "GENIUS OR CRAZY?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Built From a 1950s C-97: NASA's Super Guppy",
+  "niche": "military",
+  "description": "NASA's Super Guppy began as a 1950s Boeing C-97: in NASA's words, \"The Super Guppy was modified from 1950s-vintage Boeing C-97.\" It evolved from the 1960s-vintage Pregnant Guppy, used for transporting outsized sections of the Apollo moon rocket. NASA's 1960s Super Guppy, built by John M. Conroy of Aero Spacelines, started with the fuselages of a surplus Boeing C-97 Stratocruiser and hauled the S-IVB upper stage used on the Saturn IB and Saturn V; its front section was hinged so it could fold back. NASA acquired today's Super Guppy from the European Space Agency in 1997. Its cargo hold has a usable volume of 39,000 cubic feet, and it can fly up to 52,000 pounds as far as 564 miles at a cruising speed of 290 mph. NASA calls it one of a kind.\n\nGenius reuse, or crazy? Comment GENIUS or CRAZY.\n\nSources (NASA image and video captions):\n- Modified from a 1950s-vintage Boeing C-97; evolved from the Pregnant Guppy (Apollo); acquired from ESA in 1997: NASA Armstrong, EC00-0212-1 (July 11, 2000): https://images.nasa.gov/details/EC00-0212-1\n- Surplus C-97 Stratocruiser fuselages, S-IVB stage for Saturn IB and Saturn V, hinged front section: NASA Marshall, 6529646 (Redstone Airstrip, 1965): https://images.nasa.gov/details/6529646\n- 39,000 cubic feet, 52,000 pounds, 564 miles, 290 mph: https://images.nasa.gov/details/ACD16-0002-070\n- One-of-a-kind, turboprop-powered: NASA Marshall (2023): https://images.nasa.gov/details/NASA_MSFC_2023_Super_Guppy_Arrival\n\nFootage: NASA (Kennedy Space Center, Marshall Space Flight Center, Glenn Research Center), public domain. Archival photos: NASA E62-8887 (Pregnant Guppy, 1962), 6517512 (Saturn I S-IV stage loaded into the Pregnant Guppy, 1965), 0101141 (Super Guppy in flight).",
+  "hashtags": [
+    "#superguppy",
+    "#nasa",
+    "#cargoplane",
+    "#aviationhistory",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_02.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NASA SUPER GUPPY",
+        "title": "BUILT FROM A C-97",
+        "sub": "Modified from a 1950s-vintage Boeing C-97, per NASA (2000)",
+        "color": "#ffe600"
+      },
+      "narration": "This NASA plane began as a 1950s Boeing C-97."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_14.mp4",
+      "clip_offset": 1.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "1960s",
+        "title": "THE PREGNANT GUPPY",
+        "sub": "The Super Guppy evolved from it, per NASA (2000) • shown: Pregnant Guppy, 1962 (NASA)",
+        "color": "#00e5ff"
+      },
+      "narration": "It descends from the 1960s Pregnant Guppy,"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_15.mp4",
+      "clip_offset": 0.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "APOLLO",
+        "title": "MOON ROCKET SECTIONS",
+        "sub": "Outsized sections, per NASA (2000) • shown: Saturn I S-IV stage loaded into the Pregnant Guppy, 1965 (NASA)",
+        "color": "#00e5ff"
+      },
+      "narration": "used to haul Apollo moon rocket sections."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_16.mp4",
+      "clip_offset": 0.75,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "REDSTONE • 1965",
+        "title": "SURPLUS C-97 FUSELAGES",
+        "sub": "NASA's 1960s Super Guppy, per NASA Marshall • shown: Super Guppy in flight (NASA Marshall photo)",
+        "color": "#ffe600"
+      },
+      "narration": "The 1960s Super Guppy used surplus C-97s."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_12.mp4",
+      "clip_offset": 0.05,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SATURN IB • SATURN V",
+        "title": "S-IVB UPPER STAGES",
+        "sub": "Its cargo in the 1960s, per NASA Marshall • shown: today's Super Guppy",
+        "color": "#00e5ff"
+      },
+      "narration": "It flew Saturn rocket upper stages."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_04.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HINGED NOSE",
+        "title": "THE FRONT SWINGS OPEN",
+        "sub": "Hinged front section, per NASA Marshall • shown: Kennedy Space Center, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "Its front section swung open on a hinge."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TODAY'S SUPER GUPPY",
+        "title": "A C-97, TOO",
+        "sub": "Modified from a 1950s-vintage Boeing C-97, per NASA (2000)",
+        "color": "#ffe600"
+      },
+      "narration": "Today's Super Guppy is a modified C-97 too."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "1997",
+        "title": "FROM EUROPE",
+        "sub": "Acquired from the European Space Agency, per NASA",
+        "color": "#00e5ff"
+      },
+      "narration": "NASA got it from Europe in 1997."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CARGO HOLD",
+        "title": "39,000 CU FT",
+        "sub": "Usable volume, per NASA",
+        "color": "#ffe600"
+      },
+      "narration": "Its hold: 39,000 cubic feet."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_08.mp4",
+      "clip_offset": 0.6,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PAYLOAD",
+        "title": "52,000 LB",
+        "sub": "Up to 564 miles, per NASA",
+        "color": "#ff3b30"
+      },
+      "narration": "It can carry 52,000 pounds."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE OF A KIND",
+        "title": "THE ONLY ONE",
+        "sub": "One-of-a-kind, per NASA Marshall",
+        "color": "#ffe600"
+      },
+      "narration": "Today, it's one of a kind."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c2_guppy/w38c2_17.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "GENIUS OR CRAZY?",
+        "sub": "Comment GENIUS or CRAZY below",
+        "color": "#ff3b30"
+      },
+      "narration": "Genius reuse, or crazy? Comment GENIUS or CRAZY."
+    }
+  ]
+}
