@@ -113,11 +113,11 @@
       "overlay": "card",
       "data": {
         "kicker": "HYBRID FORMATION",
-        "title": "SOME FLY HEAD-DOWN",
-        "sub": "Vertical freefall mixed with belly-to-earth — per DVIDS",
+        "title": "SOME FLY UPRIGHT",
+        "sub": "Vertical freefall mixed with belly-to-earth",
         "color": "#00e5ff"
       },
-      "narration": "Some fly head-down, below the others."
+      "narration": "Some fly upright, below the others."
     },
     {
       "source_clip": "assets/wave35/pool_w35_d3/w35d3_04.mp4",
@@ -141,11 +141,11 @@
       "overlay": "card",
       "data": {
         "kicker": "THEN",
-        "title": "BREAK APART",
+        "title": "PARACHUTES OPEN",
         "sub": "Shown: Minden, Nev., Oct. 2026",
         "color": "#ff3b30"
       },
-      "narration": "Then they split apart and open their chutes."
+      "narration": "Then the black and gold parachutes open."
     },
     {
       "source_clip": "assets/wave35/pool_w35_d3/w35d3_16.mp4",
