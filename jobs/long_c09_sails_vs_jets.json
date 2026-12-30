@@ -17,7 +17,7 @@
     "ussconstitution",
     "f35"
   ],
-  "description_intro": "Two commissioned U.S. Navy warships, 217 years apart: USS Constitution, launched in 1797, and the America class, which entered the fleet in 2014. How do they compare?\n\nKey facts\n- USS Constitution: built in Boston and launched on the third attempt on October 21, 1797; 204 feet overall, 2,200 tons, 42,710 square feet of sail, better than 13 knots; a crew of 450–500 men; storage for 48,000 gallons of fresh water and six months' provisions, including 8,000 gallons of rum; usual armament 32 24-pound long guns and 20 32-pound carronades; Paul Revere supplied copper bolts and spikes; by the 1970s an estimated 85–90% of her original material had been replaced (NPS National Register nomination). She is the oldest commissioned warship afloat in the world, and her cannon fires daily at 8 a.m. and sunset (NPS). Undefeated in battle, she destroyed or captured 33 enemy vessels and serves as America's Ship of State (DVIDS, 2026). In the War of 1812 she defeated four British frigates in three engagements (NPS).\n- America class: 844 feet long, 106 feet wide, more than 44,000 tons, 20 stories from keel to deckhouse, a flight deck of more than two acres; two main turbines give 70,000 shaft horsepower, plus an electric auxiliary propulsion system; about five years to build from 216 structural units and 170 erection lifts, with 1,000 miles of electrical cable; a typical air combat element lists 5 F-35Bs, 12 MV-22 Ospreys, 4 CH-53Es, 4 AH-1Zs, 2 UH-1Ys and 2 MH-60Ss; defenses include .50 caliber guns, Phalanx, Sea Sparrow, RAM and decoy launchers (HII). America (LHA 6) was delivered April 10, 2014, makes more than 20 knots, carries a crew of more than 1,000, and was built without a well deck, with a bigger hangar, more aviation maintenance space and more aviation fuel (HII). She can embark more than 1,600 Marines and moved her homeport to San Diego in September 2025 after six years in Sasebo, Japan (DVIDS, 2025).\n\nSails or jets? Comment SAILS or JETS.\n\n[[CHAPTERS]]\n\nLinks\n- NPS, Boston National Historical Park, USS Constitution: https://www.nps.gov/bost/learn/historyculture/ussconst.htm\n- NPS, National Register of Historic Places nomination, U.S.S. Constitution: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000789_text\n- HII, America-Class (LHA 6): https://www.hii.com/products/america-class\n- HII, Ingalls delivers America (LHA 6), April 10, 2014: https://www.hii.com/news/photo-release-ingalls-shipbuilding-delivers-amphibious-assault-ship-america-lha-6\n- DVIDS: https://www.dvidshub.net\n\nFootage: U.S. Navy, U.S. Marine Corps and U.S. Coast Guard via DVIDS; use does not imply DoD endorsement. Flight-deck scenes show USS Tripoli (LHA 7), America's sister ship. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "description_intro": "Two commissioned U.S. Navy warships, 217 years apart: USS Constitution, launched in 1797, and the America class, which entered the fleet in 2014. How do they compare?\n\nKey facts\n- USS Constitution: built in Boston and launched on the third attempt on October 21, 1797; 204 feet overall, 2,200 tons, 42,710 square feet of sail, better than 13 knots; a crew of 450–500 men; storage for 48,000 gallons of fresh water and six months' provisions, including 8,000 gallons of rum; usual armament 32 24-pound long guns and 20 32-pound carronades; Paul Revere supplied copper bolts and spikes; by the 1970s an estimated 85–90% of her original material had been replaced (NPS National Register nomination). She is the oldest commissioned warship afloat in the world, and her cannon fires daily at 8 a.m. and sunset (NPS). Undefeated in battle, she destroyed or captured 33 enemy vessels and serves as America's Ship of State (DVIDS, 2026). In the War of 1812 she defeated four British frigates in three engagements (NPS).\n- America class: 844 feet long, 106 feet wide, more than 44,000 tons, 20 stories from keel to deckhouse, a flight deck of more than two acres; two main turbines give 70,000 shaft horsepower, plus an electric auxiliary propulsion system; about five years to build from 216 structural units and 170 erection lifts, with 1,000 miles of electrical cable; a typical air combat element lists 5 F-35Bs, 12 MV-22 Ospreys, 4 CH-53Es, 4 AH-1Zs, 2 UH-1Ys and 2 MH-60Ss; defenses include .50 caliber guns, Phalanx, Sea Sparrow, RAM and decoy launchers (HII). America (LHA 6) was delivered April 10, 2014, makes more than 20 knots, carries a crew of more than 1,000, and was built without a well deck, with a bigger hangar, more aviation maintenance space and more aviation fuel (HII). She can embark more than 1,600 Marines and moved her homeport to San Diego in September 2025 after six years in Sasebo, Japan (DVIDS, 2025).\n\nSails or jets? Comment SAILS or JETS.\n\n[[CHAPTERS]]\n\nLinks\n- NPS, Boston National Historical Park, USS Constitution: https://www.nps.gov/bost/learn/historyculture/ussconst.htm\n- NPS, National Register of Historic Places nomination, U.S.S. Constitution: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000789_text\n- HII, America-Class (LHA 6): https://www.hii.com/products/america-class\n- HII, Ingalls delivers America (LHA 6), April 10, 2014: https://www.hii.com/news/photo-release-ingalls-shipbuilding-delivers-amphibious-assault-ship-america-lha-6\n- DVIDS: https://www.dvidshub.net\n\nFootage: U.S. Navy and U.S. Marine Corps via DVIDS; use does not imply DoD endorsement. Flight-deck scenes show USS Tripoli (LHA 7), America's sister ship. Diagrams are not to scale.\n\n[[SOURCES]]",
   "chapters": [
     {
       "title": "Two warships, one Navy",
@@ -28,28 +28,28 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
           "label": "F-35B lands on USS Tripoli (LHA 7), June 2026 · U.S. Navy",
           "narration": "An F-35B drops straight down onto a U.S. Navy warship.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+            "id": "1011011",
             "url": "https://www.dvidshub.net/video/1011011",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 0.2
+          }
         },
         {
           "type": "clip",
           "source_clip": "assets/wave33/pool_w33_c5/w33c5_10_kv.mp4",
           "label": "Cannon salute from USS Constitution, Boston, Aug. 2025 · U.S. Marine Corps",
           "narration": "In Boston Harbor, another Navy warship fires a cannon salute.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2,
           "source": {
-            "id": "assets/wave33/pool_w33_c5/w33c5_10.mp4",
+            "id": "974635",
             "url": "https://www.dvidshub.net/video/974635",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 0.2
+          }
         },
         {
           "type": "layers",
@@ -192,14 +192,14 @@
           "source_clip": "assets/wave33/pool_w33_c5/w33c5_12.mp4",
           "label": "USS Constitution's masts, Boston, June 2026 · U.S. Navy",
           "narration": "When built, Constitution's mainmast stood 220 feet, cut from solid white pine.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.5,
           "source": {
-            "id": "assets/wave33/pool_w33_c5/w33c5_12.mp4",
+            "id": "1012797",
             "url": "https://www.dvidshub.net/video/1012797",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 0.5
+          }
         },
         {
           "type": "table",
@@ -336,14 +336,14 @@
           "source_clip": "assets/wave33/pool_w33_c5/w33c5_03_kv.mp4",
           "label": "Aboard USS Constitution, Boston, Aug. 2025 · U.S. Marine Corps",
           "narration": "She was rebuilt many times.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.3,
           "source": {
-            "id": "assets/wave33/pool_w33_c5/w33c5_03.mp4",
+            "id": "974635",
             "url": "https://www.dvidshub.net/video/974635",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 0.3
+          }
         },
         {
           "type": "layers",
@@ -456,16 +456,16 @@
         {
           "type": "clip",
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
-          "label": "USS America sails under the Golden Gate Bridge, Oct. 6, 2014 · U.S. Navy",
-          "narration": "That October, under the Golden Gate Bridge.",
+          "label": "USS America arrives in San Francisco, Oct. 6, 2014 · U.S. Navy",
+          "narration": "That October, she sailed into San Francisco.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 4.75,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+            "id": "365793",
             "url": "https://www.dvidshub.net/video/365793",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 4.75
+          }
         }
       ]
     },
@@ -477,14 +477,14 @@
           "source_clip": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
           "label": "USS Constitution under sail, Boston Harbor · DVIDS",
           "narration": "Constitution runs on wind: 42,710 square feet of canvas, close to an acre.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.5,
           "source": {
-            "id": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+            "id": "959985",
             "url": "https://www.dvidshub.net/video/959985",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 0.5
+          }
         },
         {
           "type": "compare",
@@ -683,14 +683,14 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
           "label": "USS America's crew man the rails, San Francisco, Oct. 2014 · U.S. Navy",
           "narration": "Her crew lines the rails.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 9.15,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+            "id": "365793",
             "url": "https://www.dvidshub.net/video/365793",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 9.15
+          }
         },
         {
           "type": "table",
@@ -889,14 +889,14 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
           "label": "F-35B on USS Tripoli (LHA 7), June 2026 · U.S. Navy",
           "narration": "Its real punch takes off from the deck.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 10.85,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+            "id": "1011020",
             "url": "https://www.dvidshub.net/video/1011020",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 10.85
+          }
         }
       ]
     },
@@ -908,14 +908,14 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_06_kv.mp4",
           "label": "F-35B short takeoff, USS Tripoli, April 2026 · U.S. Navy",
           "narration": "An F-35B rolls down the deck and takes off.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 4.9,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_06.mp4",
+            "id": "1003186",
             "url": "https://www.dvidshub.net/video/1003186",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 4.9
+          }
         },
         {
           "type": "table",
@@ -984,28 +984,28 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_02.mp4",
           "label": "F-35B deck landing qualifications, USS Tripoli, Dec. 2024 · U.S. Marine Corps",
           "narration": "A jet hovers over the deck, then settles onto its spot.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 5.1,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_02.mp4",
+            "id": "946904",
             "url": "https://www.dvidshub.net/video/946904",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 5.1
+          }
         },
         {
           "type": "clip",
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
           "label": "F-35B on USS Tripoli, June 2026 · U.S. Navy",
           "narration": "USS America was the first of her class built without a well deck.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.8,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+            "id": "1011020",
             "url": "https://www.dvidshub.net/video/1011020",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 0.8
+          }
         },
         {
           "type": "layers",
@@ -1037,14 +1037,14 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
           "label": "F-35B taxis on USS Tripoli, June 2026 · U.S. Navy",
           "narration": "Crews taxi the jets across a deck of more than two acres.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 5.9,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+            "id": "1011011",
             "url": "https://www.dvidshub.net/video/1011011",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 5.9
+          }
         },
         {
           "type": "layers",
@@ -1120,14 +1120,14 @@
           "source_clip": "assets/wave30/pool_w30_c2/w30c2_09.mp4",
           "label": "USS America enters San Diego, Sept. 25, 2025 · U.S. Navy",
           "narration": "A tug leads her into port.",
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 2.65,
           "source": {
-            "id": "assets/wave30/pool_w30_c2/w30c2_09.mp4",
+            "id": "984141",
             "url": "https://www.dvidshub.net/video/984141",
             "credit": "",
             "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-          },
-          "note": "QA 2 gán 30/12.",
-          "clip_offset": 2.65
+          }
         },
         {
           "type": "table",
@@ -1225,61 +1225,55 @@
   ],
   "sources": [
     {
-      "id": "assets/wave30/pool_w30_c2/w30c2_03.mp4",
+      "id": "1011011",
       "url": "https://www.dvidshub.net/video/1011011",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave33/pool_w33_c5/w33c5_10.mp4",
+      "id": "974635",
       "url": "https://www.dvidshub.net/video/974635",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave33/pool_w33_c5/w33c5_12.mp4",
+      "id": "1012797",
       "url": "https://www.dvidshub.net/video/1012797",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave33/pool_w33_c5/w33c5_03.mp4",
-      "url": "https://www.dvidshub.net/video/974635",
-      "credit": "",
-      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
-    },
-    {
-      "id": "assets/wave30/pool_w30_c2/w30c2_01.mp4",
+      "id": "365793",
       "url": "https://www.dvidshub.net/video/365793",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave33/pool_w33_c5/w33c5_01.mp4",
+      "id": "959985",
       "url": "https://www.dvidshub.net/video/959985",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave30/pool_w30_c2/w30c2_10.mp4",
+      "id": "1011020",
       "url": "https://www.dvidshub.net/video/1011020",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave30/pool_w30_c2/w30c2_06.mp4",
+      "id": "1003186",
       "url": "https://www.dvidshub.net/video/1003186",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave30/pool_w30_c2/w30c2_02.mp4",
+      "id": "946904",
       "url": "https://www.dvidshub.net/video/946904",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
     },
     {
-      "id": "assets/wave30/pool_w30_c2/w30c2_09.mp4",
+      "id": "984141",
       "url": "https://www.dvidshub.net/video/984141",
       "credit": "",
       "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
@@ -1316,5 +1310,5 @@
     "text_scale": 1.3
   },
   "sample": false,
-  "description": "Two commissioned U.S. Navy warships, 217 years apart: USS Constitution, launched in 1797, and the America class, which entered the fleet in 2014. How do they compare?\n\nKey facts\n- USS Constitution: built in Boston and launched on the third attempt on October 21, 1797; 204 feet overall, 2,200 tons, 42,710 square feet of sail, better than 13 knots; a crew of 450–500 men; storage for 48,000 gallons of fresh water and six months' provisions, including 8,000 gallons of rum; usual armament 32 24-pound long guns and 20 32-pound carronades; Paul Revere supplied copper bolts and spikes; by the 1970s an estimated 85–90% of her original material had been replaced (NPS National Register nomination). She is the oldest commissioned warship afloat in the world, and her cannon fires daily at 8 a.m. and sunset (NPS). Undefeated in battle, she destroyed or captured 33 enemy vessels and serves as America's Ship of State (DVIDS, 2026). In the War of 1812 she defeated four British frigates in three engagements (NPS).\n- America class: 844 feet long, 106 feet wide, more than 44,000 tons, 20 stories from keel to deckhouse, a flight deck of more than two acres; two main turbines give 70,000 shaft horsepower, plus an electric auxiliary propulsion system; about five years to build from 216 structural units and 170 erection lifts, with 1,000 miles of electrical cable; a typical air combat element lists 5 F-35Bs, 12 MV-22 Ospreys, 4 CH-53Es, 4 AH-1Zs, 2 UH-1Ys and 2 MH-60Ss; defenses include .50 caliber guns, Phalanx, Sea Sparrow, RAM and decoy launchers (HII). America (LHA 6) was delivered April 10, 2014, makes more than 20 knots, carries a crew of more than 1,000, and was built without a well deck, with a bigger hangar, more aviation maintenance space and more aviation fuel (HII). She can embark more than 1,600 Marines and moved her homeport to San Diego in September 2025 after six years in Sasebo, Japan (DVIDS, 2025).\n\nSails or jets? Comment SAILS or JETS.\n\n[[CHAPTERS]]\n\nLinks\n- NPS, Boston National Historical Park, USS Constitution: https://www.nps.gov/bost/learn/historyculture/ussconst.htm\n- NPS, National Register of Historic Places nomination, U.S.S. Constitution: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000789_text\n- HII, America-Class (LHA 6): https://www.hii.com/products/america-class\n- HII, Ingalls delivers America (LHA 6), April 10, 2014: https://www.hii.com/news/photo-release-ingalls-shipbuilding-delivers-amphibious-assault-ship-america-lha-6\n- DVIDS: https://www.dvidshub.net\n\nFootage: U.S. Navy, U.S. Marine Corps and U.S. Coast Guard via DVIDS; use does not imply DoD endorsement. Flight-deck scenes show USS Tripoli (LHA 7), America's sister ship. Diagrams are not to scale.\n\nSources & credits:\n- assets/wave30/pool_w30_c2/w30c2_03.mp4 | https://www.dvidshub.net/video/1011011\n- assets/wave33/pool_w33_c5/w33c5_10.mp4 | https://www.dvidshub.net/video/974635\n- assets/wave33/pool_w33_c5/w33c5_12.mp4 | https://www.dvidshub.net/video/1012797\n- assets/wave33/pool_w33_c5/w33c5_03.mp4 | https://www.dvidshub.net/video/974635\n- assets/wave30/pool_w30_c2/w30c2_01.mp4 | https://www.dvidshub.net/video/365793\n- assets/wave33/pool_w33_c5/w33c5_01.mp4 | https://www.dvidshub.net/video/959985\n- assets/wave30/pool_w30_c2/w30c2_10.mp4 | https://www.dvidshub.net/video/1011020\n- assets/wave30/pool_w30_c2/w30c2_06.mp4 | https://www.dvidshub.net/video/1003186\n- assets/wave30/pool_w30_c2/w30c2_02.mp4 | https://www.dvidshub.net/video/946904\n- assets/wave30/pool_w30_c2/w30c2_09.mp4 | https://www.dvidshub.net/video/984141\n- Data: HII, delivery release (April 10, 2014); DVIDS 984141 (2025); DVIDS 1012803 (June 2026); DVIDS 1008795 (2026)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+  "description": "Two commissioned U.S. Navy warships, 217 years apart: USS Constitution, launched in 1797, and the America class, which entered the fleet in 2014. How do they compare?\n\nKey facts\n- USS Constitution: built in Boston and launched on the third attempt on October 21, 1797; 204 feet overall, 2,200 tons, 42,710 square feet of sail, better than 13 knots; a crew of 450–500 men; storage for 48,000 gallons of fresh water and six months' provisions, including 8,000 gallons of rum; usual armament 32 24-pound long guns and 20 32-pound carronades; Paul Revere supplied copper bolts and spikes; by the 1970s an estimated 85–90% of her original material had been replaced (NPS National Register nomination). She is the oldest commissioned warship afloat in the world, and her cannon fires daily at 8 a.m. and sunset (NPS). Undefeated in battle, she destroyed or captured 33 enemy vessels and serves as America's Ship of State (DVIDS, 2026). In the War of 1812 she defeated four British frigates in three engagements (NPS).\n- America class: 844 feet long, 106 feet wide, more than 44,000 tons, 20 stories from keel to deckhouse, a flight deck of more than two acres; two main turbines give 70,000 shaft horsepower, plus an electric auxiliary propulsion system; about five years to build from 216 structural units and 170 erection lifts, with 1,000 miles of electrical cable; a typical air combat element lists 5 F-35Bs, 12 MV-22 Ospreys, 4 CH-53Es, 4 AH-1Zs, 2 UH-1Ys and 2 MH-60Ss; defenses include .50 caliber guns, Phalanx, Sea Sparrow, RAM and decoy launchers (HII). America (LHA 6) was delivered April 10, 2014, makes more than 20 knots, carries a crew of more than 1,000, and was built without a well deck, with a bigger hangar, more aviation maintenance space and more aviation fuel (HII). She can embark more than 1,600 Marines and moved her homeport to San Diego in September 2025 after six years in Sasebo, Japan (DVIDS, 2025).\n\nSails or jets? Comment SAILS or JETS.\n\n[[CHAPTERS]]\n\nLinks\n- NPS, Boston National Historical Park, USS Constitution: https://www.nps.gov/bost/learn/historyculture/ussconst.htm\n- NPS, National Register of Historic Places nomination, U.S.S. Constitution: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000789_text\n- HII, America-Class (LHA 6): https://www.hii.com/products/america-class\n- HII, Ingalls delivers America (LHA 6), April 10, 2014: https://www.hii.com/news/photo-release-ingalls-shipbuilding-delivers-amphibious-assault-ship-america-lha-6\n- DVIDS: https://www.dvidshub.net\n\nFootage: U.S. Navy and U.S. Marine Corps via DVIDS; use does not imply DoD endorsement. Flight-deck scenes show USS Tripoli (LHA 7), America's sister ship. Diagrams are not to scale.\n\nSources & credits:\n- 1011011 | https://www.dvidshub.net/video/1011011\n- 974635 | https://www.dvidshub.net/video/974635\n- 1012797 | https://www.dvidshub.net/video/1012797\n- 365793 | https://www.dvidshub.net/video/365793\n- 959985 | https://www.dvidshub.net/video/959985\n- 1011020 | https://www.dvidshub.net/video/1011020\n- 1003186 | https://www.dvidshub.net/video/1003186\n- 946904 | https://www.dvidshub.net/video/946904\n- 984141 | https://www.dvidshub.net/video/984141\n- Data: HII, delivery release (April 10, 2014); DVIDS 984141 (2025); DVIDS 1012803 (June 2026); DVIDS 1008795 (2026)\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
 }
