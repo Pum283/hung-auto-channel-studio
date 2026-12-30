@@ -1,0 +1,1078 @@
+{
+  "id": "long_c12_storm_rescue_cargo",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c12",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Hurricane Eyes, Downed Crews, 41 Records: 3 Air Force Aircraft Built for Extremes",
+  "hashtags": [
+    "hurricanehunters",
+    "hh60w",
+    "c5m",
+    "usairforce",
+    "military"
+  ],
+  "description_intro": "Three U.S. Air Force aircraft built to fly where others turn back: the WC-130J Hurricane Hunters, the HH-60W Jolly Green II rescue helicopter and the C-5M Super Galaxy.\n\nKey facts:\n- Hurricane Hunters: the Air Force Reserve's 53rd Weather Reconnaissance Squadron, part of the 403rd Wing at Keesler Air Force Base, Mississippi, is the only Department of Defense unit tasked with flying into tropical storms and hurricanes; it operates 10 WC-130Js. Crews typically fly at about 10,000 feet, pass through the eye two to four times per mission and release dropsondes that measure temperature, humidity, wind and pressure down to the ocean surface; the data goes in real time to the National Hurricane Center. In 2025 the squadron flew three Category 5 hurricanes (Erin, Humberto and Melissa); over seven days it flew 17 missions and 170 flight hours into Melissa.\n- HH-60W Jolly Green II: built for combat search and rescue, recovering isolated personnel such as downed aircrew; it replaces the HH-60G Pave Hawk in rescue squadrons. Special mission aviators man its guns, providing the firepower that protects the crew and aircraft. The first HH-60W arrived at Joint Base Andrews, Maryland, on Nov. 2, 2026.\n- C-5M Super Galaxy: broke 41 world records in a single flight (Air Mobility Command, 2010); upgraded engines and avionics plus 50 other reliability enhancements; operational in early 2009; can fly from the U.S. to Iraq without aerial refueling. The C-5 is the Air Force's largest airlifter and can carry 73 troops and 36 standard cargo pallets, or outsize cargo such as tanks and helicopters (GAO, 1995).\n\nWhich would you fly? Comment STORM, RESCUE or CARGO.\n[[CHAPTERS]]\n\nSources:\n- U.S. Air Force, 403rd Wing, \"Hurricane Hunters wrap up 2025 season after flying three Category 5 storms\" (DVIDS news 552681); DVIDS captions 986834, 967419, 967421, 1021096, 1022425, 1025737, 1025739 and images 8881527 and 8690361.\n- HH-60W Jolly Green II: DVIDS captions 1028411, 1026279, 993397, 1001977, 1006976, 959533 and 989895.\n- Air Mobility Command, \"Flight aboard Super Galaxy impresses scientists\" (Sept. 10, 2010), as published at nasa.gov; GAO, Strategic Airlift: Improvements in C-5 Mission Capability Can Help Meet Airlift Requirements (GAO/NSIAD-96-43, Nov. 20, 1995), via govinfo.gov; DVIDS captions 972803, 972802, 972800, 970534, 943091, 862679 and 848006.\n\nFootage: U.S. Air Force, U.S. Air Force Reserve, Alaska Air National Guard, U.S. Marine Corps and U.S. Space Force via DVIDS (public domain; use does not imply DoD endorsement). No footage is from the C-5M record flight. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Built to go anyway",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_07.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: Hurricane Hunters inside Hurricane Melissa, Oct. 27, 2025 · U.S. Air Force",
+          "narration": "This Air Force crew is flying inside a Category 5 hurricane, on purpose.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:986834",
+            "url": "https://www.dvidshub.net/video/986834",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_11.mp4",
+          "clip_offset": 3.2,
+          "label": "Shown: HH-60W taxis at Joint Base Andrews, Md., Nov. 2, 2026 · U.S. Air Force",
+          "narration": "This helicopter crew trains to rescue downed aircrew, with guns ready.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1028411",
+            "url": "https://www.dvidshub.net/video/1028411",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_09.mp4",
+          "clip_offset": 3.2,
+          "label": "Shown: C-5M Super Galaxy taxis, MCAS Miramar, Calif., Aug. 2025 · U.S. Air Force",
+          "narration": "And this cargo plane once set 41 world records in a single flight.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:972803",
+            "url": "https://www.dvidshub.net/video/972803",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Three Air Force aircraft, built to fly where others turn back.",
+          "data": {
+            "title": "THREE AIRCRAFT",
+            "kicker": "U.S. AIR FORCE",
+            "center": "3",
+            "on": "all",
+            "source": "U.S. Air Force; DVIDS captions",
+            "layers": [
+              {
+                "name": "STORM",
+                "range": "WC-130J Super Hercules"
+              },
+              {
+                "name": "RESCUE",
+                "range": "HH-60W Jolly Green II"
+              },
+              {
+                "name": "CARGO",
+                "range": "C-5M Super Galaxy"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Into the eye",
+      "scenes": [
+        {
+          "type": "quote",
+          "narration": "The Air Force describes the Hurricane Hunters in one line.",
+          "data": {
+            "kicker": "53RD WEATHER RECONNAISSANCE SQUADRON",
+            "text": "The only unit in the Department of Defense tasked with flying into tropical storms and hurricanes.",
+            "who": "U.S. Air Force",
+            "role": "DVIDS caption, June 18, 2025",
+            "source": "DVIDS 967419"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "They are the 53rd Weather Reconnaissance Squadron, an Air Force Reserve unit at Keesler Air Force Base, Mississippi.",
+          "data": {
+            "title": "WHO THEY ARE",
+            "kicker": "AIR FORCE RESERVE",
+            "center": "53rd",
+            "on": "all",
+            "source": "U.S. Air Force, 403rd Wing, DVIDS news 552681; DVIDS captions",
+            "layers": [
+              {
+                "name": "WING",
+                "range": "403rd Wing"
+              },
+              {
+                "name": "BASE",
+                "range": "Keesler AFB, Miss."
+              },
+              {
+                "name": "FLEET",
+                "range": "10 WC-130J aircraft"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_03.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: Hurricane Hunters taxi for takeoff, Keesler AFB, June 18, 2025 · U.S. Air Force",
+          "narration": "On June 18, 2025, they took off for Hurricane Erick in the Pacific, their first storm mission of that season.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:967419",
+            "url": "https://www.dvidshub.net/video/967419",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Crews typically fly at about 10,000 feet and pass through the eye two to four times on each mission.",
+          "data": {
+            "title": "THE PROFILE",
+            "kicker": "PER MISSION",
+            "center": "2-4",
+            "on": "all",
+            "source": "U.S. Air Force, 403rd Wing, DVIDS news 552681; DVIDS captions",
+            "layers": [
+              {
+                "name": "ALTITUDE",
+                "range": "about 10,000 feet"
+              },
+              {
+                "name": "EYE PASSES",
+                "range": "two to four"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Inside the storm they drop dropsondes, which measure the air all the way down to the ocean surface.",
+          "data": {
+            "title": "THE DROPSONDE",
+            "kicker": "FALLS TO THE SEA",
+            "center": "4",
+            "on": "all",
+            "source": "U.S. Air Force, 403rd Wing, DVIDS news 552681; DVIDS captions",
+            "layers": [
+              {
+                "name": "TEMP",
+                "range": "temperature"
+              },
+              {
+                "name": "HUMIDITY",
+                "range": "humidity"
+              },
+              {
+                "name": "WIND",
+                "range": "wind"
+              },
+              {
+                "name": "PRESSURE",
+                "range": "pressure"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_15.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a dropsonde during Hurricane Milton, Oct. 2024 (photo) · U.S. Air Force",
+          "narration": "Loadmasters prepare each dropsonde before it is released.",
+          "note": "QA 2 gán 30/12: ảnh lia kín khung.",
+          "source": {
+            "id": "dvids_image:8690361",
+            "url": "https://www.dvidshub.net/image/8690361",
+            "credit": "",
+            "license": "Public domain (U.S. government work); hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_09.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Hurricane Hunters fly Tropical Storm Isaias, Oct. 7, 2026 · U.S. Air Force",
+          "narration": "The data goes in real time to the National Hurricane Center.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1025739",
+            "url": "https://www.dvidshub.net/video/1025739",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_12.mp4",
+          "clip_offset": 3.79,
+          "label": "Shown: Hurricane Hunters in Tropical Storm Isaias, Oct. 7, 2026 · U.S. Air Force",
+          "narration": "Even tropical storms that never reach hurricane strength get a visit, like Isaias in October 2026.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1025737",
+            "url": "https://www.dvidshub.net/video/1025737",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In 2025, the squadron flew three Category 5 hurricanes.",
+          "data": {
+            "title": "THE 2025 SEASON",
+            "kicker": "THREE CATEGORY 5 STORMS",
+            "focus": 4,
+            "reveal": "all",
+            "source": "U.S. Air Force, 403rd Wing, DVIDS news 552681; DVIDS captions",
+            "items": [
+              {
+                "when": "June 18",
+                "text": "Hurricane Erick, first storm mission"
+              },
+              {
+                "when": "Aug.",
+                "text": "Hurricane Erin, Category 5"
+              },
+              {
+                "when": "Sept.",
+                "text": "Hurricane Humberto, Category 5"
+              },
+              {
+                "when": "Oct. 21",
+                "text": "Crews deploy to Curaçao for Melissa"
+              },
+              {
+                "when": "Oct. 27",
+                "text": "Inside Melissa's eye"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_01.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: WC-130J crew inside Hurricane Melissa, Oct. 27, 2025 · U.S. Air Force",
+          "narration": "Melissa grew into a Category 5 storm over the Caribbean while crews flew inside it.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:986834",
+            "url": "https://www.dvidshub.net/video/986834",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Over seven days, they flew 17 missions and 170 flight hours into Melissa.",
+          "data": {
+            "title": "HURRICANE MELISSA",
+            "metric": "Missions and flight hours, Oct. 2025",
+            "unit": "",
+            "source": "U.S. Air Force, 403rd Wing, DVIDS news 552681; DVIDS captions",
+            "items": [
+              {
+                "name": "Flight hours",
+                "value": 170,
+                "label": "170 hours",
+                "note": ""
+              },
+              {
+                "name": "Missions",
+                "value": 17,
+                "label": "17 missions",
+                "note": ""
+              },
+              {
+                "name": "Days",
+                "value": 7,
+                "label": "7 days",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_05.mp4",
+          "clip_offset": 3.9,
+          "label": "Shown: Fix mission in Tropical Storm Edouard, Sept. 1, 2026 · U.S. Air Force",
+          "narration": "The work goes on in 2026. In September, a crew flew a fix mission in Tropical Storm Edouard.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1022425",
+            "url": "https://www.dvidshub.net/video/1022425",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_06.mp4",
+          "clip_offset": 4.04,
+          "label": "Shown: Hurricane Hunters training mission, Keesler AFB, Aug. 25, 2026 · U.S. Air Force",
+          "narration": "Between storms, crews keep flying training missions from Keesler.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1021096",
+            "url": "https://www.dvidshub.net/video/1021096",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "In winter, they also fly atmospheric river missions from California.",
+          "data": {
+            "title": "WINTER WORK",
+            "kicker": "ATMOSPHERIC RIVERS",
+            "center": "AR",
+            "on": "all",
+            "source": "DVIDS image 8881527 caption",
+            "layers": [
+              {
+                "name": "BASE",
+                "range": "Mather Air Field, Calif."
+              },
+              {
+                "name": "TOOL",
+                "range": "dropsondes, prepared by loadmasters"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "To the downed crew",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "The HH-60W Jolly Green II is built for combat search and rescue: recovering isolated personnel, such as downed aircrew.",
+          "data": {
+            "title": "THE JOB",
+            "kicker": "COMBAT SEARCH AND RESCUE",
+            "center": "W",
+            "on": "all",
+            "source": "DVIDS captions 1001977, 1006976, 1028411",
+            "layers": [
+              {
+                "name": "AIRCRAFT",
+                "range": "HH-60W Jolly Green II"
+              },
+              {
+                "name": "DESIGN",
+                "range": "personnel recovery"
+              },
+              {
+                "name": "MISSION",
+                "range": "recover isolated personnel"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Rescue crews fly armed, to protect the helicopter during a rescue.",
+          "data": {
+            "kicker": "THE GUNNERS",
+            "text": "Special mission aviators provide the firepower needed to protect the crew and aircraft during combat search and rescue operations.",
+            "who": "U.S. Air Force",
+            "role": "DVIDS caption, 33rd Rescue Squadron, Jan. 2026",
+            "source": "DVIDS 993397 (caption text only)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_12.mp4",
+          "clip_offset": 1.4,
+          "label": "Shown: 305th Rescue Squadron HH-60W gunnery training, Arizona, Oct. 7, 2026 · U.S. Air Force",
+          "narration": "In October 2026, crews from the 305th Rescue Squadron trained on aerial gunnery and rescue near Davis-Monthan Air Force Base, Arizona.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1026279",
+            "url": "https://www.dvidshub.net/video/1026279",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Aboard, special mission aviators man the guns, providing the firepower that protects the crew and aircraft.",
+          "data": {
+            "title": "THE GUNNERS",
+            "kicker": "SPECIAL MISSION AVIATORS",
+            "center": "GUNS",
+            "on": "all",
+            "source": "DVIDS captions 993397, 1026279",
+            "layers": [
+              {
+                "name": "CREW",
+                "range": "special mission aviators"
+              },
+              {
+                "name": "JOB",
+                "range": "protect crew and aircraft"
+              },
+              {
+                "name": "TRAINING",
+                "range": "weapons and gunnery flights"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_06.mp4",
+          "clip_offset": 3.2,
+          "label": "Shown: 305th Rescue Squadron prepares an HH-60W, Los Alamitos, Calif., Dec. 5, 2025 · U.S. Air Force",
+          "narration": "Before each flight, crews prepare the helicopter on the ground, like here during exercise Steel Knight 25.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:991266",
+            "url": "https://www.dvidshub.net/video/991266",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_03.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: HH-60W lands in a remote zone, Alaska Air National Guard · U.S. Air Force",
+          "narration": "In Alaska, Air National Guard crews practice landing in remote zones.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1001977",
+            "url": "https://www.dvidshub.net/video/1001977",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_04.mp4",
+          "clip_offset": 0.7,
+          "label": "Shown: 33rd Rescue Squadron night sortie, off Okinawa, May 6, 2026 · U.S. Air Force",
+          "narration": "Off Okinawa, crews train at night and over water.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1006976",
+            "url": "https://www.dvidshub.net/video/1006976",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_05.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: HH-60W during CSARTE 25-2, Osan Air Base, South Korea, April 7, 2025 · U.S. Marine Corps",
+          "narration": "In April 2025, crews from Kadena trained in South Korea.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:959533",
+            "url": "https://www.dvidshub.net/video/959533",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_07.mp4",
+          "clip_offset": 3.2,
+          "label": "Shown: HH-60Ws rinsed during Exercise Steel Knight 25, Los Alamitos, Calif., Dec. 10, 2025 · U.S. Air Force",
+          "narration": "After flights near the sea, the helicopters get washed down to prevent salt damage.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:989895",
+            "url": "https://www.dvidshub.net/video/989895",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "From Korea to Maryland, here is where the footage in this chapter was filmed.",
+          "data": {
+            "title": "ON THE MOVE",
+            "kicker": "THIS CHAPTER",
+            "focus": 4,
+            "reveal": "all",
+            "source": "DVIDS captions",
+            "items": [
+              {
+                "when": "April 2025",
+                "text": "Rescue exercise, South Korea"
+              },
+              {
+                "when": "Dec. 2025",
+                "text": "Steel Knight 25, California"
+              },
+              {
+                "when": "May 2026",
+                "text": "Night training, Okinawa"
+              },
+              {
+                "when": "Oct. 2026",
+                "text": "Gunnery training, Arizona"
+              },
+              {
+                "when": "Nov. 2, 2026",
+                "text": "First HH-60W at Joint Base Andrews"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave34/pool_w34_c5/w34c5_08.mp4",
+          "clip_offset": 3.4,
+          "label": "Shown: HH-60W arrival ceremony, Joint Base Andrews, Md., Nov. 2, 2026 · U.S. Air Force",
+          "narration": "On November 2, 2026, the first HH-60W arrived at Joint Base Andrews, Maryland.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1028411",
+            "url": "https://www.dvidshub.net/video/1028411",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "There it supports round-the-clock contingency operations in the National Capital Region.",
+          "data": {
+            "title": "AT ANDREWS",
+            "kicker": "NATIONAL CAPITAL REGION",
+            "center": "24/7",
+            "on": "all",
+            "source": "DVIDS 1028411 caption",
+            "layers": [
+              {
+                "name": "REGION",
+                "range": "National Capital Region"
+              },
+              {
+                "name": "ROLE",
+                "range": "contingency operations"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The biggest load",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Now the giant. In 2010, a C-5M Super Galaxy broke 41 world records in a single flight, per Air Mobility Command.",
+          "data": {
+            "title": "ONE FLIGHT",
+            "kicker": "AIR MOBILITY COMMAND, 2010",
+            "center": "41",
+            "on": "all",
+            "source": "Air Mobility Command (2010, via nasa.gov); GAO/NSIAD-96-43 (1995); DVIDS captions",
+            "layers": [
+              {
+                "name": "RECORDS",
+                "range": "41 in one flight"
+              },
+              {
+                "name": "AIRCRAFT",
+                "range": "C-5M Super Galaxy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The C-5M got new engines and avionics, plus 50 other reliability upgrades, and became operational in early 2009.",
+          "data": {
+            "title": "THE REMODEL",
+            "kicker": "C-5 TO C-5M",
+            "center": "50+",
+            "on": "all",
+            "source": "Air Mobility Command (2010, via nasa.gov); GAO/NSIAD-96-43 (1995); DVIDS captions",
+            "layers": [
+              {
+                "name": "ENGINES",
+                "range": "upgraded"
+              },
+              {
+                "name": "AVIONICS",
+                "range": "upgraded"
+              },
+              {
+                "name": "OTHER",
+                "range": "50 reliability upgrades"
+              },
+              {
+                "name": "IN SERVICE",
+                "range": "early 2009"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_03.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: C-5M Super Galaxy prepared for departure, MCAS Miramar, Aug. 3, 2025 · U.S. Air Force",
+          "narration": "It can fly from the United States to Iraq without aerial refueling, the command said.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:972802",
+            "url": "https://www.dvidshub.net/video/972802",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "It is the Air Force's largest airlifter.",
+          "data": {
+            "title": "ONE C-5 CAN CARRY",
+            "columns": [
+              "LOAD",
+              "HOW MUCH"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Troops",
+                  "73"
+                ]
+              },
+              {
+                "cells": [
+                  "Standard cargo pallets",
+                  "36"
+                ]
+              },
+              {
+                "cells": [
+                  "Outsize cargo",
+                  "tanks, helicopters"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GAO/NSIAD-96-43 (1995)"
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "An Air Force caption sums up the C-5's job.",
+          "data": {
+            "kicker": "AIR MOBILITY",
+            "text": "The C-5 provides heavy intercontinental-range strategic airlift capabilities and is able to carry oversized loads.",
+            "who": "U.S. Air Force",
+            "role": "DVIDS caption, Oct. 2022",
+            "source": "DVIDS 862679"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_06.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Two HH-60 Pave Hawks unloaded from a C-5M, Southwest Asia, Oct. 11, 2022 · U.S. Air Force",
+          "narration": "In October 2022, airmen unloaded two HH-60 Pave Hawk rescue helicopters from a single C-5M.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:862679",
+            "url": "https://www.dvidshub.net/video/862679",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_07.mp4",
+          "clip_offset": 3.2,
+          "label": "Shown: SBIRS GEO-6 satellite loaded into a C-5M, Moffett Federal Airfield, Calif., May 31, 2022 · U.S. Space Force",
+          "narration": "That same year, it carried a missile-warning satellite, SBIRS GEO-6, loaded slowly and precisely.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:848006",
+            "url": "https://www.dvidshub.net/video/848006",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_05.mp4",
+          "clip_offset": 3.1,
+          "label": "Shown: 32nd Aerial Port Squadron loads a C-5M, Pittsburgh, Nov. 6, 2024 · U.S. Air Force",
+          "narration": "In 2024, airmen in Pittsburgh loaded one with humanitarian cargo donated by U.S. charities.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:943091",
+            "url": "https://www.dvidshub.net/video/943091",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_04.mp4",
+          "clip_offset": 1.0,
+          "label": "Shown: C-5M of the 337th Airlift Squadron receives cargo, JBER, Alaska, July 13, 2025 · U.S. Air Force",
+          "narration": "In July 2025, a C-5M from Massachusetts took on cargo in Alaska for a Pacific exercise.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:970534",
+            "url": "https://www.dvidshub.net/video/970534",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c6/w33c6_02.mp4",
+          "clip_offset": 2.95,
+          "label": "Shown: Airmen unload a C-5M, MCAS Miramar, Calif., Aug. 3, 2025 · U.S. Air Force",
+          "narration": "And in August 2025, airmen unloaded one in California during exercise Bamboo Eagle.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:972800",
+            "url": "https://www.dvidshub.net/video/972800",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Rescue helicopters, a satellite, charity cargo: one aircraft, many kinds of load.",
+          "data": {
+            "title": "WHAT IT HAS CARRIED",
+            "kicker": "SEEN IN THIS CHAPTER",
+            "center": "C-5M",
+            "on": "all",
+            "source": "DVIDS captions 862679, 848006, 943091",
+            "layers": [
+              {
+                "name": "HELOS",
+                "range": "two HH-60 Pave Hawks"
+              },
+              {
+                "name": "SPACE",
+                "range": "SBIRS GEO-6 satellite"
+              },
+              {
+                "name": "AID",
+                "range": "donated cargo, 2024"
+              }
+            ]
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "From Mississippi to Okinawa, here is where the footage in this video was filmed.",
+          "data": {
+            "title": "WHERE THEY FLEW",
+            "kicker": "FOOTAGE IN THIS VIDEO",
+            "source": "DVIDS captions",
+            "note": "",
+            "base": "none",
+            "places": [
+              {
+                "name": "Keesler AFB",
+                "sub": "Mississippi",
+                "x": 24,
+                "y": 42,
+                "kind": "dot"
+              },
+              {
+                "name": "Arizona",
+                "sub": "HH-60W, 2026",
+                "x": 15,
+                "y": 40,
+                "kind": "dot"
+              },
+              {
+                "name": "Alaska",
+                "sub": "HH-60W, C-5M",
+                "x": 9,
+                "y": 20,
+                "kind": "dot"
+              },
+              {
+                "name": "Maryland",
+                "sub": "Andrews, 2026",
+                "x": 28,
+                "y": 36,
+                "kind": "dot"
+              },
+              {
+                "name": "South Korea",
+                "sub": "2025",
+                "x": 82,
+                "y": 36,
+                "kind": "dot"
+              },
+              {
+                "name": "Okinawa",
+                "sub": "2026",
+                "x": 84,
+                "y": 42,
+                "kind": "dot"
+              },
+              {
+                "name": "California",
+                "sub": "C-5M, HH-60W",
+                "x": 12,
+                "y": 38,
+                "kind": "dot"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Which would you fly?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "A storm plane, a rescue helicopter and a giant airlifter: three very different ways to go where others turn back.",
+          "data": {
+            "title": "THREE AIRCRAFT",
+            "kicker": "ONE AIR FORCE",
+            "center": "3",
+            "on": "all",
+            "source": "U.S. Air Force; DVIDS; GAO",
+            "layers": [
+              {
+                "name": "STORM",
+                "range": "into the eye, 2 to 4 times"
+              },
+              {
+                "name": "RESCUE",
+                "range": "to the downed crew"
+              },
+              {
+                "name": "CARGO",
+                "range": "41 records, one flight"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c3/w33c3_04.mp4",
+          "clip_offset": 7.01,
+          "label": "Shown: WC-130J takes off, Keesler AFB, June 18, 2025 · U.S. Air Force",
+          "narration": "Three crews, three very different missions.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:967421",
+            "url": "https://www.dvidshub.net/video/967421",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Which would you fly? Comment STORM, RESCUE or CARGO.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment STORM, RESCUE or CARGO",
+            "rows": [],
+            "source": "U.S. Air Force; DVIDS"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:986834",
+      "url": "https://www.dvidshub.net/video/986834",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1028411",
+      "url": "https://www.dvidshub.net/video/1028411",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:972803",
+      "url": "https://www.dvidshub.net/video/972803",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:967419",
+      "url": "https://www.dvidshub.net/video/967419",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids_image:8690361",
+      "url": "https://www.dvidshub.net/image/8690361",
+      "credit": "",
+      "license": "Public domain (U.S. government work); hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1025739",
+      "url": "https://www.dvidshub.net/video/1025739",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1025737",
+      "url": "https://www.dvidshub.net/video/1025737",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1022425",
+      "url": "https://www.dvidshub.net/video/1022425",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1021096",
+      "url": "https://www.dvidshub.net/video/1021096",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1026279",
+      "url": "https://www.dvidshub.net/video/1026279",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:991266",
+      "url": "https://www.dvidshub.net/video/991266",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1001977",
+      "url": "https://www.dvidshub.net/video/1001977",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1006976",
+      "url": "https://www.dvidshub.net/video/1006976",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:959533",
+      "url": "https://www.dvidshub.net/video/959533",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:989895",
+      "url": "https://www.dvidshub.net/video/989895",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:972802",
+      "url": "https://www.dvidshub.net/video/972802",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:862679",
+      "url": "https://www.dvidshub.net/video/862679",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:848006",
+      "url": "https://www.dvidshub.net/video/848006",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:943091",
+      "url": "https://www.dvidshub.net/video/943091",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:970534",
+      "url": "https://www.dvidshub.net/video/970534",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:972800",
+      "url": "https://www.dvidshub.net/video/972800",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:967421",
+      "url": "https://www.dvidshub.net/video/967421",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "U.S. Air Force; DVIDS captions",
+    "DVIDS 967419",
+    "U.S. Air Force, 403rd Wing, DVIDS news 552681; DVIDS captions",
+    "DVIDS image 8881527 caption",
+    "DVIDS captions 1001977, 1006976, 1028411",
+    "DVIDS 993397 (caption text only)",
+    "DVIDS captions 993397, 1026279",
+    "DVIDS captions",
+    "DVIDS 1028411 caption",
+    "Air Mobility Command (2010, via nasa.gov); GAO/NSIAD-96-43 (1995); DVIDS captions",
+    "GAO/NSIAD-96-43 (1995)",
+    "DVIDS 862679",
+    "DVIDS captions 862679, 848006, 943091",
+    "U.S. Air Force; DVIDS; GAO",
+    "U.S. Air Force; DVIDS"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "",
+    "bg_clip": "assets/wave33/pool_w33_c3/w33c3_01.mp4",
+    "bg_at": 4.0,
+    "text_scale": 1.5,
+    "kicker": "",
+    "line1": "FLYING INTO",
+    "line2": "THE EYE",
+    "badge": "",
+    "note": "Thiết kế 30/12: nền = khung w33c3_01 @4,0 s (mắt bão Melissa từ cửa sổ WC-130J, DVIDS 986834); khác nền 3 bìa Short c33/c34 (9256325, 6291719, 10065876). Bìa: exports/custom_thumbnails/yt_us_mil_4/long_c12_storm_rescue_cargo_custom.jpg"
+  },
+  "sample": false,
+  "description": "Three U.S. Air Force aircraft built to fly where others turn back: the WC-130J Hurricane Hunters, the HH-60W Jolly Green II rescue helicopter and the C-5M Super Galaxy.\n\nKey facts:\n- Hurricane Hunters: the Air Force Reserve's 53rd Weather Reconnaissance Squadron, part of the 403rd Wing at Keesler Air Force Base, Mississippi, is the only Department of Defense unit tasked with flying into tropical storms and hurricanes; it operates 10 WC-130Js. Crews typically fly at about 10,000 feet, pass through the eye two to four times per mission and release dropsondes that measure temperature, humidity, wind and pressure down to the ocean surface; the data goes in real time to the National Hurricane Center. In 2025 the squadron flew three Category 5 hurricanes (Erin, Humberto and Melissa); over seven days it flew 17 missions and 170 flight hours into Melissa.\n- HH-60W Jolly Green II: built for combat search and rescue, recovering isolated personnel such as downed aircrew; it replaces the HH-60G Pave Hawk in rescue squadrons. Special mission aviators man its guns, providing the firepower that protects the crew and aircraft. The first HH-60W arrived at Joint Base Andrews, Maryland, on Nov. 2, 2026.\n- C-5M Super Galaxy: broke 41 world records in a single flight (Air Mobility Command, 2010); upgraded engines and avionics plus 50 other reliability enhancements; operational in early 2009; can fly from the U.S. to Iraq without aerial refueling. The C-5 is the Air Force's largest airlifter and can carry 73 troops and 36 standard cargo pallets, or outsize cargo such as tanks and helicopters (GAO, 1995).\n\nWhich would you fly? Comment STORM, RESCUE or CARGO.\n[[CHAPTERS]]\n\nSources:\n- U.S. Air Force, 403rd Wing, \"Hurricane Hunters wrap up 2025 season after flying three Category 5 storms\" (DVIDS news 552681); DVIDS captions 986834, 967419, 967421, 1021096, 1022425, 1025737, 1025739 and images 8881527 and 8690361.\n- HH-60W Jolly Green II: DVIDS captions 1028411, 1026279, 993397, 1001977, 1006976, 959533 and 989895.\n- Air Mobility Command, \"Flight aboard Super Galaxy impresses scientists\" (Sept. 10, 2010), as published at nasa.gov; GAO, Strategic Airlift: Improvements in C-5 Mission Capability Can Help Meet Airlift Requirements (GAO/NSIAD-96-43, Nov. 20, 1995), via govinfo.gov; DVIDS captions 972803, 972802, 972800, 970534, 943091, 862679 and 848006.\n\nFootage: U.S. Air Force, U.S. Air Force Reserve, Alaska Air National Guard, U.S. Marine Corps and U.S. Space Force via DVIDS (public domain; use does not imply DoD endorsement). No footage is from the C-5M record flight. Diagrams are not to scale.\n\nSources & credits:\n- dvids:986834 | https://www.dvidshub.net/video/986834\n- dvids:1028411 | https://www.dvidshub.net/video/1028411\n- dvids:972803 | https://www.dvidshub.net/video/972803\n- dvids:967419 | https://www.dvidshub.net/video/967419\n- dvids_image:8690361 | https://www.dvidshub.net/image/8690361\n- dvids:1025739 | https://www.dvidshub.net/video/1025739\n- dvids:1025737 | https://www.dvidshub.net/video/1025737\n- dvids:1022425 | https://www.dvidshub.net/video/1022425\n- dvids:1021096 | https://www.dvidshub.net/video/1021096\n- dvids:1026279 | https://www.dvidshub.net/video/1026279\n- dvids:991266 | https://www.dvidshub.net/video/991266\n- dvids:1001977 | https://www.dvidshub.net/video/1001977\n- dvids:1006976 | https://www.dvidshub.net/video/1006976\n- dvids:959533 | https://www.dvidshub.net/video/959533\n- dvids:989895 | https://www.dvidshub.net/video/989895\n- dvids:972802 | https://www.dvidshub.net/video/972802\n- dvids:862679 | https://www.dvidshub.net/video/862679\n- dvids:848006 | https://www.dvidshub.net/video/848006\n- dvids:943091 | https://www.dvidshub.net/video/943091\n- dvids:970534 | https://www.dvidshub.net/video/970534\n- dvids:972800 | https://www.dvidshub.net/video/972800\n- dvids:967421 | https://www.dvidshub.net/video/967421\n- Data: DVIDS image 8881527 caption; DVIDS 993397 (caption text only); DVIDS 1028411 caption\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
