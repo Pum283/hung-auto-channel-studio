@@ -1,0 +1,1061 @@
+{
+  "id": "long_d09_astronauts_army_helicopters",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d09",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "The Army Helicopter School in the Rockies Where Astronauts Learn to Land",
+  "hashtags": [
+    "usarmy",
+    "nationalguard",
+    "helicopter",
+    "nasa",
+    "military"
+  ],
+  "description_intro": "High in the Colorado Rockies, the Colorado Army National Guard runs HAATS, the High-Altitude Army National Guard Aviation Training Site near Gypsum, Colorado. For decades, military helicopter pilots have trained there. In 2021, NASA and the Colorado Army National Guard began working together on a course there for astronauts preparing for future Artemis Moon landings.\n\nKey facts:\n- The pilots: per First Sergeant Joshua Smith of the HAATS program, its full-time Colorado Army National Guard pilots have thousands of flight hours navigating the Rocky Mountains at altitudes from 6,500 to 14,200 feet. Their motto: from the mountains to the stars.\n- Thin air: NASA astronaut Doug Wheelock, who helped coordinate the training, says helicopters at or above 10,000 feet are not really efficient in the thin air, forcing crews into operating with very thin power margins, similar to the Apollo astronauts having to manage energy and momentum to land safely.\n- The aircraft: astronauts fly with trained Army National Guard instructors in a range of aircraft, including LUH-72 Lakotas, CH-47 Chinooks and UH-60 Black Hawks. NASA says Chinooks are used to demonstrate challenges with landing on the Moon.\n- Two jobs: while one astronaut pilots the aircraft, an astronaut in the back charts the landing area, marking key landmarks, identifying potential hazards and helping to track the flight path. Throughout the week-long course, the landing zones and situations become more challenging.\n- The lead instructor: Chief Warrant Officer Ethan Jacobs, a helicopter pilot for 20 years, helped develop the course. Real flights are different, he says: \"they can't press the pause button like in a simulator.\"\n- Dust: NASA astronaut Mark Vande Hei says that during training they have had to revert to their instruments, because astronauts may lose all their visual cues when they are near the surface. On the Moon's South Pole, the Sun is never more than 1.5 degrees above or below the horizon (NASA).\n- Milestones: in late August 2025, Mark Vande Hei and Matthew Dominick took part in a two-week certification run as the 24th and 25th NASA astronauts on the course. NASA reported in September 2025 that it had certified the course. The HAATS patch was pictured in the cupola of the International Space Station in 2023.\n\nThin air or dust: which would be harder to fly through? Comment AIR or DUST.\n[[CHAPTERS]]\n\nSources:\n- NASA, \"NASA, Army National Guard Partner on Flight Training for Moon Landing\" (Aug. 18, 2025): https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-army-national-guard-partner-on-flight-training-for-moon-landing/\n- NASA, \"NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course\" (Sept. 10, 2025): https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-uses-colorado-mountains-for-simulated-artemis-moon-landing-course/\n- NASA, \"I Am Artemis: Ethan Jacobs\" (Nov. 20, 2025): https://www.nasa.gov/missions/artemis/i-am-artemis/i-am-artemis-ethan-jacobs/\n\nFootage: NASA (public domain), recorded at HAATS with the Colorado Army National Guard; photos by NASA/Michael DeMocker and NASA/Charles Beason. Moon scenes: NASA illustration and simulation. No NASA or DoD endorsement implied. Diagrams not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "An Army school, astronaut students",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_01.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: LUH-72 Lakota over a ridge, HAATS training, Colorado, Aug. 2025 · NASA",
+          "narration": "An Army helicopter crosses a Colorado mountain ridge.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_02.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: cockpit camera on a snowy training flight, Colorado, April 2025 · NASA",
+          "narration": "In the cockpit, an Army National Guard pilot flies with a student: a NASA astronaut.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATS_1",
+            "url": "https://images.nasa.gov/details/HAATS_1",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Why would astronauts come to an Army helicopter school? Thin mountain air, steep ground, and dust that can wipe out the view.",
+          "data": {
+            "title": "WHY THE ROCKIES?",
+            "kicker": "THREE LESSONS",
+            "center": "3",
+            "on": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "layers": [
+              {
+                "name": "THIN AIR",
+                "range": "10,000 ft and up"
+              },
+              {
+                "name": "STEEP",
+                "range": "crater-like inclines"
+              },
+              {
+                "name": "DUST",
+                "range": "visual cues can be lost"
+              }
+            ]
+          },
+          "note": "Nguyên văn: Wheelock 'at or above 10,000 feet … thin air' (1); chú thích Chinook 'steep angle … crater … similar incline' (2); Vande Hei 'may lose all their visual cues' (2)."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_03.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: LUH-72 Lakota takes off, then the cockpit view, HAATS training, Colorado, 2025 · NASA",
+          "narration": "The Colorado Army National Guard runs this site.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "It's called HAATS: the High-Altitude Army National Guard Aviation Training Site, near the town of Gypsum, Colorado.",
+          "data": {
+            "title": "WHAT IS HAATS?",
+            "kicker": "ARMY NATIONAL GUARD",
+            "center": "HAATS",
+            "on": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "layers": [
+              {
+                "name": "WHO",
+                "range": "Colorado Army National Guard"
+              },
+              {
+                "name": "WHAT",
+                "range": "aviation training site"
+              },
+              {
+                "name": "WHERE",
+                "range": "near Gypsum, Colorado"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where Army aviators train",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_04b.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: the HAATS stone sign, Colorado, Aug. 2025 · NASA",
+          "narration": "The stone sign spells it out.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "HAATS sits near Gypsum, high in the Rocky Mountains of Colorado.",
+          "data": {
+            "title": "WHERE IT IS",
+            "kicker": "COLORADO ROCKIES",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "base": "us",
+            "places": [
+              {
+                "name": "HAATS",
+                "sub": "near Gypsum, Colorado",
+                "lat": 39.65,
+                "lon": -106.95,
+                "kind": "base",
+                "pos": "right"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_05.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: LUH-72 Lakota outside a HAATS hangar, Colorado, 2025 · NASA",
+          "narration": "For decades, military helicopter pilots have trained here.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "First Sergeant Joshua Smith of the HAATS program describes its full-time Army pilots this way.",
+          "data": {
+            "kicker": "THE INSTRUCTORS",
+            "text": "Our full-time Colorado Army National Guard pilots have thousands of flight hours navigating the Rocky Mountains",
+            "who": "1st Sgt. Joshua Smith",
+            "role": "HAATS program",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Those Guard pilots navigate the Rockies at altitudes ranging from 6,500 feet all the way up to 14,200 feet.",
+          "data": {
+            "title": "HOW HIGH THEY FLY",
+            "metric": "Altitudes flown by HAATS Guard pilots, feet",
+            "unit": "ft",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "items": [
+              {
+                "name": "Lowest",
+                "value": 6500,
+                "label": "6,500 ft",
+                "note": ""
+              },
+              {
+                "name": "Highest",
+                "value": 14200,
+                "label": "14,200 ft",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_06b.mp4",
+          "clip_offset": 0.03,
+          "label": "Shown: a helicopter over a Colorado ridge, HAATS training, 2025 · NASA",
+          "narration": "Their classroom is the high Rockies.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Thin air, thin power",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k18.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: LUH-72 Lakota under heavy clouds, HAATS training, Colorado, Aug. 26, 2025 · NASA/Charles Beason",
+          "narration": "Up high, the air itself becomes the problem for a helicopter.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MSFC_2025_AUG26_HAATS_CEB30",
+            "url": "https://images.nasa.gov/details/MSFC_2025_AUG26_HAATS_CEB30",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "NASA astronaut Doug Wheelock, who helped coordinate the training, explains the problem in one line.",
+          "data": {
+            "kicker": "THIN AIR",
+            "text": "Helicopters at or above 10,000 feet are not really efficient in the thin air, forcing us into operating with very thin power margins",
+            "who": "Doug Wheelock",
+            "role": "NASA astronaut, helped coordinate the training",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "On the HAATS altitude range, that 10,000-foot mark sits near the middle, between 6,500 and 14,200 feet.",
+          "data": {
+            "title": "THE THIN-AIR LINE",
+            "kicker": "HAATS ALTITUDES",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "ground": 84,
+            "ground_label": "6,500 ft (lowest)",
+            "nodes": [
+              {
+                "id": "peak",
+                "kind": "dot",
+                "label": "14,200 ft",
+                "sub": "highest",
+                "x": 74,
+                "y": 14,
+                "pos": "right"
+              },
+              {
+                "id": "heli",
+                "kind": "aircraft",
+                "label": "At or above 10,000 ft",
+                "sub": "very thin power margins",
+                "x": 34,
+                "y": 38,
+                "pos": "up"
+              }
+            ],
+            "paths": [
+              {
+                "from": [
+                  4,
+                  52
+                ],
+                "to": [
+                  96,
+                  52
+                ],
+                "shape": "straight",
+                "dash": true,
+                "arrow": false,
+                "tone": "gold",
+                "label": "10,000 ft",
+                "pos": "down"
+              }
+            ]
+          },
+          "note": "Trục dọc gần đúng tỷ lệ: mặt đất y84 = 6.500 ft, y14 = 14.200 ft → 10.000 ft ở y52."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_08.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: LUH-72 Lakota descends into a valley, Colorado, Aug. 2025 · NASA",
+          "narration": "Up here, power margins get very thin.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Wheelock compares that squeeze to the Apollo astronauts, who had to manage energy and momentum to land safely on the Moon.",
+          "data": {
+            "title": "LIKE APOLLO",
+            "kicker": "PER DOUG WHEELOCK",
+            "center": "≈",
+            "on": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "layers": [
+              {
+                "name": "HAATS",
+                "range": "very thin power margins"
+              },
+              {
+                "name": "APOLLO",
+                "range": "manage energy and momentum"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k09.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: LUH-72 Lakota beside a cliff, HAATS training, Colorado, Aug. 28, 2025 · NASA/Michael DeMocker",
+          "narration": "And the ground below is far from flat.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250828_HATTS_MD23",
+            "url": "https://images.nasa.gov/details/MAF_20250828_HATTS_MD23",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Lakota, Chinook, Black Hawk",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_10b.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: astronauts and a Guard pilot in the cockpit, Colorado, Aug. 2025 · NASA",
+          "narration": "Astronauts fly a range of Army aircraft here.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "NASA names three types: the LUH-72 Lakota, the CH-47 Chinook, and the UH-60 Black Hawk.",
+          "data": {
+            "title": "THE ARMY AIRCRAFT",
+            "columns": [
+              "AIRCRAFT",
+              "IN THE COURSE"
+            ],
+            "reveal": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025); NASA, “I Am Artemis: Ethan Jacobs” (Nov. 20, 2025)",
+            "rows": [
+              {
+                "cells": [
+                  "LUH-72 Lakota",
+                  "used on a typical training flight"
+                ]
+              },
+              {
+                "cells": [
+                  "CH-47 Chinook",
+                  "demonstrates Moon landing challenges"
+                ]
+              },
+              {
+                "cells": [
+                  "UH-60 Black Hawk",
+                  "listed among the aircraft used"
+                ]
+              }
+            ]
+          },
+          "note": "Bài (3) viết 'UH-72 Lakota' cho chuyến điển hình; bài (1)(2) viết LUH-72: bảng dùng LUH-72."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_11.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: two LUH-72 Lakotas, HAATS training, Colorado, 2025 · NASA",
+          "narration": "Typical flights use the Lakota.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_12b.mp4",
+          "clip_offset": 0.03,
+          "label": "Shown: CH-47 Chinook low over a grassy hill, Colorado, 2025 · NASA",
+          "narration": "The Chinook has a special job.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k13.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: CH-47 Chinook lands at a steep angle, Colorado, Aug. 29, 2025 · NASA/Michael DeMocker",
+          "narration": "NASA says Chinooks are used to demonstrate challenges with landing on the Moon. Here, one lands at a steep angle.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250829_HATTS_MD21",
+            "url": "https://images.nasa.gov/details/MAF_20250829_HATTS_MD21",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "A crater on the Moon, NASA notes, could have a similar incline.",
+          "data": {
+            "title": "STEEP GROUND",
+            "kicker": "CHINOOK, AUG. 29, 2025",
+            "center": "∠",
+            "on": "all",
+            "source": "NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "layers": [
+              {
+                "name": "CHINOOK",
+                "range": "lands at a steep angle"
+              },
+              {
+                "name": "MOON",
+                "range": "a crater, similar incline"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k05.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: UH-60 Black Hawk on the ground, LUH-72 Lakota overhead, Colorado, Aug. 26, 2025 · NASA/Michael DeMocker",
+          "narration": "Here, a UH-60 Black Hawk waits on the ground while a Lakota flies overhead, with the mountains behind.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250826_HATTS_MD03",
+            "url": "https://images.nasa.gov/details/MAF_20250826_HATTS_MD03",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+          }
+        }
+      ]
+    },
+    {
+      "title": "How Army instructors teach",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_13b.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: an astronaut and a Guard pilot in the cockpit, Colorado, Aug. 2025 · NASA",
+          "narration": "Astronauts fly paired with trained Army National Guard instructors.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The lead instructor is Chief Warrant Officer Ethan Jacobs, a helicopter pilot for 20 years who helped develop the course.",
+          "data": {
+            "title": "THE LEAD INSTRUCTOR",
+            "kicker": "COLORADO ARMY NATIONAL GUARD",
+            "center": "20",
+            "on": "all",
+            "source": "NASA, “I Am Artemis: Ethan Jacobs” (Nov. 20, 2025)",
+            "layers": [
+              {
+                "name": "RANK",
+                "range": "chief warrant officer"
+              },
+              {
+                "name": "FLYING",
+                "range": "helicopter pilot, 20 years"
+              },
+              {
+                "name": "ROLE",
+                "range": "lead instructor"
+              },
+              {
+                "name": "COURSE",
+                "range": "helped develop it"
+              }
+            ]
+          },
+          "note": "Không có cảnh quay/ảnh nào xác định là Jacobs → chỉ dùng đồ họa, không gắn tên lên cảnh quay."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_14.mp4",
+          "clip_offset": 0.4,
+          "label": "Shown: astronauts with maps in the cabin beside a Guard soldier, Colorado, Aug. 2025 · NASA",
+          "narration": "One astronaut flies. Another works in back with maps.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "The one in back charts the landing area, marks key landmarks, spots hazards and helps track the flight path.",
+          "data": {
+            "title": "TWO SEATS, TWO JOBS",
+            "kicker": "ON EACH TRAINING FLIGHT",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "ground": 78,
+            "nodes": [
+              {
+                "id": "h",
+                "kind": "aircraft",
+                "label": "Helicopter",
+                "sub": "one astronaut flies",
+                "x": 14,
+                "y": 26,
+                "pos": "down"
+              },
+              {
+                "id": "lm",
+                "kind": "dot",
+                "label": "Key landmark",
+                "sub": "marked",
+                "x": 40,
+                "y": "ground",
+                "pos": "up"
+              },
+              {
+                "id": "hz",
+                "kind": "dot",
+                "label": "Potential hazard",
+                "sub": "identified",
+                "x": 62,
+                "y": "ground",
+                "pos": "up"
+              },
+              {
+                "id": "lz",
+                "kind": "target",
+                "label": "Landing zone",
+                "sub": "charted from the back",
+                "x": 86,
+                "y": "ground",
+                "pos": "up"
+              }
+            ],
+            "paths": [
+              {
+                "from": "h",
+                "to": "lz",
+                "shape": "arc",
+                "label": "flight path, tracked",
+                "pos": "up"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "The course runs for a week. As it goes, the landing zones and situations get more and more challenging.",
+          "data": {
+            "title": "ONE WEEK",
+            "kicker": "THE HAATS COURSE",
+            "reveal": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "items": [
+              {
+                "when": "START",
+                "text": "The week-long course begins"
+              },
+              {
+                "when": "THROUGH THE WEEK",
+                "text": "Landing zones and situations get harder"
+              },
+              {
+                "when": "END",
+                "text": "The most challenging zones yet"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Jacobs explains why a real flight is so different from a simulator.",
+          "data": {
+            "kicker": "NO PAUSE BUTTON",
+            "text": "…they can't press the pause button like in a simulator.",
+            "who": "Ethan Jacobs",
+            "role": "Chief Warrant Officer, Colorado Army National Guard",
+            "source": "NASA, “I Am Artemis: Ethan Jacobs” (Nov. 20, 2025)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_15.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: astronauts in life vests climb aboard, HAATS, Colorado, 2025 · NASA",
+          "narration": "Then the astronauts climb in, and the Army crew takes them into the mountains.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "When dust hides the ground",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_16b.mp4",
+          "clip_offset": 0.04,
+          "label": "Shown: rotor wash over dry ground, seen from the helicopter, Colorado, Aug. 2025 · NASA",
+          "narration": "Coming down near the ground, the rotor wash kicks up dust.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k29.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: LUH-72 Lakota lands in dust, Colorado, Aug. 28, 2025 · NASA/Charles Beason",
+          "narration": "NASA astronaut Mark Vande Hei says that in dust, they have had to switch to their instruments.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MSFC_2025_AUG28_HAATS_CEB8",
+            "url": "https://images.nasa.gov/details/MSFC_2025_AUG28_HAATS_CEB8",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "He says they would do the same on the Moon, and he explains why.",
+          "data": {
+            "kicker": "IN THE DUST",
+            "text": "…astronauts may lose all their visual cues when they're near the surface.",
+            "who": "Mark Vande Hei",
+            "role": "NASA astronaut",
+            "source": "NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The Moon adds one more problem: at its South Pole, the Sun is never more than 1.5 degrees above or below the horizon.",
+          "data": {
+            "title": "A LOW SUN",
+            "kicker": "THE MOON'S SOUTH POLE",
+            "center": "1.5°",
+            "on": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "layers": [
+              {
+                "name": "MAX HIGH",
+                "range": "1.5° above the horizon"
+              },
+              {
+                "name": "MAX LOW",
+                "range": "1.5° below the horizon"
+              }
+            ]
+          },
+          "note": "Nguồn: hộp Fast Facts bài (1)."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_17b.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a NASA simulation of flight over lunar terrain · NASA",
+          "narration": "This is a NASA simulation of lunar terrain.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k12.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: LUH-72 Lakota passes a steep slope above a green valley, Colorado, Aug. 28, 2025 · NASA/Michael DeMocker",
+          "narration": "Back in Colorado, every new landing zone is another test for the crew.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250828_HATTS_MD45",
+            "url": "https://images.nasa.gov/details/MAF_20250828_HATTS_MD45",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+          }
+        }
+      ]
+    },
+    {
+      "title": "From the mountains to the stars",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_18b.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: LUH-72 Lakota flies low over grass, Colorado, Aug. 2025 · NASA",
+          "narration": "The partnership is only a few years old.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "It started in 2021, when NASA and the Colorado Army National Guard began building a course for astronauts.",
+          "data": {
+            "title": "THE PARTNERSHIP",
+            "kicker": "HAATS AND NASA",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "items": [
+              {
+                "when": "DECADES",
+                "text": "Military helicopter pilots train at HAATS"
+              },
+              {
+                "when": "2021",
+                "text": "NASA and the Colorado Army National Guard team up"
+              },
+              {
+                "when": "2023",
+                "text": "HAATS patch pictured aboard the space station"
+              },
+              {
+                "when": "AUG. 2025",
+                "text": "Two-week certification run"
+              },
+              {
+                "when": "SEPT. 2025",
+                "text": "NASA reports the course is certified"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k06.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: two NASA astronauts bump fists, HAATS training, Colorado, Aug. 26, 2025 · NASA/Michael DeMocker",
+          "narration": "In late August 2025, astronauts Mark Vande Hei and Matthew Dominick took part in a two-week certification run.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250826_HATTS_MD09",
+            "url": "https://images.nasa.gov/details/MAF_20250826_HATTS_MD09",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "A NASA article in mid-August counted 22 of its astronauts on the course. After that month's run, NASA called Vande Hei and Dominick the 24th and 25th.",
+          "data": {
+            "title": "NASA ASTRONAUTS ON THE COURSE",
+            "metric": "NASA astronauts who took part since 2021",
+            "unit": "",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "items": [
+              {
+                "name": "Per NASA, Aug. 18, 2025",
+                "value": 22,
+                "label": "22",
+                "note": "plus 1 ESA astronaut"
+              },
+              {
+                "name": "After the Aug. 2025 run",
+                "value": 25,
+                "label": "25",
+                "note": "Vande Hei 24th, Dominick 25th"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_19.mp4",
+          "clip_offset": 1.2,
+          "label": "Shown: a HAATS map products folder and a briefing, HAATS, Colorado, 2025 · NASA",
+          "narration": "NASA then certified the course for Artemis.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+            "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k17.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: HAATS lettering on a helicopter, Colorado, Aug. 25, 2025 · NASA/Charles Beason",
+          "narration": "The HAATS patch has made the trip too: it was pictured in the cupola of the International Space Station in 2023.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MSFC_2025_AUG25_HAATS_CEB3",
+            "url": "https://images.nasa.gov/details/MSFC_2025_AUG25_HAATS_CEB3",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Smith says the HAATS pilots wear their motto with pride: from the mountains to the stars.",
+          "data": {
+            "title": "THE MOTTO",
+            "kicker": "HAATS PROGRAM",
+            "center": "HAATS",
+            "on": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+            "layers": [
+              {
+                "name": "FROM",
+                "range": "the mountains"
+              },
+              {
+                "name": "TO",
+                "range": "the stars"
+              }
+            ]
+          },
+          "note": "Không trích bản Latin (trang NASA viết sai chính tả)."
+        }
+      ]
+    },
+    {
+      "title": "Thin air or dust?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_k35.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: two NASA astronauts and a soldier by a LUH-72 Lakota, Colorado, Aug. 26, 2025 · NASA/Charles Beason",
+          "narration": "One Army school, two kinds of students.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MSFC_2025_AUG26_HAATS_CEB35",
+            "url": "https://images.nasa.gov/details/MSFC_2025_AUG26_HAATS_CEB35",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Thin air, steep ground and dust: the Army's mountain course gives astronauts a taste of all three, long before any Moon landing.",
+          "data": {
+            "title": "WHAT HAATS TEACHES",
+            "columns": [
+              "CHALLENGE",
+              "AT HAATS",
+              "ON THE MOON"
+            ],
+            "reveal": "all",
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+            "rows": [
+              {
+                "cells": [
+                  "Thin air",
+                  "very thin power margins at 10,000+ ft",
+                  "Apollo: manage energy and momentum"
+                ]
+              },
+              {
+                "cells": [
+                  "Steep ground",
+                  "Chinook lands at a steep angle",
+                  "a crater could have a similar incline"
+                ]
+              },
+              {
+                "cells": [
+                  "Dust",
+                  "switch to instruments",
+                  "all visual cues may be lost"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_haats/haats_21.mp4",
+          "clip_offset": 2.6,
+          "label": "Illustration: astronauts on the Moon · NASA",
+          "narration": "For future Artemis Moon landings, part of the practice happens in Army helicopters.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+            "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "So, which would you find harder to fly through: thin mountain air, or dust? Comment AIR or DUST.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment AIR or DUST",
+            "rows": [],
+            "source": "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:MAF_20250910_HAATS_Overview-notextmusic",
+      "url": "https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:HAATS_1",
+      "url": "https://images.nasa.gov/details/HAATS_1",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:HAATSTRAINING-VOY_UHD-80Mbps",
+      "url": "https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:MSFC_2025_AUG26_HAATS_CEB30",
+      "url": "https://images.nasa.gov/details/MSFC_2025_AUG26_HAATS_CEB30",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+    },
+    {
+      "id": "nasa:MAF_20250828_HATTS_MD23",
+      "url": "https://images.nasa.gov/details/MAF_20250828_HATTS_MD23",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+    },
+    {
+      "id": "nasa:MAF_20250829_HATTS_MD21",
+      "url": "https://images.nasa.gov/details/MAF_20250829_HATTS_MD21",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+    },
+    {
+      "id": "nasa:MAF_20250826_HATTS_MD03",
+      "url": "https://images.nasa.gov/details/MAF_20250826_HATTS_MD03",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+    },
+    {
+      "id": "nasa:MSFC_2025_AUG28_HAATS_CEB8",
+      "url": "https://images.nasa.gov/details/MSFC_2025_AUG28_HAATS_CEB8",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+    },
+    {
+      "id": "nasa:MAF_20250828_HATTS_MD45",
+      "url": "https://images.nasa.gov/details/MAF_20250828_HATTS_MD45",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+    },
+    {
+      "id": "nasa:MAF_20250826_HATTS_MD09",
+      "url": "https://images.nasa.gov/details/MAF_20250826_HATTS_MD09",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Michael DeMocker'."
+    },
+    {
+      "id": "nasa:MSFC_2025_AUG25_HAATS_CEB3",
+      "url": "https://images.nasa.gov/details/MSFC_2025_AUG25_HAATS_CEB3",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+    },
+    {
+      "id": "nasa:MSFC_2025_AUG26_HAATS_CEB35",
+      "url": "https://images.nasa.gov/details/MSFC_2025_AUG26_HAATS_CEB35",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain ở Mỹ; ghi 'NASA/Charles Beason'."
+    }
+  ],
+  "data_sources": [
+    "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+    "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025)",
+    "NASA, “NASA, Army National Guard Partner on Flight Training for Moon Landing” (Aug. 18, 2025); NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025); NASA, “I Am Artemis: Ethan Jacobs” (Nov. 20, 2025)",
+    "NASA, “NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course” (Sept. 10, 2025)",
+    "NASA, “I Am Artemis: Ethan Jacobs” (Nov. 20, 2025)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_d09_astronauts_army_helicopters_bg.jpg",
+    "kicker": "",
+    "line1": "ARMY PILOTS",
+    "line2": "TEACH ASTRONAUTS",
+    "badge": "",
+    "text_scale": 1.15,
+    "note": "Thiết kế 30/12: nền ảnh NASA MAF_20250828_HATTS_MD23 (LUH-72 Lakota 273 sát vách đá, NASA/Michael DeMocker), trực thăng đẩy sang phải (24% khung bên trái là mép ảnh lật gương, nằm dưới lớp tối) để khối chữ không đè thân máy bay; text_scale 1.15 vì từ 1.2 chữ PILOTS chạm mũi trực thăng. Nguồn: assets/long_thumbs/long_d09_astronauts_army_helicopters_bg.source.json. Khác nền bìa Short D HAATS (DVIDS 967189/962655). Chữ do Biên kịch đề xuất."
+  },
+  "sample": false,
+  "description": "High in the Colorado Rockies, the Colorado Army National Guard runs HAATS, the High-Altitude Army National Guard Aviation Training Site near Gypsum, Colorado. For decades, military helicopter pilots have trained there. In 2021, NASA and the Colorado Army National Guard began working together on a course there for astronauts preparing for future Artemis Moon landings.\n\nKey facts:\n- The pilots: per First Sergeant Joshua Smith of the HAATS program, its full-time Colorado Army National Guard pilots have thousands of flight hours navigating the Rocky Mountains at altitudes from 6,500 to 14,200 feet. Their motto: from the mountains to the stars.\n- Thin air: NASA astronaut Doug Wheelock, who helped coordinate the training, says helicopters at or above 10,000 feet are not really efficient in the thin air, forcing crews into operating with very thin power margins, similar to the Apollo astronauts having to manage energy and momentum to land safely.\n- The aircraft: astronauts fly with trained Army National Guard instructors in a range of aircraft, including LUH-72 Lakotas, CH-47 Chinooks and UH-60 Black Hawks. NASA says Chinooks are used to demonstrate challenges with landing on the Moon.\n- Two jobs: while one astronaut pilots the aircraft, an astronaut in the back charts the landing area, marking key landmarks, identifying potential hazards and helping to track the flight path. Throughout the week-long course, the landing zones and situations become more challenging.\n- The lead instructor: Chief Warrant Officer Ethan Jacobs, a helicopter pilot for 20 years, helped develop the course. Real flights are different, he says: \"they can't press the pause button like in a simulator.\"\n- Dust: NASA astronaut Mark Vande Hei says that during training they have had to revert to their instruments, because astronauts may lose all their visual cues when they are near the surface. On the Moon's South Pole, the Sun is never more than 1.5 degrees above or below the horizon (NASA).\n- Milestones: in late August 2025, Mark Vande Hei and Matthew Dominick took part in a two-week certification run as the 24th and 25th NASA astronauts on the course. NASA reported in September 2025 that it had certified the course. The HAATS patch was pictured in the cupola of the International Space Station in 2023.\n\nThin air or dust: which would be harder to fly through? Comment AIR or DUST.\n[[CHAPTERS]]\n\nSources:\n- NASA, \"NASA, Army National Guard Partner on Flight Training for Moon Landing\" (Aug. 18, 2025): https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-army-national-guard-partner-on-flight-training-for-moon-landing/\n- NASA, \"NASA Uses Colorado Mountains for Simulated Artemis Moon Landing Course\" (Sept. 10, 2025): https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-uses-colorado-mountains-for-simulated-artemis-moon-landing-course/\n- NASA, \"I Am Artemis: Ethan Jacobs\" (Nov. 20, 2025): https://www.nasa.gov/missions/artemis/i-am-artemis/i-am-artemis-ethan-jacobs/\n\nFootage: NASA (public domain), recorded at HAATS with the Colorado Army National Guard; photos by NASA/Michael DeMocker and NASA/Charles Beason. Moon scenes: NASA illustration and simulation. No NASA or DoD endorsement implied. Diagrams not to scale.\n\nSources & credits:\n- NASA | nasa:MAF_20250910_HAATS_Overview-notextmusic | https://images.nasa.gov/details/MAF_20250910_HAATS_Overview-notextmusic\n- NASA | nasa:HAATS_1 | https://images.nasa.gov/details/HAATS_1\n- NASA | nasa:HAATSTRAINING-VOY_UHD-80Mbps | https://images.nasa.gov/details/HAATSTRAINING-VOY_UHD-80Mbps\n- NASA | nasa:MSFC_2025_AUG26_HAATS_CEB30 | https://images.nasa.gov/details/MSFC_2025_AUG26_HAATS_CEB30\n- NASA | nasa:MAF_20250828_HATTS_MD23 | https://images.nasa.gov/details/MAF_20250828_HATTS_MD23\n- NASA | nasa:MAF_20250829_HATTS_MD21 | https://images.nasa.gov/details/MAF_20250829_HATTS_MD21\n- NASA | nasa:MAF_20250826_HATTS_MD03 | https://images.nasa.gov/details/MAF_20250826_HATTS_MD03\n- NASA | nasa:MSFC_2025_AUG28_HAATS_CEB8 | https://images.nasa.gov/details/MSFC_2025_AUG28_HAATS_CEB8\n- NASA | nasa:MAF_20250828_HATTS_MD45 | https://images.nasa.gov/details/MAF_20250828_HATTS_MD45\n- NASA | nasa:MAF_20250826_HATTS_MD09 | https://images.nasa.gov/details/MAF_20250826_HATTS_MD09\n- NASA | nasa:MSFC_2025_AUG25_HAATS_CEB3 | https://images.nasa.gov/details/MSFC_2025_AUG25_HAATS_CEB3\n- NASA | nasa:MSFC_2025_AUG26_HAATS_CEB35 | https://images.nasa.gov/details/MSFC_2025_AUG26_HAATS_CEB35"
+}
