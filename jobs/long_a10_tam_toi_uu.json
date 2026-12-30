@@ -1,0 +1,1326 @@
+{
+  "id": "long_a10_tam_toi_uu",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a10",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "Cả 6 Tiểu Liên Đều Đúng 20 Mét: Mỗi Khẩu Bắn Xa Được Bao Nhiêu?",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "TamToiUu"
+  ],
+  "description_intro": "Mỗi khẩu súng bắn xa được bao nhiêu mét? Theo tầm tối ưu ghi trên trang từng súng của GameWith (Chiến Dịch, cập nhật 22/12/2026), cả 6 tiểu liên (Bizon, MP5, P90, UZI, Vector, Vityaz) đều đúng 20 m, còn súng trường xa nhất 55 m.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (tầm tối ưu, nguyên văn GameWith):\n- 150 m: R93, SV-98. 120 m: VSS. 90 m: Mini-14, PSG-1. 70 m: SVD.\n- 55 m: AUG, M16A4, QBZ95-1, G3, SKS. 50 m: M7.\n- 40 m: AKM, AKS-74U, PTR-32, SCAR-H, M249, M250, PKM, M14.\n- 35 m: SG552, .357. 27 m: AS Val, K416, G17, QSZ-92G. 22 m: 93R.\n- 20 m: Bizon, MP5, P90, UZI, Vector, Vityaz. 15 m: M1911. 12 m: M1014. 10 m: G18, S12K.\n- Kênh tự tính: 150 m gấp 15 lần 10 m; G17 và G18 cùng đạn 9×19, cùng băng 17 mà chênh 17 m; M16A4 (55 m) gấp đôi K416 (27 m); Mini-14 và M14 cùng 10 viên mà chênh 50 m.\n- Tầm tối ưu chỉ là một chỉ số; chưa tính sát thương, cấp đạn, phụ kiện hay độ giật.\n\nBạn hay đánh ở tầm nào? Comment GẦN, VỪA hoặc XA.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026), dòng tầm tối ưu; VSS: gamewith.jp/deltaforce/article/show/475878, QSZ-92G: 475872.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Mỗi khẩu bắn xa được bao nhiêu?",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "Sáu khẩu tiểu liên, băng đạn và tốc bắn đều khác nhau, mà tầm tối ưu khẩu nào cũng đúng hai mươi mét.",
+          "data": {
+            "title": "6 TIỂU LIÊN, 1 CON SỐ",
+            "kicker": "TẦM TỐI ƯU",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "6 TIỂU LIÊN",
+                "sub": "MP5, P90, Vector, UZI…",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "20 MÉT",
+                "sub": "khẩu nào cũng vậy",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "đúng bằng nhau",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Trong khi súng trường xa nhất với tới năm mươi lăm mét, gần gấp ba.",
+          "data": {
+            "title": "TIỂU LIÊN VÀ SÚNG TRƯỜNG",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "Súng trường",
+                "value": 55,
+                "label": "55 m",
+                "note": "xa nhất nhóm"
+              },
+              {
+                "name": "Tiểu liên",
+                "value": 20,
+                "label": "20 m",
+                "note": "cả 6 khẩu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "GameWith ghi cho mỗi khẩu một con số gọi là tầm tối ưu, tính bằng mét.",
+          "data": {
+            "title": "TẦM TỐI ƯU",
+            "kicker": "GAMEWITH 22/12",
+            "center": "m",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TRANG",
+                "range": "từng súng, chế độ Chiến Dịch"
+              },
+              {
+                "name": "TÍNH BẰNG",
+                "range": "mét"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hiểu đơn giản: đây là khoảng cách súng phát huy tốt nhất. Xa hơn, súng bắt đầu yếu đi.",
+          "data": {
+            "title": "HIỂU ĐƠN GIẢN",
+            "kicker": "TRONG TẦM VÀ NGOÀI TẦM",
+            "center": "↔",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TRONG TẦM",
+                "range": "súng phát huy tốt nhất"
+              },
+              {
+                "name": "XA HƠN",
+                "range": "bắt đầu yếu đi"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Số trong bài là nguyên văn trên trang, cập nhật hai mươi hai tháng mười hai. Kênh chỉ so và chia.",
+          "data": {
+            "title": "NGUỒN SỐ",
+            "kicker": "NGUYÊN VĂN",
+            "center": "GW",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép chia kênh tự tính",
+            "layers": [
+              {
+                "name": "SỐ MÉT",
+                "range": "nguyên văn GameWith"
+              },
+              {
+                "name": "PHÉP CHIA",
+                "range": "kênh tự tính"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cả bảng chỉ có mười bốn mốc, từ một trăm năm mươi mét xuống mười mét. Mình đi từ súng lục.",
+          "data": {
+            "title": "14 MỐC",
+            "kicker": "150 M → 10 M",
+            "center": "14",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "XA NHẤT",
+                "range": "150 m"
+              },
+              {
+                "name": "GẦN NHẤT",
+                "range": "10 m"
+              },
+              {
+                "name": "BẮT ĐẦU",
+                "range": "từ súng lục"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng lục: khẩu nào với xa nhất?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Sau khẩu ba năm bảy là G17 và QSZ-92G, cùng hai mươi bảy mét, rồi 93R hai mươi hai.",
+          "data": {
+            "title": "SÚNG LỤC",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  ".357",
+                  "35 m"
+                ]
+              },
+              {
+                "cells": [
+                  "G17",
+                  "27 m"
+                ]
+              },
+              {
+                "cells": [
+                  "QSZ-92G",
+                  "27 m"
+                ]
+              },
+              {
+                "cells": [
+                  "93R",
+                  "22 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M1911",
+                  "15 m"
+                ]
+              },
+              {
+                "cells": [
+                  "G18",
+                  "10 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng đạn chín mi-li, cùng băng mười bảy viên, mà G17 hai mươi bảy mét, G18 chỉ mười.",
+          "data": {
+            "title": "CÙNG HỌ, KHÁC TẦM",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "G17",
+                "value": 27,
+                "label": "27 m",
+                "note": "9×19, 17 viên"
+              },
+              {
+                "name": "G18",
+                "value": 10,
+                "label": "10 m",
+                "note": "9×19, 17 viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "G18 đứng cuối nhóm với mười mét, ngắn nhất trong mọi khẩu súng lục.",
+          "data": {
+            "title": "G18",
+            "kicker": "CUỐI NHÓM SÚNG LỤC",
+            "center": "10 m",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TẦM",
+                "range": "10 m"
+              },
+              {
+                "name": "9×19",
+                "range": "cùng đạn với G17, 93R"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mà G18 lại là khẩu xả đạn nhanh nhất nhóm: một nghìn một trăm bảy mươi hai phát mỗi phút.",
+          "data": {
+            "title": "G18 ĐÁNH ĐỔI",
+            "kicker": "NHANH NHƯNG NGẮN",
+            "center": "⇄",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "layers": [
+              {
+                "name": "TỐC BẮN",
+                "range": "1.172 phát/phút"
+              },
+              {
+                "name": "TẦM",
+                "range": "chỉ 10 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "93R hai mươi hai mét, đứng giữa G17 và G18.",
+          "data": {
+            "title": "93R",
+            "kicker": "Ở GIỮA",
+            "center": "22",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "G17",
+                "range": "27 m"
+              },
+              {
+                "name": "93R",
+                "range": "22 m"
+              },
+              {
+                "name": "G18",
+                "range": "10 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Ba khẩu cùng đạn chín mi-li: G17 xa nhất, rồi 93R, cuối cùng là G18.",
+          "data": {
+            "title": "CÙNG ĐẠN 9×19",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "G17",
+                "value": 27,
+                "label": "27 m",
+                "note": ""
+              },
+              {
+                "name": "93R",
+                "value": 22,
+                "label": "22 m",
+                "note": ""
+              },
+              {
+                "name": "G18",
+                "value": 10,
+                "label": "10 m",
+                "note": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tiểu liên: tất cả đều hai mươi mét",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Sáu khẩu tiểu liên ấy là Bizon, MP5, P90, UZI, Vector và Vityaz, đều hai mươi mét.",
+          "data": {
+            "title": "TIỂU LIÊN",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Bizon",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "MP5",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "P90",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "UZI",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Vector",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Vityaz",
+                  "20 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tức là chọn tiểu liên không cần nghĩ tới tầm. Khác nhau nằm ở tốc bắn và băng đạn.",
+          "data": {
+            "title": "TIỂU LIÊN",
+            "kicker": "CÙNG 20 M",
+            "center": "20",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TẦM",
+                "range": "bằng nhau, 20 m"
+              },
+              {
+                "name": "KHÁC Ở",
+                "range": "tốc bắn, băng đạn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Hai mươi mét còn ngắn hơn súng lục G17, và ngắn hơn cả súng trường K416.",
+          "data": {
+            "title": "TIỂU LIÊN SO VỚI",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "K416",
+                "value": 27,
+                "label": "27 m",
+                "note": "súng trường"
+              },
+              {
+                "name": "G17",
+                "value": 27,
+                "label": "27 m",
+                "note": "súng lục"
+              },
+              {
+                "name": "Tiểu liên",
+                "value": 20,
+                "label": "20 m",
+                "note": "6 khẩu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng hai mươi mét, nhưng tốc bắn rất khác: Vector một nghìn không trăm chín mươi mốt phát mỗi phút, Vityaz bảy trăm.",
+          "data": {
+            "title": "CÙNG TẦM, KHÁC TỐC BẮN",
+            "metric": "Phát mỗi phút",
+            "unit": "phát/phút",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "items": [
+              {
+                "name": "Vector",
+                "value": 1091,
+                "label": "1091",
+                "note": ""
+              },
+              {
+                "name": "P90",
+                "value": 898,
+                "label": "898",
+                "note": ""
+              },
+              {
+                "name": "Vityaz",
+                "value": 700,
+                "label": "700",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vậy ngoài hai mươi mét, tiểu liên bắt đầu đuối. Áp sát mới là sân của nó.",
+          "data": {
+            "title": "SÂN CỦA TIỂU LIÊN",
+            "kicker": "DƯỚI 20 M",
+            "center": "≤20",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TRONG 20 M",
+                "range": "sân của tiểu liên"
+              },
+              {
+                "name": "NGOÀI 20 M",
+                "range": "bắt đầu đuối"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhớ con số hai mươi, vì nó là mốc để so với mọi nhóm khác trong bài.",
+          "data": {
+            "title": "MỐC SO SÁNH",
+            "kicker": "20 MÉT",
+            "center": "20",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "GẦN HƠN",
+                "range": "G18, M1911, shotgun"
+              },
+              {
+                "name": "XA HƠN",
+                "range": "súng trường trở lên"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng trường: từ 27 tới 55 mét",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng trường xa nhất là năm mươi lăm mét: AUG, M16A4, QBZ95-1 và G3.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: 55 M",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "AUG",
+                  "55 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M16A4",
+                  "55 m"
+                ]
+              },
+              {
+                "cells": [
+                  "QBZ95-1",
+                  "55 m"
+                ]
+              },
+              {
+                "cells": [
+                  "G3",
+                  "55 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Nhóm giữa: M7 năm mươi mét, rồi bốn khẩu bốn mươi mét, trong đó có AKM.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: 40–50 M",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M7",
+                  "50 m"
+                ]
+              },
+              {
+                "cells": [
+                  "AKM",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "AKS-74U",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "PTR-32",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "SCAR-H",
+                  "40 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ngắn nhất nhóm là SG552 ba mươi lăm mét, rồi AS Val và K416 hai mươi bảy.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: NGẮN NHẤT",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "SG552",
+                  "35 m"
+                ]
+              },
+              {
+                "cells": [
+                  "AS Val",
+                  "27 m"
+                ]
+              },
+              {
+                "cells": [
+                  "K416",
+                  "27 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "SG552 ba mươi lăm mét, bằng đúng khẩu súng lục ba năm bảy.",
+          "data": {
+            "title": "SG552 BẰNG .357",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "SG552",
+                "value": 35,
+                "label": "35 m",
+                "note": "súng trường"
+              },
+              {
+                "name": ".357",
+                "value": 35,
+                "label": "35 m",
+                "note": "súng lục"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Hai mươi bảy mét của K416 bằng đúng khẩu súng lục G17.",
+          "data": {
+            "title": "K416 BẰNG SÚNG LỤC",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "K416",
+                "value": 27,
+                "label": "27 m",
+                "note": "súng trường"
+              },
+              {
+                "name": "G17",
+                "value": 27,
+                "label": "27 m",
+                "note": "súng lục"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Còn M16A4 với tới năm mươi lăm, gấp đôi K416.",
+          "data": {
+            "title": "CÙNG NHÓM, GẤP ĐÔI",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "M16A4",
+                "value": 55,
+                "label": "55 m",
+                "note": ""
+              },
+              {
+                "name": "K416",
+                "value": 27,
+                "label": "27 m",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "AKM bốn mươi mét, kém AUG mười lăm mét.",
+          "data": {
+            "title": "AKM VÀ AUG",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "AUG",
+                "value": 55,
+                "label": "55 m",
+                "note": ""
+              },
+              {
+                "name": "AKM",
+                "value": 40,
+                "label": "40 m",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nói gọn, súng trường trải từ hai mươi bảy tới năm mươi lăm mét. Chọn khẩu nào là chọn tầm đánh.",
+          "data": {
+            "title": "SÚNG TRƯỜNG",
+            "kicker": "27 – 55 M",
+            "center": "↔",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "55 M",
+                "range": "AUG, M16A4, QBZ95-1, G3"
+              },
+              {
+                "name": "40 M",
+                "range": "AKM, PTR-32, SCAR-H"
+              },
+              {
+                "name": "27 M",
+                "range": "AS Val, K416"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng máy: ngang AKM",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ba khẩu súng máy M249, M250 và PKM đều bốn mươi mét.",
+          "data": {
+            "title": "SÚNG MÁY",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M249",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M250",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "PKM",
+                  "40 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Bốn mươi mét, ngang đúng AKM, và gấp đôi tiểu liên.",
+          "data": {
+            "title": "SÚNG MÁY SO VỚI",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "Súng máy",
+                "value": 40,
+                "label": "40 m",
+                "note": "3 khẩu"
+              },
+              {
+                "name": "AKM",
+                "value": 40,
+                "label": "40 m",
+                "note": "súng trường"
+              },
+              {
+                "name": "Tiểu liên",
+                "value": 20,
+                "label": "20 m",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Súng máy không với xa hơn súng trường. Lợi thế của nó là băng to, không phải tầm.",
+          "data": {
+            "title": "SÚNG MÁY",
+            "kicker": "40 M",
+            "center": "40",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TẦM",
+                "range": "40 m, ngang AKM"
+              },
+              {
+                "name": "ƯU ĐIỂM",
+                "range": "băng đạn to"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng thiện xạ: Mini-14 và M14",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng thiện xạ trải rộng nhất. VSS một trăm hai mươi mét, Mini-14 và PSG-1 chín mươi.",
+          "data": {
+            "title": "SÚNG THIỆN XẠ",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "VSS",
+                  "120 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Mini-14",
+                  "90 m"
+                ]
+              },
+              {
+                "cells": [
+                  "PSG-1",
+                  "90 m"
+                ]
+              },
+              {
+                "cells": [
+                  "SVD",
+                  "70 m"
+                ]
+              },
+              {
+                "cells": [
+                  "SKS",
+                  "55 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M14",
+                  "40 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Lạ nhất là cặp này: Mini-14 chín mươi mét, M14 chỉ bốn mươi.",
+          "data": {
+            "title": "MINI-14 VÀ M14",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "Mini-14",
+                "value": 90,
+                "label": "90 m",
+                "note": "10 viên"
+              },
+              {
+                "name": "M14",
+                "value": 40,
+                "label": "40 m",
+                "note": "10 viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cả hai đều mười viên một băng, cùng nhóm thiện xạ, mà tầm chênh nhau năm mươi mét.",
+          "data": {
+            "title": "CÙNG 10 VIÊN",
+            "kicker": "MINI-14 VÀ M14",
+            "center": "50",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "MINI-14",
+                "range": "90 m"
+              },
+              {
+                "name": "M14",
+                "range": "40 m, ngang AKM"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "SVD bảy mươi mét, đứng giữa nhóm.",
+          "data": {
+            "title": "SVD",
+            "kicker": "Ở GIỮA NHÓM",
+            "center": "70",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "SVD",
+                "range": "70 m"
+              },
+              {
+                "name": "SKS",
+                "range": "55 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "M14 bốn mươi mét, ngắn hơn cả SKS và nhiều súng trường.",
+          "data": {
+            "title": "M14 SO VỚI",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "SKS",
+                "value": 55,
+                "label": "55 m",
+                "note": "thiện xạ"
+              },
+              {
+                "name": "M16A4",
+                "value": 55,
+                "label": "55 m",
+                "note": "súng trường"
+              },
+              {
+                "name": "M14",
+                "value": 40,
+                "label": "40 m",
+                "note": "thiện xạ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vậy cầm súng thiện xạ để bắn xa, hãy xem kỹ tầm từng khẩu. Không phải khẩu nào cũng xa.",
+          "data": {
+            "title": "THIỆN XẠ",
+            "kicker": "XEM KỸ TẦM",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "XA",
+                "range": "VSS 120 m; Mini-14, PSG-1 90 m"
+              },
+              {
+                "name": "GẦN",
+                "range": "M14: 40 m"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bắn tỉa và shotgun: hai đầu của bảng",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Đầu bảng là hai khẩu bắn tỉa R93 và SV-98, cùng một trăm năm mươi mét.",
+          "data": {
+            "title": "BẮN TỈA",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "R93",
+                  "150 m"
+                ]
+              },
+              {
+                "cells": [
+                  "SV-98",
+                  "150 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Một trăm năm mươi mét, gấp mười lăm lần tầm của G18.",
+          "data": {
+            "title": "HAI ĐẦU BẢNG",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép chia kênh tự tính",
+            "items": [
+              {
+                "name": "R93, SV-98",
+                "value": 150,
+                "label": "150 m",
+                "note": ""
+              },
+              {
+                "name": "G18",
+                "value": 10,
+                "label": "10 m",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Cuối bảng là shotgun: M1014 mười hai mét, S12K mười mét.",
+          "data": {
+            "title": "SHOTGUN",
+            "columns": [
+              "KHẨU",
+              "TẦM TỐI ƯU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M1014",
+                  "12 m"
+                ]
+              },
+              {
+                "cells": [
+                  "S12K",
+                  "10 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "S12K bằng đúng G18, cùng mười mét, thấp nhất cả bảng.",
+          "data": {
+            "title": "CUỐI BẢNG",
+            "kicker": "10 MÉT",
+            "center": "10",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "S12K",
+                "range": "shotgun, 10 m"
+              },
+              {
+                "name": "G18",
+                "range": "súng lục, 10 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Từ một trăm năm mươi xuống mười, cả bảng chênh nhau một trăm bốn mươi mét.",
+          "data": {
+            "title": "CẢ BẢNG",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "name": "Xa nhất",
+                "value": 150,
+                "label": "150 m",
+                "note": "R93, SV-98"
+              },
+              {
+                "name": "Gần nhất",
+                "value": 10,
+                "label": "10 m",
+                "note": "G18, S12K"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vậy bắn ở tầm nào, cầm gì?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Xếp lại các mốc chính, từ gần tới xa.",
+          "data": {
+            "title": "TẦM TỐI ƯU",
+            "kicker": "CÁC MỐC CHÍNH",
+            "focus": 2,
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "items": [
+              {
+                "when": "10 m",
+                "text": "G18, S12K"
+              },
+              {
+                "when": "20 m",
+                "text": "cả 6 tiểu liên"
+              },
+              {
+                "when": "27 m",
+                "text": "G17, K416, AS Val"
+              },
+              {
+                "when": "40 m",
+                "text": "AKM, súng máy, M14"
+              },
+              {
+                "when": "55 m",
+                "text": "M16A4, AUG, G3"
+              },
+              {
+                "when": "150 m",
+                "text": "R93, SV-98"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đánh gần trong hai mươi mét: tiểu liên nào cũng như nhau về tầm.",
+          "data": {
+            "title": "ĐÁNH GẦN",
+            "kicker": "DƯỚI 20 M",
+            "center": "≤20",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "TIỂU LIÊN",
+                "range": "cả 6 khẩu 20 m"
+              },
+              {
+                "name": "SÚNG NGẮN",
+                "range": ".357, G17 xa hơn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tầm vừa, bốn mươi tới năm mươi lăm mét: súng trường và súng máy.",
+          "data": {
+            "title": "TẦM VỪA",
+            "kicker": "40 – 55 M",
+            "center": "40+",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "55 M",
+                "range": "M16A4, AUG, QBZ95-1, G3"
+              },
+              {
+                "name": "40 M",
+                "range": "AKM, súng máy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Xa hơn nữa: VSS, Mini-14, PSG-1, SVD, rồi tới súng bắn tỉa.",
+          "data": {
+            "title": "TẦM XA",
+            "kicker": "70 M TRỞ LÊN",
+            "center": "70+",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "70–120 M",
+                "range": "VSS, Mini-14, PSG-1, SVD"
+              },
+              {
+                "name": "BẮN TỈA",
+                "range": "R93, SV-98 150 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhớ là tầm tối ưu chỉ là một con số trên trang. Sát thương, đạn và độ giật vẫn quyết định nhiều.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "MỘT CON SỐ",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+            "layers": [
+              {
+                "name": "SỐ NÀY",
+                "range": "tầm tối ưu GameWith"
+              },
+              {
+                "name": "CHƯA TÍNH",
+                "range": "sát thương, đạn, độ giật"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn hay đánh ở tầm nào? Comment GẦN, VỪA hoặc XA cho kênh biết nhé.",
+          "data": {
+            "kicker": "TẦM CỦA BẠN",
+            "big": "?",
+            "label": "comment GẦN, VỪA hoặc XA",
+            "rows": [],
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tầm tối ưu ghi trên trang từng súng",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép chia kênh tự tính",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/df_wiki_sung/trim/18020000001_mp5.png",
+    "kicker": "TẦM TỐI ƯU",
+    "line1": "6 TIỂU LIÊN",
+    "line2": "ĐỀU ĐÚNG 20 MÉT",
+    "badge": "",
+    "note": "Ảnh lớn MP5 (Official Wiki, nền trong → nền tối, súng phải, chữ trái); MP5 không là khẩu chính của Short A nào trong ±14 ngày. Không dùng G18 (khẩu chính long_a09), P90 (Short 25/12), UZI (Short 30/12), Vector/Vityaz (Short 11/01). Số 20 có trong mô tả."
+  },
+  "sample": false,
+  "description": "Mỗi khẩu súng bắn xa được bao nhiêu mét? Theo tầm tối ưu ghi trên trang từng súng của GameWith (Chiến Dịch, cập nhật 22/12/2026), cả 6 tiểu liên (Bizon, MP5, P90, UZI, Vector, Vityaz) đều đúng 20 m, còn súng trường xa nhất 55 m.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (tầm tối ưu, nguyên văn GameWith):\n- 150 m: R93, SV-98. 120 m: VSS. 90 m: Mini-14, PSG-1. 70 m: SVD.\n- 55 m: AUG, M16A4, QBZ95-1, G3, SKS. 50 m: M7.\n- 40 m: AKM, AKS-74U, PTR-32, SCAR-H, M249, M250, PKM, M14.\n- 35 m: SG552, .357. 27 m: AS Val, K416, G17, QSZ-92G. 22 m: 93R.\n- 20 m: Bizon, MP5, P90, UZI, Vector, Vityaz. 15 m: M1911. 12 m: M1014. 10 m: G18, S12K.\n- Kênh tự tính: 150 m gấp 15 lần 10 m; G17 và G18 cùng đạn 9×19, cùng băng 17 mà chênh 17 m; M16A4 (55 m) gấp đôi K416 (27 m); Mini-14 và M14 cùng 10 viên mà chênh 50 m.\n- Tầm tối ưu chỉ là một chỉ số; chưa tính sát thương, cấp đạn, phụ kiện hay độ giật.\n\nBạn hay đánh ở tầm nào? Comment GẦN, VỪA hoặc XA.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026), dòng tầm tối ưu; VSS: gamewith.jp/deltaforce/article/show/475878, QSZ-92G: 475872.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: phép chia kênh tự tính"
+}
