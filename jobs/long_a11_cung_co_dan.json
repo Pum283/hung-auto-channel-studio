@@ -19,7 +19,7 @@
     "DeltaForce",
     "R93"
   ],
-  "description_intro": "Cùng một cỡ đạn, sao khẩu này đau hơn khẩu kia? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), cùng đạn 7.62×51, R93 gây 61 sát thương mỗi viên, còn SCAR-H, G3, M14 chỉ 39–40.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith; sát thương vào người / vào giáp / tầm tối ưu). Bài chỉ dùng 24 khẩu kênh đã có số cỡ đạn; AKM, AK-12, MK47, SKS… chưa có nên không đưa vào:\n- 7.62×51: R93 61/58/150 m; PSG-1 50/55/90 m; SCAR-H 40/41/40 m; G3 39/42/55 m; M14 39/41/40 m.\n- 9×19: Vityaz 36/35/20 m; 93R 34/32/22 m; QSZ-92G 34/32/27 m; MP5 30/32/20 m; UZI 28/35/20 m; G17 27/25/27 m; G18 23/16/10 m.\n- 5.56×45: Mini-14 34/38/90 m; M249 30/38/40 m; SG552 25/34/35 m.\n- 7.62×54: SV-98 60/58/150 m; PKM 45/42/40 m.\n- 12 Gauge: M1014 14×8/16×8/12 m; S12K 13×8/16×8/10 m.\n- 9×39: SR-3M 36/48; AS Val 29/48. 6.8×51: M250 55/53. 7.62×39: PTR-32 36/37. 5.45×39: AKS-74U 34/36.\n- Tốc bắn (phát/phút): R93 56, PSG-1 300, G3 533, SCAR-H 585, M14 727; QSZ-92G 375, G17 462, Vityaz 700, UZI 780, MP5 820, G18 1.172; Mini-14 590, M249 858, SG552 906; SV-98 44, PKM 669.\n- Kênh tự tính: mức chênh trong từng cỡ (7.62×51 chênh 22, 7.62×54 chênh 15, 9×19 chênh 13, 5.56×45 chênh 9, 9×39 chênh 7); PKM bắn nhanh khoảng 15 lần SV-98.\n- Sát thương gốc mỗi viên; chưa tính cấp đạn, cấp giáp, trúng đầu.\n\nBạn chọn khẩu đau từng viên hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): cỡ đạn, sát thương, sát thương giáp, tầm tối ưu, tốc bắn. R93: gamewith.jp/deltaforce/article/show/475875; QSZ-92G 475872; UZI 475447; AS Val 475463.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "description_intro": "Cùng một cỡ đạn, sao khẩu này đau hơn khẩu kia? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), cùng đạn 7.62×51, R93 gây 61 sát thương mỗi viên, còn SCAR-H, G3, M14 chỉ 39–40.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith; sát thương vào người / vào giáp / tầm tối ưu). Bài chỉ dùng 24 khẩu kênh đã có số cỡ đạn; AKM, AK-12, MK47, SKS… chưa có nên không đưa vào:\n- 7.62×51: R93 61/58/150 m; PSG-1 50/55/90 m; SCAR-H 40/41/40 m; G3 39/42/55 m; M14 39/41/40 m.\n- 9×19: Vityaz 36/35/20 m; 93R 34/32/22 m; QSZ-92G 34/32/27 m; MP5 30/32/20 m; UZI 28/35/20 m; G17 27/25/27 m; G18 23/16/10 m.\n- 5.56×45: Mini-14 34/38/90 m; M249 30/38/40 m; SG552 25/34/35 m.\n- 7.62×54: SV-98 60/58/150 m; PKM 45/42/40 m.\n- 12 Gauge: M1014 14×8/16×8/12 m; S12K 13×8/16×8/10 m.\n- 9×39: SR-3M 36/48; AS Val 29/48. 6.8×51: M250 55/53. 7.62×39: PTR-32 36/37. 5.45×39: AKS-74 34/36.\n- Tốc bắn (phát/phút): R93 56, PSG-1 300, G3 533, SCAR-H 585, M14 727; QSZ-92G 375, G17 462, Vityaz 700, UZI 780, MP5 820, G18 1.172; Mini-14 590, M249 858, SG552 906; SV-98 44, PKM 669.\n- Kênh tự tính: mức chênh trong từng cỡ (7.62×51 chênh 22, 7.62×54 chênh 15, 9×19 chênh 13, 5.56×45 chênh 9, 9×39 chênh 7); PKM bắn nhanh khoảng 15 lần SV-98.\n- Sát thương gốc mỗi viên; chưa tính cấp đạn, cấp giáp, trúng đầu.\n\nBạn chọn khẩu đau từng viên hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): cỡ đạn, sát thương, sát thương giáp, tầm tối ưu, tốc bắn. R93: gamewith.jp/deltaforce/article/show/475875; QSZ-92G 475872; UZI 475447; AS Val 475463.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
   "chapters": [
     {
       "title": "Cùng một viên đạn, sao khác nhau?",
@@ -1158,7 +1158,7 @@
       "scenes": [
         {
           "type": "table",
-          "narration": "Bốn cỡ đạn còn lại trong bài: chín nhân ba mươi chín có SR-3M và AS Val; M250, PTR-32 và AKS-74U mỗi khẩu một cỡ.",
+          "narration": "Bốn cỡ đạn còn lại trong bài: chín nhân ba mươi chín có SR-3M và AS Val; M250, PTR-32 và AKS-74 mỗi khẩu một cỡ.",
           "data": {
             "title": "BỐN CỠ ĐẠN KHÁC",
             "columns": [
@@ -1203,7 +1203,7 @@
               {
                 "cells": [
                   "5.45×39",
-                  "AKS-74U",
+                  "AKS-74",
                   "34",
                   "36"
                 ]
@@ -1268,7 +1268,7 @@
                 "note": "7.62×39"
               },
               {
-                "name": "AKS-74U",
+                "name": "AKS-74",
                 "value": 36,
                 "label": "36",
                 "note": "5.45×39"
@@ -1354,7 +1354,7 @@
         },
         {
           "type": "layers",
-          "narration": "Ba mươi tư cũng vậy: Mini-14 đạn năm phẩy năm sáu, AKS-74U đạn năm phẩy bốn lăm, 93R đạn chín ly.",
+          "narration": "Ba mươi tư cũng vậy: Mini-14 đạn năm phẩy năm sáu, AKS-74 đạn năm phẩy bốn lăm, 93R đạn chín ly.",
           "data": {
             "title": "CÙNG 34",
             "kicker": "3 CỠ ĐẠN",
@@ -1367,7 +1367,7 @@
                 "range": "5.56×45"
               },
               {
-                "name": "AKS-74U",
+                "name": "AKS-74",
                 "range": "5.45×39"
               },
               {
@@ -1421,7 +1421,7 @@
         },
         {
           "type": "layers",
-          "narration": "Muốn đau nhất từng viên trong mỗi cỡ: R93, SV-98, Vityaz và Mini-14.",
+          "narration": "Muốn đau nhất từng viên trong mỗi cỡ: R93, SV-98, Vityaz, Mini-14 và SR-3M.",
           "data": {
             "title": "ĐẦU MỖI CỠ",
             "kicker": "MỖI VIÊN",
@@ -1541,5 +1541,5 @@
     "note": "Ảnh lớn R93 (Official Wiki, nền trong → nền tối, súng phải, chữ trái). Không đặt SCAR-H (Short 08/01), G3 (09/01), M14/PSG-1 (17/01) lên bìa hay tiêu đề. Số 61 và 39 có trong mô tả."
   },
   "sample": false,
-  "description": "Cùng một cỡ đạn, sao khẩu này đau hơn khẩu kia? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), cùng đạn 7.62×51, R93 gây 61 sát thương mỗi viên, còn SCAR-H, G3, M14 chỉ 39–40.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith; sát thương vào người / vào giáp / tầm tối ưu). Bài chỉ dùng 24 khẩu kênh đã có số cỡ đạn; AKM, AK-12, MK47, SKS… chưa có nên không đưa vào:\n- 7.62×51: R93 61/58/150 m; PSG-1 50/55/90 m; SCAR-H 40/41/40 m; G3 39/42/55 m; M14 39/41/40 m.\n- 9×19: Vityaz 36/35/20 m; 93R 34/32/22 m; QSZ-92G 34/32/27 m; MP5 30/32/20 m; UZI 28/35/20 m; G17 27/25/27 m; G18 23/16/10 m.\n- 5.56×45: Mini-14 34/38/90 m; M249 30/38/40 m; SG552 25/34/35 m.\n- 7.62×54: SV-98 60/58/150 m; PKM 45/42/40 m.\n- 12 Gauge: M1014 14×8/16×8/12 m; S12K 13×8/16×8/10 m.\n- 9×39: SR-3M 36/48; AS Val 29/48. 6.8×51: M250 55/53. 7.62×39: PTR-32 36/37. 5.45×39: AKS-74U 34/36.\n- Tốc bắn (phát/phút): R93 56, PSG-1 300, G3 533, SCAR-H 585, M14 727; QSZ-92G 375, G17 462, Vityaz 700, UZI 780, MP5 820, G18 1.172; Mini-14 590, M249 858, SG552 906; SV-98 44, PKM 669.\n- Kênh tự tính: mức chênh trong từng cỡ (7.62×51 chênh 22, 7.62×54 chênh 15, 9×19 chênh 13, 5.56×45 chênh 9, 9×39 chênh 7); PKM bắn nhanh khoảng 15 lần SV-98.\n- Sát thương gốc mỗi viên; chưa tính cấp đạn, cấp giáp, trúng đầu.\n\nBạn chọn khẩu đau từng viên hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): cỡ đạn, sát thương, sát thương giáp, tầm tối ưu, tốc bắn. R93: gamewith.jp/deltaforce/article/show/475875; QSZ-92G 475872; UZI 475447; AS Val 475463.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng; GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng; phép tính kênh tự làm"
+  "description": "Cùng một cỡ đạn, sao khẩu này đau hơn khẩu kia? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), cùng đạn 7.62×51, R93 gây 61 sát thương mỗi viên, còn SCAR-H, G3, M14 chỉ 39–40.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith; sát thương vào người / vào giáp / tầm tối ưu). Bài chỉ dùng 24 khẩu kênh đã có số cỡ đạn; AKM, AK-12, MK47, SKS… chưa có nên không đưa vào:\n- 7.62×51: R93 61/58/150 m; PSG-1 50/55/90 m; SCAR-H 40/41/40 m; G3 39/42/55 m; M14 39/41/40 m.\n- 9×19: Vityaz 36/35/20 m; 93R 34/32/22 m; QSZ-92G 34/32/27 m; MP5 30/32/20 m; UZI 28/35/20 m; G17 27/25/27 m; G18 23/16/10 m.\n- 5.56×45: Mini-14 34/38/90 m; M249 30/38/40 m; SG552 25/34/35 m.\n- 7.62×54: SV-98 60/58/150 m; PKM 45/42/40 m.\n- 12 Gauge: M1014 14×8/16×8/12 m; S12K 13×8/16×8/10 m.\n- 9×39: SR-3M 36/48; AS Val 29/48. 6.8×51: M250 55/53. 7.62×39: PTR-32 36/37. 5.45×39: AKS-74 34/36.\n- Tốc bắn (phát/phút): R93 56, PSG-1 300, G3 533, SCAR-H 585, M14 727; QSZ-92G 375, G17 462, Vityaz 700, UZI 780, MP5 820, G18 1.172; Mini-14 590, M249 858, SG552 906; SV-98 44, PKM 669.\n- Kênh tự tính: mức chênh trong từng cỡ (7.62×51 chênh 22, 7.62×54 chênh 15, 9×19 chênh 13, 5.56×45 chênh 9, 9×39 chênh 7); PKM bắn nhanh khoảng 15 lần SV-98.\n- Sát thương gốc mỗi viên; chưa tính cấp đạn, cấp giáp, trúng đầu.\n\nBạn chọn khẩu đau từng viên hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): cỡ đạn, sát thương, sát thương giáp, tầm tối ưu, tốc bắn. R93: gamewith.jp/deltaforce/article/show/475875; QSZ-92G 475872; UZI 475447; AS Val 475463.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng; GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng; phép tính kênh tự làm"
 }
