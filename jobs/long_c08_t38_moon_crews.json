@@ -1,0 +1,1124 @@
+{
+  "id": "long_c08_t38_moon_crews",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c08",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "180 Hours a Year in a 60-Year-Old Jet: How NASA Keeps Astronauts Sharp",
+  "hashtags": [
+    "nasa",
+    "t38",
+    "artemis"
+  ],
+  "description_intro": "NASA's pilot astronauts aim to fly 180 hours a year, in T-38 jets that are often about 60 years old. Why does a Moon program keep flying them?\n\nKey facts\n- The fleet: NASA has 20 T-38s used for spaceflight readiness training, flying five to ten sorties a day from Ellington Field in Houston; \"a lot of those are 60 years old,\" and the jet has two small turbojet engines (NASA podcast \"Runway to the Stars,\" 2025). Ellington is a joint reserve base (NASA, 2018) and became a spaceport in 2015 (NASA, 2025).\n- History: the T-38 originated as an Air Force training aircraft; NASA adopted it in the early 1960s and has used it ever since; some airframes date to the early capsule days (NASA podcast \"Airspace,\" 2018). In the Mercury era, the astronauts were all former military test pilots, and the jet kept their flying skills sharp (NASA, 2025).\n- Why a jet: the T-38 exposes astronauts to high-workload, dynamic flight conditions that build spatial awareness and adaptability, skills that carry over to decision-making under pressure in spaceflight (NASA, 2026). The T-38 is simple, so it is easier to maintain and quick to learn, and it teaches crew coordination and communication; astronaut candidates have even worked on the jets in maintenance (NASA, 2018).\n- Seats and hours: pilots are primarily responsible for safety of flight and aircraft control; rear-cockpit-qualified astronauts fly in the back, which also has a stick (NASA, 2018). Pilot astronauts aim for 180 flying hours a year (minimum 100); rear-cockpit-qualified astronauts aim for 120 (minimum 80) (NASA, 2025).\n- Artemis II: the crew trained in T-38s at Ellington (NASA, 2026). Commander Reid Wiseman is a 27-year Navy veteran who flew the F-14 Tomcat and graduated from the U.S. Naval Test Pilot School in 2004; on his 2014 station mission he spent almost 13 hours on two spacewalks (NASA bio). Pilot Victor Glover flew the F/A-18 Hornet, Super Hornet and EA-18G, with over 4,000 flight hours in more than 40 aircraft, over 400 carrier arrested landings and 24 combat missions; he was designated a test pilot on June 9, 2007. The crew flew a nearly 10-day mission around the Moon in April 2026, reaching 252,756 miles from home (NASA bio).\n- Next: NASA calls its fleet aging and hard to support on its budget. The Air Force has already identified a replacement for its T-38s; NASA says it will look at replacing its own. Moon landings call for helicopter-like vertical descent training, and in 2025 NASA said it expected helicopters at Ellington very shortly (NASA, 2025).\n\nKeep or replace? Comment KEEP or REPLACE.\n\n[[CHAPTERS]]\n\nLinks\n- NASA, Houston We Have a Podcast, \"Runway to the Stars\" (2025): https://www.nasa.gov/podcasts/houston-we-have-a-podcast/runway-to-the-stars/\n- NASA, Houston We Have a Podcast, \"Airspace\" (2018): https://www.nasa.gov/podcasts/houston-we-have-a-podcast/airspace/\n- NASA, Preparing for Artemis II: https://www.nasa.gov/centers-and-facilities/johnson/preparing-for-artemis-ii-training-for-a-mission-around-the-moon/\n- NASA biography, Victor Glover: https://www.nasa.gov/wp-content/uploads/2026/06/glover-vj.pdf\n- NASA biography, Reid Wiseman: https://www.nasa.gov/wp-content/uploads/2026/09/wiseman-gr.pdf\n- NASA Image and Video Library: https://images.nasa.gov\n\nFootage: NASA via the NASA Image and Video Library; use does not imply NASA endorsement. T-38 scenes: the Aug. 2022 flyover of Artemis I, NASA training reels and Artemis II Crew Arrival (2026); training scenes: Astronaut Group 23 (2024) and the 2021 astronaut candidate class. People shown are not always those named. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Sixty-year-old jets",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_18.mp4",
+          "label": "NASA T-38s pass Artemis I on its pad, Kennedy Space Center, 2022 · NASA (slowed)",
+          "narration": "NASA jets streak past a Moon rocket.",
+          "source": {
+            "id": "nasa:FEELING LIKE AN ASTRONAUT_Mp4",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.05
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_02.mp4",
+          "label": "Astronaut candidate in a NASA T-38 cockpit · NASA",
+          "narration": "In the cockpits: NASA astronauts. The pilots among them aim to fly 180 hours a year.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "layers",
+          "narration": "Their jets are T-38s. A lot of those, NASA says, are 60 years old. So why does a Moon program still fly them?",
+          "data": {
+            "title": "THE ASTRONAUT JET",
+            "kicker": "NASA T-38",
+            "center": "T-38",
+            "on": "all",
+            "source": "NASA podcast, Airspace (2018); NASA podcast, Runway to the Stars (June 2025)",
+            "layers": [
+              {
+                "name": "BUILT AS",
+                "range": "an Air Force trainer"
+              },
+              {
+                "name": "AT NASA",
+                "range": "since the early 1960s"
+              },
+              {
+                "name": "AGE",
+                "range": "a lot are ~60 years old"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_06.mp4",
+          "label": "Astronaut candidates walk to their jets, 2021 class · NASA",
+          "narration": "Start where the jets live.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        }
+      ]
+    },
+    {
+      "title": "Home at Ellington",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_03.mp4",
+          "label": "NASA T-38 on the flight line · NASA",
+          "narration": "Ellington Field, in Houston. NASA's jets fly from here.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "table",
+          "narration": "NASA has 20 T-38s for what it calls spaceflight readiness training. On a typical day, they fly five to ten sorties.",
+          "data": {
+            "title": "THE FLEET",
+            "kicker": "ELLINGTON FIELD, HOUSTON",
+            "columns": [
+              "",
+              "PER NASA (2025)"
+            ],
+            "reveal": "cue",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Jets",
+                  "20 T-38s"
+                ],
+                "cue": "20"
+              },
+              {
+                "cells": [
+                  "Purpose",
+                  "spaceflight readiness training"
+                ],
+                "cue": "readiness"
+              },
+              {
+                "cells": [
+                  "Daily flying",
+                  "5 to 10 sorties"
+                ],
+                "cue": "sorties"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_05.mp4",
+          "label": "NASA T-38s in flight, Aug. 2022 · NASA",
+          "narration": "It's a joint reserve base, and since 2015, a spaceport too.",
+          "source": {
+            "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "table",
+          "narration": "Beside the T-38s, NASA keeps three WB-57s for high-altitude research, a Gulfstream V for bringing astronauts home, and a Super Guppy.",
+          "data": {
+            "title": "NASA'S HOUSTON FLEET",
+            "kicker": "AIRCRAFT OPERATIONS, 2025",
+            "columns": [
+              "AIRCRAFT",
+              "JOB"
+            ],
+            "reveal": "cue",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "20 T-38s",
+                  "spaceflight readiness training"
+                ],
+                "cue": "T-38s"
+              },
+              {
+                "cells": [
+                  "3 WB-57s",
+                  "high-altitude research"
+                ],
+                "cue": "WB-57s"
+              },
+              {
+                "cells": [
+                  "1 Gulfstream V",
+                  "astronaut direct return missions"
+                ],
+                "cue": "Gulfstream"
+              },
+              {
+                "cells": [
+                  "Super Guppy",
+                  "based at El Paso"
+                ],
+                "cue": "Super Guppy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_04.mp4",
+          "label": "NASA T-38s at Kennedy Space Center, March 27, 2026 · NASA",
+          "narration": "NASA's flying here goes back to the Mercury Seven.",
+          "source": {
+            "id": "nasa:KSC-20260327-VP-FMX01-001-Artemis_II_Arrival-1080-M19826",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 1.5
+        },
+        {
+          "type": "timeline",
+          "narration": "The T-38 began as an Air Force trainer. NASA adopted it in the early 1960s, and has flown it ever since.",
+          "data": {
+            "title": "A LONG CAREER",
+            "kicker": "THE T-38 AT NASA",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA podcast, Airspace (2018); NASA podcast, Runway to the Stars (June 2025)",
+            "items": [
+              {
+                "when": "ORIGIN",
+                "text": "an Air Force training aircraft"
+              },
+              {
+                "when": "EARLY 1960s",
+                "text": "NASA adopts the T-38"
+              },
+              {
+                "when": "2025",
+                "text": "20 T-38s still flying"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Some airframes date to the early capsule days.",
+          "data": {
+            "title": "OLD AIRFRAMES",
+            "kicker": "NASA T-38s",
+            "center": "1960s",
+            "on": "all",
+            "source": "NASA podcast, Airspace (2018); NASA podcast, Runway to the Stars (June 2025)",
+            "layers": [
+              {
+                "name": "SOME",
+                "range": "date from the capsule days"
+              },
+              {
+                "name": "IN 2025",
+                "range": "20 T-38s still flying"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_07.mp4",
+          "label": "NASA T-38 with both canopies open · NASA",
+          "narration": "It has two small turbojet engines, and seats two, one behind the other.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 1.5
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_08.mp4",
+          "label": "NASA T-38 in flight, Astronaut Group 23 training · NASA (slowed)",
+          "narration": "A NASA pilot said it flies like a little sports car.",
+          "source": {
+            "id": "nasa:jsc2024m000081_Training Montage – Astronaut Group 23",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.05
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_09.mp4",
+          "label": "Astronaut candidates with a T-38, 2021 class · NASA",
+          "narration": "It's also simple: easier to maintain, and quick for astronauts to learn.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        }
+      ]
+    },
+    {
+      "title": "Why a jet?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_10.mp4",
+          "label": "Astronaut candidates on the flight line, 2021 class · NASA",
+          "narration": "Why put astronauts in a jet at all?",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "table",
+          "narration": "Back in the Mercury era, astronauts were all former military test pilots. The jet kept their flying skills sharp.",
+          "data": {
+            "title": "WHERE IT STARTED",
+            "kicker": "THE MERCURY ERA",
+            "columns": [
+              "",
+              "PER NASA"
+            ],
+            "reveal": "cue",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Mercury astronauts",
+                  "all former military test pilots"
+                ],
+                "cue": "Mercury"
+              },
+              {
+                "cells": [
+                  "The jet's job",
+                  "keep flying skills sharp"
+                ],
+                "cue": "sharp"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_11.mp4",
+          "label": "Astronaut Group 23 candidates training · NASA",
+          "narration": "Today's astronauts come from many backgrounds.",
+          "source": {
+            "id": "nasa:jsc2024m000081_Training Montage – Astronaut Group 23",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "NASA says the jet builds spatial awareness and adaptability, skills for decision-making under pressure in spaceflight.",
+          "data": {
+            "title": "WHAT THE JET TEACHES",
+            "kicker": "HIGH-WORKLOAD, DYNAMIC FLIGHT",
+            "columns": [
+              "SKILL",
+              "WHY IT MATTERS"
+            ],
+            "reveal": "cue",
+            "source": "NASA, Preparing for Artemis II (2026)",
+            "widths": [
+              1.0,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Spatial awareness",
+                  "knowing where you are"
+                ],
+                "cue": "spatial"
+              },
+              {
+                "cells": [
+                  "Adaptability",
+                  "flight conditions change"
+                ],
+                "cue": "adaptability"
+              },
+              {
+                "cells": [
+                  "Decisions under pressure",
+                  "carries over to spaceflight"
+                ],
+                "cue": "decision"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_12.mp4",
+          "label": "NASA T-38s in flight, Aug. 2022 · NASA",
+          "narration": "A NASA pilot called it an outstanding analog to spaceflight, proven over decades.",
+          "source": {
+            "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_13.mp4",
+          "label": "NASA T-38 flight, 2022 · NASA",
+          "narration": "Weather and fuel keep changing.",
+          "source": {
+            "id": "nasa:FEELING LIKE AN ASTRONAUT_Mp4",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.05
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_14.mp4",
+          "label": "Astronaut candidate checks a NASA T-38, 2021 class · NASA",
+          "narration": "And crews learn coordination and communication, inside the cockpit and out.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_15.mp4",
+          "label": "2021 astronaut candidate class training · NASA",
+          "narration": "Candidates even turn wrenches on the jets they fly.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        }
+      ]
+    },
+    {
+      "title": "Front seat, back seat",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_16.mp4",
+          "label": "NASA T-38 cockpit, 2022 · NASA",
+          "narration": "Up front: a pilot.",
+          "source": {
+            "id": "nasa:FEELING LIKE AN ASTRONAUT_Mp4",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.05
+        },
+        {
+          "type": "table",
+          "narration": "Pilots are primarily responsible for safety of flight and control. Behind them, rear-cockpit-qualified astronauts, with a stick of their own.",
+          "data": {
+            "title": "TWO SEATS",
+            "kicker": "NASA T-38",
+            "columns": [
+              "SEAT",
+              "WHO"
+            ],
+            "reveal": "cue",
+            "source": "NASA podcast, Airspace (2018)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Front",
+                  "pilot: safety of flight, control"
+                ],
+                "cue": "Pilots"
+              },
+              {
+                "cells": [
+                  "Back",
+                  "rear cockpit qualified (RCQ)"
+                ],
+                "cue": "rear-cockpit"
+              },
+              {
+                "cells": [
+                  "Back stick",
+                  "can fly from the back"
+                ],
+                "cue": "stick"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Pilot astronauts aim for 180 flying hours a year, with 100 as the minimum. Rear-seat astronauts aim for 120, with at least 80.",
+          "data": {
+            "title": "HOURS IN THE AIR",
+            "metric": "Flying hours per year",
+            "unit": "h",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "items": [
+              {
+                "name": "Pilot: goal",
+                "value": 180,
+                "label": "180 h"
+              },
+              {
+                "name": "Pilot: minimum",
+                "value": 100,
+                "label": "100 h"
+              },
+              {
+                "name": "Rear seat: goal",
+                "value": 120,
+                "label": "120 h"
+              },
+              {
+                "name": "Rear seat: minimum",
+                "value": 80,
+                "label": "80 h"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "In the back: a Nomex flight suit, an oxygen mask, and a bunch of G's.",
+          "data": {
+            "title": "THE BACK SEAT",
+            "kicker": "PER A NASA PILOT (2025)",
+            "center": "BACK SEAT",
+            "on": "all",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "layers": [
+              {
+                "name": "SUIT",
+                "range": "Nomex flight suit"
+              },
+              {
+                "name": "MASK",
+                "range": "oxygen mask"
+              },
+              {
+                "name": "G'S",
+                "range": "a bunch of G's"
+              },
+              {
+                "name": "GOAL",
+                "range": "comfortable feeling uncomfortable"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_17.mp4",
+          "label": "Back seat of a NASA T-38, 2022 · NASA",
+          "narration": "Get comfortable feeling uncomfortable.",
+          "source": {
+            "id": "nasa:FEELING LIKE AN ASTRONAUT_Mp4",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.05
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_01.mp4",
+          "label": "NASA T-38s near Artemis I on its pad, Aug. 2022 · NASA",
+          "narration": "Next stop: Artemis I, on its pad.",
+          "source": {
+            "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 5.5
+        }
+      ]
+    },
+    {
+      "title": "Two Navy test pilots",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_19.mp4",
+          "label": "Artemis II crew arrives at Kennedy in NASA T-38s, March 27, 2026 · NASA",
+          "narration": "The Artemis II crew trained in these jets too.",
+          "source": {
+            "id": "nasa:KSC-20260327-VP-FMX01-001-Artemis_II_Arrival-1080-M19826",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.05
+        },
+        {
+          "type": "layers",
+          "narration": "Its commander, Reid Wiseman, spent 27 years in the Navy.",
+          "data": {
+            "title": "THE COMMANDER",
+            "kicker": "REID WISEMAN",
+            "center": "27 YEARS",
+            "on": "all",
+            "source": "NASA biography, Reid Wiseman (2026)",
+            "layers": [
+              {
+                "name": "SERVICE",
+                "range": "U.S. Navy"
+              },
+              {
+                "name": "ROLE",
+                "range": "Artemis II commander"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "He flew F-14s, finished Naval Test Pilot School in 2004, and joined NASA in 2009.",
+          "data": {
+            "title": "THE COMMANDER",
+            "kicker": "REID WISEMAN, U.S. NAVY",
+            "focus": 3,
+            "reveal": "all",
+            "source": "NASA biography, Reid Wiseman (2026)",
+            "items": [
+              {
+                "when": "1999",
+                "text": "naval aviator, F-14 Tomcat"
+              },
+              {
+                "when": "2004",
+                "text": "Naval Test Pilot School, Class 125"
+              },
+              {
+                "when": "2009",
+                "text": "selected by NASA"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_20.mp4",
+          "label": "Astronaut Group 23 spacewalk training · NASA",
+          "narration": "On his first spaceflight, he spent almost 13 hours on two spacewalks.",
+          "source": {
+            "id": "nasa:jsc2024m000081_Training Montage – Astronaut Group 23",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_21.mp4",
+          "label": "T-38s over Artemis I, Aug. 2022 · NASA",
+          "narration": "Wiseman was one of the pilots in that 2022 pass over the Moon rocket.",
+          "source": {
+            "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "layers",
+          "narration": "Its pilot, Victor Glover, is a Navy test pilot.",
+          "data": {
+            "title": "THE PILOT",
+            "kicker": "ARTEMIS II",
+            "center": "GLOVER",
+            "on": "all",
+            "source": "NASA biography, Victor Glover (May 2026)",
+            "layers": [
+              {
+                "name": "SERVICE",
+                "range": "U.S. Navy"
+              },
+              {
+                "name": "ROLE",
+                "range": "test pilot"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Over 4,000 flight hours in more than 40 aircraft, over 400 carrier landings, and 24 combat missions.",
+          "data": {
+            "title": "THE PILOT",
+            "kicker": "ARTEMIS II",
+            "columns": [
+              "",
+              "VICTOR GLOVER"
+            ],
+            "reveal": "cue",
+            "source": "NASA biography, Victor Glover (May 2026)",
+            "widths": [
+              0.8,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Flight hours",
+                  "4,000+ in 40+ aircraft"
+                ],
+                "cue": "4,000"
+              },
+              {
+                "cells": [
+                  "Carrier landings",
+                  "400+ arrested landings"
+                ],
+                "cue": "400"
+              },
+              {
+                "cells": [
+                  "Combat",
+                  "24 missions"
+                ],
+                "cue": "24 combat"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_22.mp4",
+          "label": "NASA T-38s in flight, Aug. 2022 · NASA",
+          "narration": "Two Navy test pilots, now flying NASA's T-38s.",
+          "source": {
+            "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "timeline",
+          "narration": "Glover got his wings in 2001, sailed on USS John F. Kennedy's final deployment, became a test pilot in 2007, and joined NASA in 2013.",
+          "data": {
+            "title": "THE PILOT'S ROAD",
+            "kicker": "VICTOR GLOVER, U.S. NAVY",
+            "focus": 5,
+            "reveal": "all",
+            "source": "NASA biography, Victor Glover (May 2026)",
+            "items": [
+              {
+                "when": "2001",
+                "text": "wings of gold"
+              },
+              {
+                "when": "2003",
+                "text": "VFA-34, USS John F. Kennedy's final deployment"
+              },
+              {
+                "when": "2007",
+                "text": "designated a test pilot, June 9"
+              },
+              {
+                "when": "2013",
+                "text": "selected by NASA"
+              },
+              {
+                "when": "2026",
+                "text": "Artemis II pilot"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "In April 2026, they flew around the Moon: nearly ten days, and 252,756 miles from home at the farthest.",
+          "data": {
+            "title": "AROUND THE MOON",
+            "kicker": "ARTEMIS II, APRIL 2026",
+            "source": "NASA biography, Victor Glover (May 2026)",
+            "nodes": [
+              {
+                "id": "e",
+                "kind": "base",
+                "label": "Earth",
+                "x": 16,
+                "y": 60,
+                "sub": "launch April 1, splashdown April 10",
+                "size": 96,
+                "pos": "down",
+                "cue": "April"
+              },
+              {
+                "id": "m",
+                "kind": "dot",
+                "label": "Moon",
+                "x": 82,
+                "y": 30,
+                "sub": "flyaround",
+                "size": 90,
+                "pos": "down",
+                "cue": "Moon"
+              }
+            ],
+            "paths": [
+              {
+                "from": "e",
+                "to": "m",
+                "shape": "arc",
+                "label": "252,756 mi at farthest",
+                "cue": "252,756"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What comes next",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_23.mp4",
+          "label": "NASA T-38s on the flight line · NASA",
+          "narration": "But the fleet is aging, and keeping it flying on NASA's budget is hard every year.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.2
+        },
+        {
+          "type": "layers",
+          "narration": "The Air Force has already picked a replacement for its T-38s. NASA says it will have to look at replacing its own.",
+          "data": {
+            "title": "REPLACING THE T-38",
+            "kicker": "PER NASA (2025)",
+            "center": "T-38",
+            "on": "all",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "layers": [
+              {
+                "name": "AIR FORCE",
+                "range": "replacement identified"
+              },
+              {
+                "name": "NASA",
+                "range": "will look at replacing"
+              },
+              {
+                "name": "OPTIONS",
+                "range": "Air Force's pick, or other"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_24.mp4",
+          "label": "Astronaut Group 23 underwater training · NASA",
+          "narration": "There's a new skill to learn, too: landing on the Moon.",
+          "source": {
+            "id": "nasa:jsc2024m000081_Training Montage – Astronaut Group 23",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "That's more like flying a helicopter. In 2025, NASA said helicopters would come to Ellington, with their own instructors.",
+          "data": {
+            "title": "NEXT: HELICOPTERS",
+            "kicker": "FOR MOON LANDINGS",
+            "columns": [
+              "",
+              "PER NASA (2025)"
+            ],
+            "reveal": "cue",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Moon landing",
+                  "vertical descent, like a helicopter"
+                ],
+                "cue": "helicopter"
+              },
+              {
+                "cells": [
+                  "Ellington",
+                  "helicopters expected \"very shortly\""
+                ],
+                "cue": "Ellington"
+              },
+              {
+                "cells": [
+                  "Instructors",
+                  "specialized helicopter instructor pilots"
+                ],
+                "cue": "instructors"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "So why the old jet?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_25.mp4",
+          "label": "T-38s over Artemis I, Aug. 2022 · NASA",
+          "narration": "So why does a Moon program still fly 60-year-old jets?",
+          "source": {
+            "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 0.1
+        },
+        {
+          "type": "table",
+          "narration": "Because the flying is high-workload and always changing, and it keeps skills sharp, for crews from many backgrounds.",
+          "data": {
+            "title": "WHY THE T-38 STAYS",
+            "kicker": "PER NASA",
+            "columns": [
+              "",
+              "WHAT IT GIVES"
+            ],
+            "reveal": "cue",
+            "source": "NASA, Preparing for Artemis II (2026); NASA podcast, Airspace (2018); NASA podcast, Runway to the Stars (June 2025)",
+            "widths": [
+              0.9,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Workload",
+                  "high-workload, dynamic flight"
+                ],
+                "cue": "high-workload"
+              },
+              {
+                "cells": [
+                  "Change",
+                  "weather, fuel state"
+                ],
+                "cue": "changing"
+              },
+              {
+                "cells": [
+                  "Skills",
+                  "kept sharp, every year"
+                ],
+                "cue": "skills"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave37/pool_long_t38/t38_26.mp4",
+          "label": "NASA T-38 in flight · NASA",
+          "narration": "For now, it's still how astronauts train in the air.",
+          "source": {
+            "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+            "url": "",
+            "credit": "",
+            "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+          },
+          "note": "QA 2 gán 30/12.",
+          "clip_offset": 3
+        },
+        {
+          "type": "stat",
+          "narration": "Keep flying the 60-year-old jet, or replace it? Comment KEEP or REPLACE.",
+          "data": {
+            "kicker": "NASA T-38",
+            "big": "KEEP OR REPLACE?",
+            "label": "Comment your pick",
+            "source": "NASA podcast, Runway to the Stars (June 2025)",
+            "rows": [
+              {
+                "value": "KEEP",
+                "label": "20 T-38s fly 5 to 10 sorties a day"
+              },
+              {
+                "value": "REPLACE",
+                "label": "The Air Force has already identified a replacement"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:FEELING LIKE AN ASTRONAUT_Mp4",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20260327-VP-FMX01-001-Artemis_II_Arrival-1080-M19826",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:jsc2024m000081_Training Montage – Astronaut Group 23",
+      "url": "",
+      "credit": "",
+      "license": "NASA media, public domain theo quy định dùng hình NASA; ghi credit, không hàm ý NASA bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "NASA podcast, Airspace (2018); NASA podcast, Runway to the Stars (June 2025)",
+    "NASA podcast, Runway to the Stars (June 2025)",
+    "NASA, Preparing for Artemis II (2026)",
+    "NASA podcast, Airspace (2018)",
+    "NASA biography, Reid Wiseman (2026)",
+    "NASA biography, Victor Glover (May 2026)",
+    "NASA, Preparing for Artemis II (2026); NASA podcast, Airspace (2018); NASA podcast, Runway to the Stars (June 2025)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_clip": "",
+    "bg_at": 0.0,
+    "kicker": "",
+    "line1": "180 HOURS",
+    "line2": "A YEAR. WHY?",
+    "badge": "",
+    "note": "Biên kịch 30/12: chữ đề xuất; Thiết kế chọn nền (T-38 bay qua tên lửa Artemis I, không có phi hành gia Canada)."
+  },
+  "sample": false,
+  "description": "NASA's pilot astronauts aim to fly 180 hours a year, in T-38 jets that are often about 60 years old. Why does a Moon program keep flying them?\n\nKey facts\n- The fleet: NASA has 20 T-38s used for spaceflight readiness training, flying five to ten sorties a day from Ellington Field in Houston; \"a lot of those are 60 years old,\" and the jet has two small turbojet engines (NASA podcast \"Runway to the Stars,\" 2025). Ellington is a joint reserve base (NASA, 2018) and became a spaceport in 2015 (NASA, 2025).\n- History: the T-38 originated as an Air Force training aircraft; NASA adopted it in the early 1960s and has used it ever since; some airframes date to the early capsule days (NASA podcast \"Airspace,\" 2018). In the Mercury era, the astronauts were all former military test pilots, and the jet kept their flying skills sharp (NASA, 2025).\n- Why a jet: the T-38 exposes astronauts to high-workload, dynamic flight conditions that build spatial awareness and adaptability, skills that carry over to decision-making under pressure in spaceflight (NASA, 2026). The T-38 is simple, so it is easier to maintain and quick to learn, and it teaches crew coordination and communication; astronaut candidates have even worked on the jets in maintenance (NASA, 2018).\n- Seats and hours: pilots are primarily responsible for safety of flight and aircraft control; rear-cockpit-qualified astronauts fly in the back, which also has a stick (NASA, 2018). Pilot astronauts aim for 180 flying hours a year (minimum 100); rear-cockpit-qualified astronauts aim for 120 (minimum 80) (NASA, 2025).\n- Artemis II: the crew trained in T-38s at Ellington (NASA, 2026). Commander Reid Wiseman is a 27-year Navy veteran who flew the F-14 Tomcat and graduated from the U.S. Naval Test Pilot School in 2004; on his 2014 station mission he spent almost 13 hours on two spacewalks (NASA bio). Pilot Victor Glover flew the F/A-18 Hornet, Super Hornet and EA-18G, with over 4,000 flight hours in more than 40 aircraft, over 400 carrier arrested landings and 24 combat missions; he was designated a test pilot on June 9, 2007. The crew flew a nearly 10-day mission around the Moon in April 2026, reaching 252,756 miles from home (NASA bio).\n- Next: NASA calls its fleet aging and hard to support on its budget. The Air Force has already identified a replacement for its T-38s; NASA says it will look at replacing its own. Moon landings call for helicopter-like vertical descent training, and in 2025 NASA said it expected helicopters at Ellington very shortly (NASA, 2025).\n\nKeep or replace? Comment KEEP or REPLACE.\n\n[[CHAPTERS]]\n\nLinks\n- NASA, Houston We Have a Podcast, \"Runway to the Stars\" (2025): https://www.nasa.gov/podcasts/houston-we-have-a-podcast/runway-to-the-stars/\n- NASA, Houston We Have a Podcast, \"Airspace\" (2018): https://www.nasa.gov/podcasts/houston-we-have-a-podcast/airspace/\n- NASA, Preparing for Artemis II: https://www.nasa.gov/centers-and-facilities/johnson/preparing-for-artemis-ii-training-for-a-mission-around-the-moon/\n- NASA biography, Victor Glover: https://www.nasa.gov/wp-content/uploads/2026/06/glover-vj.pdf\n- NASA biography, Reid Wiseman: https://www.nasa.gov/wp-content/uploads/2026/09/wiseman-gr.pdf\n- NASA Image and Video Library: https://images.nasa.gov\n\nFootage: NASA via the NASA Image and Video Library; use does not imply NASA endorsement. T-38 scenes: the Aug. 2022 flyover of Artemis I, NASA training reels and Artemis II Crew Arrival (2026); training scenes: Astronaut Group 23 (2024) and the 2021 astronaut candidate class. People shown are not always those named. Diagrams are not to scale.\n\nSources & credits:\n- nasa:FEELING LIKE AN ASTRONAUT_Mp4\n- nasa:jsc2024m000078_2021_Astronaut_Candidate_Class_Resource_Reel-4K\n- nasa:KSC-20220823-MH-GEB01-0001-T-38_Flyover_Artemis_I-3312305\n- nasa:KSC-20260327-VP-FMX01-001-Artemis_II_Arrival-1080-M19826\n- nasa:jsc2024m000081_Training Montage – Astronaut Group 23\n- Data: NASA podcast, Runway to the Stars (June 2025); NASA, Preparing for Artemis II (2026); NASA biography, Victor Glover (May 2026)"
+}
