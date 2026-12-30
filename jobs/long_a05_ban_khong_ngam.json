@@ -1,0 +1,1703 @@
+{
+  "id": "long_a05_ban_khong_ngam",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a05",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "Bắn Không Ngắm: Súng Lục QSZ-92G 77 Điểm, Tiểu Liên Chỉ 68",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "QSZ92G"
+  ],
+  "description_intro": "Bắn không ngắm, khẩu nào chuẩn nhất? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), trong bảng này súng lục QSZ-92G đứng đầu với 77 điểm, tiểu liên cao nhất chỉ 68.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài: điểm độ chính xác khi bắn không ngắm ghi trên trang từng súng của GameWith, chế độ Chiến Dịch; điểm càng cao, đạn càng chụm.\n- Súng lục: QSZ-92G 77, G17 75, G18 67, .357 65.\n- Tiểu liên: Vector 68, SR-3M 68, MP7 68, MP5 68, UZI 66, Bizon 63, P90 60, Vityaz 48.\n- Súng trường: AS Val 57, K416 57, CI-19 56, M16A4 54, QBZ95-1 54, AK-12 54, SG552 53, CAR-15 53, AUG 53, AKM 53, AKS-74 52, G3 45, PTR-32 45, KC-17 45, M7 43, ASh-12 43.\n- Shotgun: M1014 52, M870 49, S12K 48.\n- Súng máy: M249 48, PKM 45, M250 45.\n- Thiện xạ: M14 48, VSS 38, SKS 38, Mini-14 37, SVD 34, PSG-1 34.\n- Bắn tỉa: R93 28, M700 27, SV-98 26, AWM 23, M82 15.\n- Kênh tự tính: QSZ-92G (77) gấp hơn 5 lần M82 (15); 15 chưa bằng 1/5 của 77; tiểu liên đầu và cuối nhóm chênh 20 điểm (68 − 48); súng trường chênh 14 (57 − 43); M14 hơn khẩu thiện xạ thứ hai 10 điểm (48 − 38); QSZ-92G hơn tiểu liên cao nhất 9 điểm.\n- Không tính trong bảng: SCAR-H, SMG-45, M1911. Theo GameWith, SCAR-H 45 và SMG-45 (tiểu liên) 65, đều thấp hơn 77 và 68; M1911 chưa đọc lại được số.\n- Chưa có số, không có trong bảng: 93R, Desert Eagle, M4A1, MDR, MK47, K437.\n- Nhóm súng (súng lục, tiểu liên, súng trường…) theo Delta Force Official Wiki.\n- Điểm này chỉ là một chỉ số; không nói về độ bung chùm đạn shotgun, sát thương, tốc bắn hay độ giật.\n\nKhẩu bạn hay cầm được bao nhiêu điểm?\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng (chế độ Chiến Dịch, cập nhật 22/12/2026), QSZ-92G: gamewith.jp/deltaforce/article/show/475872.\nNhóm súng và ảnh QSZ-92G: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Bắn không ngắm, khẩu nào chuẩn nhất?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "Bắn không ngắm, khẩu chuẩn nhất trong bảng này không phải súng trường, cũng không phải tiểu liên. Mà là một khẩu súng lục: QSZ-92G, bảy mươi bảy điểm.",
+          "data": {
+            "title": "AI CHỤM HƠN?",
+            "kicker": "THEO GAMEWITH 22/12",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "note": "",
+            "nodes": [
+              {
+                "id": "r",
+                "kind": "dot",
+                "label": "Súng trường",
+                "sub": "cao nhất 57",
+                "x": 18,
+                "y": 52,
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "id": "s",
+                "kind": "dot",
+                "label": "Tiểu liên",
+                "sub": "cao nhất 68",
+                "x": 50,
+                "y": 52,
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "id": "p",
+                "kind": "dot",
+                "label": "QSZ-92G",
+                "sub": "77, súng lục",
+                "x": 82,
+                "y": 52,
+                "size": 104,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "r",
+                "to": "s",
+                "shape": "arc",
+                "label": "chụm hơn",
+                "arrow": true
+              },
+              {
+                "from": "s",
+                "to": "p",
+                "shape": "arc",
+                "label": "chụm nhất bảng",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đây là QSZ-92G, khẩu súng lục đứng đầu cả bảng.",
+          "data": {
+            "title": "ĐẦU BẢNG",
+            "columns": [
+              "KHẨU",
+              "NHÓM",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "QSZ-92G",
+                  "súng lục",
+                  "77"
+                ],
+                "img": "assets/df_wiki_sung/trim/18070000002_qsz92g.png"
+              }
+            ],
+            "img_credit": "Ảnh: Delta Force Official Wiki",
+            "reveal": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          },
+          "note": "Biên kịch 30/12: cảnh ảnh tĩnh QSZ-92G (THIẾU clip) đổi thành bảng có ảnh nhỏ đầu hàng, vì kênh A không có clip (Kỹ sư)."
+        },
+        {
+          "type": "compare",
+          "narration": "Trong bảng này, tiểu liên chụm nhất chỉ sáu mươi tám. Súng trường chụm nhất năm mươi bảy. Còn khẩu thấp nhất bảng, một khẩu bắn tỉa, chỉ mười lăm điểm.",
+          "data": {
+            "title": "BẮN KHÔNG NGẮM",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "items": [
+              {
+                "name": "QSZ-92G",
+                "value": 77,
+                "label": "77"
+              },
+              {
+                "name": "Tiểu liên cao nhất",
+                "value": 68,
+                "label": "68"
+              },
+              {
+                "name": "Súng trường cao nhất",
+                "value": 57,
+                "label": "57"
+              },
+              {
+                "name": "Thấp nhất (bắn tỉa)",
+                "value": 15,
+                "label": "15"
+              }
+            ],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Bảy mươi bảy so với mười lăm: gấp hơn năm lần.",
+          "data": {
+            "title": "ĐẦU VÀ CUỐI BẢNG",
+            "kicker": "77 ÷ 15 ≈ 5,1 • TỰ TÍNH",
+            "center": "×5",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "ĐẦU BẢNG",
+                "range": "QSZ-92G: 77 điểm"
+              },
+              {
+                "name": "CUỐI BẢNG",
+                "range": "súng bắn tỉa: 15 điểm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Khẩu bạn hay cầm được bao nhiêu điểm? Xem hết từng nhóm súng, rồi comment cho kênh biết nhé.",
+          "data": {
+            "title": "7 NHÓM SÚNG",
+            "kicker": "XEM HẾT RỒI COMMENT",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "NHÓM",
+                "range": "7 nhóm súng trong bài"
+              },
+              {
+                "name": "THEO NHÓM",
+                "range": "từ súng lục tới bắn tỉa"
+              },
+              {
+                "name": "CÂU HỎI",
+                "range": "khẩu bạn cầm được mấy điểm?"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Điểm này đo gì?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Điểm này đo gì? Đó là độ chính xác khi bắn không ngắm, tức bắn từ hông, không bật ống ngắm.",
+          "data": {
+            "title": "ĐIỂM BẮN KHÔNG NGẮM",
+            "columns": [
+              "MỤC",
+              "NỘI DUNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "độ chụm khi bắn không bật ngắm"
+                ],
+                "cue": "đo gì"
+              },
+              {
+                "cells": [
+                  "Đọc thế nào",
+                  "điểm càng cao, đạn càng chụm"
+                ]
+              },
+              {
+                "cells": [
+                  "Chế độ",
+                  "Chiến Dịch"
+                ]
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, cập nhật 22/12/2026"
+                ]
+              },
+              {
+                "cells": [
+                  "Nhóm súng",
+                  "theo Delta Force Official Wiki"
+                ]
+              },
+              {
+                "cells": [
+                  "Không tính",
+                  "SCAR-H, SMG-45, M1911"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Điểm càng cao, đạn càng chụm quanh tâm. Điểm thấp thì đạn tản rộng hơn.",
+          "data": {
+            "title": "ĐIỂM BẮN KHÔNG NGẮM",
+            "columns": [
+              "MỤC",
+              "NỘI DUNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "độ chụm khi bắn không bật ngắm"
+                ]
+              },
+              {
+                "cells": [
+                  "Đọc thế nào",
+                  "điểm càng cao, đạn càng chụm"
+                ],
+                "cue": "càng cao"
+              },
+              {
+                "cells": [
+                  "Chế độ",
+                  "Chiến Dịch"
+                ]
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, cập nhật 22/12/2026"
+                ]
+              },
+              {
+                "cells": [
+                  "Nhóm súng",
+                  "theo Delta Force Official Wiki"
+                ]
+              },
+              {
+                "cells": [
+                  "Không tính",
+                  "SCAR-H, SMG-45, M1911"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Số lấy ở chế độ Chiến Dịch, ghi trên trang từng súng của GameWith, cập nhật hai mươi hai tháng mười hai.",
+          "data": {
+            "title": "ĐIỂM BẮN KHÔNG NGẮM",
+            "columns": [
+              "MỤC",
+              "NỘI DUNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "độ chụm khi bắn không bật ngắm"
+                ]
+              },
+              {
+                "cells": [
+                  "Đọc thế nào",
+                  "điểm càng cao, đạn càng chụm"
+                ]
+              },
+              {
+                "cells": [
+                  "Chế độ",
+                  "Chiến Dịch"
+                ],
+                "cue": "Chiến Dịch"
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, cập nhật 22/12/2026"
+                ],
+                "cue": "GameWith"
+              },
+              {
+                "cells": [
+                  "Nhóm súng",
+                  "theo Delta Force Official Wiki"
+                ]
+              },
+              {
+                "cells": [
+                  "Không tính",
+                  "SCAR-H, SMG-45, M1911"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Súng chia nhóm theo Official Wiki của game. Mình đi từ súng lục, nhóm cao điểm nhất, xuống súng bắn tỉa, nhóm thấp nhất.",
+          "data": {
+            "title": "ĐIỂM BẮN KHÔNG NGẮM",
+            "columns": [
+              "MỤC",
+              "NỘI DUNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "độ chụm khi bắn không bật ngắm"
+                ]
+              },
+              {
+                "cells": [
+                  "Đọc thế nào",
+                  "điểm càng cao, đạn càng chụm"
+                ]
+              },
+              {
+                "cells": [
+                  "Chế độ",
+                  "Chiến Dịch"
+                ]
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, cập nhật 22/12/2026"
+                ]
+              },
+              {
+                "cells": [
+                  "Nhóm súng",
+                  "theo Delta Force Official Wiki"
+                ],
+                "cue": "Official Wiki"
+              },
+              {
+                "cells": [
+                  "Không tính",
+                  "SCAR-H, SMG-45, M1911"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng; nhóm súng theo Delta Force Official Wiki"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng lục chuẩn tới đâu?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng lục chuẩn tới đâu? Đầu bảng là QSZ-92G, bảy mươi bảy điểm, rồi tới G17, bảy mươi lăm.",
+          "data": {
+            "title": "SÚNG LỤC",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "QSZ-92G",
+                  "77"
+                ],
+                "cue": "Đầu bảng"
+              },
+              {
+                "cells": [
+                  "G17",
+                  "75"
+                ],
+                "cue": "G17"
+              },
+              {
+                "cells": [
+                  "G18",
+                  "67"
+                ]
+              },
+              {
+                "cells": [
+                  ".357",
+                  "65"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "G18 được sáu mươi bảy, còn khẩu ba năm bảy sáu mươi lăm, thấp nhất nhóm súng lục.",
+          "data": {
+            "title": "SÚNG LỤC",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "QSZ-92G",
+                  "77"
+                ]
+              },
+              {
+                "cells": [
+                  "G17",
+                  "75"
+                ]
+              },
+              {
+                "cells": [
+                  "G18",
+                  "67"
+                ],
+                "cue": "G18"
+              },
+              {
+                "cells": [
+                  ".357",
+                  "65"
+                ],
+                "cue": "sáu mươi lăm"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cả QSZ-92G lẫn G17 đều chụm hơn mọi khẩu tiểu liên.",
+          "data": {
+            "title": "SÚNG LỤC VS TIỂU LIÊN",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "items": [
+              {
+                "name": "QSZ-92G",
+                "value": 77,
+                "label": "77"
+              },
+              {
+                "name": "G17",
+                "value": 75,
+                "label": "75"
+              },
+              {
+                "name": "Tiểu liên cao nhất",
+                "value": 68,
+                "label": "68"
+              }
+            ],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Khẩu thấp nhất nhóm súng lục, sáu mươi lăm điểm, vẫn hơn mọi khẩu súng trường.",
+          "data": {
+            "title": "SÚNG LỤC THẤP NHẤT VẪN HƠN",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "items": [
+              {
+                "name": ".357 (súng lục thấp nhất)",
+                "value": 65,
+                "label": "65",
+                "note": ""
+              },
+              {
+                "name": "Súng trường cao nhất",
+                "value": 57,
+                "label": "57",
+                "note": "AS Val, K416"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bảy mươi bảy điểm của QSZ-92G là con số cao nhất trong cả bài.",
+          "data": {
+            "title": "CAO NHẤT CẢ BÀI",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM",
+              "VỊ TRÍ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "QSZ-92G",
+                  "77",
+                  "đầu bảng"
+                ],
+                "img": "assets/df_wiki_sung/trim/18070000002_qsz92g.png"
+              }
+            ],
+            "img_credit": "Ảnh: Delta Force Official Wiki",
+            "reveal": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          },
+          "note": "Biên kịch 30/12: cảnh ảnh tĩnh QSZ-92G (THIẾU clip) đổi thành bảng có ảnh nhỏ đầu hàng, vì kênh A không có clip (Kỹ sư)."
+        }
+      ]
+    },
+    {
+      "title": "Tiểu liên: khẩu nào chụm nhất?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Tiểu liên thì sao? Có tới bốn khẩu cùng đứng đầu nhóm, sáu mươi tám điểm.",
+          "data": {
+            "title": "TIỂU LIÊN: 4 KHẨU CÙNG 68",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vector",
+                  "68"
+                ],
+                "cue": "bốn khẩu"
+              },
+              {
+                "cells": [
+                  "SR-3M",
+                  "68"
+                ]
+              },
+              {
+                "cells": [
+                  "MP7",
+                  "68"
+                ]
+              },
+              {
+                "cells": [
+                  "MP5",
+                  "68"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Sáu mươi tám là điểm cao nhất của nhóm tiểu liên trong bảng, vẫn kém QSZ-92G chín điểm.",
+          "data": {
+            "title": "TIỂU LIÊN CAO NHẤT",
+            "kicker": "KÉM 9 ĐIỂM • TỰ TÍNH",
+            "center": "−9",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "QSZ-92G",
+                "range": "77 điểm"
+              },
+              {
+                "name": "TIỂU LIÊN",
+                "range": "4 khẩu cùng 68 điểm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tiếp theo là UZI sáu mươi sáu, Bizon sáu mươi ba, và P90 sáu mươi.",
+          "data": {
+            "title": "TIỂU LIÊN: PHẦN CÒN LẠI",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "UZI",
+                  "66"
+                ],
+                "cue": "UZI"
+              },
+              {
+                "cells": [
+                  "Bizon",
+                  "63"
+                ],
+                "cue": "Bizon"
+              },
+              {
+                "cells": [
+                  "P90",
+                  "60"
+                ],
+                "cue": "P90"
+              },
+              {
+                "cells": [
+                  "Vityaz",
+                  "48"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bất ngờ là khẩu cuối nhóm: Vityaz chỉ được bốn mươi tám điểm.",
+          "data": {
+            "title": "TIỂU LIÊN: PHẦN CÒN LẠI",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "UZI",
+                  "66"
+                ]
+              },
+              {
+                "cells": [
+                  "Bizon",
+                  "63"
+                ]
+              },
+              {
+                "cells": [
+                  "P90",
+                  "60"
+                ]
+              },
+              {
+                "cells": [
+                  "Vityaz",
+                  "48"
+                ],
+                "cue": "Vityaz"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Bốn mươi tám, thấp hơn cả súng trường K416, năm mươi bảy, hay M16A4, năm mươi tư.",
+          "data": {
+            "title": "TIỂU LIÊN THẤP NHẤT",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "items": [
+              {
+                "name": "K416 (súng trường)",
+                "value": 57,
+                "label": "57"
+              },
+              {
+                "name": "M16A4 (súng trường)",
+                "value": 54,
+                "label": "54"
+              },
+              {
+                "name": "Tiểu liên thấp nhất",
+                "value": 48,
+                "label": "48"
+              }
+            ],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cùng là tiểu liên mà đầu và cuối nhóm chênh nhau tới hai mươi điểm.",
+          "data": {
+            "title": "TIỂU LIÊN: ĐẦU VÀ CUỐI",
+            "kicker": "68 − 48 • TỰ TÍNH",
+            "center": "20",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "ĐẦU NHÓM",
+                "range": "4 khẩu: 68 điểm"
+              },
+              {
+                "name": "CUỐI NHÓM",
+                "range": "Vityaz: 48 điểm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng trường đứng ở đâu?",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Súng trường đứng ở đâu? Khẩu chụm nhất nhóm chỉ được năm mươi bảy điểm, thua bảy trên tám khẩu tiểu liên.",
+          "data": {
+            "title": "SÚNG TRƯỜNG CAO NHẤT",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "items": [
+              {
+                "name": "4 tiểu liên đầu nhóm",
+                "value": 68,
+                "label": "68",
+                "note": ""
+              },
+              {
+                "name": "P90",
+                "value": 60,
+                "label": "60",
+                "note": "7/8 tiểu liên trên 57 • tự đếm"
+              },
+              {
+                "name": "Súng trường cao nhất",
+                "value": 57,
+                "label": "57",
+                "note": "AS Val, K416"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đầu nhóm là AS Val và K416, cùng năm mươi bảy. CI-19 năm mươi sáu.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: ĐẦU NHÓM",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "AS Val",
+                  "57"
+                ],
+                "cue": "AS Val"
+              },
+              {
+                "cells": [
+                  "K416",
+                  "57"
+                ],
+                "cue": "K416"
+              },
+              {
+                "cells": [
+                  "CI-19",
+                  "56"
+                ],
+                "cue": "CI-19"
+              },
+              {
+                "cells": [
+                  "M16A4",
+                  "54"
+                ]
+              },
+              {
+                "cells": [
+                  "QBZ95-1",
+                  "54"
+                ]
+              },
+              {
+                "cells": [
+                  "AK-12",
+                  "54"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ba khẩu tiếp theo cùng năm mươi tư điểm.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: ĐẦU NHÓM",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "AS Val",
+                  "57"
+                ]
+              },
+              {
+                "cells": [
+                  "K416",
+                  "57"
+                ]
+              },
+              {
+                "cells": [
+                  "CI-19",
+                  "56"
+                ]
+              },
+              {
+                "cells": [
+                  "M16A4",
+                  "54"
+                ],
+                "cue": "năm mươi tư"
+              },
+              {
+                "cells": [
+                  "QBZ95-1",
+                  "54"
+                ]
+              },
+              {
+                "cells": [
+                  "AK-12",
+                  "54"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Rồi bốn khẩu cùng năm mươi ba, và một khẩu năm mươi hai.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: GIỮA NHÓM",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "SG552",
+                  "53"
+                ],
+                "cue": "năm mươi ba"
+              },
+              {
+                "cells": [
+                  "CAR-15",
+                  "53"
+                ]
+              },
+              {
+                "cells": [
+                  "AUG",
+                  "53"
+                ]
+              },
+              {
+                "cells": [
+                  "AKM",
+                  "53"
+                ]
+              },
+              {
+                "cells": [
+                  "AKS-74",
+                  "52"
+                ],
+                "cue": "năm mươi hai"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Cuối nhóm có ba khẩu cùng bốn mươi lăm, và hai khẩu chỉ bốn mươi ba: M7 và ASh-12.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: CUỐI NHÓM",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "G3",
+                  "45"
+                ],
+                "cue": "bốn mươi lăm"
+              },
+              {
+                "cells": [
+                  "PTR-32",
+                  "45"
+                ]
+              },
+              {
+                "cells": [
+                  "KC-17",
+                  "45"
+                ]
+              },
+              {
+                "cells": [
+                  "M7",
+                  "43"
+                ],
+                "cue": "M7"
+              },
+              {
+                "cells": [
+                  "ASh-12",
+                  "43"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Từ đầu tới cuối nhóm, súng trường chênh nhau mười bốn điểm.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: ĐẦU VÀ CUỐI",
+            "kicker": "57 − 43 • TỰ TÍNH",
+            "center": "14",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "ĐẦU NHÓM",
+                "range": "AS Val, K416: 57 điểm"
+              },
+              {
+                "name": "CUỐI NHÓM",
+                "range": "M7, ASh-12: 43 điểm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Shotgun bắn hông có chụm không?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Shotgun bắn không ngắm có chụm không? Theo điểm GameWith, ba khẩu chỉ từ năm mươi hai xuống bốn mươi tám.",
+          "data": {
+            "title": "SHOTGUN",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M1014",
+                  "52"
+                ],
+                "cue": "chụm"
+              },
+              {
+                "cells": [
+                  "M870",
+                  "49"
+                ]
+              },
+              {
+                "cells": [
+                  "S12K",
+                  "48"
+                ],
+                "cue": "bốn mươi tám"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tức là thấp hơn mọi khẩu tiểu liên, trừ khẩu cuối nhóm.",
+          "data": {
+            "title": "SHOTGUN SO VỚI TIỂU LIÊN",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "items": [
+              {
+                "name": "P90 (tiểu liên)",
+                "value": 60,
+                "label": "60",
+                "note": ""
+              },
+              {
+                "name": "Shotgun cao nhất",
+                "value": 52,
+                "label": "52",
+                "note": ""
+              },
+              {
+                "name": "Vityaz (tiểu liên)",
+                "value": 48,
+                "label": "48",
+                "note": "khẩu cuối nhóm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhưng đừng vội kết luận shotgun bắn hông kém. Điểm này không nói gì về độ bung của chùm đạn.",
+          "data": {
+            "title": "LƯU Ý VỀ SHOTGUN",
+            "kicker": "ĐIỂM NÀY ĐO GÌ",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "ĐIỂM NÀY",
+                "range": "độ chụm khi bắn không ngắm"
+              },
+              {
+                "name": "KHÔNG ĐO",
+                "range": "độ bung của chùm đạn"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng máy nằm ở đâu?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng máy nằm ở đâu? Ba khẩu sát nhau, từ bốn mươi tám xuống bốn mươi lăm.",
+          "data": {
+            "title": "SÚNG MÁY",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M249",
+                  "48"
+                ],
+                "cue": "nằm"
+              },
+              {
+                "cells": [
+                  "PKM",
+                  "45"
+                ],
+                "cue": "bốn mươi lăm"
+              },
+              {
+                "cells": [
+                  "M250",
+                  "45"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tức là ngang nhóm cuối súng trường, và bằng khẩu tiểu liên thấp nhất.",
+          "data": {
+            "title": "SÚNG MÁY",
+            "kicker": "THEO GAMEWITH 22/12",
+            "center": "45–48",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "SÚNG MÁY",
+                "range": "45 – 48 điểm"
+              },
+              {
+                "name": "NGANG",
+                "range": "cuối nhóm súng trường, Vityaz"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Đặt cạnh nhau: súng máy cao nhất bốn mươi tám, shotgun năm mươi hai, súng trường năm mươi bảy, tiểu liên sáu mươi tám.",
+          "data": {
+            "title": "CAO NHẤT MỖI NHÓM",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "items": [
+              {
+                "name": "Tiểu liên",
+                "value": 68,
+                "label": "68"
+              },
+              {
+                "name": "Súng trường",
+                "value": 57,
+                "label": "57"
+              },
+              {
+                "name": "Shotgun",
+                "value": 52,
+                "label": "52"
+              },
+              {
+                "name": "Súng máy",
+                "value": 48,
+                "label": "48"
+              }
+            ],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng thiện xạ có khẩu nào lạ?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng thiện xạ có khẩu nào lạ không? Có: M14, bốn mươi tám điểm.",
+          "data": {
+            "title": "SÚNG THIỆN XẠ",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M14",
+                  "48"
+                ],
+                "cue": "thiện xạ"
+              },
+              {
+                "cells": [
+                  "VSS",
+                  "38"
+                ]
+              },
+              {
+                "cells": [
+                  "SKS",
+                  "38"
+                ]
+              },
+              {
+                "cells": [
+                  "Mini-14",
+                  "37"
+                ]
+              },
+              {
+                "cells": [
+                  "SVD",
+                  "34"
+                ]
+              },
+              {
+                "cells": [
+                  "PSG-1",
+                  "34"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Năm khẩu còn lại chỉ từ ba mươi tám xuống ba mươi tư.",
+          "data": {
+            "title": "SÚNG THIỆN XẠ",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M14",
+                  "48"
+                ]
+              },
+              {
+                "cells": [
+                  "VSS",
+                  "38"
+                ],
+                "cue": "ba mươi tám"
+              },
+              {
+                "cells": [
+                  "SKS",
+                  "38"
+                ]
+              },
+              {
+                "cells": [
+                  "Mini-14",
+                  "37"
+                ]
+              },
+              {
+                "cells": [
+                  "SVD",
+                  "34"
+                ],
+                "cue": "ba mươi tư"
+              },
+              {
+                "cells": [
+                  "PSG-1",
+                  "34"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "M14 hơn khẩu thiện xạ đứng thứ hai tới mười điểm.",
+          "data": {
+            "title": "M14 BỎ XA CẢ NHÓM",
+            "kicker": "48 − 38 • TỰ TÍNH",
+            "center": "+10",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "M14",
+                "range": "48 điểm"
+              },
+              {
+                "name": "THỨ HAI",
+                "range": "38 điểm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng bắn tỉa thấp tới đâu?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng bắn tỉa thấp tới đâu? Bốn khẩu chỉ từ hai mươi tám xuống hai mươi ba.",
+          "data": {
+            "title": "SÚNG BẮN TỈA",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "R93",
+                  "28"
+                ],
+                "cue": "thấp"
+              },
+              {
+                "cells": [
+                  "M700",
+                  "27"
+                ]
+              },
+              {
+                "cells": [
+                  "SV-98",
+                  "26"
+                ]
+              },
+              {
+                "cells": [
+                  "AWM",
+                  "23"
+                ],
+                "cue": "hai mươi ba"
+              },
+              {
+                "cells": [
+                  "M82",
+                  "15"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Và khẩu thấp nhất cả bảng: mười lăm điểm.",
+          "data": {
+            "title": "SÚNG BẮN TỈA",
+            "columns": [
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "R93",
+                  "28"
+                ]
+              },
+              {
+                "cells": [
+                  "M700",
+                  "27"
+                ]
+              },
+              {
+                "cells": [
+                  "SV-98",
+                  "26"
+                ]
+              },
+              {
+                "cells": [
+                  "AWM",
+                  "23"
+                ]
+              },
+              {
+                "cells": [
+                  "M82",
+                  "15"
+                ],
+                "cue": "mười lăm"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Mười lăm, chưa bằng một phần năm điểm của QSZ-92G.",
+          "data": {
+            "title": "ĐẦU BẢNG VÀ CUỐI BẢNG",
+            "metric": "Điểm GameWith",
+            "unit": "điểm",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "items": [
+              {
+                "name": "QSZ-92G",
+                "value": 77,
+                "label": "77",
+                "note": ""
+              },
+              {
+                "name": "Súng bắn tỉa thấp nhất",
+                "value": 15,
+                "label": "15",
+                "note": "15 ÷ 77 ≈ 0,19 • tự tính"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Súng bắn tỉa sinh ra để ngắm, nên điểm này thấp cũng dễ hiểu.",
+          "data": {
+            "title": "SÚNG BẮN TỈA",
+            "kicker": "SINH RA ĐỂ NGẮM",
+            "center": "<30",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "SINH RA",
+                "range": "để ngắm qua ống"
+              },
+              {
+                "name": "CẢ NHÓM",
+                "range": "dưới 30 điểm"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Áp sát không kịp ngắm, cầm gì?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Vậy áp sát mà không kịp ngắm thì cầm gì? Súng phụ thì QSZ-92G hoặc G17.",
+          "data": {
+            "title": "KHÔNG KỊP NGẮM, CẦM GÌ?",
+            "columns": [
+              "CHỖ",
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng phụ",
+                  "QSZ-92G • G17",
+                  "77 • 75"
+                ],
+                "cue": "áp sát"
+              },
+              {
+                "cells": [
+                  "Tiểu liên",
+                  "Vector • SR-3M • MP7 • MP5",
+                  "68"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng trường",
+                  "AS Val • K416",
+                  "57"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Súng chính thì một trong bốn khẩu tiểu liên sáu mươi tám điểm.",
+          "data": {
+            "title": "KHÔNG KỊP NGẮM, CẦM GÌ?",
+            "columns": [
+              "CHỖ",
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng phụ",
+                  "QSZ-92G • G17",
+                  "77 • 75"
+                ]
+              },
+              {
+                "cells": [
+                  "Tiểu liên",
+                  "Vector • SR-3M • MP7 • MP5",
+                  "68"
+                ],
+                "cue": "tiểu liên"
+              },
+              {
+                "cells": [
+                  "Súng trường",
+                  "AS Val • K416",
+                  "57"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn nếu phải cầm súng trường, AS Val và K416 chụm nhất nhóm.",
+          "data": {
+            "title": "KHÔNG KỊP NGẮM, CẦM GÌ?",
+            "columns": [
+              "CHỖ",
+              "KHẨU",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng phụ",
+                  "QSZ-92G • G17",
+                  "77 • 75"
+                ]
+              },
+              {
+                "cells": [
+                  "Tiểu liên",
+                  "Vector • SR-3M • MP7 • MP5",
+                  "68"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng trường",
+                  "AS Val • K416",
+                  "57"
+                ],
+                "cue": "súng trường"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhớ là điểm này chỉ là một chỉ số trên giấy. Sát thương, tốc bắn và độ giật vẫn quyết định ai thắng.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "MỘT CHỈ SỐ TRÊN GIẤY",
+            "center": "1/4",
+            "on": "all",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+            "layers": [
+              {
+                "name": "ĐIỂM NÀY",
+                "range": "độ chụm bắn không ngắm"
+              },
+              {
+                "name": "CHƯA TÍNH",
+                "range": "sát thương, tốc bắn, độ giật"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tóm lại: súng lục từ sáu lăm tới bảy bảy. Tiểu liên bốn tám tới sáu tám. Súng trường bốn ba tới năm bảy. Bắn tỉa mười lăm tới hai tám.",
+          "data": {
+            "title": "TÓM LẠI",
+            "columns": [
+              "NHÓM",
+              "ĐIỂM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng lục",
+                  "65 – 77"
+                ],
+                "cue": "súng lục"
+              },
+              {
+                "cells": [
+                  "Tiểu liên",
+                  "48 – 68"
+                ],
+                "cue": "Tiểu liên"
+              },
+              {
+                "cells": [
+                  "Súng trường",
+                  "43 – 57"
+                ],
+                "cue": "Súng trường"
+              },
+              {
+                "cells": [
+                  "Bắn tỉa",
+                  "15 – 28"
+                ],
+                "cue": "Bắn tỉa"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Khẩu bạn hay cầm được bao nhiêu điểm? Comment cho kênh biết nhé.",
+          "data": {
+            "kicker": "KHẨU CỦA BẠN",
+            "big": "?",
+            "label": "comment điểm khẩu bạn hay cầm",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm bắn không ngắm",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng",
+    "Ảnh: Delta Force Official Wiki",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng; nhóm súng theo Delta Force Official Wiki"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/df_wiki_sung/trim/18070000002_qsz92g.png",
+    "kicker": "BẮN KHÔNG NGẮM",
+    "line1": "QSZ-92G: 77 ĐIỂM",
+    "line2": "TIỂU LIÊN CHỈ 68",
+    "badge": "",
+    "note": "Ảnh lớn chỉ QSZ-92G (Quản lý/Nghiên cứu 24/12). Ảnh Official Wiki nền trong → đặt trên nền tối, súng bên phải, chữ trái. Không dùng ảnh khẩu khác. Số 77, 68 có trong mô tả."
+  },
+  "sample": false,
+  "description": "Bắn không ngắm, khẩu nào chuẩn nhất? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), trong bảng này súng lục QSZ-92G đứng đầu với 77 điểm, tiểu liên cao nhất chỉ 68.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài: điểm độ chính xác khi bắn không ngắm ghi trên trang từng súng của GameWith, chế độ Chiến Dịch; điểm càng cao, đạn càng chụm.\n- Súng lục: QSZ-92G 77, G17 75, G18 67, .357 65.\n- Tiểu liên: Vector 68, SR-3M 68, MP7 68, MP5 68, UZI 66, Bizon 63, P90 60, Vityaz 48.\n- Súng trường: AS Val 57, K416 57, CI-19 56, M16A4 54, QBZ95-1 54, AK-12 54, SG552 53, CAR-15 53, AUG 53, AKM 53, AKS-74 52, G3 45, PTR-32 45, KC-17 45, M7 43, ASh-12 43.\n- Shotgun: M1014 52, M870 49, S12K 48.\n- Súng máy: M249 48, PKM 45, M250 45.\n- Thiện xạ: M14 48, VSS 38, SKS 38, Mini-14 37, SVD 34, PSG-1 34.\n- Bắn tỉa: R93 28, M700 27, SV-98 26, AWM 23, M82 15.\n- Kênh tự tính: QSZ-92G (77) gấp hơn 5 lần M82 (15); 15 chưa bằng 1/5 của 77; tiểu liên đầu và cuối nhóm chênh 20 điểm (68 − 48); súng trường chênh 14 (57 − 43); M14 hơn khẩu thiện xạ thứ hai 10 điểm (48 − 38); QSZ-92G hơn tiểu liên cao nhất 9 điểm.\n- Không tính trong bảng: SCAR-H, SMG-45, M1911. Theo GameWith, SCAR-H 45 và SMG-45 (tiểu liên) 65, đều thấp hơn 77 và 68; M1911 chưa đọc lại được số.\n- Chưa có số, không có trong bảng: 93R, Desert Eagle, M4A1, MDR, MK47, K437.\n- Nhóm súng (súng lục, tiểu liên, súng trường…) theo Delta Force Official Wiki.\n- Điểm này chỉ là một chỉ số; không nói về độ bung chùm đạn shotgun, sát thương, tốc bắn hay độ giật.\n\nKhẩu bạn hay cầm được bao nhiêu điểm?\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng (chế độ Chiến Dịch, cập nhật 22/12/2026), QSZ-92G: gamewith.jp/deltaforce/article/show/475872.\nNhóm súng và ảnh QSZ-92G: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited.\nHình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith Chiến Dịch, cập nhật 22/12/2026, điểm độ chính xác khi bắn không ngắm trên trang từng súng"
+}
