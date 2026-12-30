@@ -1,0 +1,216 @@
+{
+  "id": "mil_c38_pararescue_capsule",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "AIR FORCE • PARARESCUE",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF6D00",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_c38_pararescue_capsule_bg.jpg",
+    "kicker": "GUARDIAN ANGEL",
+    "line1": "THEY JUMP IN",
+    "line2": "TO SAVE ASTRONAUTS",
+    "cta": "WOULD YOU JUMP?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Air Force Rescuers Practice Saving Astronauts at Sea",
+  "niche": "military",
+  "description": "On April 27, 2019, U.S. Air Force \"Guardian Angel\" Pararescue forces were airdropped into the Atlantic Ocean off Cape Canaveral, near NASA's Kennedy Space Center in Florida, to rehearse a full mission profile training exercise with a Boeing CST-100 Starliner training capsule known as Boiler Plate 3 (NASA).\nIn NASA's words, manual uprighting airbags could be used to lift the spacecraft to its upright position, and an inflatable front porch will be used to extract astronauts from the capsule and conduct initial health assessments.\nIn 2018, pararescue specialists from the 304th Rescue Squadron in Portland, Oregon, supporting the 45th Operations Group's Detachment 3, jumped from military aircraft and simulated a rescue to demonstrate their ability to safely remove crew from the SpaceX Crew Dragon (NASA).\n\nWould you jump? Comment YES or NO.\n\nSources (NASA captions):\n- Guardian Angel airdrop, April 27, 2019: https://images.nasa.gov/details/KSC-20190427-PH-MTD01_0037\n- Boiler Plate 3, uprighting airbags, front porch: https://images.nasa.gov/details/KSC-20190417-PH_KLS01_0001\n- 304th Rescue Squadron, Crew Dragon drill, 2018: https://images.nasa.gov/details/KSC-20180417-PH-RLB01_0389\n- 304th Rescue Squadron parachuting, 2018: https://images.nasa.gov/details/KSC-20180417-PH-RLB01_0339\n\nFootage: NASA (public domain), recovery drills with Boiler Plate 3 at Port Canaveral and in the Atlantic, April 2019, plus NASA photos of the 2019 airdrop and the 2018 drill (NASA/Glenn Benson, NASA/Michael Downs, NASA/Isaac Hutson). Rescue team members in the harbor footage are not identified by name or unit. Use does not imply NASA or DoD endorsement.",
+  "hashtags": [
+    "#pararescue",
+    "#airforce",
+    "#nasa",
+    "#astronaut",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_01.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "ATLANTIC OCEAN • 2019",
+        "title": "RESCUE AT SEA",
+        "sub": "Training capsule recovery drill, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "Air Force rescuers train to save astronauts at sea.",
+      "goi_y_hinh": "KSC-20190425-27-MH-MTD01_0001 (drone, Atlantic, 25/27 Apr 2019) ~124–213 s: drone nhìn thẳng xuống khoang + bè cam, người dưới nước rõ ngay giây 1 (tránh 0–17 s bảng chữ)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_03.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OFF CAPE CANAVERAL",
+        "title": "IT'S A DRILL",
+        "sub": "April 27, 2019, per NASA • shown: harbor drill, same month",
+        "color": "#FFE600"
+      },
+      "narration": "A drill off Cape Canaveral, April 2019.",
+      "goi_y_hinh": "KSC-20190425-27-MH-MTD01_0001 (drone, Atlantic, 25/27 Apr 2019) ~95–124 s: máy bay trên trời / xuồng (cú khác s1)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_05.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. AIR FORCE",
+        "title": "\"GUARDIAN ANGEL\"",
+        "sub": "Pararescue forces, per NASA",
+        "color": "#00E5FF"
+      },
+      "narration": "NASA calls them Guardian Angel pararescue forces.",
+      "goi_y_hinh": "Ảnh KSC-20190427-PH-MTD01_0037 (NASA/Michael Downs): nhảy dù xuống biển, kbpan H=1920"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_06.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE CAPSULE",
+        "title": "BOILER PLATE 3",
+        "sub": "Starliner training capsule, per NASA • shown: harbor drill, April 2019",
+        "color": "#FF6D00"
+      },
+      "narration": "The capsule: Starliner trainer Boiler Plate 3.",
+      "goi_y_hinh": "KSC-20190416-MH-GEB01_0001 (Army Wharf, 16–17 Apr 2019): thả khoang xuống nước (tránh 0–43 s bảng chữ + đen)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_07.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HOW THEY GET THERE",
+        "title": "AIRDROPPED IN",
+        "sub": "Into the Atlantic, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "They're airdropped into the ocean.",
+      "goi_y_hinh": "Ảnh KSC-20190427-PH-MTD01_0033 hoặc _0036 (KHÁC ảnh s3), kbpan H=1920"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_08.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 1",
+        "title": "AIRBAGS",
+        "sub": "Can lift it upright, per NASA • shown: harbor drill",
+        "color": "#00E5FF"
+      },
+      "narration": "Airbags can lift the capsule upright.",
+      "goi_y_hinh": "KSC-20190416-MH-GEB01_0001 (Army Wharf, 16–17 Apr 2019): túi khí dựng khoang"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_10.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 2",
+        "title": "FRONT PORCH",
+        "sub": "An inflatable platform, per NASA • shown: raft at the capsule, Atlantic drill",
+        "color": "#FF6D00"
+      },
+      "narration": "Next, an inflatable front porch.",
+      "goi_y_hinh": "KSC-20190416-MH-GEB01_0001 (Army Wharf, 16–17 Apr 2019): phao quây vàng / bệ hơi trước cửa khoang"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_12.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 3",
+        "title": "CREW OUT",
+        "sub": "Extract astronauts, per NASA • shown: harbor drill",
+        "color": "#FFE600"
+      },
+      "narration": "It's used to get astronauts out,",
+      "goi_y_hinh": "KSC-20190416-MH-GEB01_0001 (Army Wharf, 16–17 Apr 2019) ~106–131 s: đội cứu hộ ở cửa khoang (KHÔNG gọi là pararescue trên nhãn)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_13.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STEP 4",
+        "title": "FIRST HEALTH CHECKS",
+        "sub": "Initial health assessments, per NASA",
+        "color": "#00E5FF"
+      },
+      "narration": "and to give first health checks.",
+      "goi_y_hinh": "KSC-20190425-27-MH-MTD01_0001 (drone, Atlantic, 25/27 Apr 2019): drone thấy bè cạnh khoang (cú khác s1)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_14.mp4",
+      "clip_offset": 1.4,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2018 • CREW DRAGON",
+        "title": "SAME JOB, OTHER CAPSULE",
+        "sub": "Simulated rescue, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "In 2018, pararescuers drilled for SpaceX's Crew Dragon.",
+      "goi_y_hinh": "Ảnh KSC-20180417-PH-RLB01_0389 (NASA/Michael Downs, 2018), kbpan H=1920"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_15.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "304TH RESCUE SQUADRON",
+        "title": "PORTLAND, OREGON",
+        "sub": "Supporting Detachment 3, per NASA (2018)",
+        "color": "#FFE600"
+      },
+      "narration": "That team: the 304th Rescue Squadron, Portland, Oregon.",
+      "goi_y_hinh": "Ảnh KSC-20180417-PH-RLB01_0775: C-17 bay trên, bè có mái che (2018), kbpan H=1920"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c3_cuu_ho/w38c3_18.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "WOULD YOU JUMP?",
+        "sub": "Comment YES or NO below",
+        "color": "#FF6D00"
+      },
+      "narration": "Would you jump? Comment YES or NO.",
+      "goi_y_hinh": "KSC-20190425-27-MH-MTD01_0001 (drone, Atlantic, 25/27 Apr 2019): drone nhìn thẳng xuống khoang, cú cuối (khác s1/s9)"
+    }
+  ]
+}
