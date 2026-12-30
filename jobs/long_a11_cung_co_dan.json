@@ -1,0 +1,1545 @@
+{
+  "id": "long_a11_cung_co_dan",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a11",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "Cùng Đạn 7.62×51, R93 Đau 61, Ba Khẩu Khác Chỉ 39–40: Vì Sao?",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "R93"
+  ],
+  "description_intro": "Cùng một cỡ đạn, sao khẩu này đau hơn khẩu kia? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), cùng đạn 7.62×51, R93 gây 61 sát thương mỗi viên, còn SCAR-H, G3, M14 chỉ 39–40.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith; sát thương vào người / vào giáp / tầm tối ưu). Bài chỉ dùng 24 khẩu kênh đã có số cỡ đạn; AKM, AK-12, MK47, SKS… chưa có nên không đưa vào:\n- 7.62×51: R93 61/58/150 m; PSG-1 50/55/90 m; SCAR-H 40/41/40 m; G3 39/42/55 m; M14 39/41/40 m.\n- 9×19: Vityaz 36/35/20 m; 93R 34/32/22 m; QSZ-92G 34/32/27 m; MP5 30/32/20 m; UZI 28/35/20 m; G17 27/25/27 m; G18 23/16/10 m.\n- 5.56×45: Mini-14 34/38/90 m; M249 30/38/40 m; SG552 25/34/35 m.\n- 7.62×54: SV-98 60/58/150 m; PKM 45/42/40 m.\n- 12 Gauge: M1014 14×8/16×8/12 m; S12K 13×8/16×8/10 m.\n- 9×39: SR-3M 36/48; AS Val 29/48. 6.8×51: M250 55/53. 7.62×39: PTR-32 36/37. 5.45×39: AKS-74U 34/36.\n- Tốc bắn (phát/phút): R93 56, PSG-1 300, G3 533, SCAR-H 585, M14 727; QSZ-92G 375, G17 462, Vityaz 700, UZI 780, MP5 820, G18 1.172; Mini-14 590, M249 858, SG552 906; SV-98 44, PKM 669.\n- Kênh tự tính: mức chênh trong từng cỡ (7.62×51 chênh 22, 7.62×54 chênh 15, 9×19 chênh 13, 5.56×45 chênh 9, 9×39 chênh 7); PKM bắn nhanh khoảng 15 lần SV-98.\n- Sát thương gốc mỗi viên; chưa tính cấp đạn, cấp giáp, trúng đầu.\n\nBạn chọn khẩu đau từng viên hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): cỡ đạn, sát thương, sát thương giáp, tầm tối ưu, tốc bắn. R93: gamewith.jp/deltaforce/article/show/475875; QSZ-92G 475872; UZI 475447; AS Val 475463.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Cùng một viên đạn, sao khác nhau?",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "Cùng một cỡ đạn bảy phẩy sáu hai nhân năm mươi mốt, khẩu bắn tỉa R93 gây sáu mươi mốt sát thương mỗi viên. Ba khẩu khác cùng đạn chỉ ba mươi chín đến bốn mươi.",
+          "data": {
+            "title": "CÙNG ĐẠN 7.62×51",
+            "kicker": "SÁT THƯƠNG MỖI VIÊN",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "R93",
+                "sub": "61 mỗi viên",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "3 KHẨU KHÁC",
+                "sub": "SCAR-H, G3, M14: 39–40",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "cùng một viên đạn",
+                "arrow": false
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Chênh nhau hai mươi hai điểm, dù viên đạn giống hệt nhau.",
+          "data": {
+            "title": "CÙNG ĐẠN 7.62×51",
+            "metric": "Sát thương mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "R93",
+                "value": 61,
+                "label": "61",
+                "note": "bắn tỉa"
+              },
+              {
+                "name": "SCAR-H",
+                "value": 40,
+                "label": "40",
+                "note": "súng trường"
+              },
+              {
+                "name": "G3",
+                "value": 39,
+                "label": "39",
+                "note": "súng trường"
+              },
+              {
+                "name": "M14",
+                "value": 39,
+                "label": "39",
+                "note": "thiện xạ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Kênh đã có số cỡ đạn của hai mươi bốn khẩu. Khẩu nào chưa có, như AKM hay AK-12, không đưa vào bài.",
+          "data": {
+            "title": "CỠ ĐẠN",
+            "kicker": "24 KHẨU",
+            "center": "24",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "ĐÃ CÓ",
+                "range": "cỡ đạn của 24 khẩu"
+              },
+              {
+                "name": "CHƯA CÓ",
+                "range": "AKM, AK-12, MK47, SKS…"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mỗi khẩu có hai con số: sát thương mỗi viên vào người, và sát thương vào giáp. Cả hai đều là số nguyên văn.",
+          "data": {
+            "title": "HAI CON SỐ",
+            "kicker": "MỖI VIÊN",
+            "center": "2",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "VÀO NGƯỜI",
+                "range": "sát thương mỗi viên"
+              },
+              {
+                "name": "VÀO GIÁP",
+                "range": "sát thương giáp mỗi viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đây là sát thương gốc mỗi viên, chưa tính cấp đạn, cấp giáp hay trúng đầu.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "SỐ GỐC",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "ĐÃ CÓ",
+                "range": "sát thương gốc mỗi viên"
+              },
+              {
+                "name": "CHƯA TÍNH",
+                "range": "cấp đạn, cấp giáp, trúng đầu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hai mươi bốn khẩu này dùng chín cỡ đạn khác nhau. Mình bắt đầu với cỡ đạn của R93.",
+          "data": {
+            "title": "9 CỠ ĐẠN",
+            "kicker": "24 KHẨU",
+            "center": "9",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "24 KHẨU",
+                "range": "9 cỡ đạn"
+              },
+              {
+                "name": "BẮT ĐẦU",
+                "range": "cỡ đạn của R93"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Đông nhất là đạn chín ly, bảy khẩu; rồi bảy phẩy sáu hai nhân năm mươi mốt, năm khẩu; năm phẩy năm sáu ba khẩu; còn lại mỗi cỡ hai.",
+          "data": {
+            "title": "CỠ CÓ NHIỀU KHẨU",
+            "columns": [
+              "CỠ ĐẠN",
+              "SỐ KHẨU",
+              "KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "9×19",
+                  "7",
+                  "93R, QSZ-92G, G17, G18, Vityaz, MP5, UZI"
+                ]
+              },
+              {
+                "cells": [
+                  "7.62×51",
+                  "5",
+                  "R93, PSG-1, SCAR-H, G3, M14"
+                ]
+              },
+              {
+                "cells": [
+                  "5.56×45",
+                  "3",
+                  "Mini-14, M249, SG552"
+                ]
+              },
+              {
+                "cells": [
+                  "7.62×54",
+                  "2",
+                  "SV-98, PKM"
+                ]
+              },
+              {
+                "cells": [
+                  "9×39",
+                  "2",
+                  "SR-3M, AS Val"
+                ]
+              },
+              {
+                "cells": [
+                  "12 Gauge",
+                  "2",
+                  "M1014, S12K"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        }
+      ]
+    },
+    {
+      "title": "7.62×51: năm khẩu, năm con số",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Trong bài, cỡ bảy phẩy sáu hai nhân năm mươi mốt có năm khẩu: R93, PSG-1, SCAR-H, G3 và M14.",
+          "data": {
+            "title": "ĐẠN 7.62×51",
+            "columns": [
+              "KHẨU",
+              "THỊT",
+              "GIÁP",
+              "TẦM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "R93",
+                  "61",
+                  "58",
+                  "150 m"
+                ]
+              },
+              {
+                "cells": [
+                  "PSG-1",
+                  "50",
+                  "55",
+                  "90 m"
+                ]
+              },
+              {
+                "cells": [
+                  "SCAR-H",
+                  "40",
+                  "41",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "G3",
+                  "39",
+                  "42",
+                  "55 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M14",
+                  "39",
+                  "41",
+                  "40 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Sát thương giáp xếp gần y hệt: R93 năm mươi tám, PSG-1 năm mươi lăm, ba khẩu còn lại quanh bốn mươi.",
+          "data": {
+            "title": "ĐẠN 7.62×51: GIÁP",
+            "metric": "Sát thương giáp mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "R93",
+                "value": 58,
+                "label": "58",
+                "note": ""
+              },
+              {
+                "name": "PSG-1",
+                "value": 55,
+                "label": "55",
+                "note": ""
+              },
+              {
+                "name": "G3",
+                "value": 42,
+                "label": "42",
+                "note": ""
+              },
+              {
+                "name": "SCAR-H",
+                "value": 41,
+                "label": "41",
+                "note": ""
+              },
+              {
+                "name": "M14",
+                "value": 41,
+                "label": "41",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "PSG-1 đứng giữa: năm mươi vào người, năm mươi lăm vào giáp.",
+          "data": {
+            "title": "PSG-1",
+            "kicker": "ĐỨNG GIỮA",
+            "center": "50",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "VÀO NGƯỜI",
+                "range": "50"
+              },
+              {
+                "name": "VÀO GIÁP",
+                "range": "55"
+              },
+              {
+                "name": "TẦM",
+                "range": "90 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Vì sao chênh? Nhìn tốc bắn: R93 chỉ năm mươi sáu phát mỗi phút, M14 tới bảy trăm hai mươi bảy.",
+          "data": {
+            "title": "ĐẠN 7.62×51: TỐC BẮN",
+            "metric": "Phát mỗi phút",
+            "unit": "phát/phút",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng",
+            "items": [
+              {
+                "name": "M14",
+                "value": 727,
+                "label": "727",
+                "note": "39 mỗi viên"
+              },
+              {
+                "name": "SCAR-H",
+                "value": 585,
+                "label": "585",
+                "note": "40"
+              },
+              {
+                "name": "G3",
+                "value": 533,
+                "label": "533",
+                "note": "39"
+              },
+              {
+                "name": "PSG-1",
+                "value": 300,
+                "label": "300",
+                "note": "50"
+              },
+              {
+                "name": "R93",
+                "value": 56,
+                "label": "56",
+                "note": "61"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trên giấy, khẩu bắn càng chậm thì mỗi viên gần như càng đau. Chỉ G3 và SCAR-H lệch nhau một điểm.",
+          "data": {
+            "title": "ĐỔI TỐC LẤY SÁT THƯƠNG",
+            "kicker": "7.62×51",
+            "center": "⇄",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép tính kênh tự làm",
+            "layers": [
+              {
+                "name": "TỐC THẤP",
+                "range": "R93, PSG-1: đau hơn"
+              },
+              {
+                "name": "TỐC CAO",
+                "range": "M14, SCAR-H, G3: 39–40"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tầm tối ưu cũng chênh: R93 một trăm năm mươi mét, SCAR-H và M14 chỉ bốn mươi.",
+          "data": {
+            "title": "ĐẠN 7.62×51: TẦM",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "R93",
+                "value": 150,
+                "label": "150 m",
+                "note": ""
+              },
+              {
+                "name": "PSG-1",
+                "value": 90,
+                "label": "90 m",
+                "note": ""
+              },
+              {
+                "name": "G3",
+                "value": 55,
+                "label": "55 m",
+                "note": ""
+              },
+              {
+                "name": "SCAR-H",
+                "value": 40,
+                "label": "40 m",
+                "note": ""
+              },
+              {
+                "name": "M14",
+                "value": 40,
+                "label": "40 m",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vậy cùng một viên đạn, khẩu bắn tỉa và thiện xạ đổi tốc bắn lấy sát thương và tầm.",
+          "data": {
+            "title": "7.62×51 TÓM LẠI",
+            "kicker": "CÙNG ĐẠN",
+            "center": "61",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "R93",
+                "range": "bắn tỉa: 61, 150 m"
+              },
+              {
+                "name": "PSG-1",
+                "range": "thiện xạ: 50, 90 m"
+              },
+              {
+                "name": "3 KHẨU",
+                "range": "SCAR-H, G3, M14: 39–40"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "9×19: từ 23 tới 36",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Đạn chín ly đông nhất, bảy khẩu. Bốn khẩu súng lục: 93R và QSZ-92G cùng ba mươi tư, G17 hai mươi bảy, G18 hai mươi ba.",
+          "data": {
+            "title": "SÚNG LỤC 9×19",
+            "columns": [
+              "KHẨU",
+              "THỊT",
+              "GIÁP",
+              "TẦM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "93R",
+                  "34",
+                  "32",
+                  "22 m"
+                ]
+              },
+              {
+                "cells": [
+                  "QSZ-92G",
+                  "34",
+                  "32",
+                  "27 m"
+                ]
+              },
+              {
+                "cells": [
+                  "G17",
+                  "27",
+                  "25",
+                  "27 m"
+                ]
+              },
+              {
+                "cells": [
+                  "G18",
+                  "23",
+                  "16",
+                  "10 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ba khẩu tiểu liên: Vityaz ba mươi sáu, MP5 ba mươi, UZI hai mươi tám.",
+          "data": {
+            "title": "TIỂU LIÊN 9×19",
+            "columns": [
+              "KHẨU",
+              "THỊT",
+              "GIÁP",
+              "TẦM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vityaz",
+                  "36",
+                  "35",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "MP5",
+                  "30",
+                  "32",
+                  "20 m"
+                ]
+              },
+              {
+                "cells": [
+                  "UZI",
+                  "28",
+                  "35",
+                  "20 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vityaz đau nhất nhóm, ba mươi sáu vào người. Vào giáp, nó và UZI cùng ba mươi lăm.",
+          "data": {
+            "title": "VITYAZ",
+            "kicker": "ĐẦU NHÓM 9×19",
+            "center": "36",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "VÀO NGƯỜI",
+                "range": "36"
+              },
+              {
+                "name": "VÀO GIÁP",
+                "range": "35, bằng UZI"
+              },
+              {
+                "name": "TẦM",
+                "range": "20 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng viên đạn, mỗi viên chênh nhau mười ba điểm từ đầu tới cuối nhóm.",
+          "data": {
+            "title": "ĐẠN 9×19: VÀO NGƯỜI",
+            "metric": "Sát thương mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "Vityaz",
+                "value": 36,
+                "label": "36",
+                "note": "tiểu liên"
+              },
+              {
+                "name": "93R",
+                "value": 34,
+                "label": "34",
+                "note": "súng lục"
+              },
+              {
+                "name": "MP5",
+                "value": 30,
+                "label": "30",
+                "note": "tiểu liên"
+              },
+              {
+                "name": "G17",
+                "value": 27,
+                "label": "27",
+                "note": "súng lục"
+              },
+              {
+                "name": "G18",
+                "value": 23,
+                "label": "23",
+                "note": "súng lục"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Sát thương giáp còn chênh hơn: từ ba mươi lăm xuống mười sáu.",
+          "data": {
+            "title": "ĐẠN 9×19: GIÁP",
+            "metric": "Sát thương giáp mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "Vityaz",
+                "value": 35,
+                "label": "35",
+                "note": ""
+              },
+              {
+                "name": "UZI",
+                "value": 35,
+                "label": "35",
+                "note": ""
+              },
+              {
+                "name": "93R",
+                "value": 32,
+                "label": "32",
+                "note": ""
+              },
+              {
+                "name": "G17",
+                "value": 25,
+                "label": "25",
+                "note": ""
+              },
+              {
+                "name": "G18",
+                "value": 16,
+                "label": "16",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "UZI vào người chỉ hai mươi tám, kém MP5, mà vào giáp lại hơn: ba mươi lăm.",
+          "data": {
+            "title": "UZI",
+            "kicker": "9×19",
+            "center": "35",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "VÀO NGƯỜI",
+                "range": "28, kém MP5 (30)"
+              },
+              {
+                "name": "VÀO GIÁP",
+                "range": "35, hơn MP5 (32)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Ở đạn chín ly, luật bắn chậm thì đau hơn không còn đúng: G17 bắn chậm mà vẫn nhẹ hơn MP5 và UZI.",
+          "data": {
+            "title": "ĐẠN 9×19: TỐC BẮN",
+            "metric": "Phát mỗi phút",
+            "unit": "phát/phút",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng",
+            "items": [
+              {
+                "name": "G18",
+                "value": 1172,
+                "label": "1.172",
+                "note": "23 mỗi viên"
+              },
+              {
+                "name": "MP5",
+                "value": 820,
+                "label": "820",
+                "note": "30"
+              },
+              {
+                "name": "UZI",
+                "value": 780,
+                "label": "780",
+                "note": "28"
+              },
+              {
+                "name": "G17",
+                "value": 462,
+                "label": "462",
+                "note": "27"
+              },
+              {
+                "name": "QSZ-92G",
+                "value": 375,
+                "label": "375",
+                "note": "34"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "G18 nhẹ nhất mỗi viên, nhưng bắn nhanh nhất nhóm: một nghìn một trăm bảy mươi hai phát mỗi phút.",
+          "data": {
+            "title": "G18",
+            "kicker": "CUỐI NHÓM 9×19",
+            "center": "23",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép tính kênh tự làm",
+            "layers": [
+              {
+                "name": "MỖI VIÊN",
+                "range": "23, giáp 16"
+              },
+              {
+                "name": "TỐC BẮN",
+                "range": "1.172 phát/phút"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tầm thì lại khác: G17 và QSZ-92G xa nhất nhóm, hai mươi bảy mét. G18 chỉ mười.",
+          "data": {
+            "title": "ĐẠN 9×19: TẦM",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "G17",
+                "value": 27,
+                "label": "27 m",
+                "note": ""
+              },
+              {
+                "name": "QSZ-92G",
+                "value": 27,
+                "label": "27 m",
+                "note": ""
+              },
+              {
+                "name": "93R",
+                "value": 22,
+                "label": "22 m",
+                "note": ""
+              },
+              {
+                "name": "MP5",
+                "value": 20,
+                "label": "20 m",
+                "note": ""
+              },
+              {
+                "name": "G18",
+                "value": 10,
+                "label": "10 m",
+                "note": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "5.56×45: Mini-14 đau nhất",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Đạn năm phẩy năm sáu có ba khẩu: Mini-14 ba mươi tư, M249 ba mươi, SG552 hai mươi lăm.",
+          "data": {
+            "title": "ĐẠN 5.56×45",
+            "columns": [
+              "KHẨU",
+              "THỊT",
+              "GIÁP",
+              "TẦM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Mini-14",
+                  "34",
+                  "38",
+                  "90 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M249",
+                  "30",
+                  "38",
+                  "40 m"
+                ]
+              },
+              {
+                "cells": [
+                  "SG552",
+                  "25",
+                  "34",
+                  "35 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Vào giáp thì Mini-14 và khẩu súng máy M249 bằng nhau: ba mươi tám.",
+          "data": {
+            "title": "ĐẠN 5.56×45: GIÁP",
+            "metric": "Sát thương giáp mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "Mini-14",
+                "value": 38,
+                "label": "38",
+                "note": ""
+              },
+              {
+                "name": "M249",
+                "value": 38,
+                "label": "38",
+                "note": ""
+              },
+              {
+                "name": "SG552",
+                "value": 34,
+                "label": "34",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Ở đây luật cũ lại đúng: Mini-14 bắn chậm nhất, năm trăm chín mươi phát mỗi phút, và đau nhất.",
+          "data": {
+            "title": "ĐẠN 5.56×45: TỐC BẮN",
+            "metric": "Phát mỗi phút",
+            "unit": "phát/phút",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng",
+            "items": [
+              {
+                "name": "SG552",
+                "value": 906,
+                "label": "906",
+                "note": "25 mỗi viên"
+              },
+              {
+                "name": "M249",
+                "value": 858,
+                "label": "858",
+                "note": "30"
+              },
+              {
+                "name": "Mini-14",
+                "value": 590,
+                "label": "590",
+                "note": "34"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mini-14 đứng đầu cả ba cột: vào người, vào giáp và tầm, chín mươi mét.",
+          "data": {
+            "title": "MINI-14",
+            "kicker": "ĐẦU NHÓM 5.56",
+            "center": "34",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "VÀO NGƯỜI",
+                "range": "34"
+              },
+              {
+                "name": "VÀO GIÁP",
+                "range": "38"
+              },
+              {
+                "name": "TẦM",
+                "range": "90 m"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tầm chênh nhiều nhất: Mini-14 chín mươi mét, gấp hơn hai lần hai khẩu còn lại.",
+          "data": {
+            "title": "ĐẠN 5.56×45: TẦM",
+            "metric": "Tầm tối ưu",
+            "unit": "m",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "Mini-14",
+                "value": 90,
+                "label": "90 m",
+                "note": ""
+              },
+              {
+                "name": "M249",
+                "value": 40,
+                "label": "40 m",
+                "note": ""
+              },
+              {
+                "name": "SG552",
+                "value": 35,
+                "label": "35 m",
+                "note": ""
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "7.62×54 và shotgun: mỗi cỡ hai khẩu",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Đạn bảy phẩy sáu hai nhân năm mươi tư có hai khẩu: SV-98 sáu mươi, PKM bốn mươi lăm.",
+          "data": {
+            "title": "ĐẠN 7.62×54",
+            "columns": [
+              "KHẨU",
+              "THỊT",
+              "GIÁP",
+              "TẦM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "SV-98",
+                  "60",
+                  "58",
+                  "150 m"
+                ]
+              },
+              {
+                "cells": [
+                  "PKM",
+                  "45",
+                  "42",
+                  "40 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "PKM bắn sáu trăm sáu mươi chín phát mỗi phút, nhanh gấp khoảng mười lăm lần SV-98.",
+          "data": {
+            "title": "ĐẠN 7.62×54: TỐC BẮN",
+            "metric": "Phát mỗi phút",
+            "unit": "phát/phút",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng",
+            "items": [
+              {
+                "name": "PKM",
+                "value": 669,
+                "label": "669",
+                "note": "45 mỗi viên"
+              },
+              {
+                "name": "SV-98",
+                "value": 44,
+                "label": "44",
+                "note": "60"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Lại là đổi tốc lấy sát thương: khẩu bắn tỉa đau hơn mười lăm điểm mỗi viên.",
+          "data": {
+            "title": "ĐỔI TỐC",
+            "kicker": "7.62×54",
+            "center": "15",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép tính kênh tự làm",
+            "layers": [
+              {
+                "name": "SV-98",
+                "range": "60 mỗi viên, 44 phát/phút"
+              },
+              {
+                "name": "PKM",
+                "range": "45 mỗi viên, 669 phát/phút"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hai khẩu bắn tỉa, hai cỡ đạn khác nhau, mà gần bằng nhau: R93 sáu mươi mốt, SV-98 sáu mươi.",
+          "data": {
+            "title": "HAI KHẨU TỈA",
+            "kicker": "KHÁC CỠ ĐẠN",
+            "center": "≈",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "R93",
+                "range": "7.62×51: 61"
+              },
+              {
+                "name": "SV-98",
+                "range": "7.62×54: 60"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Shotgun cỡ mười hai cũng có hai khẩu. GameWith ghi M1014 mười bốn nhân tám, S12K mười ba nhân tám.",
+          "data": {
+            "title": "ĐẠN 12 GAUGE",
+            "columns": [
+              "KHẨU",
+              "THỊT",
+              "GIÁP",
+              "TẦM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M1014",
+                  "14×8",
+                  "16×8",
+                  "12 m"
+                ]
+              },
+              {
+                "cells": [
+                  "S12K",
+                  "13×8",
+                  "16×8",
+                  "10 m"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Shotgun khác hẳn: một phát là tám viên bi, nên không so thẳng với súng bắn một viên được.",
+          "data": {
+            "title": "SHOTGUN",
+            "kicker": "MỘT PHÁT",
+            "center": "×8",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "MỖI PHÁT",
+                "range": "8 viên bi"
+              },
+              {
+                "name": "KHÔNG SO",
+                "range": "với súng bắn một viên"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bốn cỡ đạn khác",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Bốn cỡ đạn còn lại trong bài: chín nhân ba mươi chín có SR-3M và AS Val; M250, PTR-32 và AKS-74U mỗi khẩu một cỡ.",
+          "data": {
+            "title": "BỐN CỠ ĐẠN KHÁC",
+            "columns": [
+              "CỠ ĐẠN",
+              "KHẨU",
+              "THỊT",
+              "GIÁP"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "9×39",
+                  "SR-3M",
+                  "36",
+                  "48"
+                ]
+              },
+              {
+                "cells": [
+                  "9×39",
+                  "AS Val",
+                  "29",
+                  "48"
+                ]
+              },
+              {
+                "cells": [
+                  "6.8×51",
+                  "M250",
+                  "55",
+                  "53"
+                ]
+              },
+              {
+                "cells": [
+                  "7.62×39",
+                  "PTR-32",
+                  "36",
+                  "37"
+                ]
+              },
+              {
+                "cells": [
+                  "5.45×39",
+                  "AKS-74U",
+                  "34",
+                  "36"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đạn chín nhân ba mươi chín: SR-3M vào người ba mươi sáu, AS Val hai mươi chín, mà vào giáp cùng bốn mươi tám.",
+          "data": {
+            "title": "CÙNG ĐẠN 9×39",
+            "kicker": "GIÁP BẰNG NHAU",
+            "center": "48",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "SR-3M",
+                "range": "vào người 36, giáp 48"
+              },
+              {
+                "name": "AS VAL",
+                "range": "vào người 29, giáp 48"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Vào giáp, SR-3M và AS Val cùng bốn mươi tám, chỉ sau M250 trong năm khẩu này.",
+          "data": {
+            "title": "BỐN CỠ ĐẠN: GIÁP",
+            "metric": "Sát thương giáp mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "M250",
+                "value": 53,
+                "label": "53",
+                "note": "6.8×51"
+              },
+              {
+                "name": "SR-3M",
+                "value": 48,
+                "label": "48",
+                "note": "9×39"
+              },
+              {
+                "name": "AS Val",
+                "value": 48,
+                "label": "48",
+                "note": "9×39"
+              },
+              {
+                "name": "PTR-32",
+                "value": 37,
+                "label": "37",
+                "note": "7.62×39"
+              },
+              {
+                "name": "AKS-74U",
+                "value": 36,
+                "label": "36",
+                "note": "5.45×39"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Ba khẩu súng máy dùng ba cỡ đạn khác nhau: M250 năm mươi lăm, PKM bốn mươi lăm, M249 ba mươi.",
+          "data": {
+            "title": "SÚNG MÁY: 3 CỠ ĐẠN",
+            "metric": "Sát thương mỗi viên",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "items": [
+              {
+                "name": "M250",
+                "value": 55,
+                "label": "55",
+                "note": "6.8×51"
+              },
+              {
+                "name": "PKM",
+                "value": 45,
+                "label": "45",
+                "note": "7.62×54"
+              },
+              {
+                "name": "M249",
+                "value": 30,
+                "label": "30",
+                "note": "5.56×45"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "M250 năm mươi lăm mỗi viên, chỉ kém khẩu bắn tỉa SV-98 năm điểm.",
+          "data": {
+            "title": "M250",
+            "kicker": "6.8×51",
+            "center": "55",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "M250",
+                "range": "55, súng máy"
+              },
+              {
+                "name": "SV-98",
+                "range": "60, bắn tỉa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Lạ hơn: ba cỡ đạn khác nhau mà cùng ba mươi sáu sát thương mỗi viên.",
+          "data": {
+            "title": "CÙNG 36",
+            "kicker": "3 CỠ ĐẠN",
+            "center": "36",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "VITYAZ",
+                "range": "9×19"
+              },
+              {
+                "name": "PTR-32",
+                "range": "7.62×39"
+              },
+              {
+                "name": "SR-3M",
+                "range": "9×39"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ba mươi tư cũng vậy: Mini-14 đạn năm phẩy năm sáu, AKS-74U đạn năm phẩy bốn lăm, 93R đạn chín ly.",
+          "data": {
+            "title": "CÙNG 34",
+            "kicker": "3 CỠ ĐẠN",
+            "center": "34",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "MINI-14",
+                "range": "5.56×45"
+              },
+              {
+                "name": "AKS-74U",
+                "range": "5.45×39"
+              },
+              {
+                "name": "93R",
+                "range": "9×19"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vậy cỡ đạn nói lên điều gì?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Xếp lại mức chênh trong từng cỡ đạn có nhiều khẩu.",
+          "data": {
+            "title": "CHÊNH TRONG CÙNG CỠ",
+            "kicker": "SÁT THƯƠNG MỖI VIÊN",
+            "focus": 0,
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép tính kênh tự làm",
+            "items": [
+              {
+                "when": "7.62×51",
+                "text": "61 → 39: chênh 22"
+              },
+              {
+                "when": "7.62×54",
+                "text": "60 → 45: chênh 15"
+              },
+              {
+                "when": "9×19",
+                "text": "36 → 23: chênh 13"
+              },
+              {
+                "when": "5.56×45",
+                "text": "34 → 25: chênh 9"
+              },
+              {
+                "when": "9×39",
+                "text": "36 → 29: chênh 7"
+              },
+              {
+                "when": "12 Gauge",
+                "text": "14×8 → 13×8"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Muốn đau nhất từng viên trong mỗi cỡ: R93, SV-98, Vityaz và Mini-14.",
+          "data": {
+            "title": "ĐẦU MỖI CỠ",
+            "kicker": "MỖI VIÊN",
+            "center": "1",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "7.62×51",
+                "range": "R93: 61"
+              },
+              {
+                "name": "7.62×54",
+                "range": "SV-98: 60"
+              },
+              {
+                "name": "9×19",
+                "range": "Vityaz: 36"
+              },
+              {
+                "name": "5.56×45",
+                "range": "Mini-14: 34"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ở đạn bảy phẩy sáu hai và năm phẩy năm sáu, khẩu bắn chậm gần như luôn đau hơn. Đạn chín ly thì không.",
+          "data": {
+            "title": "TỐC BẮN",
+            "kicker": "VÀ SÁT THƯƠNG",
+            "center": "⇄",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép tính kênh tự làm",
+            "layers": [
+              {
+                "name": "ĐÚNG",
+                "range": "7.62×51, 7.62×54, 5.56×45"
+              },
+              {
+                "name": "KHÔNG",
+                "range": "9×19: G17 chậm mà nhẹ"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vậy cỡ đạn chỉ cho biết khẩu đó dùng đạn gì. Sát thương mỗi viên là số riêng của từng khẩu.",
+          "data": {
+            "title": "CỠ ĐẠN",
+            "kicker": "NÓI LÊN GÌ",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "CỠ",
+                "range": "khẩu dùng đạn gì"
+              },
+              {
+                "name": "SÁT THƯƠNG",
+                "range": "số riêng từng khẩu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhớ là đây là sát thương gốc trên trang GameWith. Cấp đạn, cấp giáp và trúng đầu vẫn quyết định nhiều.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "SỐ GỐC",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+            "layers": [
+              {
+                "name": "SỐ NÀY",
+                "range": "sát thương gốc mỗi viên"
+              },
+              {
+                "name": "CHƯA TÍNH",
+                "range": "cấp đạn, cấp giáp, trúng đầu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn chọn khẩu đau từng viên, hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH cho kênh biết nhé.",
+          "data": {
+            "kicker": "KHẨU CỦA BẠN",
+            "big": "?",
+            "label": "comment ĐAU hoặc NHANH",
+            "rows": [],
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; phép tính kênh tự làm"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/df_wiki_sung/trim/18060000008_r93.png",
+    "kicker": "CÙNG MỘT VIÊN ĐẠN",
+    "line1": "R93: 61",
+    "line2": "KHẨU KHÁC CHỈ 39",
+    "badge": "",
+    "note": "Ảnh lớn R93 (Official Wiki, nền trong → nền tối, súng phải, chữ trái). Không đặt SCAR-H (Short 08/01), G3 (09/01), M14/PSG-1 (17/01) lên bìa hay tiêu đề. Số 61 và 39 có trong mô tả."
+  },
+  "sample": false,
+  "description": "Cùng một cỡ đạn, sao khẩu này đau hơn khẩu kia? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), cùng đạn 7.62×51, R93 gây 61 sát thương mỗi viên, còn SCAR-H, G3, M14 chỉ 39–40.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith; sát thương vào người / vào giáp / tầm tối ưu). Bài chỉ dùng 24 khẩu kênh đã có số cỡ đạn; AKM, AK-12, MK47, SKS… chưa có nên không đưa vào:\n- 7.62×51: R93 61/58/150 m; PSG-1 50/55/90 m; SCAR-H 40/41/40 m; G3 39/42/55 m; M14 39/41/40 m.\n- 9×19: Vityaz 36/35/20 m; 93R 34/32/22 m; QSZ-92G 34/32/27 m; MP5 30/32/20 m; UZI 28/35/20 m; G17 27/25/27 m; G18 23/16/10 m.\n- 5.56×45: Mini-14 34/38/90 m; M249 30/38/40 m; SG552 25/34/35 m.\n- 7.62×54: SV-98 60/58/150 m; PKM 45/42/40 m.\n- 12 Gauge: M1014 14×8/16×8/12 m; S12K 13×8/16×8/10 m.\n- 9×39: SR-3M 36/48; AS Val 29/48. 6.8×51: M250 55/53. 7.62×39: PTR-32 36/37. 5.45×39: AKS-74U 34/36.\n- Tốc bắn (phát/phút): R93 56, PSG-1 300, G3 533, SCAR-H 585, M14 727; QSZ-92G 375, G17 462, Vityaz 700, UZI 780, MP5 820, G18 1.172; Mini-14 590, M249 858, SG552 906; SV-98 44, PKM 669.\n- Kênh tự tính: mức chênh trong từng cỡ (7.62×51 chênh 22, 7.62×54 chênh 15, 9×19 chênh 13, 5.56×45 chênh 9, 9×39 chênh 7); PKM bắn nhanh khoảng 15 lần SV-98.\n- Sát thương gốc mỗi viên; chưa tính cấp đạn, cấp giáp, trúng đầu.\n\nBạn chọn khẩu đau từng viên hay khẩu bắn nhanh? Comment ĐAU hoặc NHANH.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): cỡ đạn, sát thương, sát thương giáp, tầm tối ưu, tốc bắn. R93: gamewith.jp/deltaforce/article/show/475875; QSZ-92G 475872; UZI 475447; AS Val 475463.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith (Chiến Dịch), cập nhật 22/12/2026: cỡ đạn và sát thương mỗi viên trên trang từng súng; GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc bắn trên trang từng súng; phép tính kênh tự làm"
+}
