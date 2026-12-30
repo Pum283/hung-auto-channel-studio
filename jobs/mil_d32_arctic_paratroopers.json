@@ -10,15 +10,15 @@
   "poster": {
     "image": "assets/wave32/posters/mil_d32_arctic_paratroopers_bg.jpg",
     "kicker": "11TH AIRBORNE · ALASKA",
-    "line1": "~4.5 HRS OF SUN",
-    "line2": "TENTS ON SLEDS!",
+    "line1": "~10,000 TROOPS,",
+    "line2": "COLDEST WEEKS!",
     "cta": "COLD OR HEAT?",
     "sub": "",
     "bang": "!!"
   },
-  "title": "The Army's Arctic Division at 40 Below",
+  "title": "Alaska's Coldest Weeks: How 10,000 Troops Train",
   "niche": "military",
-  "description": "December 2026. Yukon Training Area, Alaska. The 1st Mobile Brigade Combat Team (Air Assault), 11th Airborne Division, flew a brigade air assault with UH-60 Black Hawks and CH-47 Chinooks, in subzero temperatures with about four and a half hours (4.5) of daylight.\nThe 11th Airborne is the Army's only Arctic division, and its Alaska winters can fall below minus 40 degrees Fahrenheit. Soldiers sleep in 10-person tents with stoves pulled on sleds, melt snow for water, keep water and snacks inside their jackets, and move on snow machines and Cold Weather All-Terrain Vehicles. Cold can cut battery life by up to 80 percent, according to the Army.\nCold or heat: which is tougher? Comment COLD or HEAT.\n\nSources: army.mil (Dec. 16, 2026; July 2025); DVIDS (Nov. 6, 2026).\nFootage: U.S. Army and Alaska National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes shown are from earlier Alaska training: Donnelly Training Area (March 2018; Dec. 2023; Feb. 2024; Jan. 2025) and Joint Pacific Multinational Readiness Center 26-02 (Feb. 2026). DVIDS IDs 909091, 909097, 914915, 950837, 996323, 996820, 996828 and photo 4183062. The December 2026 air assault itself is not shown.\n\n#usarmy #11thairborne #arctic #alaska #wintertraining #usmilitary #Shorts",
+  "description": "Feb. 13, 2026, Yukon Training Area, Alaska: soldiers of the 1st Infantry Brigade Combat Team (Air Assault) and aviation assets of Arctic Aviation Command, 11th Airborne Division, executed a night air assault onto Husky Drop Zone during Joint Pacific Multinational Readiness Center 26-02, the Army's premier Arctic-focused training exercise, per DVIDS.\nJPMRC 25-02 was held in the coldest part of the Alaskan winter and exposed roughly 10,000 joint, multinational service members to unforgiving conditions, per DVIDS. In interior Alaska, winter temperatures range from -40 degrees Fahrenheit and colder, per the National Park Service (Denali). Soldiers set up Ahkio tents, melt snow for water over squad heaters, and train with the new Cold Weather All-Terrain Vehicle, which replaces the discontinued Small Unit Support Vehicle, can operate as a mobile tactical operations command and can move a squad-sized element through snow, mountains and forests, per DVIDS.\nCold or heat: which is tougher? Comment COLD or HEAT.\n\nSources: DVIDS video captions 996323 (Feb. 13, 2026), 996820 (Feb. 15, 2026), 950837 (Jan. 29, 2025), 909091 (Dec. 1, 2023), 909097 (Dec. 4, 2023) and photos 4183062 (March 2, 2018) and 10160820 (Dec. 2026); National Park Service, Denali National Park, Weather.\nFootage: U.S. Army and Alaska National Guard via DVIDS (public domain; use does not imply DoD endorsement). Scenes: Donnelly Training Area (March 2018; Dec. 2023; Feb. 2024; Jan. 2025) and Yukon Training Area (JPMRC 26-02, Feb. 2026; Wolf Valkyrie, Dec. 2026). DVIDS IDs 909091, 909097, 914915, 950837, 996323, 996820, 996828 and photos 4183062, 10160820.\n\n#usarmy #11thairborne #arctic #alaska #wintertraining #usmilitary #Shorts",
   "hashtags": [
     "#usarmy",
     "#11thairborne",
@@ -41,12 +41,12 @@
       "flash": true,
       "overlay": "card",
       "data": {
-        "kicker": "11TH AIRBORNE DIVISION • ALASKA",
-        "title": "TRAINING IN SUBZERO COLD",
-        "sub": "Shown: CATVs, Donnelly Training Area, 2023",
+        "kicker": "DONNELLY TRAINING AREA, ALASKA • DEC. 2023",
+        "title": "COLD WEATHER ALL-TERRAIN VEHICLE",
+        "sub": "11th Airborne Division, per DVIDS",
         "color": "#00e5ff"
       },
-      "narration": "Last December in Alaska: an air assault in subzero cold."
+      "narration": "This tracked truck hauls a squad through snow."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_13.mp4",
@@ -55,13 +55,13 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "DAYLIGHT",
-        "name": "About 4.5 Hours",
-        "fx": "Sunrise ~10:18 a.m. • sunset ~2:56 p.m. • shown: Feb. 2026",
+        "slot": "BONUS ROLE",
+        "name": "Mobile Command Post",
+        "fx": "Per DVIDS • shown: camouflaged vehicle, Alaska, Feb. 2026",
         "color": "#ffe600",
-        "stat_pct": 20
+        "stat_pct": 60
       },
-      "narration": "They had about four and a half hours of daylight."
+      "narration": "And it can double as a mobile command post."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_12.mp4",
@@ -70,12 +70,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE RIDES",
-        "title": "BLACK HAWKS + CHINOOKS",
-        "sub": "UH-60 and CH-47 helicopters • shown: CH-47s, Feb. 2026",
+        "kicker": "YUKON TRAINING AREA • FEB. 13, 2026",
+        "title": "NIGHT AIR ASSAULT",
+        "sub": "11th Airborne Division, per DVIDS • shown: CH-47 at dusk",
         "color": "#00e676"
       },
-      "narration": "Black Hawks and Chinooks flew the troops in."
+      "narration": "Feb. 2026: a night air assault in Alaska."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_09.mp4",
@@ -84,12 +84,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "THE UNIT",
-        "title": "THE ARMY'S ONLY ARCTIC DIVISION",
-        "sub": "11th Airborne Division • shown: Alaska, Feb. 2026",
+        "kicker": "JPMRC 26-02 • NEAR FAIRBANKS",
+        "title": "PREMIER ARCTIC EXERCISE",
+        "sub": "Per DVIDS • shown: Alaska, Feb. 2026",
         "color": "#00e5ff"
       },
-      "narration": "They're from the Army's only Arctic division."
+      "narration": "It's the Army's premier Arctic exercise."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_17.mp4",
@@ -98,10 +98,10 @@
       "flash": false,
       "overlay": "stamp",
       "data": {
-        "text": "WINTERS BELOW -40°F",
+        "text": "-40°F AND COLDER",
         "color": "#ff3b30"
       },
-      "narration": "Its winters can drop below minus 40."
+      "narration": "Interior Alaska can hit minus 40."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_14.mp4",
@@ -110,12 +110,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "WAY #1",
+        "kicker": "STAYING WARM",
         "title": "HEATED TENTS",
-        "sub": "10-soldier tents with stoves • shown: Alaska, 2025",
+        "sub": "Ahkio tent, per DVIDS • shown: JPMRC 25-02, Alaska, 2025",
         "color": "#ffe600"
       },
-      "narration": "Way one: ten-soldier tents with stoves, pulled on sleds."
+      "narration": "So they set up heated tents, like this Ahkio."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_07.mp4",
@@ -126,7 +126,7 @@
       "data": {
         "kicker": "WATER?",
         "title": "MELT THE SNOW",
-        "sub": "Melting snow for water • shown: Alaska Guard, 2018",
+        "sub": "Melting snow for water, per DVIDS • shown: Alaska Guard, 2018",
         "color": "#00e5ff"
       },
       "narration": "Soldiers melt snow for water."
@@ -138,12 +138,12 @@
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "WAY #2",
-        "title": "KEEP IT WARM",
-        "sub": "Water and snacks go inside the jacket • shown: Alaska, 2023",
+        "kicker": "WOLF VALKYRIE • DEC. 2023",
+        "title": "BRIGADE-SIZE TRAINING",
+        "sub": "Battling Arctic conditions, per DVIDS • shown: Donnelly Training Area",
         "color": "#00e676"
       },
-      "narration": "Way two: water and snacks ride inside the jacket."
+      "narration": "Whole brigades train to fight in that cold."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_03.mp4",
@@ -152,27 +152,27 @@
       "flash": false,
       "overlay": "attachment",
       "data": {
-        "slot": "BATTERIES",
-        "name": "Up to 80% Less Life",
-        "fx": "What cold can do to batteries, per the Army",
+        "slot": "JPMRC 25-02",
+        "name": "About 10,000 Troops",
+        "fx": "Coldest part of the Alaskan winter, per DVIDS • shown: Feb. 2026",
         "color": "#ff3b30",
-        "stat_pct": 80
+        "stat_pct": 100
       },
-      "narration": "Cold can cut battery life by up to 80 percent."
+      "narration": "About 10,000 troops train in the coldest weeks."
     },
     {
-      "source_clip": "assets/wave32/pool_w32_d2/w32d2_11.mp4",
+      "source_clip": "assets/wave32/pool_w32_d2/w32d2_19.mp4",
       "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
-        "kicker": "WAY #3",
-        "title": "SNOW MACHINES + CATVs",
-        "sub": "Cold Weather All-Terrain Vehicles • shown: Alaska, 2023",
+        "kicker": "WOLF VALKYRIE • DEC. 2026",
+        "title": "MEDEVAC TRAINING",
+        "sub": "Yukon Training Area, Alaska, per DVIDS • photo",
         "color": "#ffe600"
       },
-      "narration": "Way three: snow machines and cold-weather all-terrain vehicles."
+      "narration": "They even practice medevac in the snow."
     },
     {
       "source_clip": "assets/wave32/pool_w32_d2/w32d2_16.mp4",
@@ -183,7 +183,7 @@
       "data": {
         "kicker": "BY HAND",
         "title": "TENTS UP IN THE SNOW",
-        "sub": "Shown: JPMRC, Alaska, Feb. 2026",
+        "sub": "Shown: JPMRC 26-02, Alaska, Feb. 2026",
         "color": "#00e5ff"
       },
       "narration": "Soldiers pitch those tents by hand, right in the snow."
