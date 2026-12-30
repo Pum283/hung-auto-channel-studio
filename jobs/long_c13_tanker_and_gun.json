@@ -1,0 +1,1042 @@
+{
+  "id": "long_c13_tanker_and_gun",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c13",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "A Tanker With No Pilot and a Gun That Aims Itself",
+  "hashtags": [
+    "mq25",
+    "phalanx",
+    "usnavy",
+    "drone",
+    "military"
+  ],
+  "description_intro": "Two U.S. Navy machines that do a job on their own: the MQ-25 Stingray, an unmanned carrier tanker, and the Mark 15 Phalanx close-in weapon system, a radar-guided gun that finds and fires at threats automatically.\n\nKey facts:\n- MQ-25: Boeing says it will take over the carrier-based tanking role currently performed by F/A-18 Super Hornets, extending the range of the carrier air wing and freeing the fighters for strike missions. The Boeing-owned T1 test aircraft first flew on Sept. 19, 2019. On June 4, 2021, after 25 test flights, it refueled a Navy F/A-18 Super Hornet with its hose and drogue: the first time an unmanned aircraft refueled another aircraft. The test pilot first flew as little as 20 feet behind it. T1 later refueled an E-2D Hawkeye (Aug. 19, 2021) and an F-35C (Sept. 14, 2021), and on Dec. 20, 2021, it was maneuvered on a Navy aircraft carrier, USS George H.W. Bush, for the first time.\n- MQ-25A Stingray: designed to taxi, take off, fly and land autonomously at the push of a button, while Air Vehicle Pilots send commands and monitor it from the MD-5 ground control station. The first Navy MQ-25A taxied on Jan. 29, 2026, and flew for about two hours on April 25, 2026, from MidAmerica St. Louis Airport in Mascoutah, Illinois. Length 51 ft, wingspan 75 ft (31.3 ft folded), one Rolls-Royce AE 3007N engine. In September 2026, a contract for three production aircraft brought the total under contract to 14. Boeing's plan (April 2026): more tests, then Naval Air Station Patuxent River, Maryland, to prepare for carrier qualifications.\n- Phalanx: a rapid-fire, computer-controlled radar and gun system on a turret, designed to defeat anti-ship missiles, small surface craft, low and slow aircraft, rockets and mortars. It automatically carries out search, detection, threat evaluation, tracking and firing, and fires 20 mm armor-piercing rounds, including the MK 244. Block 1B added a stabilized thermal imager and an automatic video tracker; the Baseline 2 radar is more sensitive to sea-skimming threats. In 2016 the Taipei Economic and Cultural Representative Office in the United States, which already had 42 Phalanx guns, asked for 13 more; in 2018 the United Kingdom asked for 50 Baseline 2 radar upgrade kits.\n\nWhich machine would you trust more on your ship? Comment TANKER or GUN.\n[[CHAPTERS]]\n\nSources:\n- Boeing news release, \"Navy, Boeing Make Aviation History with MQ-25 Becoming the First Unmanned Aircraft to Refuel Another Aircraft\" (June 7, 2021).\n- Boeing news release, \"Boeing, U.S. Navy Achieve Successful MQ-25A Test Flight\" (April 27, 2026).\n- Boeing, \"Boeing secures order for 3 more MQ-25A Stingrays\" (Sept. 14, 2026); Boeing, MQ-25 Stingray program page (specifications and timeline).\n- U.S. Defense Security Cooperation Agency notices in the Federal Register, via govinfo.gov: Transmittal 18-37 (United Kingdom, Nov. 8, 2018), Transmittal 16-05 (Feb. 12, 2016), Transmittal 15-27 (Feb. 12, 2016).\n- DVIDS captions: 826736 and 826664 (MQ-25 aboard USS George H.W. Bush, Dec. 2021), 951710 (Feb. 2025), 1029837 (USS Theodore Roosevelt, Nov. 2026), images 7830162 and 6950842; 999179 and 999801 (USS Nimitz, March 2026), 943751 (USS Nimitz, Nov. 2024), 994248 (USS George H.W. Bush, Nov. 2025), 995721 (USS Ashland, Jan. 2026), 971779 (USS Milius, July 2025).\n\nFootage: U.S. Navy and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Refueling scenes show a USAF KC-135, not the MQ-25; the MQ-25 scenes show the T1 test aircraft in 2021 and a display aircraft in 2023, not the 2026 first flight. All Phalanx scenes are training live fire. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Two machines, one big question",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_12.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: USS Nimitz (CVN 68) Phalanx live fire, Pacific Ocean, March 9, 2026 · U.S. Navy",
+          "narration": "On a Navy carrier in the Pacific, a white-domed gun opens fire over the sea.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:999179",
+            "url": "https://www.dvidshub.net/video/999179",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_03.mp4",
+          "clip_offset": 4.4,
+          "label": "Shown: MQ-25 T1 test aircraft aboard USS George H.W. Bush, Dec. 2021 · U.S. Navy",
+          "narration": "On a carrier, crews handle a jet with no one aboard.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:826736",
+            "url": "https://www.dvidshub.net/video/826736",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "One is a gun that finds and fires at targets automatically. The other is a tanker built to fly with no pilot aboard.",
+          "data": {
+            "title": "TWO MACHINES",
+            "kicker": "U.S. NAVY",
+            "center": "2",
+            "on": "all",
+            "source": "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; Boeing, MQ-25 Stingray program page",
+            "layers": [
+              {
+                "name": "PHALANX",
+                "range": "automatic radar-guided gun"
+              },
+              {
+                "name": "MQ-25",
+                "range": "unmanned carrier tanker"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_11.mp4",
+          "clip_offset": 3.07,
+          "label": "Shown: a sailor beside a Phalanx aboard USS Nimitz, Pacific Ocean, Nov. 6, 2024 · U.S. Navy",
+          "narration": "Sailors still run the gun's live fire, and pilots still command the drone. Here is what each does on its own.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:943751",
+            "url": "https://www.dvidshub.net/video/943751",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Why a carrier needs a flying gas station",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Fuel in the air lets a carrier's jets fly farther. Boeing says the MQ-25 is built to extend the range of the carrier air wing.",
+          "data": {
+            "title": "THE JOB",
+            "kicker": "AERIAL REFUELING",
+            "center": "FUEL",
+            "on": "all",
+            "source": "Boeing news release, June 7, 2021",
+            "layers": [
+              {
+                "name": "JOB",
+                "range": "refuel jets in the air"
+              },
+              {
+                "name": "GOAL",
+                "range": "extend the air wing's range"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_06.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: USAF KC-135 refueling Navy F/A-18s, Feb. 1, 2025 (not an MQ-25) · U.S. Air Force",
+          "narration": "Here, Navy Super Hornets take fuel from an Air Force KC-135.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:951710",
+            "url": "https://www.dvidshub.net/video/951710",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "At sea, Boeing says, a carrier's own jets do that job.",
+          "data": {
+            "kicker": "WHO REFUELS TODAY",
+            "text": "The MQ-25 Stingray will assume the carrier-based tanking role currently performed by F/A-18s",
+            "who": "Boeing",
+            "role": "news release, June 7, 2021",
+            "source": "Boeing news release, June 7, 2021"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "So today, some Super Hornet fighters spend their flights refueling other fighters.",
+          "data": {
+            "title": "TODAY",
+            "kicker": "F/A-18 SUPER HORNET",
+            "center": "F/A-18",
+            "on": "all",
+            "source": "Boeing news release, June 7, 2021; Boeing news release, April 27, 2026",
+            "layers": [
+              {
+                "name": "TODAY",
+                "range": "fighters refuel fighters"
+              },
+              {
+                "name": "THE CATCH",
+                "range": "fighters off strike work"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_05.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: USAF KC-135 refueling Navy F/A-18s, Feb. 1, 2025 (not an MQ-25) · U.S. Air Force",
+          "narration": "Boeing says handing that job to a drone allows better use of the strike fighters.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:951710",
+            "url": "https://www.dvidshub.net/video/951710",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The first drone to refuel a jet",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Boeing's test aircraft, T1, first flew in 2019 and made 25 flights before its big test.",
+          "data": {
+            "title": "THE TEST JET",
+            "kicker": "MQ-25 T1",
+            "focus": 3,
+            "reveal": "all",
+            "source": "Boeing, MQ-25 Stingray program page; Boeing news release, June 7, 2021",
+            "items": [
+              {
+                "when": "Aug. 30, 2018",
+                "text": "$805M contract: first four test aircraft"
+              },
+              {
+                "when": "Sept. 19, 2019",
+                "text": "T1 test aircraft flies for the first time"
+              },
+              {
+                "when": "Before June 2021",
+                "text": "25 T1 flights test the refueling pod"
+              },
+              {
+                "when": "June 4, 2021",
+                "text": "T1 refuels a Super Hornet"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "On June 4, 2021, T1 reeled out a hose and basket from a Navy refueling pod.",
+          "data": {
+            "title": "JUNE 4, 2021",
+            "kicker": "HOSE AND DROGUE",
+            "center": "T1",
+            "on": "all",
+            "source": "Boeing news release, June 7, 2021",
+            "layers": [
+              {
+                "name": "POD",
+                "range": "Navy aerial refueling store"
+              },
+              {
+                "name": "HOSE",
+                "range": "hose and drogue"
+              },
+              {
+                "name": "RECEIVER",
+                "range": "F/A-18 Super Hornet"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "First, the test pilot flew as little as 20 feet behind the drone, at operational speeds and altitudes.",
+          "data": {
+            "title": "THE CHECK",
+            "kicker": "CLOSE FORMATION",
+            "center": "20 FT",
+            "on": "all",
+            "source": "Boeing news release, June 7, 2021",
+            "layers": [
+              {
+                "name": "GAP",
+                "range": "as little as 20 feet"
+              },
+              {
+                "name": "SPEED",
+                "range": "operationally relevant"
+              },
+              {
+                "name": "THEN",
+                "range": "drogue out, pilot plugs in"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_04.mp4",
+          "clip_offset": 4.4,
+          "label": "Shown: MQ-25 T1 aboard USS George H.W. Bush, Dec. 20, 2021 · U.S. Navy (the 2021 refueling is not shown)",
+          "narration": "Then fuel flowed from an aircraft with no one aboard.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:826664",
+            "url": "https://www.dvidshub.net/video/826664",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Two more firsts followed: an E-2D Hawkeye in August, and an F-35C in September.",
+          "data": {
+            "title": "2021",
+            "kicker": "THREE RECEIVERS",
+            "focus": 1,
+            "reveal": "all",
+            "source": "Boeing news release, June 7, 2021; Boeing, MQ-25 Stingray program page",
+            "items": [
+              {
+                "when": "June 4, 2021",
+                "text": "F/A-18 Super Hornet"
+              },
+              {
+                "when": "Aug. 19, 2021",
+                "text": "E-2D Hawkeye"
+              },
+              {
+                "when": "Sept. 14, 2021",
+                "text": "F-35C Lightning II"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_08.mp4",
+          "clip_offset": 3.2,
+          "label": "Shown: E-2D Hawkeye on USS Theodore Roosevelt, Nov. 10, 2026 · U.S. Navy",
+          "narration": "The E-2D is the Navy's carrier-based command-and-control aircraft.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1029837",
+            "url": "https://www.dvidshub.net/video/1029837",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_01.mp4",
+          "clip_offset": 3.5,
+          "label": "Shown: MQ-25 T1 aboard USS George H.W. Bush, Dec. 2021 · U.S. Navy",
+          "narration": "That December, T1 went to sea, on a Navy carrier for the first time.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:826736",
+            "url": "https://www.dvidshub.net/video/826736",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_03.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: MQ-25 T1 test aircraft aboard USS George H.W. Bush, Dec. 2021 · U.S. Navy",
+          "narration": "A crew member stood beside it with a hand controller.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:826736",
+            "url": "https://www.dvidshub.net/video/826736",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "The Navy's caption for that video looks ahead.",
+          "data": {
+            "kicker": "U.S. NAVY",
+            "text": "The MQ-25 will be the world's first operational, carrier-based unmanned aircraft.",
+            "who": "U.S. Navy",
+            "role": "DVIDS video caption, Dec. 2021",
+            "source": "DVIDS 826736, 826664"
+          }
+        }
+      ]
+    },
+    {
+      "title": "At the push of a button",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "The production version is the MQ-25A Stingray. Boeing says it is designed to taxi, take off, fly and land autonomously, at the push of a button.",
+          "data": {
+            "title": "MQ-25A STINGRAY",
+            "kicker": "AUTONOMOUS",
+            "center": "PUSH",
+            "on": "all",
+            "source": "Boeing, MQ-25 Stingray program page",
+            "layers": [
+              {
+                "name": "TAXI",
+                "range": "autonomous"
+              },
+              {
+                "name": "TAKEOFF",
+                "range": "autonomous"
+              },
+              {
+                "name": "FLIGHT",
+                "range": "autonomous"
+              },
+              {
+                "name": "LANDING",
+                "range": "autonomous"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "But people still give the orders. Navy and Boeing Air Vehicle Pilots send it commands and watch it from a ground control station.",
+          "data": {
+            "title": "WHO'S IN CHARGE",
+            "kicker": "GROUND CONTROL",
+            "center": "MD-5",
+            "on": "all",
+            "source": "Boeing news release, April 27, 2026",
+            "layers": [
+              {
+                "name": "STATION",
+                "range": "MD-5 ground control"
+              },
+              {
+                "name": "CREW",
+                "range": "Air Vehicle Pilots"
+              },
+              {
+                "name": "ROLE",
+                "range": "send commands, monitor"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "The first Navy MQ-25A taxied on its own in January 2026 and flew that April.",
+          "data": {
+            "title": "THE FIRST NAVY JET",
+            "kicker": "MASCOUTAH, ILLINOIS",
+            "focus": 2,
+            "reveal": "all",
+            "source": "Boeing, MQ-25 Stingray program page; Boeing news release, April 27, 2026",
+            "items": [
+              {
+                "when": "March 11, 2025",
+                "text": "Final assembly starts, Mascoutah"
+              },
+              {
+                "when": "Jan. 29, 2026",
+                "text": "First autonomous taxi test"
+              },
+              {
+                "when": "April 25, 2026",
+                "text": "First flight, about two hours"
+              }
+            ]
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "It took off from MidAmerica St. Louis Airport in Mascoutah, Illinois, where the program is based.",
+          "data": {
+            "title": "WHERE IT FLEW",
+            "kicker": "FIRST FLIGHT, APRIL 25, 2026",
+            "source": "Boeing news release, April 27, 2026",
+            "base": "us",
+            "places": [
+              {
+                "name": "MidAmerica Airport",
+                "sub": "Mascoutah, Illinois, 2026",
+                "lat": 38.55,
+                "lon": -89.84,
+                "kind": "base",
+                "cue": "Mascoutah"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "In two hours, it flew a mission plan set in advance, answering commands from the ground.",
+          "data": {
+            "title": "FIRST FLIGHT",
+            "kicker": "APRIL 25, 2026",
+            "center": "2 HR",
+            "on": "all",
+            "source": "Boeing news release, April 27, 2026",
+            "layers": [
+              {
+                "name": "PLAN",
+                "range": "pre-determined mission"
+              },
+              {
+                "name": "CHECKS",
+                "range": "flight controls, navigation"
+              },
+              {
+                "name": "LINK",
+                "range": "ground control station"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Boeing's air dominance chief called it a first of its kind.",
+          "data": {
+            "kicker": "APRIL 27, 2026",
+            "text": "The MQ-25A is the most complex autonomous system ever developed for the carrier environment",
+            "who": "Dan Gillian",
+            "role": "Boeing Air Dominance",
+            "source": "Boeing news release, April 27, 2026"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "It is 51 feet long, with a 75-foot wingspan and one Rolls-Royce engine. Folded, its wings span 31.3 feet.",
+          "data": {
+            "title": "SIZE",
+            "kicker": "MQ-25A",
+            "center": "75 FT",
+            "on": "all",
+            "source": "Boeing, MQ-25 Stingray program page",
+            "layers": [
+              {
+                "name": "LENGTH",
+                "range": "51 feet"
+              },
+              {
+                "name": "WINGS",
+                "range": "75 feet spread"
+              },
+              {
+                "name": "FOLDED",
+                "range": "31.3 feet"
+              },
+              {
+                "name": "ENGINE",
+                "range": "1 Rolls-Royce AE 3007N"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_04.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: MQ-25 T1 with wings folded, USS George H.W. Bush, Dec. 2021 · U.S. Navy",
+          "narration": "Here, the test aircraft's wings are folded on the carrier deck.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:826664",
+            "url": "https://www.dvidshub.net/video/826664",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In September 2026, a production order brought the total under contract to 14. Boeing's plan: tests at Patuxent River, Maryland, then carrier qualifications.",
+          "data": {
+            "title": "WHAT'S NEXT",
+            "kicker": "14 UNDER CONTRACT",
+            "focus": 2,
+            "reveal": "all",
+            "source": "Boeing, MQ-25 Stingray program page; Boeing, Sept. 14, 2026; Boeing news release, April 27, 2026",
+            "items": [
+              {
+                "when": "Aug. 2018",
+                "text": "4 test aircraft ordered"
+              },
+              {
+                "when": "April 2020",
+                "text": "3 more: 7 in production"
+              },
+              {
+                "when": "Sept. 2026",
+                "text": "3 production jets: 14 under contract"
+              },
+              {
+                "when": "Plan, April 2026",
+                "text": "Patuxent River, then carrier qualifications"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_12.mp4",
+          "clip_offset": 2.2,
+          "label": "Shown: F/A-18F Super Hornet on USS Theodore Roosevelt, Nov. 2026 · U.S. Navy",
+          "narration": "Until then, Super Hornets with pilots aboard do the tanking.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:1029837",
+            "url": "https://www.dvidshub.net/video/1029837",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "A gun that aims itself",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_01.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: USS Nimitz (CVN 68) Phalanx live fire, Pacific Ocean, March 9, 2026 · U.S. Navy",
+          "narration": "Now the other machine: the Mark 15 Phalanx, in live fire aboard USS Nimitz.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:999179",
+            "url": "https://www.dvidshub.net/video/999179",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "A U.S. arms-sale notice describes it as a rapid-fire, computer-controlled radar and gun system, mounted on a turret.",
+          "data": {
+            "title": "MARK 15 PHALANX",
+            "kicker": "CLOSE-IN WEAPON SYSTEM",
+            "center": "CIWS",
+            "on": "all",
+            "source": "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016",
+            "layers": [
+              {
+                "name": "RADAR",
+                "range": "computer-controlled"
+              },
+              {
+                "name": "GUN",
+                "range": "rapid-fire, 20 mm"
+              },
+              {
+                "name": "MOUNT",
+                "range": "turret"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "It is designed to defeat five kinds of threats: anti-ship missiles, small boats, low and slow aircraft, rockets and mortars.",
+          "data": {
+            "title": "DESIGNED TO DEFEAT",
+            "kicker": "FIVE THREATS",
+            "center": "5",
+            "on": "all",
+            "source": "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018",
+            "layers": [
+              {
+                "name": "MISSILES",
+                "range": "anti-ship missiles"
+              },
+              {
+                "name": "BOATS",
+                "range": "small surface craft"
+              },
+              {
+                "name": "AIRCRAFT",
+                "range": "low, slow aircraft"
+              },
+              {
+                "name": "ROCKETS",
+                "range": "rockets"
+              },
+              {
+                "name": "MORTARS",
+                "range": "mortars"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "And it runs the whole chain by itself.",
+          "data": {
+            "kicker": "THE NOTICE",
+            "text": "The weapon system automatically carries out search, detection, target threat evaluation, tracking, firing",
+            "who": "Defense Security Cooperation Agency",
+            "role": "Transmittal 18-37, Nov. 2018",
+            "source": "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_08.mp4",
+          "clip_offset": 2.9,
+          "label": "Shown: USS Nimitz fires its Phalanx, Pacific Ocean, Nov. 6, 2024 · U.S. Navy",
+          "narration": "Its radar and computer locate and identify a target, then direct armor-piercing rounds at it.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:943751",
+            "url": "https://www.dvidshub.net/video/943751",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The rounds are 20 millimeters. A newer barrel fires the MK 244, a cartridge built to penetrate harder warheads.",
+          "data": {
+            "title": "THE ROUND",
+            "kicker": "20 MM MK 244",
+            "center": "20 MM",
+            "on": "all",
+            "source": "DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016",
+            "layers": [
+              {
+                "name": "ROUND",
+                "range": "MK 244"
+              },
+              {
+                "name": "BARREL",
+                "range": "Optimized Gun Barrel"
+              },
+              {
+                "name": "TARGET",
+                "range": "harder warheads"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Block 1B added a stabilized thermal imager and an automatic video tracker, for small, fast boats and low, slow aircraft and helicopters.",
+          "data": {
+            "title": "BLOCK 1B",
+            "kicker": "EYES FOR SMALL TARGETS",
+            "center": "1B",
+            "on": "all",
+            "source": "DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016",
+            "layers": [
+              {
+                "name": "IMAGER",
+                "range": "stabilized thermal"
+              },
+              {
+                "name": "TRACKER",
+                "range": "automatic video"
+              },
+              {
+                "name": "TARGETS",
+                "range": "small boats, helicopters"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_02.mp4",
+          "clip_offset": 1.8,
+          "label": "Shown: USS Nimitz Phalanx live fire, Pacific Ocean, March 16, 2026 · U.S. Navy",
+          "narration": "The thermal imager also sharpens tracking of anti-ship cruise missiles.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:999801",
+            "url": "https://www.dvidshub.net/video/999801",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The newer Baseline 2 radar is more sensitive to sea-skimming threats. For Britain, the upgrade turns an analog radar into a digital one.",
+          "data": {
+            "title": "BASELINE 2",
+            "kicker": "RADAR UPGRADE",
+            "center": "B2",
+            "on": "all",
+            "source": "DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016; DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018",
+            "layers": [
+              {
+                "name": "RADAR",
+                "range": "more sensitive to sea-skimmers"
+              },
+              {
+                "name": "UK KITS",
+                "range": "analog to digital"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sailors behind the trigger",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_03.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: USS Ashland (LSD 48) pre-action calibration fire, off California, Jan. 25, 2026 · U.S. Navy",
+          "narration": "Sailors test these guns with live fire, like USS Ashland's calibration shoot off California in January 2026.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:995721",
+            "url": "https://www.dvidshub.net/video/995721",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_10.mp4",
+          "clip_offset": 0.15,
+          "label": "Shown: USS George H.W. Bush Phalanx live fire, Atlantic Ocean, Nov. 7, 2025 · U.S. Navy",
+          "narration": "In the Atlantic, USS George H.W. Bush tested its Phalanx in 2025.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:994248",
+            "url": "https://www.dvidshub.net/video/994248",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_09.mp4",
+          "clip_offset": 1.0,
+          "label": "Shown: USS Milius live-fire exercise, Indian Ocean, July 2025 · U.S. Navy",
+          "narration": "USS Milius ran its own live fire with the close-in weapon system in the Indian Ocean.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:971779",
+            "url": "https://www.dvidshub.net/video/971779",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "The live-fire tests in this video span four ships and three oceans.",
+          "data": {
+            "title": "LIVE FIRE IN THIS VIDEO",
+            "columns": [
+              "Ship",
+              "Where",
+              "When"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "USS Nimitz",
+                  "Pacific Ocean",
+                  "Nov. 2024, March 2026"
+                ]
+              },
+              {
+                "cells": [
+                  "USS George H.W. Bush",
+                  "Atlantic Ocean",
+                  "Nov. 2025"
+                ]
+              },
+              {
+                "cells": [
+                  "USS Ashland",
+                  "Off California",
+                  "Jan. 2026"
+                ]
+              },
+              {
+                "cells": [
+                  "USS Milius",
+                  "Indian Ocean",
+                  "July 2025"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "DVIDS captions 943751, 999179, 999801, 994248, 995721, 971779"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Others buy it too. In 2016, Taipei's representative office in the U.S., with 42 Phalanx guns, asked for 13 more. In 2018, Britain asked for 50 radar upgrade kits.",
+          "data": {
+            "title": "BEYOND THE U.S.",
+            "kicker": "FOREIGN SALES",
+            "center": "50",
+            "on": "all",
+            "source": "DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016; DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018",
+            "layers": [
+              {
+                "name": "TAIPEI",
+                "range": "had 42, asked for 13 more"
+              },
+              {
+                "name": "UK",
+                "range": "50 Baseline 2 upgrade kits"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Push a button, or pull a trigger?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Two kinds of trust. One flies itself while pilots send commands. The other finds and fires automatically, while sailors test it.",
+          "data": {
+            "title": "SIDE BY SIDE",
+            "kicker": "TWO KINDS OF TRUST",
+            "center": "2",
+            "on": "all",
+            "source": "Boeing news release, April 27, 2026; DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; DVIDS captions",
+            "layers": [
+              {
+                "name": "MQ-25",
+                "range": "flies itself, takes commands"
+              },
+              {
+                "name": "PHALANX",
+                "range": "finds and fires automatically"
+              },
+              {
+                "name": "PEOPLE",
+                "range": "command, monitor, test"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave32/pool_w32_c3/w32c3_07.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: MQ-25 T1 test aircraft aboard USS George H.W. Bush, Dec. 2021 · U.S. Navy",
+          "narration": "One takes over a fighter's side job, freeing the fighter to fight.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:826736",
+            "url": "https://www.dvidshub.net/video/826736",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave33/pool_w33_c7/w33c7_06.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: USS Nimitz Phalanx live fire, Pacific Ocean, March 16, 2026 · U.S. Navy",
+          "narration": "The other finds and fires at threats around the ship on its own.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "dvids:999801",
+            "url": "https://www.dvidshub.net/video/999801",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Which machine would you trust more on your ship? Comment TANKER or GUN.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment TANKER or GUN",
+            "rows": [],
+            "source": "Boeing; DSCA; DVIDS"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:999179",
+      "url": "https://www.dvidshub.net/video/999179",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:826736",
+      "url": "https://www.dvidshub.net/video/826736",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:943751",
+      "url": "https://www.dvidshub.net/video/943751",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:951710",
+      "url": "https://www.dvidshub.net/video/951710",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:826664",
+      "url": "https://www.dvidshub.net/video/826664",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:1029837",
+      "url": "https://www.dvidshub.net/video/1029837",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:999801",
+      "url": "https://www.dvidshub.net/video/999801",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:995721",
+      "url": "https://www.dvidshub.net/video/995721",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:994248",
+      "url": "https://www.dvidshub.net/video/994248",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    },
+    {
+      "id": "dvids:971779",
+      "url": "https://www.dvidshub.net/video/971779",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (DVIDS) — public domain; ghi credit; hình DoD không hàm ý DoD bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; Boeing, MQ-25 Stingray program page",
+    "Boeing news release, June 7, 2021",
+    "Boeing news release, June 7, 2021; Boeing news release, April 27, 2026",
+    "Boeing, MQ-25 Stingray program page; Boeing news release, June 7, 2021",
+    "Boeing news release, June 7, 2021; Boeing, MQ-25 Stingray program page",
+    "DVIDS 826736, 826664",
+    "Boeing, MQ-25 Stingray program page",
+    "Boeing news release, April 27, 2026",
+    "Boeing, MQ-25 Stingray program page; Boeing news release, April 27, 2026",
+    "Boeing, MQ-25 Stingray program page; Boeing, Sept. 14, 2026; Boeing news release, April 27, 2026",
+    "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016",
+    "DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018",
+    "DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016",
+    "DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016; DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018",
+    "DVIDS captions 943751, 999179, 999801, 994248, 995721, 971779",
+    "Boeing news release, April 27, 2026; DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; DVIDS captions",
+    "Boeing; DSCA; DVIDS"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_c13_tanker_and_gun_bg.jpg",
+    "text_scale": 1.3,
+    "kicker": "",
+    "line1": "NO PILOT",
+    "line2": "AIMS ITSELF",
+    "badge": "",
+    "note": "Thiết kế 30/12: nền = khung w33c7_12 @0,5 s (Phalanx trên USS Nimitz khai hỏa, DVIDS 999179), bỏ thủy thủ mép trái; khác nền bìa Short c32 mq25 (6979794) và c33 phalanx (9955501). Đã thử chia đôi MQ-25|Phalanx: lớp tối bên trái + chữ che mất nửa trái ở cỡ điện thoại nên dùng một hình. Bìa: exports/custom_thumbnails/yt_us_mil_4/long_c13_tanker_and_gun_custom.jpg"
+  },
+  "sample": false,
+  "description": "Two U.S. Navy machines that do a job on their own: the MQ-25 Stingray, an unmanned carrier tanker, and the Mark 15 Phalanx close-in weapon system, a radar-guided gun that finds and fires at threats automatically.\n\nKey facts:\n- MQ-25: Boeing says it will take over the carrier-based tanking role currently performed by F/A-18 Super Hornets, extending the range of the carrier air wing and freeing the fighters for strike missions. The Boeing-owned T1 test aircraft first flew on Sept. 19, 2019. On June 4, 2021, after 25 test flights, it refueled a Navy F/A-18 Super Hornet with its hose and drogue: the first time an unmanned aircraft refueled another aircraft. The test pilot first flew as little as 20 feet behind it. T1 later refueled an E-2D Hawkeye (Aug. 19, 2021) and an F-35C (Sept. 14, 2021), and on Dec. 20, 2021, it was maneuvered on a Navy aircraft carrier, USS George H.W. Bush, for the first time.\n- MQ-25A Stingray: designed to taxi, take off, fly and land autonomously at the push of a button, while Air Vehicle Pilots send commands and monitor it from the MD-5 ground control station. The first Navy MQ-25A taxied on Jan. 29, 2026, and flew for about two hours on April 25, 2026, from MidAmerica St. Louis Airport in Mascoutah, Illinois. Length 51 ft, wingspan 75 ft (31.3 ft folded), one Rolls-Royce AE 3007N engine. In September 2026, a contract for three production aircraft brought the total under contract to 14. Boeing's plan (April 2026): more tests, then Naval Air Station Patuxent River, Maryland, to prepare for carrier qualifications.\n- Phalanx: a rapid-fire, computer-controlled radar and gun system on a turret, designed to defeat anti-ship missiles, small surface craft, low and slow aircraft, rockets and mortars. It automatically carries out search, detection, threat evaluation, tracking and firing, and fires 20 mm armor-piercing rounds, including the MK 244. Block 1B added a stabilized thermal imager and an automatic video tracker; the Baseline 2 radar is more sensitive to sea-skimming threats. In 2016 the Taipei Economic and Cultural Representative Office in the United States, which already had 42 Phalanx guns, asked for 13 more; in 2018 the United Kingdom asked for 50 Baseline 2 radar upgrade kits.\n\nWhich machine would you trust more on your ship? Comment TANKER or GUN.\n[[CHAPTERS]]\n\nSources:\n- Boeing news release, \"Navy, Boeing Make Aviation History with MQ-25 Becoming the First Unmanned Aircraft to Refuel Another Aircraft\" (June 7, 2021).\n- Boeing news release, \"Boeing, U.S. Navy Achieve Successful MQ-25A Test Flight\" (April 27, 2026).\n- Boeing, \"Boeing secures order for 3 more MQ-25A Stingrays\" (Sept. 14, 2026); Boeing, MQ-25 Stingray program page (specifications and timeline).\n- U.S. Defense Security Cooperation Agency notices in the Federal Register, via govinfo.gov: Transmittal 18-37 (United Kingdom, Nov. 8, 2018), Transmittal 16-05 (Feb. 12, 2016), Transmittal 15-27 (Feb. 12, 2016).\n- DVIDS captions: 826736 and 826664 (MQ-25 aboard USS George H.W. Bush, Dec. 2021), 951710 (Feb. 2025), 1029837 (USS Theodore Roosevelt, Nov. 2026), images 7830162 and 6950842; 999179 and 999801 (USS Nimitz, March 2026), 943751 (USS Nimitz, Nov. 2024), 994248 (USS George H.W. Bush, Nov. 2025), 995721 (USS Ashland, Jan. 2026), 971779 (USS Milius, July 2025).\n\nFootage: U.S. Navy and U.S. Air Force via DVIDS (public domain; use does not imply DoD endorsement). Refueling scenes show a USAF KC-135, not the MQ-25; the MQ-25 scenes show the T1 test aircraft in 2021 and a display aircraft in 2023, not the 2026 first flight. All Phalanx scenes are training live fire. Diagrams are not to scale.\n\nSources & credits:\n- dvids:999179 | https://www.dvidshub.net/video/999179\n- dvids:826736 | https://www.dvidshub.net/video/826736\n- dvids:943751 | https://www.dvidshub.net/video/943751\n- dvids:951710 | https://www.dvidshub.net/video/951710\n- dvids:826664 | https://www.dvidshub.net/video/826664\n- dvids:1029837 | https://www.dvidshub.net/video/1029837\n- dvids:999801 | https://www.dvidshub.net/video/999801\n- dvids:995721 | https://www.dvidshub.net/video/995721\n- dvids:994248 | https://www.dvidshub.net/video/994248\n- dvids:971779 | https://www.dvidshub.net/video/971779\n- Data: DSCA Transmittal 18-37, Federal Register, Nov. 8, 2018; DSCA Transmittal 16-05, Federal Register, Feb. 12, 2016\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
