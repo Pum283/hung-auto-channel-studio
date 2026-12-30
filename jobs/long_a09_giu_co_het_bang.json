@@ -1,0 +1,1465 @@
+{
+  "id": "long_a09_giu_co_het_bang",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a09",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "G18 Hết Băng Trong 0,87 Giây, P90 Mất 3,34: Giữ Cò Bao Lâu Thì Trống Đạn?",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "G18"
+  ],
+  "description_intro": "Giữ cò liên tục, khẩu nào trống đạn nhanh nhất, và một băng gây được bao nhiêu sát thương? Theo chỉ số GameWith (Chiến Dịch, cập nhật 22/12/2026), G18 xả hết 17 viên trong 0,87 giây, còn P90 mất 3,34 giây cho 50 viên (kênh tự tính).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách tính (kênh tự tính, số trên giấy): hết băng = số viên × 60 ÷ phát/phút; sát thương cả băng = số viên × sát thương mỗi viên; sát thương mỗi giây = sát thương mỗi viên × phát/phút ÷ 60. Sát thương thịt, trúng mọi viên, chưa tính giáp, độ giật, thay đạn.\n- Súng lục: G18 17 viên/1.172 → 0,87 s, cả băng 391; M1911 7/373 → 1,13 s; G17 17/462 → 2,21 s, cả băng 459.\n- Tiểu liên: Vector 17/1.091 → 0,93 s (582 mỗi giây, cao nhất bảng); UZI 25/780 → 1,92 s; MP5 30/820 → 2,20 s; Vityaz 30/700 → 2,57 s; Bizon 32/659 → 2,91 s; P90 50/898 → 3,34 s, cả băng 1.600.\n- Súng trường: AS Val 15/972 → 0,93 s; SR-3M 1,20 s; SG552 1,32 s; M7 1,85 s; K416 30/880 → 2,05 s (455 mỗi giây); SCAR-H 2,05 s; G3 và AKS-74U 2,25 s; M16A4 2,36 s; AUG và QBZ95-1 2,65 s; AKM 30/600 → 3,00 s, cả băng 1.200 (400 mỗi giây). Vityaz và PTR-32 cùng 1.080 cả băng.\n- Súng máy: PKM 75/669 → 6,73 s; M249 100/858 → 6,99 s; M250 125/550 → 13,64 s, cả băng 6.875 (504 mỗi giây).\n- Thiện xạ, bắn tỉa (tính ở tốc tối đa): Mini-14 1,02 s; SKS 1,18 s; PSG-1 và SVD 2,00 s; SV-98 9,55 s; R93 10,71 s.\n- Không đưa vào bảng: M14 (chưa xác nhận chế độ bắn), shotgun.\n\nBạn thích trống đạn nhanh hay băng dài? Comment NHANH hoặc DÀI.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): số viên mỗi băng, phát/phút, sát thương. Phép tính do kênh tự làm.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Giữ cò bao lâu thì trống đạn?",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "Giữ cò liên tục, khẩu súng lục G18 trống đạn sau không phẩy tám bảy giây. Khẩu P90 phải mất ba phẩy ba bốn giây.",
+          "data": {
+            "title": "G18 GẶP P90",
+            "kicker": "GIỮ CÒ TỚI HẾT BĂNG",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "note": "",
+            "nodes": [
+              {
+                "id": "g",
+                "kind": "dot",
+                "label": "G18",
+                "sub": "17 viên, 0,87 s",
+                "x": 20,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "p",
+                "kind": "dot",
+                "label": "P90",
+                "sub": "50 viên, 3,34 s",
+                "x": 80,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "g",
+                "to": "p",
+                "shape": "arc",
+                "label": "ai trống đạn trước?",
+                "arrow": false
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Chênh nhau gần bốn lần, dù P90 cũng bắn rất nhanh.",
+          "data": {
+            "title": "HẾT BĂNG",
+            "metric": "Thời gian xả hết băng",
+            "unit": "giây",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "items": [
+              {
+                "name": "G18",
+                "value": 0.87,
+                "label": "0,87 s",
+                "note": "17 viên"
+              },
+              {
+                "name": "P90",
+                "value": 3.34,
+                "label": "3,34 s",
+                "note": "50 viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cách tính rất đơn giản: lấy số viên trong băng, nhân sáu mươi, rồi chia cho số phát mỗi phút.",
+          "data": {
+            "title": "CÁCH TÍNH",
+            "kicker": "BĂNG × 60 ÷ TỐC BẮN",
+            "center": "÷",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "BĂNG",
+                "range": "số viên trong một băng"
+              },
+              {
+                "name": "TỐC BẮN",
+                "range": "số phát mỗi phút"
+              },
+              {
+                "name": "KẾT QUẢ",
+                "range": "số giây để trống đạn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hai con số đầu vào lấy từ trang từng súng của GameWith, chế độ Chiến Dịch, cập nhật hai mươi hai tháng mười hai.",
+          "data": {
+            "title": "NGUỒN SỐ",
+            "kicker": "GAMEWITH 22/12",
+            "center": "GW",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "BĂNG",
+                "range": "dòng ghi số viên mỗi băng"
+              },
+              {
+                "name": "TỐC BẮN",
+                "range": "dòng ghi số phát mỗi phút"
+              },
+              {
+                "name": "TRANG",
+                "range": "chế độ Chiến Dịch"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Phép chia là kênh tự tính, nên đây là số trên giấy: chưa tính độ giật, thay đạn hay trượt viên nào.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "SỐ TRÊN GIẤY",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "ĐÃ TÍNH",
+                "range": "băng và tốc bắn"
+              },
+              {
+                "name": "CHƯA TÍNH",
+                "range": "độ giật, thay đạn, trượt"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Bài này trả lời hai câu: giữ cò bao lâu thì trống đạn, và một băng gây được bao nhiêu sát thương.",
+          "data": {
+            "title": "HAI CÂU HỎI",
+            "kicker": "TRONG BÀI",
+            "center": "2",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "CÂU 1",
+                "range": "bao lâu thì trống đạn?"
+              },
+              {
+                "name": "CÂU 2",
+                "range": "một băng gây bao nhiêu?"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng lục: G18 nhanh tới đâu?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Bắt đầu với súng lục. G18 có mười bảy viên, bắn một nghìn một trăm bảy mươi hai phát mỗi phút.",
+          "data": {
+            "title": "SÚNG LỤC",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "G18",
+                  "17",
+                  "1.172",
+                  "0,87 s"
+                ]
+              },
+              {
+                "cells": [
+                  "M1911",
+                  "7",
+                  "373",
+                  "1,13 s"
+                ]
+              },
+              {
+                "cells": [
+                  "G17",
+                  "17",
+                  "462",
+                  "2,21 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng băng mười bảy viên, G17 mất hai phẩy hai mốt giây, vì tốc bắn chỉ bốn trăm sáu mươi hai.",
+          "data": {
+            "title": "CÙNG BĂNG 17 VIÊN",
+            "metric": "Thời gian xả hết băng",
+            "unit": "giây",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "items": [
+              {
+                "name": "G18",
+                "value": 0.87,
+                "label": "0,87 s",
+                "note": "1.172 phát/phút"
+              },
+              {
+                "name": "G17",
+                "value": 2.21,
+                "label": "2,21 s",
+                "note": "462 phát/phút"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Không phẩy tám bảy giây còn nhanh hơn mọi khẩu tiểu liên trong bảng này.",
+          "data": {
+            "title": "G18 VƯỢT TIỂU LIÊN",
+            "kicker": "THEO GIẤY",
+            "center": "0,87",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "VECTOR",
+                "range": "0,93 s"
+              },
+              {
+                "name": "UZI",
+                "range": "1,92 s"
+              },
+              {
+                "name": "MP5",
+                "range": "2,20 s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Nhưng trống đạn nhanh không có nghĩa là đau hơn. Cả băng G18 chỉ ba trăm chín mươi mốt sát thương.",
+          "data": {
+            "title": "CẢ BĂNG GÂY BAO NHIÊU",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "G17",
+                "value": 459,
+                "label": "459",
+                "note": "17 × 27"
+              },
+              {
+                "name": "G18",
+                "value": 391,
+                "label": "391",
+                "note": "17 × 23"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "M1911 chỉ có bảy viên, trống đạn sau một phẩy mười ba giây.",
+          "data": {
+            "title": "M1911",
+            "kicker": "SÚNG LỤC",
+            "center": "7",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "BĂNG",
+                "range": "7 viên"
+              },
+              {
+                "name": "TỐC BẮN",
+                "range": "373 phát/phút"
+              },
+              {
+                "name": "CẢ BĂNG",
+                "range": "280 sát thương"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nói gọn: G18 xả cực nhanh, nhưng băng nhỏ và mỗi viên nhẹ.",
+          "data": {
+            "title": "G18 TÓM LẠI",
+            "kicker": "SÚNG LỤC",
+            "center": "G18",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "TỐC BẮN",
+                "range": "1.172 phát/phút"
+              },
+              {
+                "name": "MỖI VIÊN",
+                "range": "23 sát thương"
+              },
+              {
+                "name": "CẢ BĂNG",
+                "range": "391"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tiểu liên: băng nào dài nhất?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Sang tiểu liên. Nhanh nhất là Vector, không phẩy chín ba giây. Chậm nhất là P90, ba phẩy ba bốn.",
+          "data": {
+            "title": "TIỂU LIÊN",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Vector",
+                  "17",
+                  "1.091",
+                  "0,93 s"
+                ]
+              },
+              {
+                "cells": [
+                  "UZI",
+                  "25",
+                  "780",
+                  "1,92 s"
+                ]
+              },
+              {
+                "cells": [
+                  "MP5",
+                  "30",
+                  "820",
+                  "2,20 s"
+                ]
+              },
+              {
+                "cells": [
+                  "Vityaz",
+                  "30",
+                  "700",
+                  "2,57 s"
+                ]
+              },
+              {
+                "cells": [
+                  "Bizon",
+                  "32",
+                  "659",
+                  "2,91 s"
+                ]
+              },
+              {
+                "cells": [
+                  "P90",
+                  "50",
+                  "898",
+                  "3,34 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Lý do nằm ở băng: Vector chỉ mười bảy viên, P90 tới năm mươi.",
+          "data": {
+            "title": "BĂNG ĐẠN",
+            "metric": "Số viên mỗi băng",
+            "unit": "viên",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "items": [
+              {
+                "name": "P90",
+                "value": 50,
+                "label": "50",
+                "note": ""
+              },
+              {
+                "name": "Bizon",
+                "value": 32,
+                "label": "32",
+                "note": ""
+              },
+              {
+                "name": "MP5",
+                "value": 30,
+                "label": "30",
+                "note": ""
+              },
+              {
+                "name": "Vector",
+                "value": 17,
+                "label": "17",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Một băng P90 gây một nghìn sáu trăm sát thương, gần gấp ba một băng Vector.",
+          "data": {
+            "title": "CẢ BĂNG",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "P90",
+                "value": 1600,
+                "label": "1.600",
+                "note": "50 × 32"
+              },
+              {
+                "name": "Vityaz",
+                "value": 1080,
+                "label": "1.080",
+                "note": "30 × 36"
+              },
+              {
+                "name": "MP5",
+                "value": 900,
+                "label": "900",
+                "note": "30 × 30"
+              },
+              {
+                "name": "Vector",
+                "value": 544,
+                "label": "544",
+                "note": "17 × 32"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Nhưng tính theo từng giây, Vector lại cao nhất cả bảng: năm trăm tám mươi hai sát thương mỗi giây.",
+          "data": {
+            "title": "MỖI GIÂY",
+            "metric": "Sát thương mỗi giây",
+            "unit": "điểm/s",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "Vector",
+                "value": 582,
+                "label": "582",
+                "note": ""
+              },
+              {
+                "name": "P90",
+                "value": 479,
+                "label": "479",
+                "note": ""
+              },
+              {
+                "name": "MP5",
+                "value": 410,
+                "label": "410",
+                "note": ""
+              },
+              {
+                "name": "UZI",
+                "value": 364,
+                "label": "364",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vậy Vector đánh nhanh, xả trong chưa tới một giây. P90 bền hơn, giữ cò được hơn ba giây.",
+          "data": {
+            "title": "VECTOR HAY P90",
+            "kicker": "TIỂU LIÊN",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "VECTOR",
+                "range": "582 mỗi giây, 0,93 s"
+              },
+              {
+                "name": "P90",
+                "range": "1.600 cả băng, 3,34 s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Bizon ba mươi hai viên, trống đạn sau hai phẩy chín mốt giây. Cả băng một nghìn không trăm hai mươi tư.",
+          "data": {
+            "title": "BIZON VÀ VITYAZ",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "Vityaz",
+                "value": 1080,
+                "label": "1.080",
+                "note": "30 × 36"
+              },
+              {
+                "name": "Bizon",
+                "value": 1024,
+                "label": "1.024",
+                "note": "32 × 32"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "UZI ở giữa: hai mươi lăm viên, trống đạn sau một phẩy chín hai giây.",
+          "data": {
+            "title": "UZI",
+            "kicker": "Ở GIỮA NHÓM",
+            "center": "1,92",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "BĂNG",
+                "range": "25 viên"
+              },
+              {
+                "name": "TỐC BẮN",
+                "range": "780 phát/phút"
+              },
+              {
+                "name": "CẢ BĂNG",
+                "range": "700 sát thương"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng trường: ai xả nhanh, ai đau nhất?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng trường xả nhanh nhất là AS Val, không phẩy chín ba giây, vì băng chỉ mười lăm viên.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: XẢ NHANH",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "AS Val",
+                  "15",
+                  "972",
+                  "0,93 s"
+                ]
+              },
+              {
+                "cells": [
+                  "SR-3M",
+                  "15",
+                  "747",
+                  "1,20 s"
+                ]
+              },
+              {
+                "cells": [
+                  "SG552",
+                  "20",
+                  "906",
+                  "1,32 s"
+                ]
+              },
+              {
+                "cells": [
+                  "M7",
+                  "20",
+                  "649",
+                  "1,85 s"
+                ]
+              },
+              {
+                "cells": [
+                  "K416",
+                  "30",
+                  "880",
+                  "2,05 s"
+                ]
+              },
+              {
+                "cells": [
+                  "SCAR-H",
+                  "20",
+                  "585",
+                  "2,05 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "AS Val và SR-3M cùng băng mười lăm viên, nhưng AS Val bắn nhanh hơn hẳn.",
+          "data": {
+            "title": "CÙNG BĂNG 15",
+            "kicker": "AS VAL VÀ SR-3M",
+            "center": "15",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "AS VAL",
+                "range": "972 phát/phút, 0,93 s"
+              },
+              {
+                "name": "SR-3M",
+                "range": "747 phát/phút, 1,20 s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ở đầu kia, AKM mất tròn ba giây cho băng ba mươi viên.",
+          "data": {
+            "title": "SÚNG TRƯỜNG: XẢ LÂU",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "G3",
+                  "20",
+                  "533",
+                  "2,25 s"
+                ]
+              },
+              {
+                "cells": [
+                  "AKS-74U",
+                  "20",
+                  "533",
+                  "2,25 s"
+                ]
+              },
+              {
+                "cells": [
+                  "M16A4",
+                  "20",
+                  "508",
+                  "2,36 s"
+                ]
+              },
+              {
+                "cells": [
+                  "AUG",
+                  "30",
+                  "679",
+                  "2,65 s"
+                ]
+              },
+              {
+                "cells": [
+                  "QBZ95-1",
+                  "30",
+                  "679",
+                  "2,65 s"
+                ]
+              },
+              {
+                "cells": [
+                  "AKM",
+                  "30",
+                  "600",
+                  "3,00 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng băng ba mươi viên, AKM gây một nghìn hai trăm sát thương cả băng, nhiều nhất nhóm.",
+          "data": {
+            "title": "CÙNG BĂNG 30 VIÊN",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "AKM",
+                "value": 1200,
+                "label": "1.200",
+                "note": "30 × 40"
+              },
+              {
+                "name": "Vityaz",
+                "value": 1080,
+                "label": "1.080",
+                "note": "tiểu liên"
+              },
+              {
+                "name": "PTR-32",
+                "value": 1080,
+                "label": "1.080",
+                "note": "30 × 36"
+              },
+              {
+                "name": "K416",
+                "value": 930,
+                "label": "930",
+                "note": "30 × 31"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Nhưng mỗi giây, AKM chỉ bốn trăm, thấp hơn K416 với bốn trăm năm mươi lăm.",
+          "data": {
+            "title": "MỖI GIÂY",
+            "metric": "Sát thương mỗi giây",
+            "unit": "điểm/s",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "K416",
+                "value": 455,
+                "label": "455",
+                "note": ""
+              },
+              {
+                "name": "AKM",
+                "value": 400,
+                "label": "400",
+                "note": ""
+              },
+              {
+                "name": "PTR-32",
+                "value": 379,
+                "label": "379",
+                "note": ""
+              },
+              {
+                "name": "AUG",
+                "value": 362,
+                "label": "362",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tức là AKM đau hơn khi đủ thời gian xả hết băng, còn K416 nhanh hơn trong vài giây đầu.",
+          "data": {
+            "title": "AKM HAY K416",
+            "kicker": "SÚNG TRƯỜNG",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "AKM",
+                "range": "1.200 cả băng, 400/s"
+              },
+              {
+                "name": "K416",
+                "range": "930 cả băng, 455/s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Vityaz và PTR-32 khác nhóm, nhưng cả băng ra đúng một nghìn không trăm tám mươi.",
+          "data": {
+            "title": "BẰNG NHAU",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "Vityaz",
+                "value": 1080,
+                "label": "1.080",
+                "note": "tiểu liên, 30 × 36"
+              },
+              {
+                "name": "PTR-32",
+                "value": 1080,
+                "label": "1.080",
+                "note": "súng trường, 30 × 36"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cùng ba mươi sáu sát thương mỗi viên, cùng ba mươi viên, nên bằng nhau. Khác ở tốc bắn.",
+          "data": {
+            "title": "VÌ SAO BẰNG",
+            "kicker": "36 × 30",
+            "center": "=",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "VITYAZ",
+                "range": "700 phát/phút, 2,57 s"
+              },
+              {
+                "name": "PTR-32",
+                "range": "632 phát/phút, 2,85 s"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng máy: giữ cò được bao lâu?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Súng máy thì khác hẳn. PKM bảy mươi lăm viên, M249 một trăm, M250 một trăm hai mươi lăm.",
+          "data": {
+            "title": "SÚNG MÁY",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "PKM",
+                  "75",
+                  "669",
+                  "6,73 s"
+                ]
+              },
+              {
+                "cells": [
+                  "M249",
+                  "100",
+                  "858",
+                  "6,99 s"
+                ]
+              },
+              {
+                "cells": [
+                  "M250",
+                  "125",
+                  "550",
+                  "13,64 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Trong nhóm này, M249 bắn nhanh nhất: tám trăm năm mươi tám phát mỗi phút.",
+          "data": {
+            "title": "TỐC BẮN SÚNG MÁY",
+            "metric": "Phát mỗi phút",
+            "unit": "phát/phút",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026",
+            "items": [
+              {
+                "name": "M249",
+                "value": 858,
+                "label": "858",
+                "note": ""
+              },
+              {
+                "name": "PKM",
+                "value": 669,
+                "label": "669",
+                "note": ""
+              },
+              {
+                "name": "M250",
+                "value": 550,
+                "label": "550",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "M250 giữ cò được mười ba phẩy sáu tư giây mới trống đạn, gấp khoảng mười sáu lần G18.",
+          "data": {
+            "title": "XA NHẤT VÀ GẦN NHẤT",
+            "metric": "Thời gian xả hết băng",
+            "unit": "giây",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "items": [
+              {
+                "name": "M250",
+                "value": 13.64,
+                "label": "13,64 s",
+                "note": "125 viên"
+              },
+              {
+                "name": "M249",
+                "value": 6.99,
+                "label": "6,99 s",
+                "note": ""
+              },
+              {
+                "name": "G18",
+                "value": 0.87,
+                "label": "0,87 s",
+                "note": "17 viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Một băng M250 gây sáu nghìn tám trăm bảy mươi lăm sát thương, gấp hơn mười bảy lần một băng G18.",
+          "data": {
+            "title": "CẢ BĂNG",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "M250",
+                "value": 6875,
+                "label": "6.875",
+                "note": "125 × 55"
+              },
+              {
+                "name": "PKM",
+                "value": 3375,
+                "label": "3.375",
+                "note": "75 × 45"
+              },
+              {
+                "name": "M249",
+                "value": 3000,
+                "label": "3.000",
+                "note": "100 × 30"
+              },
+              {
+                "name": "G18",
+                "value": 391,
+                "label": "391",
+                "note": "17 × 23"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tính mỗi giây, M250 và PKM bám sát Vector: hơn năm trăm.",
+          "data": {
+            "title": "MỖI GIÂY",
+            "metric": "Sát thương mỗi giây",
+            "unit": "điểm/s",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "Vector",
+                "value": 582,
+                "label": "582",
+                "note": "tiểu liên"
+              },
+              {
+                "name": "M250",
+                "value": 504,
+                "label": "504",
+                "note": ""
+              },
+              {
+                "name": "PKM",
+                "value": 502,
+                "label": "502",
+                "note": ""
+              },
+              {
+                "name": "P90",
+                "value": 479,
+                "label": "479",
+                "note": "tiểu liên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Súng máy không sinh ra để trống đạn nhanh. Băng to là để giữ cò lâu, đè đầu đối phương.",
+          "data": {
+            "title": "SÚNG MÁY",
+            "kicker": "BĂNG TO",
+            "center": "125",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "PKM",
+                "range": "75 viên"
+              },
+              {
+                "name": "M249",
+                "range": "100 viên"
+              },
+              {
+                "name": "M250",
+                "range": "125 viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đổi lại, thay một băng súng máy lâu hơn nhiều, nên hết băng giữa trận là rất đắt.",
+          "data": {
+            "title": "ĐỔI LẠI",
+            "kicker": "SÚNG MÁY",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "ƯU ĐIỂM",
+                "range": "giữ cò lâu nhất bảng"
+              },
+              {
+                "name": "ĐIỂM YẾU",
+                "range": "hết băng giữa trận rất đắt"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Súng thiện xạ và bắn tỉa: số trên giấy",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Với súng thiện xạ và bắn tỉa, con số chỉ là trên giấy: nhiều khẩu bắn từng phát, kênh tính ở tốc bắn tối đa.",
+          "data": {
+            "title": "TRÊN GIẤY",
+            "kicker": "BÁN TỰ ĐỘNG",
+            "center": "MAX",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "layers": [
+              {
+                "name": "CÁCH TÍNH",
+                "range": "theo tốc bắn tối đa"
+              },
+              {
+                "name": "KHI BẮN",
+                "range": "tùy tay bấm cò"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bốn khẩu thiện xạ mười viên: Mini-14 nhanh nhất, một phẩy không hai giây. PSG-1 và SVD mất hai giây.",
+          "data": {
+            "title": "THIỆN XẠ (TRÊN GIẤY)",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Mini-14",
+                  "10",
+                  "590",
+                  "1,02 s"
+                ]
+              },
+              {
+                "cells": [
+                  "SKS",
+                  "10",
+                  "510",
+                  "1,18 s"
+                ]
+              },
+              {
+                "cells": [
+                  "PSG-1",
+                  "10",
+                  "300",
+                  "2,00 s"
+                ]
+              },
+              {
+                "cells": [
+                  "SVD",
+                  "10",
+                  "300",
+                  "2,00 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cả băng thì SVD đau hơn PSG-1: năm trăm sáu mươi so với năm trăm.",
+          "data": {
+            "title": "CẢ BĂNG",
+            "metric": "Sát thương cả băng",
+            "unit": "điểm",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "items": [
+              {
+                "name": "SVD",
+                "value": 560,
+                "label": "560",
+                "note": "10 × 56"
+              },
+              {
+                "name": "PSG-1",
+                "value": 500,
+                "label": "500",
+                "note": "10 × 50"
+              },
+              {
+                "name": "SKS",
+                "value": 480,
+                "label": "480",
+                "note": "10 × 48"
+              },
+              {
+                "name": "Mini-14",
+                "value": 340,
+                "label": "340",
+                "note": "10 × 34"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Súng bắn tỉa chậm nhất bảng. SV-98 mất chín phẩy năm lăm giây, R93 mười phẩy bảy mốt.",
+          "data": {
+            "title": "BẮN TỈA (TRÊN GIẤY)",
+            "columns": [
+              "KHẨU",
+              "BĂNG",
+              "PHÁT/PHÚT",
+              "HẾT BĂNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "SV-98",
+                  "7",
+                  "44",
+                  "9,55 s"
+                ]
+              },
+              {
+                "cells": [
+                  "R93",
+                  "10",
+                  "56",
+                  "10,71 s"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tức là R93 lâu gấp hơn mười hai lần G18 mới trống đạn.",
+          "data": {
+            "title": "R93 VÀ G18",
+            "metric": "Thời gian xả hết băng",
+            "unit": "giây",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "items": [
+              {
+                "name": "R93",
+                "value": 10.71,
+                "label": "10,71 s",
+                "note": "10 viên"
+              },
+              {
+                "name": "G18",
+                "value": 0.87,
+                "label": "0,87 s",
+                "note": "17 viên"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Súng tỉa vốn không dùng để giữ cò. Mỗi viên đã sáu mươi mốt sát thương với R93.",
+          "data": {
+            "title": "SÚNG TỈA",
+            "kicker": "MỖI VIÊN",
+            "center": "61",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "R93",
+                "range": "61 mỗi viên"
+              },
+              {
+                "name": "SV-98",
+                "range": "60 mỗi viên"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vậy giữ cò bao lâu?",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Xếp lại theo giây, từ trống đạn nhanh nhất tới lâu nhất.",
+          "data": {
+            "title": "TRỐNG ĐẠN SAU…",
+            "kicker": "GIỮ CÒ LIÊN TỤC",
+            "focus": 0,
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+            "items": [
+              {
+                "when": "0,87 s",
+                "text": "G18"
+              },
+              {
+                "when": "0,93 s",
+                "text": "Vector, AS Val"
+              },
+              {
+                "when": "2,05 s",
+                "text": "K416"
+              },
+              {
+                "when": "3,34 s",
+                "text": "P90"
+              },
+              {
+                "when": "6,99 s",
+                "text": "M249"
+              },
+              {
+                "when": "13,64 s",
+                "text": "M250"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Áp sát, cần hạ nhanh: Vector hay G18 xả hết trong chưa tới một giây.",
+          "data": {
+            "title": "ÁP SÁT",
+            "kicker": "CHỌN THEO TÌNH HUỐNG",
+            "center": "1 s",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "VECTOR",
+                "range": "0,93 s, 582 mỗi giây"
+              },
+              {
+                "name": "G18",
+                "range": "0,87 s, 391 cả băng"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cần giữ cò lâu hơn: P90 trong nhóm tiểu liên, hoặc một khẩu súng máy.",
+          "data": {
+            "title": "GIỮ CÒ LÂU",
+            "kicker": "CHỌN THEO TÌNH HUỐNG",
+            "center": "3 s+",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "P90",
+                "range": "3,34 s, 1.600 cả băng"
+              },
+              {
+                "name": "SÚNG MÁY",
+                "range": "6,7 – 13,6 s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Còn nếu muốn một băng thật đau trong súng trường, AKM đứng đầu với một nghìn hai trăm.",
+          "data": {
+            "title": "MỘT BĂNG ĐAU",
+            "kicker": "SÚNG TRƯỜNG",
+            "center": "1.200",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "AKM",
+                "range": "1.200 cả băng"
+              },
+              {
+                "name": "K416",
+                "range": "455 mỗi giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhớ là tất cả đều trên giấy: trúng mọi viên, chưa tính giáp, độ giật hay lúc thay đạn.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "SỐ TRÊN GIẤY",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+            "layers": [
+              {
+                "name": "GIẢ SỬ",
+                "range": "trúng mọi viên"
+              },
+              {
+                "name": "CHƯA TÍNH",
+                "range": "giáp, độ giật, thay đạn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn thích trống đạn nhanh mà đau, hay băng dài để giữ cò? Comment NHANH hoặc DÀI cho kênh biết nhé.",
+          "data": {
+            "kicker": "KHẨU CỦA BẠN",
+            "big": "?",
+            "label": "comment NHANH hoặc DÀI",
+            "rows": [],
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính, sát thương thịt, trúng mọi viên",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/df_wiki_sung/trim/18070000005_g18.png",
+    "kicker": "GIỮ CÒ TỚI HẾT BĂNG",
+    "line1": "G18: 0,87 GIÂY",
+    "line2": "P90 MẤT 3,34",
+    "badge": "",
+    "note": "Ảnh lớn G18 (Official Wiki, nền trong → nền tối, súng phải, chữ trái). Số 0,87 và 3,34 có trong mô tả."
+  },
+  "sample": false,
+  "description": "Giữ cò liên tục, khẩu nào trống đạn nhanh nhất, và một băng gây được bao nhiêu sát thương? Theo chỉ số GameWith (Chiến Dịch, cập nhật 22/12/2026), G18 xả hết 17 viên trong 0,87 giây, còn P90 mất 3,34 giây cho 50 viên (kênh tự tính).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách tính (kênh tự tính, số trên giấy): hết băng = số viên × 60 ÷ phát/phút; sát thương cả băng = số viên × sát thương mỗi viên; sát thương mỗi giây = sát thương mỗi viên × phát/phút ÷ 60. Sát thương thịt, trúng mọi viên, chưa tính giáp, độ giật, thay đạn.\n- Súng lục: G18 17 viên/1.172 → 0,87 s, cả băng 391; M1911 7/373 → 1,13 s; G17 17/462 → 2,21 s, cả băng 459.\n- Tiểu liên: Vector 17/1.091 → 0,93 s (582 mỗi giây, cao nhất bảng); UZI 25/780 → 1,92 s; MP5 30/820 → 2,20 s; Vityaz 30/700 → 2,57 s; Bizon 32/659 → 2,91 s; P90 50/898 → 3,34 s, cả băng 1.600.\n- Súng trường: AS Val 15/972 → 0,93 s; SR-3M 1,20 s; SG552 1,32 s; M7 1,85 s; K416 30/880 → 2,05 s (455 mỗi giây); SCAR-H 2,05 s; G3 và AKS-74U 2,25 s; M16A4 2,36 s; AUG và QBZ95-1 2,65 s; AKM 30/600 → 3,00 s, cả băng 1.200 (400 mỗi giây). Vityaz và PTR-32 cùng 1.080 cả băng.\n- Súng máy: PKM 75/669 → 6,73 s; M249 100/858 → 6,99 s; M250 125/550 → 13,64 s, cả băng 6.875 (504 mỗi giây).\n- Thiện xạ, bắn tỉa (tính ở tốc tối đa): Mini-14 1,02 s; SKS 1,18 s; PSG-1 và SVD 2,00 s; SV-98 9,55 s; R93 10,71 s.\n- Không đưa vào bảng: M14 (chưa xác nhận chế độ bắn), shotgun.\n\nBạn thích trống đạn nhanh hay băng dài? Comment NHANH hoặc DÀI.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): số viên mỗi băng, phát/phút, sát thương. Phép tính do kênh tự làm.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:"
+}
