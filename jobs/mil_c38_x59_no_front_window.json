@@ -1,0 +1,204 @@
+{
+  "id": "mil_c38_x59_no_front_window",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NASA X-PLANE • 2025",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_c38_x59_no_front_window_bg.jpg",
+    "kicker": "OKLAHOMA CITY · 1964",
+    "line1": "8 SONIC BOOMS",
+    "line2": "A DAY!",
+    "cta": "COULD YOU TAKE IT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Before NASA's X-59: 1,253 Booms Over Oklahoma City",
+  "niche": "military",
+  "description": "From February through July 1964, the FAA, with support from NASA Langley and the U.S. Air Force, ran the Oklahoma City Public Reaction Study. In an operation named Bongo II, B-58s, F-101s, F-104s and F-106s delivered sonic booms eight times per day, 7 days a week for 26 weeks, flown during the morning and early afternoon, with no night booms: 1,253 booms in all (NASA; NORC).\nThe result cut both ways: 73 percent of those surveyed felt they could live with the booms, but 27 percent would not accept indefinite booms at the level tested, and 12,389 calls and letters were received during the test (NASA; NORC).\nOn April 27, 1973, an FAA rule took effect prohibiting supersonic flight of civil aircraft except under an authorization to exceed Mach 1 (Federal Register). NASA says research like this helped lead to the ban on civilian faster-than-sound flight over land. As of Dec. 30, 2026, the rule (14 CFR 91.817) remains in place; in July 2026 the FAA proposed replacing it.\nToday NASA's X-59 quiet supersonic research aircraft aims to reduce the loud sonic boom to a quieter \"thump.\" On June 5, 2026, it flew faster than sound for the first time: Mach 1.1 (713 mph) at 43,400 feet.\n\nCould you take 8 booms a day? Comment YES or NO.\n\nSources:\n- L. R. Benson, Quieting the Boom (NASA, 2013), pp. 18, 68: https://www.nasa.gov/sites/default/files/files/QuietingtheBoom-ebook.pdf\n- NORC, Community Reactions to Sonic Booms in the Oklahoma City Area, Report No. 101 (1965): https://www.norc.org/PDFs/publications/NORCRpt_101.pdf\n- NASA, \"NASA's Quesst: Reassessing a 50-Year Supersonic Speed Limit\" (2023): https://www.nasa.gov/centers-and-facilities/armstrong/nasas-quesst-reassessing-a-50-year-supersonic-speed-limit/\n- Federal Register, 38 FR 8051 (March 28, 1973), via govinfo; 14 CFR 91.817 (eCFR); FAA proposed rule, 91 FR 40470 (July 2, 2026)\n- X-59 first supersonic flight: https://images.nasa.gov/details/AFRC-2026-14622-X-59_Flt17_FSS_B-ROLL_6-5-26_YT ; boom to \"thump\": https://images.nasa.gov/details/AFRC_2025_14531_X59_Taxi_Broll\n\nFootage: NASA Armstrong Flight Research Center (public domain); all footage shows the X-59 (2025–2026), not the 1964 tests. The X-59 is a NASA research aircraft built by Lockheed Martin.",
+  "hashtags": [
+    "#x59",
+    "#nasa",
+    "#sonicboom",
+    "#aviationhistory",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_11.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "OKLAHOMA CITY • 1964",
+        "title": "SONIC BOOMS ON PURPOSE",
+        "sub": "Public reaction study, Feb.–July 1964, per NASA • shown: NASA X-59, 2025–26",
+        "color": "#ffe600"
+      },
+      "narration": "1964: Oklahoma City got sonic booms on purpose."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_27.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OPERATION BONGO II",
+        "title": "8 BOOMS A DAY",
+        "sub": "7 days a week for 26 weeks, per NASA • shown: NASA X-59, 2025–26",
+        "color": "#ff3b30"
+      },
+      "narration": "Eight a day, 26 weeks straight."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_20.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHO RAN IT",
+        "title": "FAA + AIR FORCE",
+        "sub": "FAA test with NASA Langley and USAF support, per NASA • shown: NASA X-59, 2025–26",
+        "color": "#00e5ff"
+      },
+      "narration": "The FAA ran it, with Air Force support."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_13.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "B-58 • F-101 • F-104 • F-106",
+        "title": "1,253 BOOMS",
+        "sub": "Total, Feb.–July 1964, per NORC and NASA • shown: NASA X-59, 2025–26",
+        "color": "#ff3b30"
+      },
+      "narration": "Total: 1,253 booms."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_22.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE SURVEY",
+        "title": "73% COULD LIVE WITH IT",
+        "sub": "Of adults surveyed, per NASA • shown: NASA X-59, 2025–26",
+        "color": "#00e676"
+      },
+      "narration": "73% said they could live with it."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_01.mp4",
+      "clip_offset": 0.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE OTHER SIDE",
+        "title": "27% SAID NO",
+        "sub": "Would not accept indefinite booms, per NASA • shown: NASA X-59, 2025–26",
+        "color": "#ff3b30"
+      },
+      "narration": "But 27% said no."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_25.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FEB.–JULY 1964",
+        "title": "12,389 CALLS + LETTERS",
+        "sub": "Received during the test, per NORC • shown: NASA X-59, 2025–26",
+        "color": "#ffe600"
+      },
+      "narration": "12,389 calls and letters poured in."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_21.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "APRIL 27, 1973",
+        "title": "CIVIL SUPERSONIC BAN",
+        "sub": "FAA rule, per the Federal Register • shown: NASA X-59, 2025–26",
+        "color": "#ff3b30"
+      },
+      "narration": "1973: the FAA banned civil supersonic flight over land."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_14.mp4",
+      "clip_offset": 0.2,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHY?",
+        "title": "TESTS HELPED LEAD TO IT",
+        "sub": "Research like this, per NASA (2023) • shown: NASA X-59, 2025–26",
+        "color": "#00e5ff"
+      },
+      "narration": "Tests like it helped lead to that ban."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_28.mp4",
+      "clip_offset": 0.9,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NASA X-59",
+        "title": "BOOM → THUMP",
+        "sub": "A quieter sonic \"thump\", per NASA",
+        "color": "#ffe600"
+      },
+      "narration": "NASA's X-59 aims to make the boom a thump."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_04.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "JUNE 5, 2026",
+        "title": "FIRST SUPERSONIC FLIGHT",
+        "sub": "Mach 1.1 (713 mph) at 43,400 ft, per NASA",
+        "color": "#ff3b30"
+      },
+      "narration": "June 2026: its first supersonic flight."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c1_x59/w38c1_16.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "8 BOOMS A DAY?",
+        "sub": "Comment YES or NO below",
+        "color": "#ffe600"
+      },
+      "narration": "Could you take 8 a day? Comment YES or NO."
+    }
+  ]
+}
