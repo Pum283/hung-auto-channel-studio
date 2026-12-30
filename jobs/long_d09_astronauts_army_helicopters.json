@@ -417,8 +417,8 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/wave38/pool_long_haats/haats_12b.mp4",
-          "clip_offset": 0.03,
+          "source_clip": "assets/wave38/pool_long_haats/haats_12c.mp4",
+          "clip_offset": 0.0,
           "label": "Shown: CH-47 Chinook low over a grassy hill, Colorado, 2025 · NASA",
           "narration": "The Chinook has a special job.",
           "note": "QA 2 gán 30/12.",
@@ -833,9 +833,9 @@
         },
         {
           "type": "clip",
-          "source_clip": "assets/wave38/pool_long_haats/haats_19.mp4",
-          "clip_offset": 1.2,
-          "label": "Shown: a HAATS map products folder and a briefing, HAATS, Colorado, 2025 · NASA",
+          "source_clip": "assets/wave38/pool_long_haats/haats_19b.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: astronauts and soldiers at a HAATS briefing, Colorado, 2025 · NASA",
           "narration": "NASA then certified the course for Artemis.",
           "note": "QA 2 gán 30/12.",
           "source": {
