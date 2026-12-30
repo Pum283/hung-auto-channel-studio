@@ -19,7 +19,7 @@
     "DeltaForce",
     "G18"
   ],
-  "description_intro": "Giữ cò liên tục, khẩu nào trống đạn nhanh nhất, và một băng gây được bao nhiêu sát thương? Theo chỉ số GameWith (Chiến Dịch, cập nhật 22/12/2026), G18 xả hết 17 viên trong 0,87 giây, còn P90 mất 3,34 giây cho 50 viên (kênh tự tính).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách tính (kênh tự tính, số trên giấy): hết băng = số viên × 60 ÷ phát/phút; sát thương cả băng = số viên × sát thương mỗi viên; sát thương mỗi giây = sát thương mỗi viên × phát/phút ÷ 60. Sát thương thịt, trúng mọi viên, chưa tính giáp, độ giật, thay đạn.\n- Súng lục: G18 17 viên/1.172 → 0,87 s, cả băng 391; M1911 7/373 → 1,13 s; G17 17/462 → 2,21 s, cả băng 459.\n- Tiểu liên: Vector 17/1.091 → 0,93 s (582 mỗi giây, cao nhất bảng); UZI 25/780 → 1,92 s; MP5 30/820 → 2,20 s; Vityaz 30/700 → 2,57 s; Bizon 32/659 → 2,91 s; P90 50/898 → 3,34 s, cả băng 1.600.\n- Súng trường: AS Val 15/972 → 0,93 s; SR-3M 1,20 s; SG552 1,32 s; M7 1,85 s; K416 30/880 → 2,05 s (455 mỗi giây); SCAR-H 2,05 s; G3 và AKS-74U 2,25 s; M16A4 2,36 s; AUG và QBZ95-1 2,65 s; AKM 30/600 → 3,00 s, cả băng 1.200 (400 mỗi giây). Vityaz và PTR-32 cùng 1.080 cả băng.\n- Súng máy: PKM 75/669 → 6,73 s; M249 100/858 → 6,99 s; M250 125/550 → 13,64 s, cả băng 6.875 (504 mỗi giây).\n- Thiện xạ, bắn tỉa (tính ở tốc tối đa): Mini-14 1,02 s; SKS 1,18 s; PSG-1 và SVD 2,00 s; SV-98 9,55 s; R93 10,71 s.\n- Không đưa vào bảng: M14 (chưa xác nhận chế độ bắn), shotgun.\n\nBạn thích trống đạn nhanh hay băng dài? Comment NHANH hoặc DÀI.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): số viên mỗi băng, phát/phút, sát thương. Phép tính do kênh tự làm.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "description_intro": "Giữ cò liên tục, khẩu nào trống đạn nhanh nhất, và một băng gây được bao nhiêu sát thương? Theo chỉ số GameWith (Chiến Dịch, cập nhật 22/12/2026), G18 xả hết 17 viên trong 0,87 giây, còn P90 mất 3,34 giây cho 50 viên (kênh tự tính).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách tính (kênh tự tính, số trên giấy): hết băng = số viên × 60 ÷ phát/phút; sát thương cả băng = số viên × sát thương mỗi viên; sát thương mỗi giây = sát thương mỗi viên × phát/phút ÷ 60. Sát thương thịt, trúng mọi viên, chưa tính giáp, độ giật, thay đạn.\n- Súng lục: G18 17 viên/1.172 → 0,87 s, cả băng 391; M1911 7/373 → 1,13 s; G17 17/462 → 2,21 s, cả băng 459.\n- Tiểu liên: Vector 17/1.091 → 0,93 s (582 mỗi giây, cao nhất bảng); UZI 25/780 → 1,92 s; MP5 30/820 → 2,20 s; Vityaz 30/700 → 2,57 s; Bizon 32/659 → 2,91 s; P90 50/898 → 3,34 s, cả băng 1.600.\n- Súng trường: AS Val 15/972 → 0,93 s; SG552 1,32 s; M7 1,85 s; K416 30/880 → 2,05 s (455 mỗi giây); SCAR-H 2,05 s; G3 và AKS-74 2,25 s; M16A4 2,36 s; AUG và QBZ95-1 2,65 s; AKM 30/600 → 3,00 s, cả băng 1.200 (400 mỗi giây). Vityaz và PTR-32 cùng 1.080 cả băng.\n- Súng máy: PKM 75/669 → 6,73 s; M249 100/858 → 6,99 s; M250 125/550 → 13,64 s, cả băng 6.875 (504 mỗi giây).\n- Thiện xạ, bắn tỉa (tính ở tốc tối đa): Mini-14 1,02 s; SKS 1,18 s; PSG-1 và SVD 2,00 s; SV-98 9,55 s; R93 10,71 s.\n- Không đưa vào bảng: M14 (chưa xác nhận chế độ bắn), shotgun.\n\nBạn thích trống đạn nhanh hay băng dài? Comment NHANH hoặc DÀI.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): số viên mỗi băng, phát/phút, sát thương. Phép tính do kênh tự làm.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
   "chapters": [
     {
       "title": "Giữ cò bao lâu thì trống đạn?",
@@ -625,14 +625,6 @@
               },
               {
                 "cells": [
-                  "SR-3M",
-                  "15",
-                  "747",
-                  "1,20 s"
-                ]
-              },
-              {
-                "cells": [
                   "SG552",
                   "20",
                   "906",
@@ -670,21 +662,25 @@
         },
         {
           "type": "layers",
-          "narration": "AS Val và SR-3M cùng băng mười lăm viên, nhưng AS Val bắn nhanh hơn hẳn.",
+          "narration": "AS Val: băng nhỏ, bắn lại nhanh, nên trống băng chưa tới một giây.",
           "data": {
-            "title": "CÙNG BĂNG 15",
-            "kicker": "AS VAL VÀ SR-3M",
+            "title": "BĂNG NHỎ, BẮN NHANH",
+            "kicker": "AS VAL",
             "center": "15",
             "on": "all",
             "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026; kênh tự tính: băng × 60 ÷ phát/phút",
             "layers": [
               {
-                "name": "AS VAL",
-                "range": "972 phát/phút, 0,93 s"
+                "name": "BĂNG",
+                "range": "15 viên"
               },
               {
-                "name": "SR-3M",
-                "range": "747 phát/phút, 1,20 s"
+                "name": "TỐC BẮN",
+                "range": "972 phát/phút"
+              },
+              {
+                "name": "HẾT BĂNG",
+                "range": "0,93 s"
               }
             ]
           }
@@ -711,7 +707,7 @@
               },
               {
                 "cells": [
-                  "AKS-74U",
+                  "AKS-74",
                   "20",
                   "533",
                   "2,25 s"
@@ -1461,5 +1457,5 @@
     "note": "Ảnh lớn G18 (Official Wiki, nền trong → nền tối, súng phải, chữ trái). Số 0,87 và 3,34 có trong mô tả."
   },
   "sample": false,
-  "description": "Giữ cò liên tục, khẩu nào trống đạn nhanh nhất, và một băng gây được bao nhiêu sát thương? Theo chỉ số GameWith (Chiến Dịch, cập nhật 22/12/2026), G18 xả hết 17 viên trong 0,87 giây, còn P90 mất 3,34 giây cho 50 viên (kênh tự tính).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách tính (kênh tự tính, số trên giấy): hết băng = số viên × 60 ÷ phát/phút; sát thương cả băng = số viên × sát thương mỗi viên; sát thương mỗi giây = sát thương mỗi viên × phát/phút ÷ 60. Sát thương thịt, trúng mọi viên, chưa tính giáp, độ giật, thay đạn.\n- Súng lục: G18 17 viên/1.172 → 0,87 s, cả băng 391; M1911 7/373 → 1,13 s; G17 17/462 → 2,21 s, cả băng 459.\n- Tiểu liên: Vector 17/1.091 → 0,93 s (582 mỗi giây, cao nhất bảng); UZI 25/780 → 1,92 s; MP5 30/820 → 2,20 s; Vityaz 30/700 → 2,57 s; Bizon 32/659 → 2,91 s; P90 50/898 → 3,34 s, cả băng 1.600.\n- Súng trường: AS Val 15/972 → 0,93 s; SR-3M 1,20 s; SG552 1,32 s; M7 1,85 s; K416 30/880 → 2,05 s (455 mỗi giây); SCAR-H 2,05 s; G3 và AKS-74U 2,25 s; M16A4 2,36 s; AUG và QBZ95-1 2,65 s; AKM 30/600 → 3,00 s, cả băng 1.200 (400 mỗi giây). Vityaz và PTR-32 cùng 1.080 cả băng.\n- Súng máy: PKM 75/669 → 6,73 s; M249 100/858 → 6,99 s; M250 125/550 → 13,64 s, cả băng 6.875 (504 mỗi giây).\n- Thiện xạ, bắn tỉa (tính ở tốc tối đa): Mini-14 1,02 s; SKS 1,18 s; PSG-1 và SVD 2,00 s; SV-98 9,55 s; R93 10,71 s.\n- Không đưa vào bảng: M14 (chưa xác nhận chế độ bắn), shotgun.\n\nBạn thích trống đạn nhanh hay băng dài? Comment NHANH hoặc DÀI.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): số viên mỗi băng, phát/phút, sát thương. Phép tính do kênh tự làm.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:"
+  "description": "Giữ cò liên tục, khẩu nào trống đạn nhanh nhất, và một băng gây được bao nhiêu sát thương? Theo chỉ số GameWith (Chiến Dịch, cập nhật 22/12/2026), G18 xả hết 17 viên trong 0,87 giây, còn P90 mất 3,34 giây cho 50 viên (kênh tự tính).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nCách tính (kênh tự tính, số trên giấy): hết băng = số viên × 60 ÷ phát/phút; sát thương cả băng = số viên × sát thương mỗi viên; sát thương mỗi giây = sát thương mỗi viên × phát/phút ÷ 60. Sát thương thịt, trúng mọi viên, chưa tính giáp, độ giật, thay đạn.\n- Súng lục: G18 17 viên/1.172 → 0,87 s, cả băng 391; M1911 7/373 → 1,13 s; G17 17/462 → 2,21 s, cả băng 459.\n- Tiểu liên: Vector 17/1.091 → 0,93 s (582 mỗi giây, cao nhất bảng); UZI 25/780 → 1,92 s; MP5 30/820 → 2,20 s; Vityaz 30/700 → 2,57 s; Bizon 32/659 → 2,91 s; P90 50/898 → 3,34 s, cả băng 1.600.\n- Súng trường: AS Val 15/972 → 0,93 s; SG552 1,32 s; M7 1,85 s; K416 30/880 → 2,05 s (455 mỗi giây); SCAR-H 2,05 s; G3 và AKS-74 2,25 s; M16A4 2,36 s; AUG và QBZ95-1 2,65 s; AKM 30/600 → 3,00 s, cả băng 1.200 (400 mỗi giây). Vityaz và PTR-32 cùng 1.080 cả băng.\n- Súng máy: PKM 75/669 → 6,73 s; M249 100/858 → 6,99 s; M250 125/550 → 13,64 s, cả băng 6.875 (504 mỗi giây).\n- Thiện xạ, bắn tỉa (tính ở tốc tối đa): Mini-14 1,02 s; SKS 1,18 s; PSG-1 và SVD 2,00 s; SV-98 9,55 s; R93 10,71 s.\n- Không đưa vào bảng: M14 (chưa xác nhận chế độ bắn), shotgun.\n\nBạn thích trống đạn nhanh hay băng dài? Comment NHANH hoặc DÀI.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): số viên mỗi băng, phát/phút, sát thương. Phép tính do kênh tự làm.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:"
 }
