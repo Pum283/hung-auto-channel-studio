@@ -1,0 +1,1270 @@
+{
+  "id": "long_c14_air_force_carries_nasa",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c14",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Inside an Air Force C-17: NASA's Largest Planetary Mission Spacecraft",
+  "hashtags": [
+    "c17",
+    "usairforce",
+    "nasa",
+    "airlift",
+    "aviation"
+  ],
+  "description_intro": "How do you move a 7,000-pound spacecraft to Florida? For NASA's Europa Clipper, the answer was a semitruck, then a United States Air Force C-17 Globemaster III. This video follows C-17 deliveries of NASA spacecraft from 2011 to 2024, in NASA's own captions and films.\n\nKey facts:\n- Europa Clipper, 2024: NASA calls it its largest planetary mission spacecraft. Technicians offloaded it from a U.S. Air Force C-17 Globemaster III at Kennedy's Launch and Landing Facility in Florida on May 23, 2024. The team also shipped enough ground support equipment to fill 14 semitrailers (NASA; NASA/JPL).\n- Europa Clipper, 2022: its main body arrived aboard a C-17 cargo plane at March Air Reserve Base in Riverside County, California (NASA/JPL, PIA25238).\n- Psyche: offloaded from the C-17 aircraft it arrived aboard at Kennedy Space Center's Launch and Landing Facility in Florida on April 29, 2022 (NASA).\n- 2011: the first three elements for NASA's Mars Science Laboratory arrived aboard an Air Force C-17 cargo plane (May); Curiosity arrived at the Shuttle Landing Facility at Kennedy aboard an Air Force C-17 cargo plane (June) (NASA).\n- TDRS-K arrived at Kennedy aboard an Air Force C-17 transport aircraft at 8:29 a.m. (NASA, Dec. 2012). MAVEN arrived at Kennedy aboard a C-17 aircraft (NASA, Aug. 2013).\n- InSight: an Air Force C-17 arrived at Vandenberg Air Force Base in California carrying InSight, a spacecraft designed to land on Mars (Feb. 2018).\n- The C-5 too: a U.S. Air Force C-5 carried the GPM Core Observatory on a 7,300-mile journey to Kitakyushu Airport, with a refueling stop in Anchorage, Alaska (NASA Goddard).\n\nWhich job would you take: flying the C-17, or unloading its cargo? Comment FLY or UNLOAD.\n[[CHAPTERS]]\n\nSources: the NASA captions and descriptions of the footage listed below, plus NASA/JPL image PIA25238 (Europa Clipper, 2022), NASA photo KSC-20220429-PH-KLS01_0065 (Psyche, 2022) and NASA Goddard video GSFC_20131126_GPM_11427_Unloading, all on the NASA Image and Video Library: https://images.nasa.gov\n\nFootage: NASA (Kennedy Space Center, photographer Cory S Huston) and NASA/JPL via the NASA Image and Video Library, public domain; use does not imply NASA or U.S. Air Force endorsement. Film scenes show the Europa Clipper arrival (May 23, 2024), the Psyche arrival (April 29, 2022) and JPL's packing and 2022 arrival films; the 2011–2018 deliveries are NASA photos (2018: U.S. Air Force photo, 30th Space Wing/Dan Herrera). Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "A spacecraft in the cargo hold",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_01b.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a C-17 takes off, from JPL's film on shipping Europa Clipper, 2024 · NASA/JPL",
+          "narration": "A C-17 takes off, bound for Florida.",
+          "source": {
+            "id": "nasa:JPL-20240611-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20240611-CLIPPRf-0001-Packing%20and%20Shipping%20Europa%20Clipper",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_02.mp4",
+          "clip_offset": 1.0,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "Inside its cargo hold: NASA's largest planetary mission spacecraft, Europa Clipper.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_03.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "The jet isn't NASA's. The words painted on it: U.S. Air Force.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "layers",
+          "narration": "In NASA's words: a 7,000-pound spacecraft, flown to Florida on a United States Air Force C-17 Globemaster III.",
+          "data": {
+            "title": "THE DELIVERY",
+            "kicker": "EUROPA CLIPPER, 2024",
+            "center": "C-17",
+            "on": "all",
+            "source": "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description); NASA video KSC-20240523-MH-CSH01-0001 (caption)",
+            "layers": [
+              {
+                "name": "CARGO",
+                "range": "Europa Clipper"
+              },
+              {
+                "name": "WEIGHT",
+                "range": "7,000 pounds"
+              },
+              {
+                "name": "JET",
+                "range": "USAF C-17 Globemaster III"
+              },
+              {
+                "name": "TO",
+                "range": "Florida"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_05.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the C-17 carrying Psyche, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "It wasn't a one-off. In 2022, a C-17 delivered NASA's Psyche spacecraft to the same facility.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "timeline",
+          "narration": "NASA's photos and captions show C-17s delivering spacecraft in 2011, 2012, 2013, 2018, 2022 and 2024. Here's what that job looks like.",
+          "data": {
+            "title": "C-17 DELIVERIES",
+            "kicker": "PER NASA PHOTOS AND CAPTIONS",
+            "focus": 6,
+            "reveal": "all",
+            "source": "NASA photo captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, KSC-20220429-PH-KLS01_0065, KSC-20240523-PH-ILW01_0024",
+            "items": [
+              {
+                "when": "2011",
+                "text": "Curiosity, to Kennedy Space Center"
+              },
+              {
+                "when": "2012",
+                "text": "TDRS-K, to Kennedy Space Center"
+              },
+              {
+                "when": "2013",
+                "text": "MAVEN, to Kennedy Space Center"
+              },
+              {
+                "when": "2018",
+                "text": "InSight, to Vandenberg Air Force Base"
+              },
+              {
+                "when": "2022",
+                "text": "Psyche, to Kennedy Space Center"
+              },
+              {
+                "when": "2024",
+                "text": "Europa Clipper, to Kennedy Space Center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Packed for the trip",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_07b.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: Europa Clipper packed for shipping, 2024 · NASA/JPL",
+          "narration": "The job starts before the flight. First, the spacecraft gets packed.",
+          "source": {
+            "id": "nasa:JPL-20240611-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20240611-CLIPPRf-0001-Packing%20and%20Shipping%20Europa%20Clipper",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_08c.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Europa Clipper packed for shipping, 2024 · NASA/JPL",
+          "narration": "NASA's JPL filmed it. The goal: the spacecraft would be safe while it traveled.",
+          "source": {
+            "id": "nasa:JPL-20240611-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20240611-CLIPPRf-0001-Packing%20and%20Shipping%20Europa%20Clipper",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "flight",
+          "narration": "The trip had two legs: first on a semitruck, then a flight to Florida on the C-17.",
+          "data": {
+            "title": "TWO LEGS",
+            "kicker": "EUROPA CLIPPER, 2024",
+            "source": "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description)",
+            "ground": 74,
+            "ground_label": "",
+            "nodes": [
+              {
+                "id": "s",
+                "kind": "dot",
+                "label": "Spacecraft",
+                "sub": "7,000 pounds",
+                "x": 12,
+                "y": "ground",
+                "size": 80,
+                "pos": "down",
+                "cue": "two legs"
+              },
+              {
+                "id": "a",
+                "kind": "base",
+                "label": "Airfield",
+                "sub": "",
+                "x": 42,
+                "y": "ground",
+                "size": 84,
+                "pos": "down",
+                "cue": "semitruck"
+              },
+              {
+                "id": "f",
+                "kind": "base",
+                "label": "Florida",
+                "sub": "Kennedy Space Center",
+                "x": 88,
+                "y": "ground",
+                "size": 84,
+                "pos": "down",
+                "cue": "Florida"
+              }
+            ],
+            "paths": [
+              {
+                "from": "s",
+                "to": "a",
+                "shape": "straight",
+                "label": "1. semitruck",
+                "arrow": true,
+                "cue": "semitruck"
+              },
+              {
+                "from": "a",
+                "to": "f",
+                "shape": "arc",
+                "lift": 40,
+                "label": "2. USAF C-17",
+                "arrow": true,
+                "cue": "flight"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "And that was just the spacecraft. The team also shipped enough ground support equipment to fill 14 semitrailers.",
+          "data": {
+            "title": "THE GEAR",
+            "kicker": "GROUND SUPPORT EQUIPMENT",
+            "center": "14",
+            "on": "all",
+            "source": "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description)",
+            "layers": [
+              {
+                "name": "SPACECRAFT",
+                "range": "semitruck, then C-17"
+              },
+              {
+                "name": "GEAR",
+                "range": "enough to fill 14 semitrailers"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_09c.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a C-17 with its tail open, from JPL's film on shipping Europa Clipper, 2024 · NASA/JPL",
+          "narration": "Service members stand by the open jet.",
+          "source": {
+            "id": "nasa:JPL-20240611-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20240611-CLIPPRf-0001-Packing%20and%20Shipping%20Europa%20Clipper",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        }
+      ]
+    },
+    {
+      "title": "California, 2022",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_12b.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: Europa Clipper's main body arrives at JPL by truck, 2022 · NASA/JPL",
+          "narration": "Rewind to 2022.",
+          "source": {
+            "id": "nasa:JPL-20220606-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20220606-CLIPPRf-0001-Europa_Clipper_Main_Body_Arrival_JPL_2160",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_13b.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: Europa Clipper's main body, in its shipping container, is moved into a JPL clean room, 2022 · NASA/JPL",
+          "narration": "Its main body arrives at JPL.",
+          "source": {
+            "id": "nasa:JPL-20220606-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20220606-CLIPPRf-0001-Europa_Clipper_Main_Body_Arrival_JPL_2160",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_14.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: unpacking Europa Clipper's main body at JPL, 2022 · NASA/JPL",
+          "narration": "It had flown in on a C-17, landing at March Air Reserve Base. Now the team unpacks it in a clean room.",
+          "source": {
+            "id": "nasa:JPL-20220606-CLIPPRf-0001",
+            "url": "https://images.nasa.gov/details/JPL-20220606-CLIPPRf-0001-Europa_Clipper_Main_Body_Arrival_JPL_2160",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "geo",
+          "narration": "Two years later, Europa Clipper itself flew on a C-17 again, this time to Kennedy, in Florida.",
+          "data": {
+            "title": "WHERE IT LANDED",
+            "kicker": "EUROPA CLIPPER BY C-17",
+            "source": "NASA/JPL image PIA25238 (caption); NASA video KSC-20240523-MH-CSH01-0001 (caption)",
+            "base": "us",
+            "places": [
+              {
+                "name": "March Air Reserve Base",
+                "sub": "Calif., main body, 2022",
+                "lat": 33.88,
+                "lon": -117.26,
+                "kind": "base",
+                "pos": "up"
+              },
+              {
+                "name": "Kennedy Space Center",
+                "sub": "Florida, May 23, 2024",
+                "lat": 28.61,
+                "lon": -80.69,
+                "kind": "base",
+                "pos": "left",
+                "cue": "Kennedy"
+              }
+            ],
+            "note": "Illustrative, not to scale · flight routes not shown"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Arrival at Kennedy",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_16.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: the USAF C-17 carrying Europa Clipper arrives, Kennedy Space Center, May 2024 · NASA (KSC-20240523-PH-ILW01_0024)",
+          "narration": "May 2024. NASA's photo shows the Air Force C-17 carrying Europa Clipper as it arrives at Kennedy.",
+          "source": {
+            "id": "nasa:KSC-20240523-PH-ILW01_0024",
+            "url": "https://images.nasa.gov/details/KSC-20240523-PH-ILW01_0024",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_17.mp4",
+          "clip_offset": 0.4,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "It stops at a place with a fitting name: the Launch and Landing Facility.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_04.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: the C-17 that carried Europa Clipper, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA",
+          "narration": "Up close, the number on its nose: 5141.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_19.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "The cargo comes out the back, under that tall tail.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_20.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "A tractor waits beside the jet, ready to tow the load.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        }
+      ]
+    },
+    {
+      "title": "Out of the cargo hold",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "NASA's caption: technicians offload Europa Clipper from the Air Force C-17, on Thursday, May 23, 2024.",
+          "data": {
+            "title": "THE OFFLOAD",
+            "kicker": "PER NASA",
+            "columns": [
+              "",
+              "MAY 23, 2024"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Who",
+                  "technicians"
+                ]
+              },
+              {
+                "cells": [
+                  "Cargo",
+                  "Europa Clipper"
+                ]
+              },
+              {
+                "cells": [
+                  "From",
+                  "USAF C-17 Globemaster III"
+                ]
+              },
+              {
+                "cells": [
+                  "Where",
+                  "Launch and Landing Facility, Kennedy"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "NASA video KSC-20240523-MH-CSH01-0001 (caption)",
+            "widths": [
+              0.8,
+              1.6
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_21.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "The container sits on wheels, so it can roll.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_22.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "Chains hold it down to the cargo floor.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_23.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "Next stop: down the C-17's tail ramp.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_24.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "Workers walk beside it, pushing and guiding by hand.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_25.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "Under the wing, the afternoon work goes on.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        }
+      ]
+    },
+    {
+      "title": "Into the night",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_26.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "The work runs past sunset. The C-17 becomes a silhouette.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_27.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "From inside the hold, the open ramp frames the evening sky.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_28.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "After dark, a crane lifts the container.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "timeline",
+          "narration": "NASA's film follows the delivery from daylight, through sunset, into the night.",
+          "data": {
+            "title": "ONE DAY ON FILM",
+            "kicker": "NASA VIDEO, MAY 23, 2024",
+            "focus": 4,
+            "reveal": "all",
+            "source": "NASA video KSC-20240523-MH-CSH01-0001 (scenes as filmed)",
+            "items": [
+              {
+                "when": "Daylight",
+                "text": "C-17 parked; container chained in the hold"
+              },
+              {
+                "when": "Afternoon",
+                "text": "Towed down the tail ramp"
+              },
+              {
+                "when": "Sunset",
+                "text": "Work goes on beside the jet"
+              },
+              {
+                "when": "Night",
+                "text": "Crane lift, tractor, into a building"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_29.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "The C-17 waits in the dark, its delivery done.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "flight",
+          "narration": "The way out: from the hold, down the ramp, behind a tractor, and into a building.",
+          "data": {
+            "title": "THE WAY OUT",
+            "kicker": "AS NASA FILMED IT, MAY 23, 2024",
+            "source": "NASA video KSC-20240523-MH-CSH01-0001 (scenes as filmed)",
+            "ground": 70,
+            "ground_label": "",
+            "nodes": [
+              {
+                "id": "h",
+                "kind": "aircraft",
+                "label": "C-17 hold",
+                "x": 12,
+                "y": "ground",
+                "size": 90,
+                "pos": "down",
+                "cue": "hold"
+              },
+              {
+                "id": "r",
+                "kind": "dot",
+                "label": "Tail ramp",
+                "x": 38,
+                "y": "ground",
+                "size": 70,
+                "pos": "down",
+                "cue": "ramp"
+              },
+              {
+                "id": "t",
+                "kind": "dot",
+                "label": "Tractor",
+                "x": 63,
+                "y": "ground",
+                "size": 70,
+                "pos": "down",
+                "cue": "tractor"
+              },
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Building",
+                "x": 88,
+                "y": "ground",
+                "size": 84,
+                "pos": "down",
+                "cue": "building"
+              }
+            ],
+            "paths": [
+              {
+                "from": "h",
+                "to": "r",
+                "shape": "straight",
+                "label": "roll out",
+                "arrow": true,
+                "cue": "ramp"
+              },
+              {
+                "from": "r",
+                "to": "t",
+                "shape": "straight",
+                "label": "tow",
+                "arrow": true,
+                "cue": "tractor"
+              },
+              {
+                "from": "t",
+                "to": "b",
+                "shape": "straight",
+                "label": "after dark",
+                "arrow": true,
+                "cue": "building"
+              }
+            ],
+            "note": "Illustrative, not to scale"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_30.mp4",
+          "clip_offset": 1.0,
+          "label": "Shown: Europa Clipper arrival, Launch and Landing Facility, Kennedy Space Center, May 23, 2024 · NASA/Cory S Huston",
+          "narration": "And the container rolls into a building at Kennedy.",
+          "source": {
+            "id": "nasa:KSC-20240523-MH-CSH01-0001",
+            "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        }
+      ]
+    },
+    {
+      "title": "Psyche, 2022",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_06.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "Now rewind to April 29, 2022. Another C-17 comes in at Kennedy.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_33.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "A crowd stands by to watch it.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_34.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: a person walks by as the C-17 taxis, Psyche arrival, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "Someone walks by as the jet taxis.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "layers",
+          "narration": "NASA's caption: Psyche was offloaded from the C-17 aircraft it arrived aboard, at Kennedy's Launch and Landing Facility.",
+          "data": {
+            "title": "PSYCHE",
+            "kicker": "APRIL 29, 2022",
+            "center": "C-17",
+            "on": "all",
+            "source": "NASA photo KSC-20220429-PH-KLS01_0065 (caption)",
+            "layers": [
+              {
+                "name": "CARGO",
+                "range": "NASA's Psyche spacecraft"
+              },
+              {
+                "name": "JET",
+                "range": "the C-17 it arrived aboard"
+              },
+              {
+                "name": "WHERE",
+                "range": "Launch and Landing Facility"
+              },
+              {
+                "name": "AT",
+                "range": "Kennedy Space Center, Fla."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Opening the hold",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_36.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "A team walks out and climbs the stairs into the jet.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_37.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "Inside the hold stands a person in a green flight suit.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_38.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "Then a forklift and a crane go to work.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_40.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "And here's the container, marked REAR.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        }
+      ]
+    },
+    {
+      "title": "Back to 2011",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Go back to 2011. In May, the first three elements for NASA's Mars Science Laboratory arrived aboard an Air Force C-17.",
+          "data": {
+            "title": "MARS SCIENCE LABORATORY",
+            "kicker": "2011 · AIR FORCE C-17",
+            "focus": 1,
+            "reveal": "all",
+            "source": "NASA photos KSC-2011-3493 and KSC-2011-4800 (captions)",
+            "items": [
+              {
+                "when": "May 2011",
+                "text": "First three MSL elements arrive by Air Force C-17"
+              },
+              {
+                "when": "June 2011",
+                "text": "Curiosity arrives at Kennedy's Shuttle Landing Facility"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_42.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Mars Science Laboratory elements arrive by Air Force C-17, May 2011 · NASA (KSC-2011-3493)",
+          "narration": "NASA's caption calls the jet an Air Force C-17 cargo plane.",
+          "source": {
+            "id": "nasa:KSC-2011-3493",
+            "url": "https://images.nasa.gov/details/KSC-2011-3493",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_43.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: Curiosity arrives by Air Force C-17, Shuttle Landing Facility, Kennedy Space Center, June 2011 · NASA (KSC-2011-4800)",
+          "narration": "In June, Curiosity arrived aboard an Air Force C-17. NASA's photo shows the same number on its nose: 5141.",
+          "source": {
+            "id": "nasa:KSC-2011-4800",
+            "url": "https://images.nasa.gov/details/KSC-2011-4800",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "layers",
+          "narration": "In December 2012, TDRS-K arrived at Kennedy aboard an Air Force C-17 transport aircraft, at 8:29 a.m.",
+          "data": {
+            "title": "TDRS-K",
+            "kicker": "DECEMBER 2012",
+            "center": "8:29",
+            "on": "all",
+            "source": "NASA photo KSC-2012-6461 (caption)",
+            "layers": [
+              {
+                "name": "JET",
+                "range": "Air Force C-17 transport"
+              },
+              {
+                "name": "WHERE",
+                "range": "Kennedy Space Center, Fla."
+              },
+              {
+                "name": "TIME",
+                "range": "8:29 a.m."
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_44.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: TDRS-K arrives by Air Force C-17, Kennedy Space Center, Dec. 2012 · NASA (KSC-2012-6461)",
+          "narration": "NASA's caption logs that arrival to the minute.",
+          "source": {
+            "id": "nasa:KSC-2012-6461",
+            "url": "https://images.nasa.gov/details/KSC-2012-6461",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        }
+      ]
+    },
+    {
+      "title": "Both coasts",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_45.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: MAVEN arrives by C-17, Kennedy Space Center, Aug. 2013 · NASA (KSC-2013-3169)",
+          "narration": "In August 2013, the MAVEN spacecraft arrived at Kennedy aboard a C-17 aircraft.",
+          "source": {
+            "id": "nasa:KSC-2013-3169",
+            "url": "https://images.nasa.gov/details/KSC-2013-3169",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_46.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: InSight arrives by Air Force C-17, Vandenberg Air Force Base, Calif., Feb. 2018 · U.S. Air Force photo via NASA (VAFB-20180228-PH_DNH01_0009)",
+          "narration": "In 2018, an Air Force C-17 carried InSight, a spacecraft designed to land on Mars.",
+          "source": {
+            "id": "nasa:VAFB-20180228-PH_DNH01_0009",
+            "url": "https://images.nasa.gov/details/VAFB-20180228-PH_DNH01_0009",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "geo",
+          "narration": "That jet landed at Vandenberg Air Force Base, California. So in this video, C-17s land on both coasts.",
+          "data": {
+            "title": "WHERE THE C-17s LANDED",
+            "kicker": "IN THIS VIDEO, 2011–2024",
+            "source": "NASA captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, PIA25238, KSC-20220429-PH-KLS01_0065, KSC-20240523-MH-CSH01-0001",
+            "base": "us",
+            "places": [
+              {
+                "name": "Vandenberg AFB",
+                "sub": "California, InSight, 2018",
+                "lat": 34.73,
+                "lon": -120.57,
+                "kind": "base",
+                "pos": "up",
+                "cue": "Vandenberg"
+              },
+              {
+                "name": "March Air Reserve Base",
+                "sub": "Calif., main body, 2022",
+                "lat": 33.88,
+                "lon": -117.26,
+                "kind": "base",
+                "pos": "rd"
+              },
+              {
+                "name": "Kennedy Space Center",
+                "sub": "Florida, five spacecraft",
+                "lat": 28.61,
+                "lon": -80.69,
+                "kind": "base",
+                "pos": "left",
+                "cue": "both coasts"
+              }
+            ],
+            "note": "Illustrative, not to scale · flight routes not shown"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "NASA's captions name the jet in different ways. The full name: United States Air Force C-17 Globemaster III.",
+          "data": {
+            "title": "WHAT NASA CALLS THE JET",
+            "kicker": "PHOTO AND VIDEO CAPTIONS",
+            "columns": [
+              "NASA caption",
+              "The jet"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Curiosity, 2011",
+                  "Air Force C-17 cargo plane"
+                ]
+              },
+              {
+                "cells": [
+                  "TDRS-K, 2012",
+                  "Air Force C-17 transport aircraft"
+                ]
+              },
+              {
+                "cells": [
+                  "MAVEN, 2013",
+                  "a C-17 aircraft"
+                ]
+              },
+              {
+                "cells": [
+                  "InSight, 2018",
+                  "Air Force C-17 aircraft"
+                ]
+              },
+              {
+                "cells": [
+                  "Europa Clipper, 2024",
+                  "United States Air Force C-17 Globemaster III"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "NASA captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, KSC-20240523-MH-CSH01-0001",
+            "widths": [
+              0.9,
+              1.6
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fly it or unload it?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "The Air Force's C-5 does this work too: one carried the GPM Core Observatory on a 7,300-mile journey, with a refueling stop in Anchorage, Alaska.",
+          "data": {
+            "title": "THE C-5 TOO",
+            "kicker": "GPM CORE OBSERVATORY",
+            "center": "7,300 MI",
+            "on": "all",
+            "source": "NASA Goddard video GSFC_20131126_GPM_11427_Unloading (description)",
+            "layers": [
+              {
+                "name": "JET",
+                "range": "U.S. Air Force C-5"
+              },
+              {
+                "name": "CARGO",
+                "range": "GPM Core Observatory"
+              },
+              {
+                "name": "TRIP",
+                "range": "7,300-mile journey"
+              },
+              {
+                "name": "STOP",
+                "range": "refueling in Anchorage, Alaska"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17/c17_47.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: Psyche arrival, Launch and Landing Facility, Kennedy Space Center, April 29, 2022 · NASA/Cory S Huston",
+          "narration": "Behind each C-17 delivery in this video was a crew that flew it.",
+          "source": {
+            "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+            "credit": "NASA",
+            "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+          },
+          "note": "QA 2 gán 30/12."
+        },
+        {
+          "type": "layers",
+          "narration": "Pack it, truck it, fly it, then roll it down the ramp. For Europa Clipper, that was the airlift job.",
+          "data": {
+            "title": "THE AIRLIFT JOB",
+            "kicker": "EUROPA CLIPPER, 2024",
+            "center": "C-17",
+            "on": "all",
+            "source": "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description); NASA video KSC-20240523-MH-CSH01-0001 (caption and scenes)",
+            "layers": [
+              {
+                "name": "PACK",
+                "range": "packed to travel safely"
+              },
+              {
+                "name": "TRUCK",
+                "range": "first leg on a semitruck"
+              },
+              {
+                "name": "FLY",
+                "range": "USAF C-17 to Florida"
+              },
+              {
+                "name": "UNLOAD",
+                "range": "down the ramp, into the night"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Which job would you take: flying the C-17, or unloading its cargo? Comment FLY or UNLOAD.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment FLY or UNLOAD",
+            "rows": [],
+            "source": "NASA; NASA/JPL"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:JPL-20240611-CLIPPRf-0001",
+      "url": "https://images.nasa.gov/details/JPL-20240611-CLIPPRf-0001-Packing%20and%20Shipping%20Europa%20Clipper",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20240523-MH-CSH01-0001",
+      "url": "https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+      "url": "https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:JPL-20220606-CLIPPRf-0001",
+      "url": "https://images.nasa.gov/details/JPL-20220606-CLIPPRf-0001-Europa_Clipper_Main_Body_Arrival_JPL_2160",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-20240523-PH-ILW01_0024",
+      "url": "https://images.nasa.gov/details/KSC-20240523-PH-ILW01_0024",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-2011-3493",
+      "url": "https://images.nasa.gov/details/KSC-2011-3493",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-2011-4800",
+      "url": "https://images.nasa.gov/details/KSC-2011-4800",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-2012-6461",
+      "url": "https://images.nasa.gov/details/KSC-2012-6461",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:KSC-2013-3169",
+      "url": "https://images.nasa.gov/details/KSC-2013-3169",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    },
+    {
+      "id": "nasa:VAFB-20180228-PH_DNH01_0009",
+      "url": "https://images.nasa.gov/details/VAFB-20180228-PH_DNH01_0009",
+      "credit": "NASA",
+      "license": "Tư liệu chính phủ Mỹ (NASA / U.S. Air Force) — public domain; ghi credit; không hàm ý NASA hay Bộ Quốc phòng bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description); NASA video KSC-20240523-MH-CSH01-0001 (caption)",
+    "NASA photo captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, KSC-20220429-PH-KLS01_0065, KSC-20240523-PH-ILW01_0024",
+    "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description)",
+    "NASA/JPL image PIA25238 (caption); NASA video KSC-20240523-MH-CSH01-0001 (caption)",
+    "NASA video KSC-20240523-MH-CSH01-0001 (caption)",
+    "NASA video KSC-20240523-MH-CSH01-0001 (scenes as filmed)",
+    "NASA photo KSC-20220429-PH-KLS01_0065 (caption)",
+    "NASA photos KSC-2011-3493 and KSC-2011-4800 (captions)",
+    "NASA photo KSC-2012-6461 (caption)",
+    "NASA captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, PIA25238, KSC-20220429-PH-KLS01_0065, KSC-20240523-MH-CSH01-0001",
+    "NASA captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, KSC-20240523-MH-CSH01-0001",
+    "NASA Goddard video GSFC_20131126_GPM_11427_Unloading (description)",
+    "NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description); NASA video KSC-20240523-MH-CSH01-0001 (caption and scenes)",
+    "NASA; NASA/JPL"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "",
+    "kicker": "",
+    "line1": "NASA CARGO",
+    "line2": "AIR FORCE C-17",
+    "badge": "",
+    "note": "Thiết kế chọn khung khi QA 2 map xong: gợi ý phim A ~102–160 s (hộp tàu trong khoang C-17) hoặc ~230–300 s (C-17 ngược nắng hoàng hôn); KHÔNG khung mũi ~41 s có chữ đơn vị, không khung có chữ chèn của phim JPL. Tối đa 2 dòng ngắn; chữ đều có trong lời."
+  },
+  "sample": false,
+  "description": "How do you move a 7,000-pound spacecraft to Florida? For NASA's Europa Clipper, the answer was a semitruck, then a United States Air Force C-17 Globemaster III. This video follows C-17 deliveries of NASA spacecraft from 2011 to 2024, in NASA's own captions and films.\n\nKey facts:\n- Europa Clipper, 2024: NASA calls it its largest planetary mission spacecraft. Technicians offloaded it from a U.S. Air Force C-17 Globemaster III at Kennedy's Launch and Landing Facility in Florida on May 23, 2024. The team also shipped enough ground support equipment to fill 14 semitrailers (NASA; NASA/JPL).\n- Europa Clipper, 2022: its main body arrived aboard a C-17 cargo plane at March Air Reserve Base in Riverside County, California (NASA/JPL, PIA25238).\n- Psyche: offloaded from the C-17 aircraft it arrived aboard at Kennedy Space Center's Launch and Landing Facility in Florida on April 29, 2022 (NASA).\n- 2011: the first three elements for NASA's Mars Science Laboratory arrived aboard an Air Force C-17 cargo plane (May); Curiosity arrived at the Shuttle Landing Facility at Kennedy aboard an Air Force C-17 cargo plane (June) (NASA).\n- TDRS-K arrived at Kennedy aboard an Air Force C-17 transport aircraft at 8:29 a.m. (NASA, Dec. 2012). MAVEN arrived at Kennedy aboard a C-17 aircraft (NASA, Aug. 2013).\n- InSight: an Air Force C-17 arrived at Vandenberg Air Force Base in California carrying InSight, a spacecraft designed to land on Mars (Feb. 2018).\n- The C-5 too: a U.S. Air Force C-5 carried the GPM Core Observatory on a 7,300-mile journey to Kitakyushu Airport, with a refueling stop in Anchorage, Alaska (NASA Goddard).\n\nWhich job would you take: flying the C-17, or unloading its cargo? Comment FLY or UNLOAD.\n[[CHAPTERS]]\n\nSources: the NASA captions and descriptions of the footage listed below, plus NASA/JPL image PIA25238 (Europa Clipper, 2022), NASA photo KSC-20220429-PH-KLS01_0065 (Psyche, 2022) and NASA Goddard video GSFC_20131126_GPM_11427_Unloading, all on the NASA Image and Video Library: https://images.nasa.gov\n\nFootage: NASA (Kennedy Space Center, photographer Cory S Huston) and NASA/JPL via the NASA Image and Video Library, public domain; use does not imply NASA or U.S. Air Force endorsement. Film scenes show the Europa Clipper arrival (May 23, 2024), the Psyche arrival (April 29, 2022) and JPL's packing and 2022 arrival films; the 2011–2018 deliveries are NASA photos (2018: U.S. Air Force photo, 30th Space Wing/Dan Herrera). Diagrams are not to scale.\n\nSources & credits:\n- NASA | nasa:JPL-20240611-CLIPPRf-0001 | https://images.nasa.gov/details/JPL-20240611-CLIPPRf-0001-Packing%20and%20Shipping%20Europa%20Clipper\n- NASA | nasa:KSC-20240523-MH-CSH01-0001 | https://images.nasa.gov/details/KSC-20240523-MH-CSH01-0001-Europa_Clipper_Arrival_LLF-M6669\n- NASA | nasa:KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118 | https://images.nasa.gov/details/KSC-20220429-MH-CSH01_0001-Psyche_Arrival-3302118\n- NASA | nasa:JPL-20220606-CLIPPRf-0001 | https://images.nasa.gov/details/JPL-20220606-CLIPPRf-0001-Europa_Clipper_Main_Body_Arrival_JPL_2160\n- NASA | nasa:KSC-20240523-PH-ILW01_0024 | https://images.nasa.gov/details/KSC-20240523-PH-ILW01_0024\n- NASA | nasa:KSC-2011-3493 | https://images.nasa.gov/details/KSC-2011-3493\n- NASA | nasa:KSC-2011-4800 | https://images.nasa.gov/details/KSC-2011-4800\n- NASA | nasa:KSC-2012-6461 | https://images.nasa.gov/details/KSC-2012-6461\n- NASA | nasa:KSC-2013-3169 | https://images.nasa.gov/details/KSC-2013-3169\n- NASA | nasa:VAFB-20180228-PH_DNH01_0009 | https://images.nasa.gov/details/VAFB-20180228-PH_DNH01_0009\n- Data: NASA/JPL video JPL-20240611-CLIPPRf-0001, Packing and Shipping Europa Clipper (description); NASA photo captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, KSC-20220429-PH-KLS01_0065, KSC-20240523-PH-ILW01_0024; NASA/JPL image PIA25238 (caption); NASA video KSC-20240523-MH-CSH01-0001 (scenes as filmed); NASA photo KSC-20220429-PH-KLS01_0065 (caption); NASA photos KSC-2011-3493 and KSC-2011-4800 (captions); NASA photo KSC-2012-6461 (caption); NASA captions KSC-2011-4800, KSC-2012-6461, KSC-2013-3169, VAFB-20180228-PH_DNH01_0009, PIA25238, KSC-20220429-PH-KLS01_0065, KSC-20240523-MH-CSH01-0001; NASA Goddard video GSFC_20131126_GPM_11427_Unloading (description); NASA video KSC-20240523-MH-CSH01-0001 (caption and scenes)"
+}
