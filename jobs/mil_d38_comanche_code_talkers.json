@@ -1,0 +1,216 @@
+{
+  "id": "mil_d38_comanche_code_talkers",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • D-DAY 1944",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF6D00",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_d38_comanche_code_talkers_bg.jpg",
+    "kicker": "U.S. ARMY • D-DAY",
+    "line1": "THE SECRET CODE",
+    "line2": "WAS COMANCHE",
+    "cta": "COULD YOU CRACK IT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "The Army's D-Day Code Was Comanche",
+  "niche": "military",
+  "description": "June 6, 1944: on Utah Beach, a Comanche code talker, Larry Saupitty, sent Brigadier General Roosevelt's message to reinforce an initial landing that had ended up 2,000 meters from its designated beaches: \"We made a good landing. We landed at the wrong place.\" The follow-on reinforcements came to the right place, the Army's Chief of Military History, Brig. Gen. (Ret.) John S. Brown, told a Senate committee in 2004.\nBrown testified that the Army recruited Comanche code talkers for its 4th Infantry Division in January 1941; researcher William C. Meadows told the same hearing that recruiting began in December 1940, and described the system as a code within a native language. After the landing, code talkers in two-man teams relayed messages across France. On Nov. 30, 1999, Charles Chibitty was honored at the Pentagon's Hall of Heroes as the last surviving WWII Army Comanche code talker. The Code Talkers Recognition Act of 2008 notes a secret code based on the Comanche language.\n\nCould you crack it? Comment YES or NO.\n\nSources:\n- U.S. Senate Committee on Indian Affairs, \"Code Talkers\" hearing, Sept. 22, 2004: https://www.govinfo.gov/content/pkg/CHRG-108shrg96125/html/CHRG-108shrg96125.htm\n- Public Law 110-420, Code Talkers Recognition Act of 2008: https://www.govinfo.gov/content/pkg/PLAW-110publ420/html/PLAW-110publ420.htm\n\nPhotos: U.S. Army Signal Corps, 1944–1964, National Archives (public domain). Radio operators shown are not the code talkers. Use does not imply U.S. Army endorsement.",
+  "hashtags": [
+    "#usarmy",
+    "#codetalkers",
+    "#dday",
+    "#comanche",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_01.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "JUNE 6, 1944 • UTAH BEACH",
+        "title": "A LANGUAGE AS CODE",
+        "sub": "Army Comanche code talkers, per 2004 Senate testimony",
+        "color": "#FF6D00"
+      },
+      "narration": "D-Day: the Army's secret code was a language.",
+      "goi_y_hinh": "comanche_s01 (Săn nguồn 2 đang làm: Utah Beach có lính cứu thương, NAID 12003951, 06/06/1944) — MỞ ĐẦU chuyển động"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_02.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LANGUAGE",
+        "title": "COMANCHE",
+        "sub": "Shown: Signal Corps radio, June 1944, not a code talker",
+        "color": "#FFE600"
+      },
+      "narration": "That language was Comanche.",
+      "goi_y_hinh": "comanche_s02 (NAID 176888666)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_03.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "RECRUITED",
+        "title": "BEFORE PEARL HARBOR",
+        "sub": "Jan. 1941, per Senate testimony. Shown: Army radio, 1944",
+        "color": "#00E5FF"
+      },
+      "narration": "The Army recruited them before Pearl Harbor,",
+      "goi_y_hinh": "comanche_s03 (NAID 176888740, Omaha Beach Command, không phải Sư 4)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_04.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE UNIT",
+        "title": "4TH INFANTRY DIVISION",
+        "sub": "Per Army historian, 2004. Shown: Normandy, June 1944",
+        "color": "#FF6D00"
+      },
+      "narration": "for its 4th Infantry Division.",
+      "goi_y_hinh": "comanche_s04 (NAID 176887826)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_05.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "A DOUBLE CODE",
+        "title": "CODE INSIDE A LANGUAGE",
+        "sub": "Per W.C. Meadows, 2004. Shown: Army switchboard, 1944",
+        "color": "#FFE600"
+      },
+      "narration": "They hid a code inside their language.",
+      "goi_y_hinh": "comanche_s05 (NAID 176888096, tổng đài)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_06.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "UTAH BEACH",
+        "title": "2,000 METERS OFF",
+        "sub": "From its designated beaches, per 2004 Senate testimony",
+        "color": "#00E5FF"
+      },
+      "narration": "The landing ended up 2,000 meters off.",
+      "goi_y_hinh": "comanche_s06 (NAID 176887852, Utah Beach)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_08.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE MESSAGE",
+        "title": "LARRY SAUPITTY",
+        "sub": "Sent for Brig. Gen. Roosevelt, shown July 1944",
+        "color": "#FF6D00"
+      },
+      "narration": "Larry Saupitty sent the general's message:",
+      "goi_y_hinh": "comanche_s08 (NAID 219775930, Roosevelt 12/07/1944: thẻ 'Shown' do QA 2 thêm)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_07.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SAUPITTY'S MESSAGE",
+        "title": "\"THE WRONG PLACE\"",
+        "sub": "Quoted in 2004 Senate testimony",
+        "color": "#FFE600"
+      },
+      "narration": "\"We made a good landing. We landed at the wrong place.\"",
+      "goi_y_hinh": "comanche_s07 (NAID 176887810, xe tăng lên bãi Utah)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE RESULT",
+        "title": "RIGHT PLACE",
+        "sub": "Follow-on reinforcements, per 2004 Senate testimony",
+        "color": "#00E5FF"
+      },
+      "narration": "Reinforcements came to the right place.",
+      "goi_y_hinh": "comanche_s09 (NAID 176887808, 8th Inf. Rgt, 4th Inf. Div., Utah Beach)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_10.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ACROSS FRANCE",
+        "title": "TWO-MAN TEAMS",
+        "sub": "With the leading regiments, per 2004 Senate testimony",
+        "color": "#FF6D00"
+      },
+      "narration": "Two-man teams relayed messages across France.",
+      "goi_y_hinh": "comanche_s10 (NAID 176887984, 8th Inf. Rgt ở làng miền bắc Pháp)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_11.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NOV. 30, 1999",
+        "title": "HALL OF HEROES",
+        "sub": "Charles Chibitty, last surviving WWII Army Comanche code talker",
+        "color": "#FFE600"
+      },
+      "narration": "1999: the Pentagon honored the last survivor.",
+      "goi_y_hinh": "comanche_s11b (Săn nguồn 2 đang làm: cột mốc 'Voie de la Liberté', NAID 176888802; s11 cũ trùng ảnh s03)"
+    },
+    {
+      "source_clip": "assets/wave37/pool_nara_comanche/comanche_12.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "COULD YOU CRACK IT?",
+        "sub": "Comment YES or NO below",
+        "color": "#00E5FF"
+      },
+      "narration": "Could you crack it? Comment YES or NO.",
+      "goi_y_hinh": "comanche_s12 (NAID 176888660, lính lội vào bờ Utah)"
+    }
+  ]
+}
