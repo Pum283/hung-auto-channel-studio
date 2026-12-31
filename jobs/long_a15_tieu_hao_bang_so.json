@@ -1,0 +1,1429 @@
+{
+  "id": "long_a15_tieu_hao_bang_so",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a15",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "Kim Tiêm Mạnh Mỗi Giây Hồi 12, Bộ Cứu Thương 20: 19 Món Y Tế Bằng Số",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "DeltaForceVN"
+  ],
+  "description_intro": "Kim tiêm mạnh hồi máu xong trong 3 giây, nhưng mỗi giây chỉ hồi 12 máu; bộ cứu thương mất 6 giây mà mỗi giây hồi 20 (kênh tự tính từ số GameWith). 19 món hồi máu, phẫu thuật, cầm máu, giảm đau và kim tiêm, theo trang vật phẩm hồi phục của GameWith (cập nhật 16/06/2026).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (GameWith; chỗ ghi «kênh» là kênh tự tính). Kênh đếm 19 món trên trang và tự xếp thành 5 nhóm (GameWith xếp hai hộp y tế vào bảng cầm máu); «ô» là kích thước món trên trang:\n- Hồi máu (4): bộ cứu thương bền 220, chiếm 1×2 ô, 6 giây hồi tối đa 120 HP (kênh tính: 20 HP/giây); kim tiêm mạnh bền 60, 1×1 ô, 3 giây hồi tối đa 36 HP (kênh tính: 12 HP/giây); Hộp Y Tế Dã Chiến bền 800, 2×2 ô, một lần dùng mất 3,5 giây; Thùng Y Tế Dã Ngoại bền 350, 1×3 ô, một lần dùng mất 4 giây, hồi tối đa 80 HP (GameWith, trang đồ nên mang, 24/12/2026).\n- Phẫu thuật (3; mỗi lần chữa 1 bộ phận): bộ DEK 7 lần, 5 giây mỗi lần, 1×3 ô; bộ tháo nhanh 4 lần, 7 giây, 1×2 ô; bộ đơn giản 2 lần, 10 giây, 1×1 ô.\n- Cầm máu (2): garô CAT 4 lần, 2,5 giây; băng thun 2 lần, 3 giây. Hai hộp y tế cầm máu tốn 25 độ bền mỗi lần; nếu chỉ dùng để cầm máu, hộp dã chiến được 32 lần, thùng dã ngoại 14 lần (kênh tự tính).\n- Giảm đau (3): thuốc giảm đau DVE 5 lần, 360 giây; kháng sinh đóng lọ 3 lần, 240 giây; thuốc giảm đau giải phóng chậm 1 lần, 200 giây.\n- Kim tiêm (7): tăng nghe 300 / 180 giây; tăng thể lực 300 / 180 giây, noradrenaline 120 giây; tăng sức mang (M2, M1) 300 / 180 giây. Trang không ghi bản nào mạnh hơn, cũng không ghi mức tăng phần trăm.\n- Trang GameWith cập nhật 16/06/2026. Kênh đã soát 22 bài cập nhật của Garena VN từ 30/06 đến 24/12/2026: không bài nào đổi số của 19 món này. 11 trong 19 món được GameWith ghi lại đúng số ở trang đồ nên mang (cập nhật 24/12/2026). Không gồm món chỉ có từ Boss hoặc chế độ đặc biệt, không gồm bộ sửa mũ và giáp. Bản vá sau có thể đổi số.\n- Tên «Hộp Y Tế Dã Chiến», «Thùng Y Tế Dã Ngoại» theo Garena VN (21/04/2026); tên các món khác là kênh dịch nghĩa từ GameWith, tên trong game có thể khác.\n\nBạn mang món nào nhiều hơn khi vào trận? Comment 1 (bộ cứu thương) hoặc 2 (kim tiêm mạnh).\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang vật phẩm hồi phục https://gamewith.jp/deltaforce/article/show/471112 (cập nhật 16/06/2026); trang đồ nên mang https://gamewith.jp/deltaforce/article/show/471107 (cập nhật 24/12/2026). Garena VN: cập nhật 21/04/2026 (tên hai hộp, túi phẫu thuật) và 22 bài cập nhật 30/06–24/12/2026 (đã soát, không đổi số).\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Kim tiêm mạnh, hồi chậm hơn?",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Kim tiêm mạnh hồi máu xong trong ba giây. Nhưng tính ra, mỗi giây nó chỉ hồi mười hai máu. Bộ cứu thương mỗi giây hồi hai mươi.",
+          "data": {
+            "title": "MỖI GIÂY HỒI BAO NHIÊU MÁU?",
+            "metric": "HP mỗi giây (kênh tự tính)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Bộ cứu thương",
+                "value": 20,
+                "label": "20",
+                "note": "120 HP / 6 giây"
+              },
+              {
+                "name": "Kim tiêm mạnh",
+                "value": 12,
+                "label": "12",
+                "note": "36 HP / 3 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Bộ cứu thương mất sáu giây, nhưng hồi tới một trăm hai mươi máu. Kim tiêm mạnh xong nhanh gấp đôi, mà chỉ được ba mươi sáu.",
+          "data": {
+            "title": "NHANH HƠN, NHƯNG ÍT HƠN",
+            "kicker": "THEO GAMEWITH",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "KIM TIÊM MẠNH",
+                "sub": "36 HP • 3 giây",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "BỘ CỨU THƯƠNG",
+                "sub": "120 HP • 6 giây",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "gấp đôi thời gian",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Số trong video lấy từ trang vật phẩm hồi phục của GameWith, cập nhật mười sáu tháng sáu năm hai không hai sáu.",
+          "data": {
+            "title": "NGUỒN SỐ",
+            "kicker": "GAMEWITH",
+            "center": "16/06",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)",
+            "layers": [
+              {
+                "name": "GAMEWITH",
+                "range": "cập nhật 16/06/2026"
+              },
+              {
+                "name": "19 MÓN",
+                "range": "5 nhóm"
+              },
+              {
+                "name": "KÊNH",
+                "range": "tự tính HP/giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trang đã cũ hơn sáu tháng, nên kênh soát hai mươi hai bài cập nhật của Garena tới hai mươi tư tháng mười hai. Không bài nào đổi số của các món này.",
+          "data": {
+            "title": "ĐÃ SOÁT BẢN VÁ",
+            "kicker": "GARENA VN",
+            "center": "22 bài",
+            "on": "all",
+            "source": "Garena VN, 22 bài cập nhật 30/06–24/12/2026 (kênh soát)",
+            "layers": [
+              {
+                "name": "TỪ",
+                "range": "30/06/2026"
+              },
+              {
+                "name": "ĐẾN",
+                "range": "24/12/2026"
+              },
+              {
+                "name": "ĐỔI SỐ",
+                "range": "không bài nào"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Kênh đếm được mười chín món trên trang, xếp thành năm nhóm. Kim tiêm nhiều nhất, bảy món.",
+          "data": {
+            "title": "19 MÓN, 5 NHÓM",
+            "metric": "Số món (kênh đếm và xếp nhóm)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh đếm, kênh xếp nhóm",
+            "items": [
+              {
+                "name": "Hồi máu",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Phẫu thuật",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "Cầm máu",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              },
+              {
+                "name": "Giảm đau",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "Kim tiêm",
+                "value": 7,
+                "label": "7",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "GameWith viết: món càng hiếm thì hồi càng nhiều, dùng được càng nhiều lần, và dùng càng nhanh.",
+          "data": {
+            "kicker": "GAMEWITH VIẾT",
+            "text": "Độ hiếm càng cao thì lượng hồi, số lần dùng và tốc độ dùng càng tăng.",
+            "who": "GameWith",
+            "role": "Trang vật phẩm hồi phục (kênh dịch)",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Sắp tới: bốn món hồi máu, ba bộ phẫu thuật, hai món cầm máu, ba món giảm đau, và bảy loại kim tiêm.",
+          "data": {
+            "title": "SẮP TỚI",
+            "kicker": "19 MÓN",
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)",
+            "items": [
+              {
+                "when": "Hồi máu",
+                "text": "4 món"
+              },
+              {
+                "when": "Phẫu thuật",
+                "text": "3 bộ"
+              },
+              {
+                "when": "Cầm máu",
+                "text": "2 món"
+              },
+              {
+                "when": "Giảm đau",
+                "text": "3 món"
+              },
+              {
+                "when": "Kim tiêm",
+                "text": "7 loại"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hồi máu: 4 món",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Bốn món hồi máu: bộ cứu thương, kim tiêm mạnh, và hai hộp y tế.",
+          "data": {
+            "title": "4 MÓN HỒI MÁU",
+            "columns": [
+              "MÓN",
+              "ĐỘ BỀN",
+              "SỐ Ô"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Bộ cứu thương",
+                  "220",
+                  "1×2"
+                ]
+              },
+              {
+                "cells": [
+                  "Kim tiêm mạnh",
+                  "60",
+                  "1×1"
+                ]
+              },
+              {
+                "cells": [
+                  "Hộp Y Tế Dã Chiến",
+                  "800",
+                  "2×2"
+                ]
+              },
+              {
+                "cells": [
+                  "Thùng Y Tế Dã Ngoại",
+                  "350",
+                  "1×3"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Độ bền: hộp dã chiến tám trăm, thùng dã ngoại ba trăm năm mươi, bộ cứu thương hai trăm hai mươi, kim tiêm mạnh chỉ sáu mươi.",
+          "data": {
+            "title": "ĐỘ BỀN",
+            "metric": "Độ bền (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)",
+            "items": [
+              {
+                "name": "Hộp Y Tế Dã Chiến",
+                "value": 800,
+                "label": "800",
+                "note": ""
+              },
+              {
+                "name": "Thùng Y Tế Dã Ngoại",
+                "value": 350,
+                "label": "350",
+                "note": ""
+              },
+              {
+                "name": "Bộ cứu thương",
+                "value": 220,
+                "label": "220",
+                "note": ""
+              },
+              {
+                "name": "Kim tiêm mạnh",
+                "value": 60,
+                "label": "60",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Bộ cứu thương bền hai trăm hai mươi, chiếm hai ô, sáu giây hồi tối đa một trăm hai mươi máu.",
+          "data": {
+            "title": "BỘ CỨU THƯƠNG",
+            "kicker": "FIELD FIRST AID KIT",
+            "center": "220",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "ĐỘ BỀN",
+                "range": "220"
+              },
+              {
+                "name": "SỐ Ô",
+                "range": "1×2"
+              },
+              {
+                "name": "HỒI",
+                "range": "120 HP / 6 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "GameWith khuyên: phân vân thì mang bộ cứu thương. Dùng tới cuối thì hồi được tới đầy máu.",
+          "data": {
+            "kicker": "GAMEWITH KHUYÊN",
+            "text": "Phân vân thì nên mang món này. Dùng tới cuối thì hồi được tới máu tối đa.",
+            "who": "GameWith",
+            "role": "Về bộ cứu thương (kênh dịch)",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Kim tiêm mạnh bền sáu mươi, chỉ một ô, ba giây hồi tối đa ba mươi sáu máu.",
+          "data": {
+            "title": "KIM TIÊM MẠNH",
+            "kicker": "ENHANCED INJECTOR",
+            "center": "60",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "ĐỘ BỀN",
+                "range": "60"
+              },
+              {
+                "name": "SỐ Ô",
+                "range": "1×1"
+              },
+              {
+                "name": "HỒI",
+                "range": "36 HP / 3 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Hai hộp y tế: hộp dã chiến bền tám trăm, chiếm bốn ô, một lần dùng mất ba giây rưỡi. Thùng dã ngoại bền ba trăm năm mươi, chiếm ba ô, một lần dùng mất bốn giây, hồi tối đa tám mươi máu.",
+          "data": {
+            "title": "2 HỘP Y TẾ",
+            "columns": [
+              "HỘP",
+              "ĐỘ BỀN",
+              "SỐ Ô",
+              "1 LẦN DÙNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Hộp Y Tế Dã Chiến",
+                  "800",
+                  "2×2",
+                  "3,5 giây"
+                ]
+              },
+              {
+                "cells": [
+                  "Thùng Y Tế Dã Ngoại",
+                  "350",
+                  "1×3",
+                  "4 giây, tối đa 80 HP"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên hộp: Garena VN (21/04/2026); 80 HP: GameWith, trang đồ nên mang (cập nhật 24/12/2026)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tên hai hộp lấy theo Garena: Hộp Y Tế Dã Chiến và Thùng Y Tế Dã Ngoại. Tên trong game có thể khác.",
+          "data": {
+            "title": "TÊN HAI HỘP",
+            "kicker": "THEO GARENA",
+            "center": "TÊN",
+            "on": "all",
+            "source": "Garena VN, cập nhật 21/04/2026",
+            "layers": [
+              {
+                "name": "800",
+                "range": "Hộp Y Tế Dã Chiến"
+              },
+              {
+                "name": "350",
+                "range": "Thùng Y Tế Dã Ngoại"
+              },
+              {
+                "name": "TRONG GAME",
+                "range": "có thể khác"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Về chỗ chứa: kim tiêm mạnh một ô, bộ cứu thương hai, thùng dã ngoại ba, hộp dã chiến bốn.",
+          "data": {
+            "title": "CHIẾM MẤY Ô?",
+            "metric": "Số ô (GameWith ghi kích thước; kênh nhân ra)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)",
+            "items": [
+              {
+                "name": "Kim tiêm mạnh",
+                "value": 1,
+                "label": "1",
+                "note": "1×1"
+              },
+              {
+                "name": "Bộ cứu thương",
+                "value": 2,
+                "label": "2",
+                "note": "1×2"
+              },
+              {
+                "name": "Thùng Y Tế Dã Ngoại",
+                "value": 3,
+                "label": "3",
+                "note": "1×3"
+              },
+              {
+                "name": "Hộp Y Tế Dã Chiến",
+                "value": 4,
+                "label": "4",
+                "note": "2×2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Phẫu thuật: 3 bộ",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ba bộ phẫu thuật. Bộ lớn nhất dùng bảy lần, mỗi lần năm giây. Bộ nhỏ nhất dùng hai lần, mỗi lần mười giây.",
+          "data": {
+            "title": "3 BỘ PHẪU THUẬT",
+            "columns": [
+              "BỘ",
+              "SỐ LẦN",
+              "MỖI LẦN",
+              "SỐ Ô"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Bộ DEK",
+                  "7",
+                  "5 giây",
+                  "1×3"
+                ]
+              },
+              {
+                "cells": [
+                  "Bộ tháo nhanh",
+                  "4",
+                  "7 giây",
+                  "1×2"
+                ]
+              },
+              {
+                "cells": [
+                  "Bộ đơn giản",
+                  "2",
+                  "10 giây",
+                  "1×1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mỗi lần dùng chữa một bộ phận cơ thể.",
+          "data": {
+            "title": "MỖI LẦN DÙNG",
+            "kicker": "PHẪU THUẬT",
+            "center": "1 lần",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "1 LẦN",
+                "range": "chữa 1 bộ phận"
+              },
+              {
+                "name": "BỘ DEK",
+                "range": "5 giây"
+              },
+              {
+                "name": "ĐƠN GIẢN",
+                "range": "10 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Số lần dùng: bảy, bốn, rồi hai.",
+          "data": {
+            "title": "DÙNG ĐƯỢC MẤY LẦN?",
+            "metric": "Số lần (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Bộ DEK",
+                "value": 7,
+                "label": "7",
+                "note": ""
+              },
+              {
+                "name": "Bộ tháo nhanh",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Bộ đơn giản",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Còn thời gian mỗi lần thì ngược lại: năm, bảy, rồi mười giây. Bộ nhỏ nhất chậm gấp đôi bộ lớn nhất.",
+          "data": {
+            "title": "MỖI LẦN MẤY GIÂY?",
+            "metric": "Giây mỗi lần (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Bộ DEK",
+                "value": 5,
+                "label": "5",
+                "note": ""
+              },
+              {
+                "name": "Bộ tháo nhanh",
+                "value": 7,
+                "label": "7",
+                "note": ""
+              },
+              {
+                "name": "Bộ đơn giản",
+                "value": 10,
+                "label": "10",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Bộ đơn giản chỉ chiếm một ô. Đổi lại, nó ít hơn năm lần dùng, và mỗi lần lâu gấp đôi.",
+          "data": {
+            "title": "NHỎ MÀ CHẬM",
+            "kicker": "BỘ ĐƠN GIẢN vs BỘ DEK",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "BỘ ĐƠN GIẢN",
+                "sub": "2 lần • 10 giây • 1 ô",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "BỘ DEK",
+                "sub": "7 lần • 5 giây • 3 ô",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "+5 lần, nhanh gấp đôi",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "Từ bản cập nhật hai mươi mốt tháng tư, túi phẫu thuật ưu tiên chữa các hiệu ứng làm giảm máu tối đa.",
+          "data": {
+            "kicker": "GARENA VN",
+            "text": "Khi sử dụng túi phẫu thuật, hồi máu sẽ ưu tiên các hiệu ứng bất lợi làm giảm HP tối đa.",
+            "who": "Garena VN",
+            "role": "Cập nhật 21/04/2026",
+            "source": "Garena VN, cập nhật 21/04/2026"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tên ba bộ là kênh dịch nghĩa. Garena chỉ gọi chung là túi phẫu thuật.",
+          "data": {
+            "title": "TÊN BA BỘ",
+            "kicker": "KÊNH DỊCH NGHĨA",
+            "center": "TÊN",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa; «túi phẫu thuật»: Garena VN 21/04/2026",
+            "layers": [
+              {
+                "name": "BỘ DEK",
+                "range": "DEK Field Kit"
+              },
+              {
+                "name": "NHANH",
+                "range": "Quick-Use Kit"
+              },
+              {
+                "name": "ĐƠN GIẢN",
+                "range": "Simple Kit"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cầm máu: garô, băng, và hộp y tế",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Hai món chuyên cầm máu. Garô CAT dùng bốn lần, mỗi lần hai giây rưỡi. Băng thun dùng hai lần, mỗi lần ba giây.",
+          "data": {
+            "title": "2 MÓN CẦM MÁU",
+            "columns": [
+              "MÓN",
+              "SỐ LẦN",
+              "MỖI LẦN",
+              "SỐ Ô"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Garô CAT",
+                  "4",
+                  "2,5 giây",
+                  "1×1"
+                ]
+              },
+              {
+                "cells": [
+                  "Băng thun",
+                  "2",
+                  "3 giây",
+                  "1×1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cùng chiếm một ô, garô dùng được gấp đôi băng thun, và nhanh hơn nửa giây.",
+          "data": {
+            "title": "GARÔ vs BĂNG THUN",
+            "metric": "Số lần dùng (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Garô CAT",
+                "value": 4,
+                "label": "4",
+                "note": "2,5 giây"
+              },
+              {
+                "name": "Băng thun",
+                "value": 2,
+                "label": "2",
+                "note": "3 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hai hộp y tế cũng cầm máu được. Mỗi lần cầm máu tốn hai mươi lăm độ bền.",
+          "data": {
+            "title": "HỘP Y TẾ CẦM MÁU",
+            "kicker": "THEO GAMEWITH",
+            "center": "25",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên hộp: Garena VN (21/04/2026)",
+            "layers": [
+              {
+                "name": "MỖI LẦN",
+                "range": "25 độ bền"
+              },
+              {
+                "name": "HỘP 800",
+                "range": "Dã Chiến"
+              },
+              {
+                "name": "THÙNG 350",
+                "range": "Dã Ngoại"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Nếu chỉ dùng để cầm máu, hộp dã chiến cầm được ba mươi hai lần, thùng dã ngoại mười bốn lần. Garô CAT chỉ bốn lần.",
+          "data": {
+            "title": "CẦM MÁU ĐƯỢC MẤY LẦN?",
+            "metric": "Số lần (hộp: kênh tự tính, nếu chỉ cầm máu)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)",
+            "items": [
+              {
+                "name": "Hộp Y Tế Dã Chiến",
+                "value": 32,
+                "label": "32",
+                "note": "800 ÷ 25"
+              },
+              {
+                "name": "Thùng Y Tế Dã Ngoại",
+                "value": 14,
+                "label": "14",
+                "note": "350 ÷ 25"
+              },
+              {
+                "name": "Garô CAT",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Băng thun",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Đó là khi chỉ dùng để cầm máu. Hộp mà dùng cả để hồi máu thì độ bền tụt nhanh hơn, và số lần cầm máu ít đi.",
+          "data": {
+            "title": "NẾU CÒN HỒI MÁU",
+            "kicker": "LƯU Ý",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính",
+            "layers": [
+              {
+                "name": "CẦM MÁU",
+                "range": "32 và 14 lần"
+              },
+              {
+                "name": "THÊM HỒI",
+                "range": "ít lần hơn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Đổi lại, garô chỉ chiếm một ô. Hộp dã chiến chiếm bốn ô, nhưng cầm máu được gấp tám lần garô.",
+          "data": {
+            "title": "GARÔ vs HỘP DÃ CHIẾN",
+            "kicker": "NẾU CHỈ CẦM MÁU",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "GARÔ CAT",
+                "sub": "4 lần • 1 ô",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "HỘP DÃ CHIẾN",
+                "sub": "32 lần • 4 ô",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "gấp 8 số lần",
+                "arrow": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Giảm đau: 3 món",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ba món giảm đau, xếp theo thời gian giảm đau: ba trăm sáu mươi, hai trăm bốn mươi, và hai trăm giây.",
+          "data": {
+            "title": "3 MÓN GIẢM ĐAU",
+            "columns": [
+              "MÓN",
+              "SỐ LẦN",
+              "GIẢM ĐAU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Thuốc giảm đau DVE",
+                  "5",
+                  "360 giây"
+                ]
+              },
+              {
+                "cells": [
+                  "Kháng sinh đóng lọ",
+                  "3",
+                  "240 giây"
+                ]
+              },
+              {
+                "cells": [
+                  "Thuốc giải phóng chậm",
+                  "1",
+                  "200 giây"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Trong bài, thuốc giảm đau DVE kéo dài lâu nhất: ba trăm sáu mươi giây, tức sáu phút.",
+          "data": {
+            "title": "GIẢM ĐAU BAO LÂU?",
+            "metric": "Giây (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Thuốc giảm đau DVE",
+                "value": 360,
+                "label": "360",
+                "note": "6 phút"
+              },
+              {
+                "name": "Kháng sinh đóng lọ",
+                "value": 240,
+                "label": "240",
+                "note": "4 phút"
+              },
+              {
+                "name": "Thuốc giải phóng chậm",
+                "value": 200,
+                "label": "200",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Số lần dùng cũng giảm theo: năm, ba, rồi một lần.",
+          "data": {
+            "title": "DÙNG ĐƯỢC MẤY LẦN?",
+            "metric": "Số lần (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Thuốc giảm đau DVE",
+                "value": 5,
+                "label": "5",
+                "note": ""
+              },
+              {
+                "name": "Kháng sinh đóng lọ",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "Thuốc giải phóng chậm",
+                "value": 1,
+                "label": "1",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Lạ là món tên giải phóng chậm lại giảm đau ngắn nhất trong bài, hai trăm giây, và chỉ dùng một lần.",
+          "data": {
+            "title": "TÊN «CHẬM», NGẮN NHẤT BÀI",
+            "kicker": "GIẢM ĐAU",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "GIẢI PHÓNG CHẬM",
+                "sub": "200 giây • 1 lần",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "DVE",
+                "sub": "360 giây • 5 lần",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "+160 giây",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Kháng sinh đóng lọ cũng nằm trong nhóm giảm đau của GameWith: ba lần, mỗi lần hai trăm bốn mươi giây.",
+          "data": {
+            "title": "KHÁNG SINH ĐÓNG LỌ",
+            "kicker": "NHÓM GIẢM ĐAU",
+            "center": "240",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "SỐ LẦN",
+                "range": "3"
+              },
+              {
+                "name": "GIẢM ĐAU",
+                "range": "240 giây"
+              },
+              {
+                "name": "TÊN",
+                "range": "kênh dịch nghĩa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Video không tính thuốc giảm đau chỉ rơi từ Boss hoặc chế độ đặc biệt, vì trang GameWith không có món đó.",
+          "data": {
+            "title": "KHÔNG TÍNH",
+            "kicker": "NGOÀI 19 MÓN",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)",
+            "layers": [
+              {
+                "name": "TỪ BOSS",
+                "range": "không tính"
+              },
+              {
+                "name": "CHẾ ĐỘ",
+                "range": "đặc biệt: không"
+              },
+              {
+                "name": "LÝ DO",
+                "range": "GameWith không có"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Kim tiêm: 7 loại, 3 việc",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Bảy loại kim tiêm làm ba việc: hai loại tăng nghe, ba loại tăng thể lực, hai loại tăng sức mang.",
+          "data": {
+            "title": "7 KIM TIÊM, 3 VIỆC",
+            "metric": "Số loại (GameWith; kênh đếm)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh đếm",
+            "items": [
+              {
+                "name": "Tăng nghe",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              },
+              {
+                "name": "Tăng thể lực",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "Tăng sức mang",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mỗi việc có một bản ba trăm giây và một bản một trăm tám mươi giây.",
+          "data": {
+            "title": "300 GIÂY vs 180 GIÂY",
+            "columns": [
+              "VIỆC",
+              "300 GIÂY",
+              "180 GIÂY"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Nghe",
+                  "thuốc tăng cảm nhận",
+                  "chất kích hoạt cảm nhận"
+                ]
+              },
+              {
+                "cells": [
+                  "Thể lực",
+                  "thuốc tăng thể lực",
+                  "chất kích hoạt thể lực"
+                ]
+              },
+              {
+                "cells": [
+                  "Sức mang",
+                  "kim tiêm cơ M2",
+                  "kim tiêm tăng cơ M1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tăng nghe: thuốc tăng cảm nhận kéo dài ba trăm giây, chất kích hoạt cảm nhận một trăm tám mươi giây.",
+          "data": {
+            "title": "TĂNG NGHE",
+            "kicker": "2 LOẠI",
+            "center": "300",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "THUỐC TĂNG",
+                "range": "300 giây"
+              },
+              {
+                "name": "KÍCH HOẠT",
+                "range": "180 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Thể lực có thêm một món: noradrenaline, chỉ một trăm hai mươi giây, ngắn nhất trong bảy loại.",
+          "data": {
+            "title": "TĂNG THỂ LỰC",
+            "metric": "Giây (GameWith)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Thuốc tăng thể lực",
+                "value": 300,
+                "label": "300",
+                "note": ""
+              },
+              {
+                "name": "Chất kích hoạt",
+                "value": 180,
+                "label": "180",
+                "note": ""
+              },
+              {
+                "name": "Noradrenaline",
+                "value": 120,
+                "label": "120",
+                "note": "ngắn nhất"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tăng sức mang: kim tiêm cơ M2 ba trăm giây, kim tiêm tăng cơ M1 một trăm tám mươi giây.",
+          "data": {
+            "title": "TĂNG SỨC MANG",
+            "kicker": "2 LOẠI",
+            "center": "M2/M1",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "M2",
+                "range": "300 giây"
+              },
+              {
+                "name": "M1",
+                "range": "180 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tính ra, bản ba trăm giây dài hơn bản một trăm tám mươi giây hai phút.",
+          "data": {
+            "title": "HƠN NHAU BAO LÂU?",
+            "metric": "Giây (GameWith; hiệu: kênh tự tính)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính",
+            "items": [
+              {
+                "name": "Bản 300 giây",
+                "value": 300,
+                "label": "300",
+                "note": ""
+              },
+              {
+                "name": "Bản 180 giây",
+                "value": 180,
+                "label": "180",
+                "note": ""
+              },
+              {
+                "name": "Hơn nhau",
+                "value": 120,
+                "label": "120",
+                "note": "2 phút"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trang không ghi mỗi loại tăng bao nhiêu phần trăm, nên video chỉ nói thời gian.",
+          "data": {
+            "title": "TĂNG BAO NHIÊU?",
+            "kicker": "TRANG KHÔNG GHI",
+            "center": "%",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)",
+            "layers": [
+              {
+                "name": "GAMEWITH",
+                "range": "không ghi %"
+              },
+              {
+                "name": "VIDEO",
+                "range": "chỉ nói giây"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Gọn lại",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Gọn lại năm nhóm, mỗi nhóm một con số đáng nhớ.",
+          "data": {
+            "title": "GỌN LẠI",
+            "columns": [
+              "NHÓM",
+              "MÓN",
+              "SỐ ĐÁNG NHỚ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Hồi máu",
+                  "4",
+                  "hộp dã chiến bền 800"
+                ]
+              },
+              {
+                "cells": [
+                  "Phẫu thuật",
+                  "3",
+                  "bộ DEK: 7 lần × 5 giây"
+                ]
+              },
+              {
+                "cells": [
+                  "Cầm máu",
+                  "2",
+                  "hộp: tới 32 lần (chỉ cầm máu)"
+                ]
+              },
+              {
+                "cells": [
+                  "Giảm đau",
+                  "3",
+                  "DVE: 360 giây"
+                ]
+              },
+              {
+                "cells": [
+                  "Kim tiêm",
+                  "7",
+                  "300 hoặc 180 giây"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Và câu mở đầu: kim tiêm mạnh xong nhanh hơn, nhưng mỗi giây hồi mười hai máu. Bộ cứu thương mỗi giây hồi hai mươi.",
+          "data": {
+            "title": "NHỚ CON SỐ NÀY",
+            "metric": "HP mỗi giây (kênh tự tính)",
+            "unit": "",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Bộ cứu thương",
+                "value": 20,
+                "label": "20",
+                "note": "6 giây"
+              },
+              {
+                "name": "Kim tiêm mạnh",
+                "value": 12,
+                "label": "12",
+                "note": "3 giây"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tên hai hộp theo Garena. Tên các món khác là kênh dịch nghĩa, tên trong game có thể khác.",
+          "data": {
+            "title": "VỀ TÊN GỌI",
+            "kicker": "LƯU Ý",
+            "center": "TÊN",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên hộp: Garena VN (21/04/2026)",
+            "layers": [
+              {
+                "name": "2 HỘP",
+                "range": "theo Garena"
+              },
+              {
+                "name": "17 MÓN",
+                "range": "kênh dịch nghĩa"
+              },
+              {
+                "name": "TRONG GAME",
+                "range": "có thể khác"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Và nhớ: số theo GameWith cập nhật mười sáu tháng sáu. Mười một món trong đó, GameWith ghi lại đúng số ấy ở một trang cập nhật hai mươi tư tháng mười hai. Bản vá sau có thể đổi.",
+          "data": {
+            "title": "SỐ CÓ NGÀY",
+            "kicker": "LƯU Ý",
+            "center": "16/06",
+            "on": "all",
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); Garena VN, 22 bài cập nhật 30/06–24/12/2026 (kênh soát); GameWith, trang đồ nên mang (cập nhật 24/12/2026)",
+            "layers": [
+              {
+                "name": "GAMEWITH",
+                "range": "16/06/2026"
+              },
+              {
+                "name": "GARENA",
+                "range": "soát tới 24/12/2026"
+              },
+              {
+                "name": "11 MÓN",
+                "range": "ghi lại 24/12/2026"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn mang món nào nhiều hơn khi vào trận? Comment một là bộ cứu thương, hai là kim tiêm mạnh.",
+          "data": {
+            "kicker": "BẠN MANG GÌ",
+            "big": "?",
+            "label": "comment 1 hoặc 2",
+            "rows": [
+              {
+                "value": "1",
+                "label": "Bộ cứu thương"
+              },
+              {
+                "value": "2",
+                "label": "Kim tiêm mạnh"
+              }
+            ],
+            "source": "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026)",
+    "Garena VN, 22 bài cập nhật 30/06–24/12/2026 (kênh soát)",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh đếm, kênh xếp nhóm",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên hộp: Garena VN (21/04/2026); 80 HP: GameWith, trang đồ nên mang (cập nhật 24/12/2026)",
+    "Garena VN, cập nhật 21/04/2026",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính; tên món: kênh dịch nghĩa; tên hộp: Garena VN (21/04/2026)",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên món: kênh dịch nghĩa; «túi phẫu thuật»: Garena VN 21/04/2026",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); tên hộp: Garena VN (21/04/2026)",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh tự tính",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); kênh đếm",
+    "GameWith, trang vật phẩm hồi phục (cập nhật 16/06/2026); Garena VN, 22 bài cập nhật 30/06–24/12/2026 (kênh soát); GameWith, trang đồ nên mang (cập nhật 24/12/2026)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_a15_tieu_hao_bang_so_bg.jpg",
+    "kicker": "19 MÓN Y TẾ",
+    "line1": "12 vs 20",
+    "line2": "HP MỖI GIÂY",
+    "badge": "",
+    "note": "Biên kịch đề xuất chữ; Thiết kế giữ nguyên. Nền tự vẽ: kim tiêm (trái, nhỏ) + túi cứu thương đỏ (phải, to) từ bộ hình y tế tự vẽ đã duyệt 26/12 (assets/hinh_tu_ve/do_y_te; xem long_a15_tieu_hao_bang_so_bg.source.json). Không dấu thập (ô viên thuốc xanh), không ảnh game, không súng, không chữ/số/logo trên hình. 19, 12 và 20 có trong mô tả; 12 và 20 HP/giây là số kênh tự tính, có trong cảnh 0.0."
+  },
+  "sample": false,
+  "description": "Kim tiêm mạnh hồi máu xong trong 3 giây, nhưng mỗi giây chỉ hồi 12 máu; bộ cứu thương mất 6 giây mà mỗi giây hồi 20 (kênh tự tính từ số GameWith). 19 món hồi máu, phẫu thuật, cầm máu, giảm đau và kim tiêm, theo trang vật phẩm hồi phục của GameWith (cập nhật 16/06/2026).\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (GameWith; chỗ ghi «kênh» là kênh tự tính). Kênh đếm 19 món trên trang và tự xếp thành 5 nhóm (GameWith xếp hai hộp y tế vào bảng cầm máu); «ô» là kích thước món trên trang:\n- Hồi máu (4): bộ cứu thương bền 220, chiếm 1×2 ô, 6 giây hồi tối đa 120 HP (kênh tính: 20 HP/giây); kim tiêm mạnh bền 60, 1×1 ô, 3 giây hồi tối đa 36 HP (kênh tính: 12 HP/giây); Hộp Y Tế Dã Chiến bền 800, 2×2 ô, một lần dùng mất 3,5 giây; Thùng Y Tế Dã Ngoại bền 350, 1×3 ô, một lần dùng mất 4 giây, hồi tối đa 80 HP (GameWith, trang đồ nên mang, 24/12/2026).\n- Phẫu thuật (3; mỗi lần chữa 1 bộ phận): bộ DEK 7 lần, 5 giây mỗi lần, 1×3 ô; bộ tháo nhanh 4 lần, 7 giây, 1×2 ô; bộ đơn giản 2 lần, 10 giây, 1×1 ô.\n- Cầm máu (2): garô CAT 4 lần, 2,5 giây; băng thun 2 lần, 3 giây. Hai hộp y tế cầm máu tốn 25 độ bền mỗi lần; nếu chỉ dùng để cầm máu, hộp dã chiến được 32 lần, thùng dã ngoại 14 lần (kênh tự tính).\n- Giảm đau (3): thuốc giảm đau DVE 5 lần, 360 giây; kháng sinh đóng lọ 3 lần, 240 giây; thuốc giảm đau giải phóng chậm 1 lần, 200 giây.\n- Kim tiêm (7): tăng nghe 300 / 180 giây; tăng thể lực 300 / 180 giây, noradrenaline 120 giây; tăng sức mang (M2, M1) 300 / 180 giây. Trang không ghi bản nào mạnh hơn, cũng không ghi mức tăng phần trăm.\n- Trang GameWith cập nhật 16/06/2026. Kênh đã soát 22 bài cập nhật của Garena VN từ 30/06 đến 24/12/2026: không bài nào đổi số của 19 món này. 11 trong 19 món được GameWith ghi lại đúng số ở trang đồ nên mang (cập nhật 24/12/2026). Không gồm món chỉ có từ Boss hoặc chế độ đặc biệt, không gồm bộ sửa mũ và giáp. Bản vá sau có thể đổi số.\n- Tên «Hộp Y Tế Dã Chiến», «Thùng Y Tế Dã Ngoại» theo Garena VN (21/04/2026); tên các món khác là kênh dịch nghĩa từ GameWith, tên trong game có thể khác.\n\nBạn mang món nào nhiều hơn khi vào trận? Comment 1 (bộ cứu thương) hoặc 2 (kim tiêm mạnh).\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang vật phẩm hồi phục https://gamewith.jp/deltaforce/article/show/471112 (cập nhật 16/06/2026); trang đồ nên mang https://gamewith.jp/deltaforce/article/show/471107 (cập nhật 24/12/2026). Garena VN: cập nhật 21/04/2026 (tên hai hộp, túi phẫu thuật) và 22 bài cập nhật 30/06–24/12/2026 (đã soát, không đổi số).\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited."
+}
