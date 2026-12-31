@@ -1,0 +1,216 @@
+{
+  "id": "mil_d38_mrap_launch_escape",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY → NASA",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF6D00",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_d38_mrap_launch_escape_bg.jpg",
+    "kicker": "FROM A U.S. ARMY DEPOT",
+    "line1": "ARMORED TRUCK",
+    "line2": "AT THE LAUNCH PAD",
+    "cta": "WOULD YOU CLIMB IN?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Why NASA Got Armored Trucks From the Army",
+  "niche": "military",
+  "description": "In December 2013, the first of four new emergency egress vehicles, called Mine-Resistant Ambush-Protection, or MRAP, vehicles, arrived at NASA's Kennedy Space Center from the U.S. Army Red River Depot in Texarkana, Texas (NASA).\nDuring crewed launches, the MRAP is stationed by the slidewire termination area at the pad. In an emergency, the crew rides a slidewire to the ground and immediately boards the MRAP. The new vehicles replace the M-113 vehicles used during the Space Shuttle Program (NASA).\nNASA describes the 45,000-pound MRAP as a mobile bunker for astronauts and ground crews (2024). On Dec. 19, 2025, teams practiced emergency rescue scenarios with the Artemis II crew (NASA).\n\nWould you climb in? Comment YES or NO.\n\nSources (NASA captions):\n- MRAPs arrive from U.S. Army Red River Depot, Dec. 2013: https://images.nasa.gov/details/KSC-2013-4302\n- MRAP beside shuttle-era M-113s, 2014: https://images.nasa.gov/details/2014-1396\n- 45,000-pound MRAPs at Launch Pad 39B, 2024: https://images.nasa.gov/details/KSC-20240808-PH-KLS01_0251\n- Artemis II rescue training, Dec. 19, 2025: https://images.nasa.gov/details/NHQ202512190023\n\nFootage: NASA photos (public domain) from Kennedy Space Center, 2013–2025. People shown are not identified by name. Use does not imply NASA or U.S. Army endorsement.",
+  "hashtags": [
+    "#usarmy",
+    "#nasa",
+    "#mrap",
+    "#artemis",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NASA • KENNEDY SPACE CENTER",
+        "title": "ESCAPE TRUCK",
+        "sub": "Shown: rescue drill, Dec. 2025, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "In a pad emergency, astronauts escape in this.",
+      "goi_y_hinh": "m01 NHQ202512190023: MRAP chạy thẳng về máy quay lúc chạng vạng (MỞ ĐẦU, đo do_s1)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_02.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHAT IT IS",
+        "title": "MRAP",
+        "sub": "Mine-Resistant Ambush-Protected",
+        "color": "#FFE600"
+      },
+      "narration": "It's an MRAP: Mine-Resistant Ambush-Protected.",
+      "goi_y_hinh": "m02 KSC-2013-4302 (MRAP mới đến, 2013)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_03.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHERE FROM",
+        "title": "U.S. ARMY RED RIVER DEPOT",
+        "sub": "First of four, per NASA",
+        "color": "#00E5FF"
+      },
+      "narration": "It came from the U.S. Army's Red River Depot,",
+      "goi_y_hinh": "m03 KSC-2013-4300"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_13.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DEC. 2013",
+        "title": "TEXARKANA, TEXAS",
+        "sub": "Arrived at Kennedy, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "Texas, in December 2013.",
+      "goi_y_hinh": "m13 KSC-2013-4301"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_04.mp4",
+      "clip_offset": 3.8,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SHUTTLE ERA",
+        "title": "REPLACES THE M-113",
+        "sub": "Four new MRAPs, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "It replaced shuttle-era M-113s.",
+      "goi_y_hinh": "m04 2014-1396: MRAP đỗ cạnh M-113"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_05.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WEIGHT",
+        "title": "45,000 POUNDS",
+        "sub": "Per NASA, 2024",
+        "color": "#00E5FF"
+      },
+      "narration": "Weight: 45,000 pounds.",
+      "goi_y_hinh": "m05 2014-1388: xe đang chạy"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_06.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "INSIDE",
+        "title": "MOBILE BUNKER",
+        "sub": "For astronauts and ground crews, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "NASA calls it a mobile bunker.",
+      "goi_y_hinh": "m06 2014-1392: bên trong xe"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_08.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "LAUNCH PAD 39B",
+        "title": "AT THE SLIDEWIRE'S END",
+        "sub": "Stationed at the pad, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "It waits where the slidewire ends.",
+      "goi_y_hinh": "m08 KSC-20240808-PH-KLS01_0251: nhiều MRAP ở bệ 39B"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_09.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE ESCAPE",
+        "title": "SLIDEWIRE, THEN TRUCK",
+        "sub": "Shown: 2024 test, astronaut stand-in, per NASA",
+        "color": "#00E5FF"
+      },
+      "narration": "Astronauts slide down, then board at once.",
+      "goi_y_hinh": "m09 KSC-20240808-PH-KLS01_0265: người đóng thế ngồi trong xe"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_11.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DEC. 19, 2025",
+        "title": "ARTEMIS II DRILLS",
+        "sub": "Rescue training at Kennedy, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "In 2025, teams drilled rescues with the Artemis II crew.",
+      "goi_y_hinh": "m10 NHQ202512190042: hai xe nhìn từ sau"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_12.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE DESTINATION",
+        "title": "TO A TRIAGE SITE",
+        "sub": "At Kennedy, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "It carries people from the pad to triage.",
+      "goi_y_hinh": "m12 NHQ202512190017: cửa sau mở"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d4/w38d4_10.mp4",
+      "clip_offset": 5.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "WOULD YOU CLIMB IN?",
+        "sub": "Comment YES or NO below",
+        "color": "#00E5FF"
+      },
+      "narration": "Would you climb in? Comment YES or NO.",
+      "goi_y_hinh": "m11 NHQ202512190027: xe và người đi bộ"
+    }
+  ]
+}
