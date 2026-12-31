@@ -1,0 +1,1721 @@
+{
+  "id": "long_a04_tieng_sung_lan_xa",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a04",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "M82 Vang Tới 1.000 Mét: Tiếng Súng 49 Khẩu Lan Bao Xa?",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "M82"
+  ],
+  "description_intro": "Tiếng súng của 49 khẩu Delta Force lan bao xa? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026; kênh đọc lại 30–31/12/2026), M82 vang tới 1.000 mét, tiểu liên chỉ 300 mét.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài: khoảng cách tiếng súng lan tới (người khác nghe thấy), súng gốc chưa tính phụ kiện, theo GameWith\n- 100 m (2): AS Val (súng trường), VSS (thiện xạ).\n- 300 m (13): P90, Vector, UZI, MP5, Vityaz, Bizon, SR-3M, MP7 (tiểu liên); G17, G18, 93R, QSZ-92G, .357 (súng lục).\n- 500 m (16): K416, QBZ95-1, AKS-74, CI-19, AUG, CAR-15, AK-12, K437, M16A4, SG552, AKM, MK47, KC17 (súng trường); M1014, S12K, M870 (shotgun).\n- 600 m (16): G3, PTR-32, M7, SCAR-H, MDR (súng trường); M14, Mini-14, SKS, SVD, PSG-1 (thiện xạ); M249, PKM, M250 (súng máy); R93, SV-98, M700 (bắn tỉa).\n- 800 m (1): AWM. 1.000 m (1): M82.\n- Kênh tự tính: M82 (1.000 m) hơn 3 lần mốc 300 của tiểu liên; mốc 600 hơn mốc 500 đúng 100 m.\n- Bảng gồm 49 khẩu kênh đã soát số, chưa phải mọi khẩu trong game; ngoài bảng còn M4A1, ASh-12, Desert Eagle…\n- Nhóm súng (súng trường, tiểu liên, thiện xạ…) theo danh sách loại súng của GameWith.\n\nKhẩu bạn hay cầm vang bao xa?\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng (chế độ Chiến Dịch, cập nhật 22/12/2026; kênh đọc lại 30–31/12/2026), M82: gamewith.jp/deltaforce/556175.\nNhóm súng: GameWith, danh sách loại súng trên trang từng súng.\nHình game © TiMi Studio Group / Team Jade.\n\nTầm nghe của mũ: GameWith 471107, cập nhật 24/12/2026; DICH-1 +50% theo Garena VN, thông báo cập nhật 10/12/2026, và GameWith 482722. Kênh không cộng % của mũ vào số mét tiếng súng: nguồn không có công thức.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Bắn một phát, ai nghe thấy?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "stat",
+          "narration": "Bắn một phát M82, kẻ địch cách một nghìn mét vẫn nghe thấy.",
+          "data": {
+            "kicker": "TIẾNG SÚNG LAN XA",
+            "big": "1.000 M",
+            "label": "M82: người cách 1.000 mét vẫn nghe tiếng súng",
+            "rows": [],
+            "source": "GameWith (M82, trang 556175, cập nhật 22/12/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Tiểu liên chỉ vang ba trăm mét. M82 xa gấp hơn ba lần.",
+          "data": {
+            "title": "TIẾNG SÚNG LAN TỚI",
+            "metric": "Khoảng cách",
+            "unit": "m",
+            "items": [
+              {
+                "name": "M82",
+                "value": 1000,
+                "label": "1.000 m"
+              },
+              {
+                "name": "Tiểu liên (8 khẩu)",
+                "value": 300,
+                "label": "300 m",
+                "note": "M82 hơn 3 lần"
+              }
+            ],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; hơn 3 lần: tự tính (1.000 ÷ 300)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bốn mươi chín khẩu có số trên GameWith chỉ rơi vào sáu mốc: một trăm, ba trăm, năm trăm mét.",
+          "data": {
+            "title": "49 KHẨU, 6 MỐC",
+            "columns": [
+              "MỐC",
+              "SỐ KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "2"
+                ],
+                "cue": "Bốn mươi"
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "13"
+                ],
+                "cue": "ba trăm"
+              },
+              {
+                "cells": [
+                  "500 m",
+                  "16"
+                ],
+                "cue": "năm trăm"
+              },
+              {
+                "cells": [
+                  "600 m",
+                  "16"
+                ]
+              },
+              {
+                "cells": [
+                  "800 m",
+                  "1"
+                ]
+              },
+              {
+                "cells": [
+                  "1.000 m",
+                  "1"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; đếm: kênh tự đếm",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Rồi sáu trăm, tám trăm và một nghìn mét.",
+          "data": {
+            "title": "49 KHẨU, 6 MỐC",
+            "columns": [
+              "MỐC",
+              "SỐ KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "13"
+                ]
+              },
+              {
+                "cells": [
+                  "500 m",
+                  "16"
+                ]
+              },
+              {
+                "cells": [
+                  "600 m",
+                  "16"
+                ],
+                "cue": "sáu trăm"
+              },
+              {
+                "cells": [
+                  "800 m",
+                  "1"
+                ],
+                "cue": "tám trăm"
+              },
+              {
+                "cells": [
+                  "1.000 m",
+                  "1"
+                ],
+                "cue": "một nghìn"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; đếm: kênh tự đếm"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Khẩu bạn hay cầm nằm ở mốc nào? Xem hết từng mốc, rồi comment cho kênh biết nhé.",
+          "data": {
+            "kicker": "TIẾNG SÚNG LAN XA",
+            "big": "6 MỐC",
+            "label": "từ 100 tới 1.000 mét: khẩu của bạn ở đâu?",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; đếm: kênh tự đếm"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Số này đo gì?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Số này đo gì? Là khoảng cách mà người khác còn nghe thấy tiếng súng của bạn.",
+          "data": {
+            "title": "ĐỌC SỐ THẾ NÀO",
+            "columns": [
+              "MỤC",
+              "GHI CHÚ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "người khác nghe tiếng súng tới bao xa"
+                ],
+                "cue": "khoảng cách"
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, Chiến Dịch, cập nhật 22/12"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng",
+                  "súng gốc, chưa lắp phụ kiện"
+                ]
+              },
+              {
+                "cells": [
+                  "Ngoài bảng",
+                  "M4A1, ASh-12, Desert Eagle…"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo GameWith ở chế độ Chiến Dịch, tính cho súng gốc chưa lắp phụ kiện.",
+          "data": {
+            "title": "ĐỌC SỐ THẾ NÀO",
+            "columns": [
+              "MỤC",
+              "GHI CHÚ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "người khác nghe tiếng súng tới bao xa"
+                ]
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, Chiến Dịch, cập nhật 22/12"
+                ],
+                "cue": "GameWith"
+              },
+              {
+                "cells": [
+                  "Súng",
+                  "súng gốc, chưa lắp phụ kiện"
+                ],
+                "cue": "súng gốc"
+              },
+              {
+                "cells": [
+                  "Ngoài bảng",
+                  "M4A1, ASh-12, Desert Eagle…"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bảng có bốn mươi chín khẩu, chưa phải mọi khẩu trong game. M4A1, ASh-12 và Desert Eagle không nằm trong bảng.",
+          "data": {
+            "title": "ĐỌC SỐ THẾ NÀO",
+            "columns": [
+              "MỤC",
+              "GHI CHÚ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đo gì",
+                  "người khác nghe tiếng súng tới bao xa"
+                ]
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, Chiến Dịch, cập nhật 22/12"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng",
+                  "súng gốc, chưa lắp phụ kiện"
+                ]
+              },
+              {
+                "cells": [
+                  "Ngoài bảng",
+                  "M4A1, ASh-12, Desert Eagle…"
+                ],
+                "cue": "chưa phải"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ai chỉ lộ trong 300 mét?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ai chỉ lộ trong ba trăm mét? Thấp nhất bảng là mốc một trăm mét, chỉ có hai khẩu.",
+          "data": {
+            "title": "MỐC 100 VÀ 300 MÉT",
+            "columns": [
+              "MỐC",
+              "CÁC KHẨU",
+              "NHÓM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "AS Val",
+                  "súng trường"
+                ],
+                "cue": "Ai chỉ"
+              },
+              {
+                "cells": [
+                  "100 m",
+                  "VSS",
+                  "thiện xạ"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "P90 • Vector • UZI • MP5",
+                  "tiểu liên"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "Vityaz • Bizon • SR-3M • MP7",
+                  "tiểu liên"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "G17 • G18 • 93R",
+                  "súng lục"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "QSZ-92G • .357",
+                  "súng lục"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ngay trên là tám khẩu tiểu liên, như MP5, Vityaz, Bizon và MP7, đều ba trăm mét.",
+          "data": {
+            "title": "MỐC 100 VÀ 300 MÉT",
+            "columns": [
+              "MỐC",
+              "CÁC KHẨU",
+              "NHÓM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "AS Val",
+                  "súng trường"
+                ]
+              },
+              {
+                "cells": [
+                  "100 m",
+                  "VSS",
+                  "thiện xạ"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "P90 • Vector • UZI • MP5",
+                  "tiểu liên"
+                ],
+                "cue": "tiểu liên"
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "Vityaz • Bizon • SR-3M • MP7",
+                  "tiểu liên"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "G17 • G18 • 93R",
+                  "súng lục"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "QSZ-92G • .357",
+                  "súng lục"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bất ngờ là năm khẩu súng lục, từ G17, G18, 93R tới .357, cũng vang đúng ba trăm mét, xa bằng tiểu liên.",
+          "data": {
+            "title": "MỐC 100 VÀ 300 MÉT",
+            "columns": [
+              "MỐC",
+              "CÁC KHẨU",
+              "NHÓM"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "AS Val",
+                  "súng trường"
+                ]
+              },
+              {
+                "cells": [
+                  "100 m",
+                  "VSS",
+                  "thiện xạ"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "P90 • Vector • UZI • MP5",
+                  "tiểu liên"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "Vityaz • Bizon • SR-3M • MP7",
+                  "tiểu liên"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "G17 • G18 • 93R",
+                  "súng lục"
+                ],
+                "cue": "súng lục"
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "QSZ-92G • .357",
+                  "súng lục"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Tức là rút súng lục ra bắn cũng không lộ ít hơn cầm tiểu liên.",
+          "data": {
+            "kicker": "SÚNG LỤC = TIỂU LIÊN",
+            "big": "300 M",
+            "label": "5 súng lục và 8 tiểu liên trong bảng cùng một mốc",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Mốc 500 mét có những ai?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Mốc năm trăm mét có những ai? Mười sáu khẩu, phần lớn là súng trường.",
+          "data": {
+            "title": "MỐC 500 MÉT: 16 KHẨU",
+            "columns": [
+              "NHÓM",
+              "CÁC KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "súng trường",
+                  "K416 • QBZ95-1 • AKS-74 • CI-19"
+                ],
+                "cue": "Mười sáu"
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "AUG • CAR-15 • AK-12 • K437"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "M16A4 • SG552 • AKM"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "MK47 • KC17"
+                ]
+              },
+              {
+                "cells": [
+                  "shotgun",
+                  "M1014 • S12K • M870"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Mười ba khẩu súng trường, như CI-19, K437, MK47 hay KC17.",
+          "data": {
+            "title": "MỐC 500 MÉT: 16 KHẨU",
+            "columns": [
+              "NHÓM",
+              "CÁC KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "súng trường",
+                  "K416 • QBZ95-1 • AKS-74 • CI-19"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "AUG • CAR-15 • AK-12 • K437"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "M16A4 • SG552 • AKM"
+                ],
+                "cue": "Mười ba"
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "MK47 • KC17"
+                ],
+                "cue": "KC17"
+              },
+              {
+                "cells": [
+                  "shotgun",
+                  "M1014 • S12K • M870"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Cả ba khẩu shotgun có số cũng vang năm trăm mét, xa bằng súng trường.",
+          "data": {
+            "title": "MỐC 500 MÉT: 16 KHẨU",
+            "columns": [
+              "NHÓM",
+              "CÁC KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "súng trường",
+                  "K416 • QBZ95-1 • AKS-74 • CI-19"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "AUG • CAR-15 • AK-12 • K437"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "M16A4 • SG552 • AKM"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "MK47 • KC17"
+                ]
+              },
+              {
+                "cells": [
+                  "shotgun",
+                  "M1014 • S12K • M870"
+                ],
+                "cue": "shotgun"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bắn một phát shotgun, người cách nửa cây số vẫn nghe thấy.",
+          "data": {
+            "kicker": "SHOTGUN = SÚNG TRƯỜNG",
+            "big": "500 M",
+            "label": "3 shotgun trong bảng vang xa bằng 13 súng trường",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ai vang tới 600 mét?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ai vang tới sáu trăm mét? Cũng mười sáu khẩu, đông ngang mốc năm trăm. Năm khẩu súng trường, như G3, PTR-32 và M7.",
+          "data": {
+            "title": "MỐC 600 MÉT: 16 KHẨU",
+            "columns": [
+              "NHÓM",
+              "CÁC KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "súng trường",
+                  "G3 • PTR-32 • M7"
+                ],
+                "cue": "Ai vang"
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "SCAR-H • MDR"
+                ]
+              },
+              {
+                "cells": [
+                  "thiện xạ",
+                  "M14 • Mini-14 • SKS"
+                ]
+              },
+              {
+                "cells": [
+                  "thiện xạ",
+                  "SVD • PSG-1"
+                ]
+              },
+              {
+                "cells": [
+                  "súng máy",
+                  "M249 • PKM • M250"
+                ]
+              },
+              {
+                "cells": [
+                  "bắn tỉa",
+                  "R93 • SV-98 • M700"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Rồi năm khẩu thiện xạ như M14, Mini-14, SKS.",
+          "data": {
+            "title": "MỐC 600 MÉT: 16 KHẨU",
+            "columns": [
+              "NHÓM",
+              "CÁC KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "súng trường",
+                  "G3 • PTR-32 • M7"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "SCAR-H • MDR"
+                ]
+              },
+              {
+                "cells": [
+                  "thiện xạ",
+                  "M14 • Mini-14 • SKS"
+                ],
+                "cue": "thiện xạ"
+              },
+              {
+                "cells": [
+                  "thiện xạ",
+                  "SVD • PSG-1"
+                ]
+              },
+              {
+                "cells": [
+                  "súng máy",
+                  "M249 • PKM • M250"
+                ]
+              },
+              {
+                "cells": [
+                  "bắn tỉa",
+                  "R93 • SV-98 • M700"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 4
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ba súng máy M249, PKM, M250, và ba súng bắn tỉa như M700.",
+          "data": {
+            "title": "MỐC 600 MÉT: 16 KHẨU",
+            "columns": [
+              "NHÓM",
+              "CÁC KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "súng trường",
+                  "G3 • PTR-32 • M7"
+                ]
+              },
+              {
+                "cells": [
+                  "súng trường",
+                  "SCAR-H • MDR"
+                ]
+              },
+              {
+                "cells": [
+                  "thiện xạ",
+                  "M14 • Mini-14 • SKS"
+                ]
+              },
+              {
+                "cells": [
+                  "thiện xạ",
+                  "SVD • PSG-1"
+                ]
+              },
+              {
+                "cells": [
+                  "súng máy",
+                  "M249 • PKM • M250"
+                ],
+                "cue": "súng máy"
+              },
+              {
+                "cells": [
+                  "bắn tỉa",
+                  "R93 • SV-98 • M700"
+                ],
+                "cue": "bắn tỉa"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Cùng là súng trường, nhưng G3 hay M7 lộ xa hơn nhóm năm trăm mét đúng một trăm mét.",
+          "data": {
+            "kicker": "CÙNG LÀ SÚNG TRƯỜNG",
+            "big": "+100 M",
+            "label": "G3, PTR-32, M7, SCAR-H, MDR: 600 m so với 500 m",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; 100 m: tự tính"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Cả ba khẩu súng máy cũng ở mốc này: bắn là người cách sáu trăm mét nghe thấy.",
+          "data": {
+            "kicker": "SÚNG MÁY",
+            "big": "600 M",
+            "label": "M249, PKM, M250: cả 3 súng máy trong bảng",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Xa hơn 600 mét là ai?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Xa hơn sáu trăm mét là ai? Chỉ hai khẩu, mỗi khẩu một mốc riêng: AWM tám trăm mét, và M82 một nghìn mét.",
+          "data": {
+            "title": "MỐC XA NHẤT",
+            "columns": [
+              "MỐC",
+              "SÚNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "800 m",
+                  "AWM"
+                ],
+                "cue": "Xa hơn"
+              },
+              {
+                "cells": [
+                  "1.000 m",
+                  "M82"
+                ],
+                "cue": "M82"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; GameWith (M82, trang 556175, cập nhật 22/12/2026)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Ba khẩu bắn tỉa còn lại, như M700, chỉ sáu trăm mét, bằng súng máy.",
+          "data": {
+            "kicker": "BẮN TỈA",
+            "big": "600 M",
+            "label": "R93, SV-98, M700: bằng 3 súng máy trong bảng",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Đặt lên một thước: từ mốc ba trăm của tiểu liên tới một nghìn mét của M82 là hơn ba lần.",
+          "data": {
+            "title": "MỖI MỐC XA BAO NHIÊU",
+            "metric": "Khoảng cách",
+            "unit": "m",
+            "items": [
+              {
+                "name": "Mốc 300 (13 khẩu)",
+                "value": 300,
+                "label": "300 m"
+              },
+              {
+                "name": "Mốc 500 (16 khẩu)",
+                "value": 500,
+                "label": "500 m"
+              },
+              {
+                "name": "Mốc 600 (16 khẩu)",
+                "value": 600,
+                "label": "600 m"
+              },
+              {
+                "name": "AWM",
+                "value": 800,
+                "label": "800 m"
+              },
+              {
+                "name": "M82",
+                "value": 1000,
+                "label": "1.000 m",
+                "note": "hơn 3 lần mốc 300"
+              }
+            ],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; hơn 3 lần: tự tính (1.000 ÷ 300)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cùng nhóm súng, có cùng mốc không?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Cùng nhóm súng thì có cùng mốc không? Trong bảng, có bốn nhóm đúng như vậy: tiểu liên và súng lục đều ba trăm mét.",
+          "data": {
+            "title": "CẢ NHÓM CÙNG MỘT MỐC",
+            "columns": [
+              "NHÓM",
+              "MỐC",
+              "SỐ KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tiểu liên",
+                  "300 m",
+                  "cả 8 khẩu"
+                ],
+                "cue": "Cùng nhóm"
+              },
+              {
+                "cells": [
+                  "Súng lục",
+                  "300 m",
+                  "cả 5 khẩu"
+                ],
+                "cue": "súng lục"
+              },
+              {
+                "cells": [
+                  "Shotgun",
+                  "500 m",
+                  "cả 3 khẩu"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng máy",
+                  "600 m",
+                  "cả 3 khẩu"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm (khẩu có số trong bảng)",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Shotgun năm trăm, súng máy sáu trăm.",
+          "data": {
+            "title": "CẢ NHÓM CÙNG MỘT MỐC",
+            "columns": [
+              "NHÓM",
+              "MỐC",
+              "SỐ KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tiểu liên",
+                  "300 m",
+                  "cả 8 khẩu"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng lục",
+                  "300 m",
+                  "cả 5 khẩu"
+                ]
+              },
+              {
+                "cells": [
+                  "Shotgun",
+                  "500 m",
+                  "cả 3 khẩu"
+                ],
+                "cue": "Shotgun"
+              },
+              {
+                "cells": [
+                  "Súng máy",
+                  "600 m",
+                  "cả 3 khẩu"
+                ],
+                "cue": "súng máy"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm (khẩu có số trong bảng)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn súng trường trải ba mốc: một khẩu một trăm mét, mười ba khẩu năm trăm, năm khẩu sáu trăm.",
+          "data": {
+            "title": "MỘT NHÓM, NHIỀU MỐC",
+            "columns": [
+              "NHÓM",
+              "CÁC MỐC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng trường",
+                  "100 m: 1 • 500 m: 13 • 600 m: 5"
+                ],
+                "cue": "súng trường"
+              },
+              {
+                "cells": [
+                  "Thiện xạ",
+                  "100 m: 1 • 600 m: 5"
+                ]
+              },
+              {
+                "cells": [
+                  "Bắn tỉa",
+                  "600 m: 3 • 800 m: 1 • 1.000 m: 1"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Thiện xạ cũng vậy: một khẩu một trăm, năm khẩu sáu trăm.",
+          "data": {
+            "title": "MỘT NHÓM, NHIỀU MỐC",
+            "columns": [
+              "NHÓM",
+              "CÁC MỐC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng trường",
+                  "100 m: 1 • 500 m: 13 • 600 m: 5"
+                ]
+              },
+              {
+                "cells": [
+                  "Thiện xạ",
+                  "100 m: 1 • 600 m: 5"
+                ],
+                "cue": "Thiện xạ"
+              },
+              {
+                "cells": [
+                  "Bắn tỉa",
+                  "600 m: 3 • 800 m: 1 • 1.000 m: 1"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Súng bắn tỉa: ba khẩu sáu trăm mét, AWM tám trăm, M82 một nghìn.",
+          "data": {
+            "title": "MỘT NHÓM, NHIỀU MỐC",
+            "columns": [
+              "NHÓM",
+              "CÁC MỐC"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Súng trường",
+                  "100 m: 1 • 500 m: 13 • 600 m: 5"
+                ]
+              },
+              {
+                "cells": [
+                  "Thiện xạ",
+                  "100 m: 1 • 600 m: 5"
+                ]
+              },
+              {
+                "cells": [
+                  "Bắn tỉa",
+                  "600 m: 3 • 800 m: 1 • 1.000 m: 1"
+                ],
+                "cue": "bắn tỉa"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Nghĩa là chọn nhóm súng thôi chưa đủ, phải xem từng khẩu.",
+          "data": {
+            "kicker": "CÙNG NHÓM, KHÁC MỐC",
+            "big": "3 NHÓM",
+            "label": "súng trường, thiện xạ, bắn tỉa: mỗi khẩu một mốc",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Nghe tiếng súng, đoán được gì?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ngược lại, nghe tiếng súng thì đoán được gì? Với các khẩu trong bảng: nghe tiểu liên hay súng lục, người bắn ở trong vòng ba trăm mét.",
+          "data": {
+            "title": "KHẨU TRONG BẢNG: NGHE TIẾNG, ĐOÁN TẦM",
+            "columns": [
+              "NGHE TIẾNG",
+              "NGƯỜI BẮN Ở TRONG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tiểu liên, súng lục",
+                  "300 m"
+                ],
+                "cue": "Ngược lại"
+              },
+              {
+                "cells": [
+                  "Shotgun",
+                  "500 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng máy",
+                  "600 m"
+                ]
+              },
+              {
+                "cells": [
+                  "AWM",
+                  "800 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M82",
+                  "1.000 m"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "kênh tự suy từ bảng GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026 (súng gốc)",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tiếng shotgun thì trong năm trăm mét, súng máy trong sáu trăm.",
+          "data": {
+            "title": "KHẨU TRONG BẢNG: NGHE TIẾNG, ĐOÁN TẦM",
+            "columns": [
+              "NGHE TIẾNG",
+              "NGƯỜI BẮN Ở TRONG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tiểu liên, súng lục",
+                  "300 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Shotgun",
+                  "500 m"
+                ],
+                "cue": "shotgun"
+              },
+              {
+                "cells": [
+                  "Súng máy",
+                  "600 m"
+                ],
+                "cue": "súng máy"
+              },
+              {
+                "cells": [
+                  "AWM",
+                  "800 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M82",
+                  "1.000 m"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "kênh tự suy từ bảng GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026 (súng gốc)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn nghe tiếng M82, người bắn có thể cách bạn tới một nghìn mét, đừng chỉ tìm quanh chỗ mình.",
+          "data": {
+            "title": "KHẨU TRONG BẢNG: NGHE TIẾNG, ĐOÁN TẦM",
+            "columns": [
+              "NGHE TIẾNG",
+              "NGƯỜI BẮN Ở TRONG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tiểu liên, súng lục",
+                  "300 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Shotgun",
+                  "500 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Súng máy",
+                  "600 m"
+                ]
+              },
+              {
+                "cells": [
+                  "AWM",
+                  "800 m"
+                ]
+              },
+              {
+                "cells": [
+                  "M82",
+                  "1.000 m"
+                ],
+                "cue": "M82"
+              }
+            ],
+            "reveal": "cue",
+            "source": "kênh tự suy từ bảng GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026 (súng gốc)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Đội mũ nào nghe xa hơn?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Tiếng súng vang bao xa mới là một nửa. Nửa kia là tai người nghe: có loại mũ giúp nghe xa hơn.",
+          "data": {
+            "title": "HAI PHÍA",
+            "kicker": "AI NGHE THẤY",
+            "center": "2",
+            "on": "all",
+            "source": "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn",
+            "layers": [
+              {
+                "name": "TIẾNG SÚNG",
+                "range": "vang bao nhiêu mét"
+              },
+              {
+                "name": "TAI NGHE",
+                "range": "mũ cộng thêm bao nhiêu %"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo GameWith, mũ huấn luyện DICH và DICH-1 cộng năm mươi phần trăm tầm nghe, MHS ba mươi, nhóm H09 hai mươi, nhóm H70 và GN mười phần trăm.",
+          "data": {
+            "title": "MŨ TĂNG TẦM NGHE",
+            "columns": [
+              "MŨ",
+              "TẦM NGHE"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "DICH (mũ huấn luyện)",
+                  "+50%"
+                ],
+                "cue": "huấn luyện"
+              },
+              {
+                "cells": [
+                  "Mũ Tác Chiến DICH-1 (Cấp 5)",
+                  "+50%"
+                ],
+                "cue": "DICH-1"
+              },
+              {
+                "cells": [
+                  "MHS",
+                  "+30%"
+                ],
+                "cue": "MHS"
+              },
+              {
+                "cells": [
+                  "H09 • GT1 • MC201",
+                  "+20%"
+                ],
+                "cue": "hai mươi"
+              },
+              {
+                "cells": [
+                  "H70 • GN • 2 bản GN nhìn đêm",
+                  "+10%"
+                ],
+                "cue": "mười phần trăm"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn; DICH-1 theo bản vá 10/12/2026 (Garena VN, GameWith 482722)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Riêng DICH-1, bản cập nhật ngày mười tháng mười hai nâng tầm nghe từ bốn mươi lên năm mươi phần trăm, bằng mũ huấn luyện DICH.",
+          "data": {
+            "title": "DICH-1 SAU BẢN VÁ 10/12",
+            "metric": "Tầm nghe cộng thêm",
+            "unit": "%",
+            "items": [
+              {
+                "name": "Trước bản vá",
+                "value": 40,
+                "label": "+40%",
+                "note": ""
+              },
+              {
+                "name": "Sau bản vá 10/12",
+                "value": 50,
+                "label": "+50%",
+                "note": ""
+              }
+            ],
+            "source": "Garena VN, thông báo cập nhật 10/12/2026: Mũ Tác Chiến DICH-1 (Cấp 5), Tầm Nghe +40% → +50%; GameWith 482722 (trang bản vá), cùng nội dung"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ngược lại, có mũ che mặt, như D6, làm tầm nghe hẹp lại. Nguồn không ghi hẹp bao nhiêu.",
+          "data": {
+            "title": "MŨ CÓ TẤM CHE",
+            "kicker": "NGƯỢC LẠI",
+            "center": "D6",
+            "on": "all",
+            "source": "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn (không có số cho mũ che mặt)",
+            "layers": [
+              {
+                "name": "TẤM CHE",
+                "range": "tầm nghe hẹp lại"
+              },
+              {
+                "name": "BAO NHIÊU?",
+                "range": "nguồn không ghi số"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Kênh đặt hai bảng cạnh nhau, không cộng: bảng tiếng súng tính bằng mét, bảng mũ tính bằng phần trăm, và nguồn không có công thức nối hai số.",
+          "data": {
+            "title": "ĐẶT CẠNH NHAU, KHÔNG CỘNG",
+            "columns": [
+              "BẢNG",
+              "CHO BIẾT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Tiếng súng",
+                  "súng vang bao nhiêu mét"
+                ],
+                "cue": "tiếng súng"
+              },
+              {
+                "cells": [
+                  "Mũ",
+                  "nghe xa thêm bao nhiêu %"
+                ],
+                "cue": "mũ"
+              },
+              {
+                "cells": [
+                  "Cộng hai bảng",
+                  "nguồn không có công thức"
+                ],
+                "cue": "công thức"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn; kênh không tự cộng % vào số mét"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Vậy nên cầm gì?",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Vậy nên cầm gì? Muốn đánh lén thì chọn mốc ba trăm: tiểu liên hay súng lục.",
+          "data": {
+            "title": "CHỌN THEO LỐI ĐÁNH",
+            "columns": [
+              "LỐI ĐÁNH",
+              "MỐC TIẾNG SÚNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đánh lén, rút êm",
+                  "300 m: tiểu liên, súng lục"
+                ],
+                "cue": "đánh lén"
+              },
+              {
+                "cells": [
+                  "Giao tranh mở",
+                  "500–600 m: chỉ chênh 100 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Bắn tỉa xa",
+                  "800–1.000 m: bắn xong nên đổi chỗ"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; lời khuyên: kênh tự rút từ bảng",
+            "upto": 1
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Giao tranh mở thì năm trăm hay sáu trăm chỉ chênh một trăm mét.",
+          "data": {
+            "title": "CHỌN THEO LỐI ĐÁNH",
+            "columns": [
+              "LỐI ĐÁNH",
+              "MỐC TIẾNG SÚNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đánh lén, rút êm",
+                  "300 m: tiểu liên, súng lục"
+                ]
+              },
+              {
+                "cells": [
+                  "Giao tranh mở",
+                  "500–600 m: chỉ chênh 100 m"
+                ],
+                "cue": "Giao tranh"
+              },
+              {
+                "cells": [
+                  "Bắn tỉa xa",
+                  "800–1.000 m: bắn xong nên đổi chỗ"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; lời khuyên: kênh tự rút từ bảng",
+            "upto": 2
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Còn cầm khẩu bắn tám trăm, một nghìn mét thì bắn xong nên đổi chỗ, vì người ở rất xa cũng nghe thấy.",
+          "data": {
+            "title": "CHỌN THEO LỐI ĐÁNH",
+            "columns": [
+              "LỐI ĐÁNH",
+              "MỐC TIẾNG SÚNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đánh lén, rút êm",
+                  "300 m: tiểu liên, súng lục"
+                ]
+              },
+              {
+                "cells": [
+                  "Giao tranh mở",
+                  "500–600 m: chỉ chênh 100 m"
+                ]
+              },
+              {
+                "cells": [
+                  "Bắn tỉa xa",
+                  "800–1.000 m: bắn xong nên đổi chỗ"
+                ],
+                "cue": "đổi chỗ"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; lời khuyên: kênh tự rút từ bảng"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Mười sáu khẩu sáu trăm mét, mười sáu khẩu năm trăm. Khẩu của bạn ở nhóm nào?",
+          "data": {
+            "kicker": "500 M VÀ 600 M",
+            "big": "16 + 16",
+            "label": "hai mốc đông nhất bảng, cùng 16 khẩu",
+            "rows": [],
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; đếm: kênh tự đếm"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tóm lại: một trăm mét chỉ có hai khẩu. Ba trăm là tiểu liên và súng lục. Năm trăm là phần lớn súng trường và shotgun.",
+          "data": {
+            "title": "TÓM LẠI 6 MỐC",
+            "columns": [
+              "MỐC",
+              "AI Ở ĐÂY"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "AS Val, VSS"
+                ],
+                "cue": "một trăm"
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "tiểu liên, súng lục"
+                ],
+                "cue": "Ba trăm"
+              },
+              {
+                "cells": [
+                  "500 m",
+                  "phần lớn súng trường, shotgun"
+                ],
+                "cue": "Năm trăm"
+              },
+              {
+                "cells": [
+                  "600 m",
+                  "5 súng trường, súng máy, thiện xạ, bắn tỉa"
+                ]
+              },
+              {
+                "cells": [
+                  "800 m",
+                  "AWM"
+                ]
+              },
+              {
+                "cells": [
+                  "1.000 m",
+                  "M82"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Sáu trăm có năm khẩu súng trường, súng máy, phần lớn thiện xạ và bắn tỉa. Tám trăm và một nghìn, mỗi mốc một khẩu.",
+          "data": {
+            "title": "TÓM LẠI 6 MỐC",
+            "columns": [
+              "MỐC",
+              "AI Ở ĐÂY"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "100 m",
+                  "AS Val, VSS"
+                ]
+              },
+              {
+                "cells": [
+                  "300 m",
+                  "tiểu liên, súng lục"
+                ]
+              },
+              {
+                "cells": [
+                  "500 m",
+                  "phần lớn súng trường, shotgun"
+                ]
+              },
+              {
+                "cells": [
+                  "600 m",
+                  "5 súng trường, súng máy, thiện xạ, bắn tỉa"
+                ],
+                "cue": "Sáu trăm"
+              },
+              {
+                "cells": [
+                  "800 m",
+                  "AWM"
+                ],
+                "cue": "tám trăm"
+              },
+              {
+                "cells": [
+                  "1.000 m",
+                  "M82"
+                ],
+                "cue": "một nghìn"
+              }
+            ],
+            "reveal": "cue",
+            "source": "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Khẩu bạn hay cầm ở mốc nào? Comment tên khẩu và số mét nhé.",
+          "data": {
+            "kicker": "BẠN THÌ SAO?",
+            "big": "?",
+            "label": "comment: khẩu bạn hay cầm vang bao xa?",
+            "rows": [],
+            "source": "—"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith (M82, trang 556175, cập nhật 22/12/2026)",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; hơn 3 lần: tự tính (1.000 ÷ 300)",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; đếm: kênh tự đếm",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng)",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; 100 m: tự tính",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; GameWith (M82, trang 556175, cập nhật 22/12/2026)",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm (khẩu có số trong bảng)",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; nhóm súng theo GameWith (danh sách loại súng); đếm: kênh tự đếm",
+    "kênh tự suy từ bảng GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026 (súng gốc)",
+    "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn",
+    "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn; DICH-1 theo bản vá 10/12/2026 (Garena VN, GameWith 482722)",
+    "Garena VN, thông báo cập nhật 10/12/2026: Mũ Tác Chiến DICH-1 (Cấp 5), Tầm Nghe +40% → +50%; GameWith 482722 (trang bản vá), cùng nội dung",
+    "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn (không có số cho mũ che mặt)",
+    "GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn; kênh không tự cộng % vào số mét",
+    "GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026; lời khuyên: kênh tự rút từ bảng",
+    "—"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "",
+    "kicker": "TIẾNG SÚNG • 49 KHẨU",
+    "line1": "M82: 1.000 M",
+    "line2": "KHẨU BẠN LỘ BAO XA?",
+    "badge": "",
+    "note": "Quản lý 24/12: ảnh lớn chỉ cho M82, mà Official Wiki KHÔNG có ảnh M82. Nền tối + vòng sóng âm tự vẽ, chữ '1.000 M' to; có ảnh M82 dùng được thì đặt bên phải. Không dùng ảnh khẩu khác. Số 49, 1.000 đều có trong mô tả."
+  },
+  "sample": false,
+  "description": "Tiếng súng của 49 khẩu Delta Force lan bao xa? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026; kênh đọc lại 30–31/12/2026), M82 vang tới 1.000 mét, tiểu liên chỉ 300 mét.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài: khoảng cách tiếng súng lan tới (người khác nghe thấy), súng gốc chưa tính phụ kiện, theo GameWith\n- 100 m (2): AS Val (súng trường), VSS (thiện xạ).\n- 300 m (13): P90, Vector, UZI, MP5, Vityaz, Bizon, SR-3M, MP7 (tiểu liên); G17, G18, 93R, QSZ-92G, .357 (súng lục).\n- 500 m (16): K416, QBZ95-1, AKS-74, CI-19, AUG, CAR-15, AK-12, K437, M16A4, SG552, AKM, MK47, KC17 (súng trường); M1014, S12K, M870 (shotgun).\n- 600 m (16): G3, PTR-32, M7, SCAR-H, MDR (súng trường); M14, Mini-14, SKS, SVD, PSG-1 (thiện xạ); M249, PKM, M250 (súng máy); R93, SV-98, M700 (bắn tỉa).\n- 800 m (1): AWM. 1.000 m (1): M82.\n- Kênh tự tính: M82 (1.000 m) hơn 3 lần mốc 300 của tiểu liên; mốc 600 hơn mốc 500 đúng 100 m.\n- Bảng gồm 49 khẩu kênh đã soát số, chưa phải mọi khẩu trong game; ngoài bảng còn M4A1, ASh-12, Desert Eagle…\n- Nhóm súng (súng trường, tiểu liên, thiện xạ…) theo danh sách loại súng của GameWith.\n\nKhẩu bạn hay cầm vang bao xa?\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng (chế độ Chiến Dịch, cập nhật 22/12/2026; kênh đọc lại 30–31/12/2026), M82: gamewith.jp/deltaforce/556175.\nNhóm súng: GameWith, danh sách loại súng trên trang từng súng.\nHình game © TiMi Studio Group / Team Jade.\n\nTầm nghe của mũ: GameWith 471107, cập nhật 24/12/2026; DICH-1 +50% theo Garena VN, thông báo cập nhật 10/12/2026, và GameWith 482722. Kênh không cộng % của mũ vào số mét tiếng súng: nguồn không có công thức.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: kênh tự suy từ bảng GameWith Chiến Dịch, cập nhật 22/12/2026, đọc lại 30–31/12/2026 (súng gốc); Garena VN, thông báo cập nhật 10/12/2026: Mũ Tác Chiến DICH-1 (Cấp 5), Tầm Nghe +40% → +50%; GameWith 482722 (trang bản vá), cùng nội dung; GameWith 471107 (bảng mũ và tầm nghe), cập nhật 24/12/2026, nguyên văn (không có số cho mũ che mặt); lời khuyên: kênh tự rút từ bảng"
+}
