@@ -1,0 +1,1217 @@
+{
+  "id": "long_c16_wb57_rockets_eclipses",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c16",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "NASA's WB-57: From Sampling Nuclear Debris to Filming Moon Rockets",
+  "hashtags": [
+    "wb57",
+    "nasa",
+    "airforce",
+    "solareclipse",
+    "artemis"
+  ],
+  "description_intro": "NASA owns three WB-57s, jets that began as Air Force planes in the Cold War. They have filmed shuttle and Artemis launches, and chased total solar eclipses from 50,000 feet.\n\nKey facts (per NASA):\n- Origin: the B-57 Canberra, designed by Britain's English Electric, first flew in May 1949. 21 F models were made from existing B-57s.\n- Air Force: from 1964, the 58th Weather Reconnaissance Squadron flew WB-57Fs to sample the upper atmosphere for nuclear debris where atmospheric nuclear tests were suspected.\n- NASA: operated an RB-57F from 1968. NASA 927 flew in 2013 for the first time in more than 41 years, after storage at Davis-Monthan AFB.\n- Mishap: on Jan. 27, 2026, NASA 927 slid about 3,000 feet down a runway with its landing gear retracted; both crew members were unharmed.\n- Aircraft: pilot and sensor equipment operator; above 63,000 feet; about 6.5 hours; about 2,500 miles; up to 8,800 lb of payload.\n- Shuttle: the WB-57 Ascent Video Experiment (WAVE) flew on the first two shuttle flights after Return to Flight in 2005.\n- Eclipses: in 2024, two WB-57s extended their time in totality to about 6 minutes 20 seconds.\n\nWhich seat would you take: pilot, or sensor operator running the cameras? Comment PILOT or SEO.\n[[CHAPTERS]]\n\nFootage: NASA Image and Video Library (public domain), including video filmed from NASA's WB-57 aircraft. People are not identified unless the NASA caption names them. No NASA or U.S. Air Force endorsement implied. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "The jet behind the camera",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_01.mp4",
+          "clip_offset": 1.2,
+          "label": "Shown: the Artemis I launch, filmed from NASA's WB-57 aircraft, Nov. 16, 2022 · NASA",
+          "narration": "NASA's Artemis I rocket lifts off into the night. This view was filmed from a jet.",
+          "source": {
+            "id": "nasa:KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+            "url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_02.mp4",
+          "clip_offset": 0.05,
+          "label": "Shown: Artemis I climbs, filmed from NASA's WB-57, Nov. 16, 2022 · NASA",
+          "narration": "The jet is a WB-57. NASA owns three.",
+          "source": {
+            "id": "nasa:KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+            "url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "They began as Air Force planes. Now they carry cameras and science gear above 63,000 feet.",
+          "data": {
+            "title": "THE WB-57 TODAY",
+            "kicker": "PER NASA",
+            "center": "WB-57",
+            "on": "all",
+            "source": "NASA Airborne Science Program, WB-57; NASA WB-57 history page",
+            "layers": [
+              {
+                "name": "FLEET",
+                "range": "3 jets, Houston"
+              },
+              {
+                "name": "CEILING",
+                "range": "above 63,000 feet"
+              },
+              {
+                "name": "CARRIES",
+                "range": "cameras, science gear"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Coming up: a jet that didn't fly for over 41 years, and two that stretched an eclipse past six minutes.",
+          "data": {
+            "title": "COMING UP",
+            "kicker": "PER NASA",
+            "reveal": "cue",
+            "source": "NASA WB-57 history page; NASA, 2024 eclipse results",
+            "items": [
+              {
+                "when": "2013",
+                "text": "NASA 927 flies after 41+ years",
+                "cue": "41 years"
+              },
+              {
+                "when": "2024",
+                "text": "Two jets, 6 min 20 s of totality",
+                "cue": "six minutes"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "From Britain to the Air Force",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_03.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: NASA WB-57Fs NASA 926 and 928 in flight over the San Jacinto Monument, near Houston, Nov. 1999 · NASA",
+          "narration": "The WB-57 began as the B-57 Canberra, designed in Britain by English Electric. It first flew in May 1949.",
+          "source": {
+            "id": "nasa:S99-13965",
+            "url": "https://images.nasa.gov/details/S99-13965",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "In February 1951, the Royal Air Force flew one across the Atlantic for a U.S. demonstration: four hours, forty minutes, no refueling.",
+          "data": {
+            "title": "ACROSS THE ATLANTIC",
+            "kicker": "FEBRUARY 1951",
+            "source": "NASA WB-57 history page",
+            "base": "none",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Britain",
+                "x": 80,
+                "y": 36,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "United States",
+                "x": 16,
+                "y": 50,
+                "kind": "dot",
+                "pos": "down"
+              }
+            ],
+            "links": [
+              {
+                "from": "Britain",
+                "to": "United States",
+                "label": "4 h 40 min, no refueling",
+                "tone": "gold",
+                "arrow": true,
+                "cue": "four hours"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_04.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a NASA WB-57F ready for a test flight, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "It won the Air Force contract, as a replacement for the aging B-26 Invader.",
+          "source": {
+            "id": "nasa:05pd1551",
+            "url": "https://images.nasa.gov/details/05pd1551",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "In its name, R meant reconnaissance and W meant weather. Twenty-one F models were made from existing B-57s, keeping only the fuselage, landing gear and horizontal tail.",
+          "data": {
+            "title": "WB-57F, DECODED",
+            "columns": [
+              "",
+              "MEANS"
+            ],
+            "reveal": "cue",
+            "source": "NASA WB-57 history page",
+            "widths": [
+              1.0,
+              2.2
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "R",
+                  "reconnaissance"
+                ],
+                "cue": "R meant"
+              },
+              {
+                "cells": [
+                  "W",
+                  "weather"
+                ],
+                "cue": "W meant"
+              },
+              {
+                "cells": [
+                  "F",
+                  "21 made from existing B-57s"
+                ],
+                "cue": "Twenty-one"
+              },
+              {
+                "cells": [
+                  "Kept",
+                  "fuselage, gear, horizontal tail"
+                ],
+                "cue": "keeping only"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_05.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a NASA WB-57F prepared for a practice flight, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "Its main user was the 58th Weather Reconnaissance Squadron, at Kirtland Air Force Base, New Mexico, from 1964.",
+          "source": {
+            "id": "nasa:05pd1555",
+            "url": "https://images.nasa.gov/details/05pd1555",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Its jets deployed around the world, wherever atmospheric nuclear tests were suspected, to sample the upper atmosphere for nuclear debris.",
+          "data": {
+            "title": "THE AIR FORCE MISSION",
+            "kicker": "58TH WEATHER RECON SQUADRON",
+            "center": "WB-57F",
+            "on": "all",
+            "source": "NASA WB-57 history page",
+            "layers": [
+              {
+                "name": "WHERE",
+                "range": "suspected nuclear tests"
+              },
+              {
+                "name": "ALTITUDE",
+                "range": "upper atmosphere"
+              },
+              {
+                "name": "SAMPLE",
+                "range": "nuclear debris"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "NASA's three",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_06.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a NASA B-57B, an earlier Canberra model, in flight, Dec. 1971 · NASA",
+          "narration": "NASA joined in 1968, contracting with the Air Force to operate an RB-57F for research.",
+          "source": {
+            "id": "nasa:E71-23927",
+            "url": "https://images.nasa.gov/details/E71-23927",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In 1972, the Air Force found it too expensive and transferred it to NASA. It became NASA 925, and flew until 1982.",
+          "data": {
+            "title": "NASA'S WB-57s",
+            "kicker": "PER NASA HISTORY",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA WB-57 history page",
+            "items": [
+              {
+                "when": "1968",
+                "text": "NASA operates an RB-57F"
+              },
+              {
+                "when": "1972",
+                "text": "Transferred: NASA 925",
+                "cue": "1972"
+              },
+              {
+                "when": "1974",
+                "text": "NASA 926 to Houston"
+              },
+              {
+                "when": "1982",
+                "text": "NASA 925 retires",
+                "cue": "1982"
+              },
+              {
+                "when": "2013",
+                "text": "NASA 927 flies again"
+              }
+            ]
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "NASA 925 is now at the Pima Air Museum in Tucson. In 1974, when the squadron's program was cut, NASA 926 went to Houston.",
+          "data": {
+            "title": "WHERE THEY WENT",
+            "kicker": "NASA 925 AND 926",
+            "source": "NASA WB-57 history page",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Kirtland AFB",
+                "sub": "58th squadron",
+                "lat": 35.04,
+                "lon": -106.61,
+                "kind": "base",
+                "pos": "up"
+              },
+              {
+                "name": "Pima Air Museum",
+                "sub": "Tucson: NASA 925",
+                "lat": 32.12,
+                "lon": -110.87,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "Pima"
+              },
+              {
+                "name": "Ellington Field",
+                "sub": "Houston",
+                "lat": 29.61,
+                "lon": -95.16,
+                "kind": "base",
+                "pos": "down",
+                "cue": "Houston"
+              }
+            ],
+            "links": [
+              {
+                "from": "Kirtland AFB",
+                "to": "Ellington Field",
+                "label": "1974: NASA 926",
+                "tone": "gold",
+                "arrow": true,
+                "cue": "1974"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_07.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: NASA's astronaut class of 2025 at WB-57 preflight activities, Ellington Field, Houston, July 15, 2026 · NASA/Josh Valcarcel",
+          "narration": "NASA 926 still flies out of Ellington Field. More recently, NASA acquired another: NASA 928.",
+          "source": {
+            "id": "nasa:jsc2026e401991",
+            "url": "https://images.nasa.gov/details/jsc2026e401991",
+            "credit": "NASA/Josh Valcarcel",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "Then came a third: the former Air Force 63-13295. It had sat in long-term storage at the Davis-Monthan boneyard in Arizona.",
+          "data": {
+            "title": "A THIRD JET",
+            "kicker": "FORMER AIR FORCE 63-13295",
+            "source": "NASA WB-57 history page",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Davis-Monthan AFB",
+                "sub": "the boneyard, Arizona",
+                "lat": 32.17,
+                "lon": -110.88,
+                "kind": "base",
+                "pos": "down",
+                "cue": "Davis-Monthan"
+              },
+              {
+                "name": "Ellington Field",
+                "sub": "Houston",
+                "lat": 29.61,
+                "lon": -95.16,
+                "kind": "base",
+                "pos": "down"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_08.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: workers on a NASA WB-57F, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "After two years of work, it flew in 2013, for the first time in more than 41 years.",
+          "source": {
+            "id": "nasa:05pd1554",
+            "url": "https://images.nasa.gov/details/05pd1554",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "NASA says no plane had been stored longer before flying again. It's now NASA 927, one of three.",
+          "data": {
+            "title": "NASA'S THREE",
+            "kicker": "PER NASA",
+            "center": "3",
+            "on": "all",
+            "source": "NASA WB-57 history page",
+            "layers": [
+              {
+                "name": "926",
+                "range": "from the 58th, 1974"
+              },
+              {
+                "name": "927",
+                "range": "storage record, 2013"
+              },
+              {
+                "name": "928",
+                "range": "acquired later"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Then, on Jan. 27, 2026, NASA 927 slid about 3,000 feet down a runway with its gear up. Both crew were unharmed.",
+          "data": {
+            "title": "JAN. 27, 2026",
+            "kicker": "NASA 927, PER NASA REPORT",
+            "center": "927",
+            "on": "all",
+            "source": "NASA mishap report, NASA 927 (2026)",
+            "layers": [
+              {
+                "name": "GEAR",
+                "range": "retracted"
+              },
+              {
+                "name": "SLID",
+                "range": "about 3,000 feet"
+              },
+              {
+                "name": "CREW",
+                "range": "both unharmed"
+              },
+              {
+                "name": "DAMAGE",
+                "range": "about $2 million"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Two seats, 63,000 feet",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_09.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a NASA pilot climbs into a WB-57F cockpit, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "Inside, two crew sit one behind the other: a pilot, and a sensor equipment operator, or SEO.",
+          "source": {
+            "id": "nasa:05pd1552",
+            "url": "https://images.nasa.gov/details/05pd1552",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The pilot flies. The SEO handles navigation and runs the payloads, mounted throughout the aircraft.",
+          "data": {
+            "title": "TWO SEATS",
+            "kicker": "PER NASA",
+            "center": "WB-57",
+            "on": "all",
+            "source": "NASA Airborne Science Program, WB-57",
+            "layers": [
+              {
+                "name": "PILOT",
+                "range": "flies the aircraft"
+              },
+              {
+                "name": "SEO",
+                "range": "navigation and payloads"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "It can stay up about six and a half hours, fly about 2,500 miles, and carry up to 8,800 pounds of payload.",
+          "data": {
+            "title": "ON PAPER",
+            "columns": [
+              "",
+              "WB-57"
+            ],
+            "reveal": "cue",
+            "source": "NASA Airborne Science Program, WB-57",
+            "widths": [
+              1.2,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Time aloft",
+                  "about 6.5 hours"
+                ],
+                "cue": "six and a half"
+              },
+              {
+                "cells": [
+                  "Range",
+                  "about 2,500 miles"
+                ],
+                "cue": "2,500"
+              },
+              {
+                "cells": [
+                  "Payload",
+                  "up to 8,800 lb"
+                ],
+                "cue": "8,800"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_10.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: NASA astronaut Jonny Kim in a WB-57 high-altitude pressure suit, December 2021 · NASA/Norah Moran",
+          "narration": "Above 60,000 feet, the crew wear pressure suits.",
+          "source": {
+            "id": "nasa:jsc2021e065255_alt",
+            "url": "https://images.nasa.gov/details/jsc2021e065255_alt",
+            "credit": "NASA/Norah Moran",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_11.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: suited WB-57 pilots during U.S. Navy Test Pilot School flight preparations, May 8, 2018 · NASA/Bill Stafford",
+          "narration": "It flies for government agencies, universities and companies. NASA's science user fee: $2,500 an hour.",
+          "source": {
+            "id": "nasa:jsc2018e043361",
+            "url": "https://images.nasa.gov/details/jsc2018e043361",
+            "credit": "NASA/Bill Stafford",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Its jobs include cosmic dust collection, atmospheric and Earth science, ground mapping, and rocket launch support.",
+          "data": {
+            "title": "WHAT IT FLIES FOR",
+            "kicker": "NASA WB-57 PROGRAM",
+            "center": "WB-57",
+            "on": "all",
+            "source": "NASA WB-57 program page",
+            "layers": [
+              {
+                "name": "DUST",
+                "range": "cosmic dust"
+              },
+              {
+                "name": "AIR",
+                "range": "atmosphere"
+              },
+              {
+                "name": "EARTH",
+                "range": "Earth, mapping"
+              },
+              {
+                "name": "ROCKETS",
+                "range": "launch support"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_12.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: NASA astronaut Nicole Mann inside the WB-57 for a spaceflight readiness training class · NASA",
+          "narration": "Astronauts train in it too. Here, Nicole Mann, during a spaceflight readiness class.",
+          "source": {
+            "id": "nasa:jsc2016e092110",
+            "url": "https://images.nasa.gov/details/jsc2016e092110",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Eyes on the shuttle",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_13.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: workers prepare a WB-57F at Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "In July 2003, the Columbia accident board recommended more cameras to watch shuttle launches.",
+          "source": {
+            "id": "nasa:05pd1542",
+            "url": "https://images.nasa.gov/details/05pd1542",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "When the shuttle returned to flight in 2005, two WB-57s joined in: the WB-57 Ascent Video Experiment, or WAVE.",
+          "data": {
+            "title": "WAVE",
+            "kicker": "RETURN TO FLIGHT, 2005",
+            "center": "WAVE",
+            "on": "all",
+            "source": "NASA Facts: Shuttle launch imagery (2006); NASA Airborne Science Program, WAVE",
+            "layers": [
+              {
+                "name": "NAME",
+                "range": "Ascent Video Experiment"
+              },
+              {
+                "name": "PLANES",
+                "range": "two WB-57s"
+              },
+              {
+                "name": "STATUS",
+                "range": "experimental"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_14.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the 32-inch ball turret on a WB-57's nose, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "On each nose: a 32-inch ball turret, holding HD and infrared cameras behind an 11-inch lens.",
+          "source": {
+            "id": "nasa:05pd1543",
+            "url": "https://images.nasa.gov/details/05pd1543",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "On launch day, one jet flew north of the shuttle's path and one south, at 60,000 feet. Each covered a 400-mile stretch.",
+          "data": {
+            "title": "TWO JETS, TWO SIDES",
+            "kicker": "WAVE, 2005",
+            "source": "NASA Facts: Shuttle launch imagery (2006)",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Kennedy Space Center",
+                "lat": 28.57,
+                "lon": -80.65,
+                "kind": "launcher",
+                "pos": "left"
+              },
+              {
+                "name": "North jet",
+                "sub": "60,000 ft, 400-mile path",
+                "lat": 31.2,
+                "lon": -77.6,
+                "kind": "aircraft",
+                "pos": "up",
+                "cue": "north"
+              },
+              {
+                "name": "South jet",
+                "sub": "60,000 ft, 400-mile path",
+                "lat": 27.0,
+                "lon": -75.6,
+                "kind": "aircraft",
+                "pos": "down",
+                "cue": "south"
+              }
+            ],
+            "links": [
+              {
+                "from": "Kennedy Space Center",
+                "to": [
+                  30.2,
+                  -73.0
+                ],
+                "label": "shuttle path",
+                "tone": "accent",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_15.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a WB-57F takes off on a test flight, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "In July 2005, a WB-57F took off from Patrick Air Force Base on a test flight before Discovery's launch.",
+          "source": {
+            "id": "nasa:05pd1558",
+            "url": "https://images.nasa.gov/details/05pd1558",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_16.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a NASA WB-57F taxis before a test flight, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "Its target: Discovery's climb on STS-114, the first shuttle flight after Columbia.",
+          "source": {
+            "id": "nasa:05pd1557",
+            "url": "https://images.nasa.gov/details/05pd1557",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_17.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Space Shuttle Atlantis launches on STS-115, photographed from NASA's WB-57, Sept. 9, 2006 · NASA",
+          "narration": "In September 2006, a WB-57 photographed Atlantis rising over Florida's Space Coast on STS-115.",
+          "source": {
+            "id": "nasa:KSC-06pd2465",
+            "url": "https://images.nasa.gov/details/KSC-06pd2465",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Moon rockets",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Today, the jets film Moon rockets: Artemis I in November 2022, the launch at the start of this video, and Artemis II in April 2026.",
+          "data": {
+            "title": "FILMED FROM A WB-57",
+            "kicker": "NASA'S MOON ROCKETS",
+            "focus": 2,
+            "reveal": "cue",
+            "source": "NASA video descriptions",
+            "items": [
+              {
+                "when": "Nov. 16, 2022",
+                "text": "Artemis I launch",
+                "cue": "November 2022"
+              },
+              {
+                "when": "April 1, 2026",
+                "text": "Artemis II launch, 4 astronauts",
+                "cue": "April 2026"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "April 1, 2026, 6:35 p.m. Eastern: Artemis II lifts off from Launch Complex 39B, with four astronauts aboard.",
+          "data": {
+            "title": "ARTEMIS II",
+            "kicker": "PER NASA",
+            "center": "SLS",
+            "on": "all",
+            "source": "NASA video descriptions",
+            "layers": [
+              {
+                "name": "WHEN",
+                "range": "April 1, 2026, 6:35 p.m."
+              },
+              {
+                "name": "WHERE",
+                "range": "Launch Complex 39B"
+              },
+              {
+                "name": "CREW",
+                "range": "4 astronauts"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_18.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Artemis II lifts off, filmed from NASA's WB-57, April 1, 2026 · NASA",
+          "narration": "This is the view from a WB-57, tracking the rocket as it climbs.",
+          "source": {
+            "id": "nasa:KSC-20260401-MH-NAS01-0001-Artemis_II_Launch_WB57_Visible",
+            "url": "https://images.nasa.gov/details/KSC-20260401-MH-NAS01-0001-Artemis_II_Launch_WB57_Visible",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Chasing the Moon's shadow",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_19.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Earth's curve from a NASA WB-57 at high altitude, from NASA's Aug. 12, 2026, eclipse broadcast · NASA",
+          "narration": "Then there are eclipses.",
+          "source": {
+            "id": "nasa:GSFC_20260812_TotalSolarEclipse",
+            "url": "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "The plan: two WB-57Fs from Houston, flying the Moon's shadow over Missouri, Illinois and Tennessee.",
+          "data": {
+            "title": "2017: CHASING THE SHADOW",
+            "kicker": "AUG. 21, 2017",
+            "source": "NASA, 2017 eclipse article",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Ellington Field",
+                "sub": "Houston",
+                "lat": 29.61,
+                "lon": -95.16,
+                "kind": "base",
+                "pos": "down",
+                "cue": "Houston"
+              },
+              {
+                "name": "Missouri",
+                "lat": 38.6,
+                "lon": -92.2,
+                "kind": "dot",
+                "pos": "up",
+                "cue": "Missouri"
+              },
+              {
+                "name": "Tennessee",
+                "lat": 36.0,
+                "lon": -86.5,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "Tennessee"
+              }
+            ],
+            "links": [
+              {
+                "from": "Ellington Field",
+                "to": "Missouri",
+                "label": "two WB-57Fs",
+                "tone": "gold",
+                "arrow": true
+              },
+              {
+                "from": "Missouri",
+                "to": "Tennessee",
+                "label": "eclipse path via Illinois",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "shadow"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "On the ground, most viewers got under two and a half minutes. Each jet would get about three and a half. Together: over seven.",
+          "data": {
+            "title": "2017: MINUTES OF TOTALITY",
+            "metric": "Minutes, as planned",
+            "unit": "",
+            "source": "NASA, 2017 eclipse article",
+            "items": [
+              {
+                "name": "Most viewers, ground",
+                "value": 2.4,
+                "label": "under 2.5"
+              },
+              {
+                "name": "One WB-57F",
+                "value": 3.5,
+                "label": "about 3.5"
+              },
+              {
+                "name": "Two WB-57Fs",
+                "value": 7.2,
+                "label": "over 7"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_20.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: NASA research pilot Tom Parent suits up in a WB-57 pressure suit, Ellington Field, Aug. 17, 2021 · NASA/Robert Markowitz",
+          "narration": "At 50,000 feet, NASA said, the sky is 20 to 30 times darker than from the ground.",
+          "source": {
+            "id": "nasa:jsc2021e037472",
+            "url": "https://images.nasa.gov/details/jsc2021e037472",
+            "credit": "NASA/Robert Markowitz",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_21.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a NASA pilot and engineer strapped into a WB-57F, Patrick Air Force Base, Fla., July 2005 · NASA",
+          "narration": "April 8, 2024: two WB-57s chased the shadow across the continent, at 50,000 feet, above the clouds.",
+          "source": {
+            "id": "nasa:05pd1553",
+            "url": "https://images.nasa.gov/details/05pd1553",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Their time in totality: about six minutes and 20 seconds.",
+          "data": {
+            "title": "APRIL 8, 2024",
+            "kicker": "TWO WB-57s",
+            "center": "6:20",
+            "on": "all",
+            "source": "NASA, 2024 eclipse results",
+            "layers": [
+              {
+                "name": "ALTITUDE",
+                "range": "50,000 feet"
+              },
+              {
+                "name": "WEATHER",
+                "range": "above the clouds"
+              },
+              {
+                "name": "TOTALITY",
+                "range": "about 6 min 20 s"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "One snag: cameras on the wings vibrated, slightly blurring some images. Shadia Habbal, who led that team, said:",
+          "data": {
+            "kicker": "AFTER 2024",
+            "text": "The WB-57 is a remarkable platform for eclipse observations that we will try to capitalize on for future eclipses.",
+            "who": "Shadia Habbal",
+            "role": "University of Hawaii, eclipse team lead",
+            "source": "NASA, 2024 eclipse results"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_22.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a crew member in the cockpit, from NASA's Aug. 12, 2026, eclipse broadcast segment on its WB-57 crews · NASA",
+          "narration": "Aug. 12, 2026: a WB-57 took off from Iceland.",
+          "source": {
+            "id": "nasa:GSFC_20260812_TotalSolarEclipse",
+            "url": "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "On the ground, the corona could be seen for two minutes 18 seconds at most. Flying the path at 460 miles per hour, the jet's view would last nearly three.",
+          "data": {
+            "title": "AUG. 12, 2026",
+            "metric": "Seconds of corona view",
+            "unit": "",
+            "source": "NASA, 2026 eclipse article",
+            "items": [
+              {
+                "name": "Longest, on the ground",
+                "value": 138,
+                "label": "2 min 18 s"
+              },
+              {
+                "name": "WB-57 at 460 mph",
+                "value": 175,
+                "label": "nearly 3 min"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Three in Houston",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_wb57/wb_23.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: NASA's astronaut class of 2025 at WB-57 preflight activities, Ellington Field, July 16, 2026 · NASA/Josh Valcarcel",
+          "narration": "The F model turned 50 in 2013. NASA still owns three, all based in Houston.",
+          "source": {
+            "id": "nasa:jsc2026e402155",
+            "url": "https://images.nasa.gov/details/jsc2026e402155",
+            "credit": "NASA/Josh Valcarcel",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Which seat would you take: the pilot's, or the SEO's, running the cameras? Comment PILOT or SEO.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment PILOT or SEO",
+            "rows": [
+              {
+                "value": "PILOT",
+                "label": "flies the WB-57"
+              },
+              {
+                "value": "SEO",
+                "label": "runs the payloads"
+              }
+            ],
+            "source": "NASA Airborne Science Program"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+      "url": "https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:S99-13965",
+      "url": "https://images.nasa.gov/details/S99-13965",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1551",
+      "url": "https://images.nasa.gov/details/05pd1551",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1555",
+      "url": "https://images.nasa.gov/details/05pd1555",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:E71-23927",
+      "url": "https://images.nasa.gov/details/E71-23927",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2026e401991",
+      "url": "https://images.nasa.gov/details/jsc2026e401991",
+      "credit": "NASA/Josh Valcarcel",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1554",
+      "url": "https://images.nasa.gov/details/05pd1554",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1552",
+      "url": "https://images.nasa.gov/details/05pd1552",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2021e065255_alt",
+      "url": "https://images.nasa.gov/details/jsc2021e065255_alt",
+      "credit": "NASA/Norah Moran",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2018e043361",
+      "url": "https://images.nasa.gov/details/jsc2018e043361",
+      "credit": "NASA/Bill Stafford",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2016e092110",
+      "url": "https://images.nasa.gov/details/jsc2016e092110",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1542",
+      "url": "https://images.nasa.gov/details/05pd1542",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1543",
+      "url": "https://images.nasa.gov/details/05pd1543",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1558",
+      "url": "https://images.nasa.gov/details/05pd1558",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1557",
+      "url": "https://images.nasa.gov/details/05pd1557",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-06pd2465",
+      "url": "https://images.nasa.gov/details/KSC-06pd2465",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20260401-MH-NAS01-0001-Artemis_II_Launch_WB57_Visible",
+      "url": "https://images.nasa.gov/details/KSC-20260401-MH-NAS01-0001-Artemis_II_Launch_WB57_Visible",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:GSFC_20260812_TotalSolarEclipse",
+      "url": "https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2021e037472",
+      "url": "https://images.nasa.gov/details/jsc2021e037472",
+      "credit": "NASA/Robert Markowitz",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:05pd1553",
+      "url": "https://images.nasa.gov/details/05pd1553",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2026e402155",
+      "url": "https://images.nasa.gov/details/jsc2026e402155",
+      "credit": "NASA/Josh Valcarcel",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    }
+  ],
+  "data_sources": [
+    "NASA Airborne Science Program, WB-57; NASA WB-57 history page",
+    "NASA WB-57 history page; NASA, 2024 eclipse results",
+    "NASA WB-57 history page",
+    "NASA mishap report, NASA 927 (2026)",
+    "NASA Airborne Science Program, WB-57",
+    "NASA WB-57 program page",
+    "NASA Facts: Shuttle launch imagery (2006); NASA Airborne Science Program, WAVE",
+    "NASA Facts: Shuttle launch imagery (2006)",
+    "NASA video descriptions",
+    "NASA, 2017 eclipse article",
+    "NASA, 2024 eclipse results",
+    "NASA, 2026 eclipse article",
+    "NASA Airborne Science Program"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_c16_wb57_rockets_eclipses_bg.jpg",
+    "kicker": "",
+    "line1": "COLD WAR JET",
+    "line2": "FILMS MOON ROCKETS",
+    "badge": "",
+    "text_scale": 0.85,
+    "note": "Biên kịch đề xuất chữ; Thiết kế chọn khung + quyết chữ. Gợi ý khung: cú lửa Artemis I quay từ WB-57 (không dòng số liệu), cú buồng lái thấy độ cong Trái Đất (cắt đồng hồ đếm ngược), hoặc KSC-06pd2465. Không dùng phim dọc '2026 Solar Eclipse @ 50,000 Feet' (để cho Short)."
+  },
+  "sample": false,
+  "description": "NASA owns three WB-57s, jets that began as Air Force planes in the Cold War. They have filmed shuttle and Artemis launches, and chased total solar eclipses from 50,000 feet.\n\nKey facts (per NASA):\n- Origin: the B-57 Canberra, designed by Britain's English Electric, first flew in May 1949. 21 F models were made from existing B-57s.\n- Air Force: from 1964, the 58th Weather Reconnaissance Squadron flew WB-57Fs to sample the upper atmosphere for nuclear debris where atmospheric nuclear tests were suspected.\n- NASA: operated an RB-57F from 1968. NASA 927 flew in 2013 for the first time in more than 41 years, after storage at Davis-Monthan AFB.\n- Mishap: on Jan. 27, 2026, NASA 927 slid about 3,000 feet down a runway with its landing gear retracted; both crew members were unharmed.\n- Aircraft: pilot and sensor equipment operator; above 63,000 feet; about 6.5 hours; about 2,500 miles; up to 8,800 lb of payload.\n- Shuttle: the WB-57 Ascent Video Experiment (WAVE) flew on the first two shuttle flights after Return to Flight in 2005.\n- Eclipses: in 2024, two WB-57s extended their time in totality to about 6 minutes 20 seconds.\n\nWhich seat would you take: pilot, or sensor operator running the cameras? Comment PILOT or SEO.\n[[CHAPTERS]]\n\nFootage: NASA Image and Video Library (public domain), including video filmed from NASA's WB-57 aircraft. People are not identified unless the NASA caption names them. No NASA or U.S. Air Force endorsement implied. Diagrams are not to scale.\n\nSources & credits:\n- NASA | nasa:KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855 | https://images.nasa.gov/details/KSC-20221116-MH-GEB01-Artemis_I_Launch_Video_WB-57-WON_3328855\n- NASA | nasa:S99-13965 | https://images.nasa.gov/details/S99-13965\n- NASA | nasa:05pd1551 | https://images.nasa.gov/details/05pd1551\n- NASA | nasa:05pd1555 | https://images.nasa.gov/details/05pd1555\n- NASA | nasa:E71-23927 | https://images.nasa.gov/details/E71-23927\n- NASA/Josh Valcarcel | nasa:jsc2026e401991 | https://images.nasa.gov/details/jsc2026e401991\n- NASA | nasa:05pd1554 | https://images.nasa.gov/details/05pd1554\n- NASA | nasa:05pd1552 | https://images.nasa.gov/details/05pd1552\n- NASA/Norah Moran | nasa:jsc2021e065255_alt | https://images.nasa.gov/details/jsc2021e065255_alt\n- NASA/Bill Stafford | nasa:jsc2018e043361 | https://images.nasa.gov/details/jsc2018e043361\n- NASA | nasa:jsc2016e092110 | https://images.nasa.gov/details/jsc2016e092110\n- NASA | nasa:05pd1542 | https://images.nasa.gov/details/05pd1542\n- NASA | nasa:05pd1543 | https://images.nasa.gov/details/05pd1543\n- NASA | nasa:05pd1558 | https://images.nasa.gov/details/05pd1558\n- NASA | nasa:05pd1557 | https://images.nasa.gov/details/05pd1557\n- NASA | nasa:KSC-06pd2465 | https://images.nasa.gov/details/KSC-06pd2465\n- NASA | nasa:KSC-20260401-MH-NAS01-0001-Artemis_II_Launch_WB57_Visible | https://images.nasa.gov/details/KSC-20260401-MH-NAS01-0001-Artemis_II_Launch_WB57_Visible\n- NASA | nasa:GSFC_20260812_TotalSolarEclipse | https://images.nasa.gov/details/GSFC_20260812_TotalSolarEclipse\n- NASA/Robert Markowitz | nasa:jsc2021e037472 | https://images.nasa.gov/details/jsc2021e037472\n- NASA | nasa:05pd1553 | https://images.nasa.gov/details/05pd1553\n- NASA/Josh Valcarcel | nasa:jsc2026e402155 | https://images.nasa.gov/details/jsc2026e402155\n- Data: NASA Airborne Science Program, WB-57; NASA WB-57 history page; NASA, 2024 eclipse results; NASA mishap report, NASA 927 (2026); NASA WB-57 program page; NASA Facts: Shuttle launch imagery (2006); NASA Airborne Science Program, WAVE; NASA video descriptions; NASA, 2017 eclipse article; NASA, 2026 eclipse article"
+}
