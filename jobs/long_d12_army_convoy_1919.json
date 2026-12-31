@@ -1,0 +1,1380 @@
+{
+  "id": "long_d12_army_convoy_1919",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d12",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Mud, Sand and Broken Bridges: The Army's 1919 Convoy Across America",
+  "hashtags": [
+    "usarmy",
+    "eisenhower",
+    "lincolnhighway",
+    "militaryhistory",
+    "1919"
+  ],
+  "description_intro": "In 1919, a U.S. Army truck convoy set out from Washington, D.C., for San Francisco, mostly on the Lincoln Highway. Lt. Col. Dwight D. Eisenhower, Tank Corps, rode along as an observer and filed a report on Nov. 3, 1919. This video follows his report and the Signal Corps photos of the trip.\n\nKey points (per Eisenhower's report):\n- He joined at Frederick, Md., the first night's stop.\n- The Militor, with a power winch and spade, once came into camp towing four trucks.\n- Many men were raw recruits; the schedule held as far as Omaha, then four days of delay built up.\n- Light trucks did far better than heavy ones in sand and on grades.\n- From Orr's Ranch, Utah, to Carson City, Nevada, the road was \"one succession of dust, ruts, pits, and holes.\"\n\nWhat slowed the convoy more: the roads, or the trucks? Comment ROADS or TRUCKS.\n[[CHAPTERS]]\n\nSources:\n- Eisenhower's Army Convoy Notes, Nov. 3, 1919 (FHWA): https://www.fhwa.dot.gov/infrastructure/convoy.cfm\n- Daily Log of the First Transcontinental Motor Convoy, 1919 (NARA): https://catalog.archives.gov/id/12166042\n\nImages: U.S. Army Signal Corps photos, 1919, National Archives (public domain), listed below. Maps are approximate. Use does not imply U.S. Army or FHWA endorsement.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Coast to coast, 1919",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_01.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a G.M.C. ambulance overturns in a ditch east of Chicago Heights, Ill., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "1919: an Army truck convoy tries to cross America by road. An ambulance ends up in a ditch.",
+          "source": {
+            "id": "nara:86729106",
+            "url": "https://catalog.archives.gov/id/86729106",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62154 (naId 86729106), lia 16:9; MỞ ĐẦU: chuyển động rõ ngay giây 1 (lia nhanh vào xe lật)",
+          "note": "QA 2 gán convoy_01.mp4 31/12"
+        },
+        {
+          "type": "geo",
+          "narration": "The route: Washington, D.C., to San Francisco, mostly on the Lincoln Highway.",
+          "data": {
+            "title": "THE ROUTE",
+            "kicker": "ARMY CONVOY, 1919 · LINCOLN HIGHWAY",
+            "source": "NARA convoy daily log; Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "base": "us",
+            "note": "Approximate, not to scale",
+            "places": [
+              {
+                "name": "Washington",
+                "lat": 38.9,
+                "lon": -77.04,
+                "kind": "base",
+                "pos": "down",
+                "sub": "start",
+                "cue": "Washington"
+              },
+              {
+                "name": "Chicago Heights",
+                "lat": 41.51,
+                "lon": -87.64,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Omaha",
+                "lat": 41.26,
+                "lon": -95.94,
+                "kind": "dot",
+                "pos": "down"
+              },
+              {
+                "name": "Cheyenne",
+                "lat": 41.14,
+                "lon": -104.82,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Salt Lake City",
+                "lat": 40.76,
+                "lon": -111.89,
+                "kind": "dot",
+                "pos": "down"
+              },
+              {
+                "name": "San Francisco",
+                "lat": 37.77,
+                "lon": -122.42,
+                "kind": "base",
+                "pos": "down",
+                "sub": "finish",
+                "cue": "San Francisco"
+              }
+            ],
+            "links": [
+              {
+                "from": "Washington",
+                "to": "Chicago Heights",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Chicago Heights",
+                "to": "Omaha",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Omaha",
+                "to": "Cheyenne",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Cheyenne",
+                "to": "Salt Lake City",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Salt Lake City",
+                "to": "San Francisco",
+                "tone": "gold",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "The Army's daily log runs from July 7 to early September, 1919.",
+          "data": {
+            "title": "1919",
+            "kicker": "THE TRIP",
+            "focus": 1,
+            "reveal": "cue",
+            "source": "NARA convoy daily log; Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "items": [
+              {
+                "when": "July 7",
+                "text": "leaves Washington",
+                "cue": "daily"
+              },
+              {
+                "when": "Sept.",
+                "text": "reaches San Francisco",
+                "cue": "September"
+              },
+              {
+                "when": "Nov. 3",
+                "text": "Eisenhower's report"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_02.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Sgt. T.C. Wood Jr. arrives at Greensburg, Pa., after driving 19 1/4 hours, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "One sergeant reached Greensburg, Pennsylvania, after driving 19 and a quarter hours.",
+          "source": {
+            "id": "nara:86729080",
+            "url": "https://catalog.archives.gov/id/86729080",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62141 (naId 86729080), lia 16:9",
+          "note": "QA 2 gán convoy_02.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "Riding along as an observer: Lieutenant Colonel Dwight D. Eisenhower, of the Tank Corps.",
+          "data": {
+            "title": "THE OBSERVER",
+            "kicker": "U.S. ARMY",
+            "center": "1919",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "WHO",
+                "range": "Lt. Col. D. D. Eisenhower"
+              },
+              {
+                "name": "BRANCH",
+                "range": "Tank Corps"
+              },
+              {
+                "name": "JOB",
+                "range": "observer"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_21.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: bridge planking breaks through under convoy trucks, 4 miles east of Chicago Heights, Ill., July 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "His report, written that November, is our guide to the trip.",
+          "source": {
+            "id": "nara:86729114",
+            "url": "https://catalog.archives.gov/id/86729114",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62158 (naId 86729114, thẻ 7-19-19), Săn nguồn 2 đã cắt convoy_21",
+          "note": "QA 2 gán convoy_21.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "Maryland and Pennsylvania",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "He missed the start in Washington, and joined that evening at Frederick, Maryland, the first night's stop.",
+          "data": {
+            "title": "JOINED LATE",
+            "kicker": "JULY 7, 1919",
+            "center": "DAY 1",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "START",
+                "range": "Washington, D.C."
+              },
+              {
+                "name": "JOINED",
+                "range": "Frederick, Md."
+              },
+              {
+                "name": "WHEN",
+                "range": "evening, July 7"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_03.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Militor towing a truck with a broken magneto coupling into camp at Frederick, Md., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Maryland's concrete road was excellent, if narrow. Still, a truck with a broken magneto coupling was towed into camp at Frederick.",
+          "source": {
+            "id": "nara:86729058",
+            "url": "https://catalog.archives.gov/id/86729058",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62130 (naId 86729058), lia 16:9",
+          "note": "QA 2 gán convoy_03.mp4 31/12"
+        },
+        {
+          "type": "geo",
+          "narration": "Ten miles of dirt road ran from Emmitsburg to Gettysburg. Its old covered bridges were too low for high-topped trucks.",
+          "data": {
+            "title": "FIRST LEG",
+            "kicker": "MARYLAND TO PENNSYLVANIA",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "base": "none",
+            "note": "Schematic, not to scale",
+            "places": [
+              {
+                "name": "Washington",
+                "x": 84,
+                "y": 86,
+                "kind": "base",
+                "pos": "left"
+              },
+              {
+                "name": "Frederick",
+                "x": 72,
+                "y": 66,
+                "kind": "dot",
+                "pos": "left"
+              },
+              {
+                "name": "Gettysburg",
+                "x": 80,
+                "y": 46,
+                "kind": "dot",
+                "pos": "right",
+                "sub": "low bridges",
+                "cue": "Gettysburg"
+              },
+              {
+                "name": "Greensburg",
+                "x": 18,
+                "y": 40,
+                "kind": "dot",
+                "pos": "down"
+              }
+            ],
+            "links": [
+              {
+                "from": "Washington",
+                "to": "Frederick",
+                "tone": "gold",
+                "arrow": true
+              },
+              {
+                "from": "Frederick",
+                "to": "Gettysburg",
+                "tone": "gold",
+                "arrow": true
+              },
+              {
+                "from": "Gettysburg",
+                "to": "Greensburg",
+                "tone": "gold",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_22.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: the approach to Dixon, Ill., over the Lincoln Highway, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "From Gettysburg on, the convoy followed the Lincoln Highway almost the whole way.",
+          "source": {
+            "id": "nara:86729138",
+            "url": "https://catalog.archives.gov/id/86729138",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62171 (naId 86729138), lia 16:9; thay 111-SC-62132 (ảnh đứng, Săn nguồn 2 31/12)",
+          "note": "QA 2 gán convoy_22.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_04.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: trucks near the summit of Piney Branch grade, east of Chambersburg, Pa., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Pennsylvania's roads were mostly tarvia, and very good, though poorly graded in spots.",
+          "source": {
+            "id": "nara:86729066",
+            "url": "https://catalog.archives.gov/id/86729066",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62134 (naId 86729066), lia 16:9",
+          "note": "QA 2 gán convoy_04.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "Officers said the vehicles hadn't been properly tested before the trip. Eisenhower added that many drivers handled them poorly.",
+          "data": {
+            "title": "A SHAKY START",
+            "kicker": "PER EISENHOWER",
+            "center": "?",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "VEHICLES",
+                "range": "not properly tested"
+              },
+              {
+                "name": "DRIVERS",
+                "range": "inefficient handling"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_05.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Class B truck stops to adjust brakes, east of Greensburg, Pa., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "So trucks halted often, to adjust brakes, clean spark plugs or time motors.",
+          "source": {
+            "id": "nara:86729076",
+            "url": "https://catalog.archives.gov/id/86729076",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62139 (naId 86729076), lia 16:9",
+          "note": "QA 2 gán convoy_05.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "A mixed fleet",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "The train mixed light and heavy trucks, cars, motorcycles, ambulances and trailers. Each type had its own best speed, so keeping them closed up was very hard.",
+          "data": {
+            "title": "THE FLEET",
+            "kicker": "PER EISENHOWER",
+            "center": "MIX",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "TRUCKS",
+                "range": "light and heavy"
+              },
+              {
+                "name": "CARS",
+                "range": "touring, observation"
+              },
+              {
+                "name": "OTHER",
+                "range": "motorcycles, ambulances, trailers"
+              },
+              {
+                "name": "SPEED",
+                "range": "each its own"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Some makes did far worse than others. The Garford trucks were particular offenders. One had to abandon the trip.",
+          "data": {
+            "title": "TRUCK REPORT",
+            "columns": [
+              "",
+              "HOW IT WENT"
+            ],
+            "reveal": "cue",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "widths": [
+              1.0,
+              2.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Garford",
+                  "many repairs; one quit the trip"
+                ],
+                "cue": "Garford"
+              },
+              {
+                "cells": [
+                  "Mack (chain drive)",
+                  "would not run in sand"
+                ]
+              },
+              {
+                "cells": [
+                  "Packard, 1½-ton",
+                  "trouble negligible"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "The three light Packards were the stars. One ran the whole trip badly overloaded.",
+          "data": {
+            "kicker": "PACKARD 1½-TON TRUCKS",
+            "text": "\"The performance of these three trucks is considered remarkable.\"",
+            "who": "Lt. Col. D. D. Eisenhower",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_06.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Militor towing a Garford, a trailer and a Dodge car into Greensburg, Pa., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "The workhorse was the Militor, with a power winch and a spade in the rear.",
+          "source": {
+            "id": "nara:86729078",
+            "url": "https://catalog.archives.gov/id/86729078",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62140 (naId 86729078), lia 16:9",
+          "note": "QA 2 gán convoy_06.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "It pulled vehicles out of holes and sand pits. One night it came into camp towing four trucks.",
+          "data": {
+            "title": "MILITOR",
+            "kicker": "FOUR-WHEEL DRIVE",
+            "center": "4",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "WINCH",
+                "range": "power winch"
+              },
+              {
+                "name": "SPADE",
+                "range": "in the rear"
+              },
+              {
+                "name": "RECORD",
+                "range": "towed 4 trucks into camp"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_07.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Militor doing stunts in a \"shell crater\" for spectators, Chicago Heights, Ill., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "At Chicago Heights, it even did stunts in a \"shell crater\" for spectators.",
+          "source": {
+            "id": "nara:86729120",
+            "url": "https://catalog.archives.gov/id/86729120",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62162 (naId 86729120), lia 16:9",
+          "note": "QA 2 gán convoy_07.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "Ohio to Illinois",
+      "scenes": [
+        {
+          "type": "geo",
+          "narration": "Ohio and Indiana were largely paved. In Illinois came dirt roads, and almost no pavement until California.",
+          "data": {
+            "title": "SECOND LEG",
+            "kicker": "OHIO TO ILLINOIS",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "base": "us",
+            "note": "Approximate, not to scale",
+            "places": [
+              {
+                "name": "Greensburg",
+                "lat": 40.3,
+                "lon": -79.54,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Ashland",
+                "lat": 40.87,
+                "lon": -82.32,
+                "kind": "dot",
+                "pos": "down",
+                "sub": "paved",
+                "cue": "Ohio"
+              },
+              {
+                "name": "Chicago Heights",
+                "lat": 41.51,
+                "lon": -87.64,
+                "kind": "dot",
+                "pos": "up",
+                "sub": "dirt from here",
+                "cue": "Illinois"
+              },
+              {
+                "name": "Clinton",
+                "lat": 41.84,
+                "lon": -90.19,
+                "kind": "dot",
+                "pos": "down"
+              }
+            ],
+            "links": [
+              {
+                "from": "Greensburg",
+                "to": "Ashland",
+                "tone": "gold",
+                "arrow": true
+              },
+              {
+                "from": "Ashland",
+                "to": "Chicago Heights",
+                "tone": "gold",
+                "arrow": true,
+                "label": "paved, macadam",
+                "cue": "paved"
+              },
+              {
+                "from": "Chicago Heights",
+                "to": "Clinton",
+                "tone": "red",
+                "arrow": true,
+                "label": "dirt",
+                "cue": "dirt"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_08.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Class B tanker breaks down a small wooden bridge east of Ashland, Ohio, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "East of Ashland, Ohio, a small bridge gave way under a tanker.",
+          "source": {
+            "id": "nara:86729096",
+            "url": "https://catalog.archives.gov/id/86729096",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62149 (naId 86729096), lia 16:9",
+          "note": "QA 2 gán convoy_08.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_09.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Class B spare parts truck puts the ambulance back on the road, Illinois, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "East of Chicago Heights, a spare-parts truck put the overturned ambulance back on the road.",
+          "source": {
+            "id": "nara:86729110",
+            "url": "https://catalog.archives.gov/id/86729110",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62156 (naId 86729110), lia 16:9",
+          "note": "QA 2 gán convoy_09.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_10.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Mack truck stopped with an overheating motor, west of DeKalb, Ill., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "West of DeKalb, Illinois, a Mack had to stop when its motor overheated.",
+          "source": {
+            "id": "nara:86729134",
+            "url": "https://catalog.archives.gov/id/86729134",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62169 (naId 86729134), lia 16:9",
+          "note": "QA 2 gán convoy_10.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "Heavy trucks struggled in sand and on steep grades. Chain-drive trucks simply wouldn't run in sand. Light trucks usually got through alone.",
+          "data": {
+            "title": "HEAVY VS. LIGHT",
+            "kicker": "PER EISENHOWER",
+            "center": "SAND",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "HEAVY",
+                "range": "pulled through sand"
+              },
+              {
+                "name": "CHAIN",
+                "range": "would not run in sand"
+              },
+              {
+                "name": "LIGHT",
+                "range": "usually got through"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_11.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Mack towing a pontoon trailer falls on a sandy detour west of Sterling, Ill., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Near Sterling, a Mack towing a pontoon trailer went down on a sandy detour.",
+          "source": {
+            "id": "nara:86729142",
+            "url": "https://catalog.archives.gov/id/86729142",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62173 (naId 86729142), lia 16:9",
+          "note": "QA 2 gán convoy_11.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_12.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Class B truck sinks into soft mud at the Clinton camp site, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "At Clinton, by the Mississippi, a truck got stuck. Men stood by it.",
+          "source": {
+            "id": "nara:86729146",
+            "url": "https://catalog.archives.gov/id/86729146",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62175 (naId 86729146), lia 16:9",
+          "note": "QA 2 gán convoy_12.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_13.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: an F.W.D. truck backs the Class B truck out of a soft spot, Clinton camp, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "A four-wheel-drive F.W.D. truck backed it out.",
+          "source": {
+            "id": "nara:86729148",
+            "url": "https://catalog.archives.gov/id/86729148",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62176 (naId 86729148), lia 16:9",
+          "note": "QA 2 gán convoy_13.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "Raw recruits",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "The train had two truck companies, plus a repair unit, an engineer unit and a medical unit.",
+          "data": {
+            "title": "THE TRAIN",
+            "kicker": "PER EISENHOWER",
+            "center": "MTC",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "TRUCKS",
+                "range": "two truck companies"
+              },
+              {
+                "name": "REPAIR",
+                "range": "repair unit"
+              },
+              {
+                "name": "ENGINEER",
+                "range": "engineer unit"
+              },
+              {
+                "name": "MEDICAL",
+                "range": "medical unit"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Officers said many men in the truck companies were raw recruits. At first, discipline was almost unknown.",
+          "data": {
+            "title": "DISCIPLINE",
+            "kicker": "AT THE START",
+            "center": "!",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "RESULT",
+                "range": "speeding, unauthorized halts"
+              },
+              {
+                "name": "BETTER",
+                "range": "engineer and medical units"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_14.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Lt. Cols. Franklin and C.W. McClure with Chicago officials, Chicago Heights, Ill., 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "The commanding officer had no chance to drill the men, or choose his officers, before the start.",
+          "source": {
+            "id": "nara:86729118",
+            "url": "https://catalog.archives.gov/id/86729118",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62160 (naId 86729118), lia 16:9",
+          "note": "QA 2 gán convoy_14.mp4 31/12"
+        },
+        {
+          "type": "quote",
+          "narration": "Eisenhower didn't blame the soldiers themselves.",
+          "data": {
+            "kicker": "THE ENLISTED MEN",
+            "text": "\"…they lacked training and good officers.\"",
+            "who": "Lt. Col. D. D. Eisenhower",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_15.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: the last truck safely across a dangerous wooden bridge east of Ames, Iowa, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Two motorcycle scouts went ahead to mark the road. Engineers made bridges and culverts passable.",
+          "source": {
+            "id": "nara:86729162",
+            "url": "https://catalog.archives.gov/id/86729162",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62183 (naId 86729162), lia 16:9",
+          "note": "QA 2 gán convoy_15.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_16.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: city employees reinforcing a bridge into Cedar Rapids, Iowa, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Later, an engineer truck ran 24 hours ahead of the train. That avoided many delays.",
+          "source": {
+            "id": "nara:86729152",
+            "url": "https://catalog.archives.gov/id/86729152",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62178 (naId 86729152), lia 16:9",
+          "note": "QA 2 gán convoy_16.mp4 31/12"
+        },
+        {
+          "type": "timeline",
+          "narration": "The schedule held as far as Omaha, Nebraska. After that, four days of delay built up, all unavoidable, he wrote.",
+          "data": {
+            "title": "THE SCHEDULE",
+            "kicker": "PER EISENHOWER",
+            "focus": 2,
+            "reveal": "cue",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "items": [
+              {
+                "when": "To Omaha",
+                "text": "on schedule",
+                "cue": "schedule"
+              },
+              {
+                "when": "After",
+                "text": "4 days of delay",
+                "cue": "four days"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sand, dust and desert",
+      "scenes": [
+        {
+          "type": "geo",
+          "narration": "Iowa's dirt roads were good when dry, but impossible when wet. In Nebraska came the first real sand. Two days were lost.",
+          "data": {
+            "title": "THIRD LEG",
+            "kicker": "IOWA TO WYOMING",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "base": "us",
+            "note": "Approximate, not to scale",
+            "places": [
+              {
+                "name": "Clinton",
+                "lat": 41.84,
+                "lon": -90.19,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Ames",
+                "lat": 42.03,
+                "lon": -93.62,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Omaha",
+                "lat": 41.26,
+                "lon": -95.94,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "Nebraska"
+              },
+              {
+                "name": "Cheyenne",
+                "lat": 41.14,
+                "lon": -104.82,
+                "kind": "dot",
+                "pos": "up"
+              }
+            ],
+            "links": [
+              {
+                "from": "Clinton",
+                "to": "Ames",
+                "tone": "gold",
+                "arrow": true,
+                "label": "dirt",
+                "cue": "dirt"
+              },
+              {
+                "from": "Omaha",
+                "to": "Cheyenne",
+                "tone": "red",
+                "arrow": true,
+                "label": "sand: 2 days lost",
+                "cue": "sand"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_17.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Mack carrying a tractor boils water out of its radiator, east of Marshalltown, Iowa, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "East of Marshalltown, Iowa, a Mack hauling a tractor boiled water out of its radiator.",
+          "source": {
+            "id": "nara:86729160",
+            "url": "https://catalog.archives.gov/id/86729160",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62182 (naId 86729160), lia 16:9",
+          "note": "QA 2 gán convoy_17.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_18.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Troop G, 15th Cavalry, waiting to escort the convoy to Fort D. A. Russell, Cheyenne, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Cavalry troopers waited to escort the convoy to Fort D. A. Russell, in Cheyenne.",
+          "source": {
+            "id": "nara:86729172",
+            "url": "https://catalog.archives.gov/id/86729172",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62188 (naId 86729172), lia 16:9",
+          "note": "QA 2 gán convoy_18.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "West of Cheyenne, the trucks broke through poor dirt roads. On Utah's Salt Lake Desert, the road was almost impassable to heavy vehicles.",
+          "data": {
+            "title": "THE WEST",
+            "kicker": "PER EISENHOWER",
+            "center": "WEST",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "WYOMING",
+                "range": "poor dirt, broken through"
+              },
+              {
+                "name": "UTAH",
+                "range": "almost impassable"
+              },
+              {
+                "name": "NEVADA",
+                "range": "a track across the desert"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "In places, water was 20 miles away, and the road was 90 miles from the nearest railroad.",
+          "data": {
+            "title": "FAR FROM HELP",
+            "metric": "Miles away",
+            "unit": "mi",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "items": [
+              {
+                "name": "Water",
+                "value": 20,
+                "label": "20"
+              },
+              {
+                "name": "Railroad",
+                "value": 90,
+                "label": "90"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "From Orr's Ranch, Utah, to Carson City, Nevada, he summed up the road in one line.",
+          "data": {
+            "kicker": "UTAH TO NEVADA",
+            "text": "\"…one succession of dust, ruts, pits, and holes.\"",
+            "who": "Lt. Col. D. D. Eisenhower",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What Eisenhower learned",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_19.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a noon stop on the Lincoln Highway between Ames and Jefferson, Iowa, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "Back in Iowa, the convoy had stopped for lunch on the Lincoln Highway. So what did Eisenhower learn?",
+          "source": {
+            "id": "nara:86729164",
+            "url": "https://catalog.archives.gov/id/86729164",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62184 (naId 86729164), lia 16:9",
+          "note": "QA 2 gán convoy_19.mp4 31/12"
+        },
+        {
+          "type": "table",
+          "narration": "His lessons: light trucks of 2 tons or less, never mixed with heavies. Train men as soldiers first. Scout roads well ahead.",
+          "data": {
+            "title": "LESSONS",
+            "columns": [
+              "",
+              "EISENHOWER'S ADVICE"
+            ],
+            "reveal": "cue",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "widths": [
+              1.0,
+              2.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Trucks",
+                  "light, 2 tons or less"
+                ],
+                "cue": "light"
+              },
+              {
+                "cells": [
+                  "Fleet",
+                  "don't mix with heavies"
+                ],
+                "cue": "mixed"
+              },
+              {
+                "cells": [
+                  "Men",
+                  "train as soldiers first"
+                ],
+                "cue": "Train"
+              },
+              {
+                "cells": [
+                  "Roads",
+                  "scout and repair ahead"
+                ],
+                "cue": "Scout"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "He also saw good roads ruined by neglect.",
+          "data": {
+            "kicker": "ROAD UPKEEP",
+            "text": "\"…a very small amount of money spent at the proper time would have kept the road in good condition.\"",
+            "who": "Lt. Col. D. D. Eisenhower",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_convoy/convoy_20.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: dinner tables shaped like a giant truck wheel, Cedar Rapids, Iowa, 1919 · U.S. Army Signal Corps/NARA",
+          "narration": "The convoy was well received all along the route, with a great deal of sentiment for better highways.",
+          "source": {
+            "id": "nara:86729156",
+            "url": "https://catalog.archives.gov/id/86729156",
+            "credit": "U.S. Army Signal Corps/NARA",
+            "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+          },
+          "goi_y_hinh": "ảnh NARA 111-SC-62180 (naId 86729156), lia 16:9",
+          "note": "QA 2 gán convoy_20.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "As a boost for better roads, he called the trip an undoubted success. But long truck trips across the Midwest were impracticable until roads improved.",
+          "data": {
+            "title": "THE VERDICT",
+            "kicker": "NOV. 3, 1919",
+            "center": "1919",
+            "on": "all",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)",
+            "layers": [
+              {
+                "name": "BOOST",
+                "range": "undoubted success"
+              },
+              {
+                "name": "MIDWEST",
+                "range": "impracticable for now"
+              },
+              {
+                "name": "ROADS",
+                "range": "must be improved"
+              }
+            ]
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "At the end of the route, in California, the roads were excellent and paved.",
+          "data": {
+            "title": "COAST TO COAST",
+            "kicker": "JULY 7 – EARLY SEPT., 1919",
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA); NARA convoy daily log",
+            "base": "us",
+            "note": "Approximate, not to scale",
+            "places": [
+              {
+                "name": "Washington",
+                "lat": 38.9,
+                "lon": -77.04,
+                "kind": "base",
+                "pos": "down",
+                "sub": "start"
+              },
+              {
+                "name": "Chicago Heights",
+                "lat": 41.51,
+                "lon": -87.64,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Omaha",
+                "lat": 41.26,
+                "lon": -95.94,
+                "kind": "dot",
+                "pos": "down"
+              },
+              {
+                "name": "Cheyenne",
+                "lat": 41.14,
+                "lon": -104.82,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Salt Lake City",
+                "lat": 40.76,
+                "lon": -111.89,
+                "kind": "dot",
+                "pos": "down"
+              },
+              {
+                "name": "San Francisco",
+                "lat": 37.77,
+                "lon": -122.42,
+                "kind": "base",
+                "pos": "down",
+                "sub": "finish"
+              }
+            ],
+            "links": [
+              {
+                "from": "Washington",
+                "to": "Chicago Heights",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Chicago Heights",
+                "to": "Omaha",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Omaha",
+                "to": "Cheyenne",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Cheyenne",
+                "to": "Salt Lake City",
+                "tone": "gold",
+                "arrow": false
+              },
+              {
+                "from": "Salt Lake City",
+                "to": "San Francisco",
+                "tone": "gold",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "What slowed the convoy more: the roads, or the trucks? Comment ROADS or TRUCKS.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment ROADS or TRUCKS",
+            "rows": [
+              {
+                "value": "ROADS",
+                "label": "mud, sand, low bridges"
+              },
+              {
+                "value": "TRUCKS",
+                "label": "breakdowns, mixed speeds"
+              }
+            ],
+            "source": "Eisenhower report, Nov. 3, 1919 (FHWA)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nara:86729106",
+      "url": "https://catalog.archives.gov/id/86729106",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729080",
+      "url": "https://catalog.archives.gov/id/86729080",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729114",
+      "url": "https://catalog.archives.gov/id/86729114",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729058",
+      "url": "https://catalog.archives.gov/id/86729058",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729138",
+      "url": "https://catalog.archives.gov/id/86729138",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729066",
+      "url": "https://catalog.archives.gov/id/86729066",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729076",
+      "url": "https://catalog.archives.gov/id/86729076",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729078",
+      "url": "https://catalog.archives.gov/id/86729078",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729120",
+      "url": "https://catalog.archives.gov/id/86729120",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729096",
+      "url": "https://catalog.archives.gov/id/86729096",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729110",
+      "url": "https://catalog.archives.gov/id/86729110",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729134",
+      "url": "https://catalog.archives.gov/id/86729134",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729142",
+      "url": "https://catalog.archives.gov/id/86729142",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729146",
+      "url": "https://catalog.archives.gov/id/86729146",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729148",
+      "url": "https://catalog.archives.gov/id/86729148",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729118",
+      "url": "https://catalog.archives.gov/id/86729118",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729162",
+      "url": "https://catalog.archives.gov/id/86729162",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729152",
+      "url": "https://catalog.archives.gov/id/86729152",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729160",
+      "url": "https://catalog.archives.gov/id/86729160",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729172",
+      "url": "https://catalog.archives.gov/id/86729172",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729164",
+      "url": "https://catalog.archives.gov/id/86729164",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    },
+    {
+      "id": "nara:86729156",
+      "url": "https://catalog.archives.gov/id/86729156",
+      "credit": "U.S. Army Signal Corps/NARA",
+      "license": "Tư liệu chính phủ Mỹ (National Archives, RG 111, Signal Corps) — public domain; ghi nguồn như cột credit. Clip không tiếng."
+    }
+  ],
+  "data_sources": [
+    "NARA convoy daily log; Eisenhower report, Nov. 3, 1919 (FHWA)",
+    "Eisenhower report, Nov. 3, 1919 (FHWA)",
+    "Eisenhower report, Nov. 3, 1919 (FHWA); NARA convoy daily log"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_d12_army_convoy_1919_bg.jpg",
+    "kicker": "",
+    "line1": "ARMY CONVOY, 1919",
+    "line2": "COAST TO COAST",
+    "badge": "",
+    "text_scale": 0.8,
+    "note": "Biên kịch đề xuất; Thiết kế quyết. Gợi ý nền: 111-SC-62154 (xe cứu thương lật) hoặc 62149 (cầu gãy)."
+  },
+  "sample": false,
+  "description": "In 1919, a U.S. Army truck convoy set out from Washington, D.C., for San Francisco, mostly on the Lincoln Highway. Lt. Col. Dwight D. Eisenhower, Tank Corps, rode along as an observer and filed a report on Nov. 3, 1919. This video follows his report and the Signal Corps photos of the trip.\n\nKey points (per Eisenhower's report):\n- He joined at Frederick, Md., the first night's stop.\n- The Militor, with a power winch and spade, once came into camp towing four trucks.\n- Many men were raw recruits; the schedule held as far as Omaha, then four days of delay built up.\n- Light trucks did far better than heavy ones in sand and on grades.\n- From Orr's Ranch, Utah, to Carson City, Nevada, the road was \"one succession of dust, ruts, pits, and holes.\"\n\nWhat slowed the convoy more: the roads, or the trucks? Comment ROADS or TRUCKS.\n[[CHAPTERS]]\n\nSources:\n- Eisenhower's Army Convoy Notes, Nov. 3, 1919 (FHWA): https://www.fhwa.dot.gov/infrastructure/convoy.cfm\n- Daily Log of the First Transcontinental Motor Convoy, 1919 (NARA): https://catalog.archives.gov/id/12166042\n\nImages: U.S. Army Signal Corps photos, 1919, National Archives (public domain), listed below. Maps are approximate. Use does not imply U.S. Army or FHWA endorsement.\n\nSources & credits:\n- U.S. Army Signal Corps/NARA | nara:86729106 | https://catalog.archives.gov/id/86729106\n- U.S. Army Signal Corps/NARA | nara:86729080 | https://catalog.archives.gov/id/86729080\n- U.S. Army Signal Corps/NARA | nara:86729114 | https://catalog.archives.gov/id/86729114\n- U.S. Army Signal Corps/NARA | nara:86729058 | https://catalog.archives.gov/id/86729058\n- U.S. Army Signal Corps/NARA | nara:86729138 | https://catalog.archives.gov/id/86729138\n- U.S. Army Signal Corps/NARA | nara:86729066 | https://catalog.archives.gov/id/86729066\n- U.S. Army Signal Corps/NARA | nara:86729076 | https://catalog.archives.gov/id/86729076\n- U.S. Army Signal Corps/NARA | nara:86729078 | https://catalog.archives.gov/id/86729078\n- U.S. Army Signal Corps/NARA | nara:86729120 | https://catalog.archives.gov/id/86729120\n- U.S. Army Signal Corps/NARA | nara:86729096 | https://catalog.archives.gov/id/86729096\n- U.S. Army Signal Corps/NARA | nara:86729110 | https://catalog.archives.gov/id/86729110\n- U.S. Army Signal Corps/NARA | nara:86729134 | https://catalog.archives.gov/id/86729134\n- U.S. Army Signal Corps/NARA | nara:86729142 | https://catalog.archives.gov/id/86729142\n- U.S. Army Signal Corps/NARA | nara:86729146 | https://catalog.archives.gov/id/86729146\n- U.S. Army Signal Corps/NARA | nara:86729148 | https://catalog.archives.gov/id/86729148\n- U.S. Army Signal Corps/NARA | nara:86729118 | https://catalog.archives.gov/id/86729118\n- U.S. Army Signal Corps/NARA | nara:86729162 | https://catalog.archives.gov/id/86729162\n- U.S. Army Signal Corps/NARA | nara:86729152 | https://catalog.archives.gov/id/86729152\n- U.S. Army Signal Corps/NARA | nara:86729160 | https://catalog.archives.gov/id/86729160\n- U.S. Army Signal Corps/NARA | nara:86729172 | https://catalog.archives.gov/id/86729172\n- U.S. Army Signal Corps/NARA | nara:86729164 | https://catalog.archives.gov/id/86729164\n- U.S. Army Signal Corps/NARA | nara:86729156 | https://catalog.archives.gov/id/86729156\n- Data: Eisenhower report, Nov. 3, 1919 (FHWA)"
+}
