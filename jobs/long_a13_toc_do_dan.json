@@ -1,0 +1,1477 @@
+{
+  "id": "long_a13_toc_do_dan",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a13",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "M700 Đạn Nhanh Nhất 650, M82 .50 Lại Chỉ 525: 19 Khẩu Xếp Theo Tốc Độ Đạn",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "M700"
+  ],
+  "description_intro": "Đạn to có phải đạn nhanh? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), khẩu bắn tỉa M82 dùng đạn .50 BMG nhưng tốc độ đạn chỉ 525, thấp hơn M700 (650) và thấp hơn 10 khẩu khác trong 19 khẩu của bài.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith, tốc độ đạn; GameWith không ghi đơn vị nên kênh không đổi ra m/s và không tính thời gian bay):\n- 650: M700 (7.62×51mm).\n- 630: M7 (6.8×51mm), MDR (7.62×51mm), M250 (6.8×51mm), PKM (7.62×54mm).\n- 575: K416, CAR-15, M249, SG552 (5.56×45mm); CI-19 (5.8×42mm); KC17 (5.45×39mm).\n- 525: M82 (.50 BMG).\n- 450: MP7 (4.6×30mm), MP5 (9×19mm), M1014 (12 Gauge).\n- 400: 93R (9×19mm), M870 (12 Gauge).\n- 340: .357. 300: S12K (12 Gauge).\n- S12K ở chế độ Chiến Trường: 400. Trong 19 khẩu, chỉ S12K có số Chiến Trường cao hơn Chiến Dịch (kênh tự đối chiếu).\n- Xếp hạng, phép trừ, phép chia và đếm theo mức là kênh tự tính; chỉ đúng trong 19 khẩu đã đọc. Bản vá sau 22/12/2026 có thể đổi số.\n\nTrước video này, bạn có đoán M82 nhanh nhất không? Comment CÓ hoặc KHÔNG.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): tốc độ đạn, cỡ đạn. M700: https://gamewith.jp/deltaforce/475876; M82 556175; S12K 475881; MDR 575544; PKM 475879; M249 475445; MP5 475449; 93R 475874; M1014 475446; M870 475880.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Đạn chấm năm mươi mà không nhanh",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "Khẩu bắn tỉa M82 dùng đạn chấm năm mươi BMG. Vậy mà tốc độ đạn của nó chỉ năm trăm hai mươi lăm. M700 được sáu trăm năm mươi.",
+          "data": {
+            "title": "M700 VÀ M82",
+            "kicker": "TỐC ĐỘ ĐẠN • GAMEWITH",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "M700",
+                "sub": "650 • 7.62×51mm",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "M82",
+                "sub": "525 • .50 BMG",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "M82 thấp hơn 125",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Chênh nhau một trăm hai mươi lăm. Và M82 không chỉ thua mỗi M700.",
+          "data": {
+            "title": "TỐC ĐỘ ĐẠN: M700 VÀ M82",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "items": [
+              {
+                "name": "M700",
+                "value": 650,
+                "label": "650",
+                "note": "7.62×51mm"
+              },
+              {
+                "name": "M82",
+                "value": 525,
+                "label": "525",
+                "note": ".50 BMG"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Bài này dùng số của mười chín khẩu, lấy nguyên văn trên GameWith, chế độ Chiến Dịch, cập nhật hai mươi hai tháng mười hai.",
+          "data": {
+            "title": "NGUỒN SỐ",
+            "kicker": "19 KHẨU",
+            "center": "19",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+            "layers": [
+              {
+                "name": "NGUỒN",
+                "range": "GameWith, Chiến Dịch"
+              },
+              {
+                "name": "NGÀY",
+                "range": "22/12/2026"
+              },
+              {
+                "name": "SỐ KHẨU",
+                "range": "19"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Số càng lớn, đạn càng nhanh. GameWith không ghi đơn vị, nên kênh chỉ xếp hạng và so sánh.",
+          "data": {
+            "title": "ĐỌC SỐ THẾ NÀO",
+            "kicker": "TỐC ĐỘ ĐẠN",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+            "layers": [
+              {
+                "name": "SỐ LỚN",
+                "range": "đạn nhanh hơn"
+              },
+              {
+                "name": "ĐƠN VỊ",
+                "range": "GameWith không ghi"
+              },
+              {
+                "name": "KÊNH LÀM",
+                "range": "xếp hạng, so sánh"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Sắp tới: khẩu đứng đầu, chỗ đứng thật của M82, và một shotgun đổi số ở Chiến Trường.",
+          "data": {
+            "title": "SẮP TỚI",
+            "kicker": "TRONG 19 KHẨU",
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "items": [
+              {
+                "when": "650",
+                "text": "M700 đứng đầu"
+              },
+              {
+                "when": "525",
+                "text": "M82 đứng thứ 12"
+              },
+              {
+                "when": "300",
+                "text": "S12K cuối bảng"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Đứng đầu: M700 và nhóm sáu trăm ba mươi",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Đứng đầu mười chín khẩu là M700: sáu trăm năm mươi. Ngay sau là bốn khẩu cùng sáu trăm ba mươi.",
+          "data": {
+            "title": "NĂM KHẨU NHANH NHẤT",
+            "columns": [
+              "KHẨU",
+              "CỠ ĐẠN",
+              "TỐC ĐỘ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M700",
+                  "7.62×51mm",
+                  "650"
+                ]
+              },
+              {
+                "cells": [
+                  "M7",
+                  "6.8×51mm",
+                  "630"
+                ]
+              },
+              {
+                "cells": [
+                  "MDR",
+                  "7.62×51mm",
+                  "630"
+                ]
+              },
+              {
+                "cells": [
+                  "M250",
+                  "6.8×51mm",
+                  "630"
+                ]
+              },
+              {
+                "cells": [
+                  "PKM",
+                  "7.62×54mm",
+                  "630"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "M700 dùng đạn bảy phẩy sáu hai nhân năm mốt, đứng đầu mười chín khẩu.",
+          "data": {
+            "title": "M700",
+            "kicker": "ĐỨNG ĐẦU",
+            "center": "650",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp; phép trừ kênh tự tính",
+            "layers": [
+              {
+                "name": "CỠ ĐẠN",
+                "range": "7.62×51mm"
+              },
+              {
+                "name": "XẾP HẠNG",
+                "range": "1 trên 19"
+              },
+              {
+                "name": "HƠN M82",
+                "range": "125"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Bốn khẩu này dùng ba cỡ đạn: M7 và M250 sáu phẩy tám nhân năm mốt, MDR bảy phẩy sáu hai nhân năm mốt, PKM bảy phẩy sáu hai nhân năm tư.",
+          "data": {
+            "title": "NHÓM 630",
+            "kicker": "4 KHẨU, 3 CỠ ĐẠN",
+            "center": "630",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "M7",
+                "range": "6.8×51mm"
+              },
+              {
+                "name": "MDR",
+                "range": "7.62×51mm"
+              },
+              {
+                "name": "M250",
+                "range": "6.8×51mm"
+              },
+              {
+                "name": "PKM",
+                "range": "7.62×54mm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "M700 và MDR cùng đạn bảy phẩy sáu hai nhân năm mươi mốt, nhưng M700 nhanh hơn hai mươi.",
+          "data": {
+            "title": "CÙNG ĐẠN 7.62×51MM",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "items": [
+              {
+                "name": "M700",
+                "value": 650,
+                "label": "650",
+                "note": ""
+              },
+              {
+                "name": "MDR",
+                "value": 630,
+                "label": "630",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Còn M7 và M250 cùng đạn sáu phẩy tám nhân năm mươi mốt, và cùng luôn sáu trăm ba mươi.",
+          "data": {
+            "title": "CÙNG ĐẠN 6.8×51MM",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+            "items": [
+              {
+                "name": "M7",
+                "value": 630,
+                "label": "630",
+                "note": ""
+              },
+              {
+                "name": "M250",
+                "value": 630,
+                "label": "630",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Ba súng máy trong bài: M250 và PKM cùng sáu trăm ba mươi, còn M249 chỉ năm trăm bảy mươi lăm.",
+          "data": {
+            "title": "BA SÚNG MÁY",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "items": [
+              {
+                "name": "M250",
+                "value": 630,
+                "label": "630",
+                "note": ""
+              },
+              {
+                "name": "PKM",
+                "value": 630,
+                "label": "630",
+                "note": ""
+              },
+              {
+                "name": "M249",
+                "value": 575,
+                "label": "575",
+                "note": "kém 55"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Từ M700 xuống nhóm sáu trăm ba mươi chỉ kém hai mươi. Xuống nhóm tiếp theo thì kém thêm năm mươi lăm.",
+          "data": {
+            "title": "KHOẢNG CÁCH",
+            "kicker": "GIỮA CÁC MỨC",
+            "center": "Δ",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "layers": [
+              {
+                "name": "650→630",
+                "range": "kém 20"
+              },
+              {
+                "name": "630→575",
+                "range": "kém 55"
+              },
+              {
+                "name": "575→525",
+                "range": "kém 50"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Nhóm năm trăm bảy mươi lăm: sáu khẩu",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Nhóm đông nhất là năm trăm bảy mươi lăm, sáu khẩu: K416, CAR-15, CI-19, KC17, M249 và SG552.",
+          "data": {
+            "title": "NHÓM 575",
+            "columns": [
+              "KHẨU",
+              "CỠ ĐẠN",
+              "TỐC ĐỘ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "K416",
+                  "5.56×45mm",
+                  "575"
+                ]
+              },
+              {
+                "cells": [
+                  "CAR-15",
+                  "5.56×45mm",
+                  "575"
+                ]
+              },
+              {
+                "cells": [
+                  "CI-19",
+                  "5.8×42mm",
+                  "575"
+                ]
+              },
+              {
+                "cells": [
+                  "KC17",
+                  "5.45×39mm",
+                  "575"
+                ]
+              },
+              {
+                "cells": [
+                  "M249",
+                  "5.56×45mm",
+                  "575"
+                ]
+              },
+              {
+                "cells": [
+                  "SG552",
+                  "5.56×45mm",
+                  "575"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Sáu khẩu này dùng ba cỡ đạn khác nhau, nhưng cùng một con số.",
+          "data": {
+            "title": "3 CỠ ĐẠN",
+            "kicker": "CÙNG 575",
+            "center": "575",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "5.56×45",
+                "range": "4 khẩu"
+              },
+              {
+                "name": "5.8×42",
+                "range": "CI-19"
+              },
+              {
+                "name": "5.45×39",
+                "range": "KC17"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Bốn khẩu cùng đạn năm phẩy năm sáu đều năm trăm bảy mươi lăm. Ở đây, cùng đạn thì cùng số.",
+          "data": {
+            "title": "BỐN KHẨU 5.56×45MM",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+            "items": [
+              {
+                "name": "K416",
+                "value": 575,
+                "label": "575",
+                "note": ""
+              },
+              {
+                "name": "CAR-15",
+                "value": 575,
+                "label": "575",
+                "note": ""
+              },
+              {
+                "name": "M249",
+                "value": 575,
+                "label": "575",
+                "note": ""
+              },
+              {
+                "name": "SG552",
+                "value": 575,
+                "label": "575",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "CI-19 đạn năm phẩy tám, KC17 đạn năm phẩy bốn lăm. Khác cỡ đạn, mà vẫn cùng năm trăm bảy mươi lăm.",
+          "data": {
+            "title": "CI-19 VÀ KC17",
+            "kicker": "KHÁC CỠ ĐẠN",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "CI-19",
+                "sub": "575 • 5.8×42mm",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "KC17",
+                "sub": "575 • 5.45×39mm",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "cùng 575",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Trong súng trường, M7 sáu trăm ba mươi, hơn K416 năm mươi lăm.",
+          "data": {
+            "title": "M7 VÀ K416",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "items": [
+              {
+                "name": "M7",
+                "value": 630,
+                "label": "630",
+                "note": "6.8×51mm"
+              },
+              {
+                "name": "K416",
+                "value": 575,
+                "label": "575",
+                "note": "5.56×45mm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Năm khẩu nhanh hơn nhóm này, tám khẩu chậm hơn. Khẩu đầu tiên chậm hơn chính là M82.",
+          "data": {
+            "title": "NHÓM 575 ĐỨNG ĐÂU",
+            "kicker": "TRONG 19 KHẨU",
+            "center": "575",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "TRÊN",
+                "range": "5 khẩu"
+              },
+              {
+                "name": "CÙNG",
+                "range": "6 khẩu"
+              },
+              {
+                "name": "DƯỚI",
+                "range": "8 khẩu"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "M82: đứng thứ mười hai",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "M82 năm trăm hai mươi lăm: thấp hơn M700, thấp hơn nhóm sáu trăm ba mươi, và cả nhóm năm trăm bảy mươi lăm.",
+          "data": {
+            "title": "M82 SO VỚI CÁC MỨC",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "items": [
+              {
+                "name": "M700",
+                "value": 650,
+                "label": "650",
+                "note": "1 khẩu"
+              },
+              {
+                "name": "Nhóm 630",
+                "value": 630,
+                "label": "630",
+                "note": "4 khẩu"
+              },
+              {
+                "name": "Nhóm 575",
+                "value": 575,
+                "label": "575",
+                "note": "6 khẩu"
+              },
+              {
+                "name": "M82",
+                "value": 525,
+                "label": "525",
+                "note": ".50 BMG"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tính ra, M82 kém M700 một trăm hai mươi lăm, kém nhóm sáu trăm ba mươi một trăm lẻ năm, kém nhóm năm trăm bảy mươi lăm năm mươi.",
+          "data": {
+            "title": "M82 KÉM BAO NHIÊU",
+            "kicker": "PHÉP TRỪ",
+            "center": "525",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "layers": [
+              {
+                "name": "M700",
+                "range": "kém 125"
+              },
+              {
+                "name": "NHÓM 630",
+                "range": "kém 105"
+              },
+              {
+                "name": "NHÓM 575",
+                "range": "kém 50"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Ngay cả súng máy PKM cũng nhanh hơn M82 một trăm lẻ năm.",
+          "data": {
+            "title": "PKM VÀ M82",
+            "kicker": "TỐC ĐỘ ĐẠN",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "PKM",
+                "sub": "630 • 7.62×54mm",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "M82",
+                "sub": "525 • .50 BMG",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "M82 thấp hơn 105",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Còn bảy khẩu bên dưới M82 là ba khẩu bốn trăm năm mươi, hai khẩu bốn trăm, khẩu chấm ba năm bảy và S12K.",
+          "data": {
+            "title": "M82 HƠN AI",
+            "kicker": "7 KHẨU BÊN DƯỚI",
+            "center": "525",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "450",
+                "range": "3 khẩu"
+              },
+              {
+                "name": "400",
+                "range": "2 khẩu"
+              },
+              {
+                "name": "340",
+                "range": ".357"
+              },
+              {
+                "name": "300",
+                "range": "S12K"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "M82 vẫn nhanh hơn MP7, MP5 và M1014 bảy mươi lăm.",
+          "data": {
+            "title": "M82 VÀ NHÓM 450",
+            "kicker": "TỐC ĐỘ ĐẠN",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "M82",
+                "sub": "525",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "NHÓM 450",
+                "sub": "MP7, MP5, M1014",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "M82 hơn 75",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Theo số GameWith, đạn chấm năm mươi BMG không đi kèm tốc độ cao. M82 đứng thứ mười hai.",
+          "data": {
+            "title": "M82 TRONG BẢNG",
+            "columns": [
+              "",
+              "THEO GAMEWITH"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Cỡ đạn",
+                  ".50 BMG"
+                ]
+              },
+              {
+                "cells": [
+                  "Tốc độ đạn",
+                  "525"
+                ]
+              },
+              {
+                "cells": [
+                  "Xếp hạng",
+                  "12 trên 19 (kênh tự xếp)"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Lưu ý: đây là số Chiến Dịch ngày hai mươi hai tháng mười hai. Bản vá sau đó có thể đổi số.",
+          "data": {
+            "title": "LƯU Ý",
+            "kicker": "SỐ CÓ NGÀY",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+            "layers": [
+              {
+                "name": "CHẾ ĐỘ",
+                "range": "Chiến Dịch"
+              },
+              {
+                "name": "CẬP NHẬT",
+                "range": "22/12/2026"
+              },
+              {
+                "name": "BẢN VÁ",
+                "range": "có thể đổi số"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tiểu liên và súng lục: bốn khẩu",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Hai tiểu liên MP7 và MP5 cùng bốn trăm năm mươi. Hai súng lục: 93R bốn trăm, khẩu chấm ba năm bảy ba trăm bốn mươi.",
+          "data": {
+            "title": "TIỂU LIÊN VÀ SÚNG LỤC",
+            "columns": [
+              "KHẨU",
+              "CỠ ĐẠN",
+              "TỐC ĐỘ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "MP7",
+                  "4.6×30mm",
+                  "450"
+                ]
+              },
+              {
+                "cells": [
+                  "MP5",
+                  "9×19mm",
+                  "450"
+                ]
+              },
+              {
+                "cells": [
+                  "93R",
+                  "9×19mm",
+                  "400"
+                ]
+              },
+              {
+                "cells": [
+                  ".357",
+                  ".357",
+                  "340"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "MP5 và 93R cùng đạn chín ly, nhưng MP5 nhanh hơn năm mươi.",
+          "data": {
+            "title": "CÙNG ĐẠN 9×19MM",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "items": [
+              {
+                "name": "MP5",
+                "value": 450,
+                "label": "450",
+                "note": ""
+              },
+              {
+                "name": "93R",
+                "value": 400,
+                "label": "400",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Ngược lại, MP7 đạn bốn phẩy sáu nhân ba mươi, khác hẳn MP5, mà vẫn cùng bốn trăm năm mươi.",
+          "data": {
+            "title": "MP7 VÀ MP5",
+            "kicker": "KHÁC CỠ ĐẠN",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "MP7",
+                "sub": "450 • 4.6×30mm",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "MP5",
+                "sub": "450 • 9×19mm",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "cùng 450",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Khẩu chấm ba năm bảy thấp nhất nhóm này, đứng thứ mười tám.",
+          "data": {
+            "title": "TIỂU LIÊN VÀ SÚNG LỤC: XẾP HẠNG",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "items": [
+              {
+                "name": "MP7",
+                "value": 450,
+                "label": "450",
+                "note": ""
+              },
+              {
+                "name": "MP5",
+                "value": 450,
+                "label": "450",
+                "note": ""
+              },
+              {
+                "name": "93R",
+                "value": 400,
+                "label": "400",
+                "note": ""
+              },
+              {
+                "name": ".357",
+                "value": 340,
+                "label": "340",
+                "note": "thứ 18 trên 19"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ba khẩu mười hai Gauge, ba mức",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ba shotgun cùng đạn mười hai Gauge mà ba tốc độ: M1014 bốn trăm năm mươi, M870 bốn trăm, S12K ba trăm.",
+          "data": {
+            "title": "BA KHẨU 12 GAUGE",
+            "columns": [
+              "KHẨU",
+              "CỠ ĐẠN",
+              "TỐC ĐỘ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M1014",
+                  "12 Gauge",
+                  "450"
+                ]
+              },
+              {
+                "cells": [
+                  "M870",
+                  "12 Gauge",
+                  "400"
+                ]
+              },
+              {
+                "cells": [
+                  "S12K",
+                  "12 Gauge",
+                  "300"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "M1014 nhanh hơn S12K một trăm năm mươi, dù cùng một cỡ đạn.",
+          "data": {
+            "title": "CÙNG ĐẠN 12 GAUGE",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+            "items": [
+              {
+                "name": "M1014",
+                "value": 450,
+                "label": "450",
+                "note": ""
+              },
+              {
+                "name": "M870",
+                "value": 400,
+                "label": "400",
+                "note": ""
+              },
+              {
+                "name": "S12K",
+                "value": 300,
+                "label": "300",
+                "note": "cuối bảng"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "M1014 ngang MP7 và MP5. M870 ngang 93R. Còn S12K đứng cuối cả mười chín khẩu.",
+          "data": {
+            "title": "SHOTGUN SO VỚI KHẨU KHÁC",
+            "kicker": "CÙNG MỨC",
+            "center": "12",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "M1014",
+                "range": "ngang MP7, MP5"
+              },
+              {
+                "name": "M870",
+                "range": "ngang 93R"
+              },
+              {
+                "name": "S12K",
+                "range": "cuối 19 khẩu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Súng lục 93R và shotgun M870 khác hẳn cỡ đạn, mà cùng bốn trăm.",
+          "data": {
+            "title": "93R VÀ M870",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "items": [
+              {
+                "name": "93R",
+                "value": 400,
+                "label": "400",
+                "note": "9×19mm"
+              },
+              {
+                "name": "M870",
+                "value": 400,
+                "label": "400",
+                "note": "12 Gauge"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Nhưng S12K có một điểm lạ: sang chế độ Chiến Trường, tốc độ đạn của nó lên bốn trăm. Trong mười chín khẩu, chỉ S12K tăng.",
+          "data": {
+            "title": "S12K: HAI CHẾ ĐỘ",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith, trang S12K, Chiến Dịch và Chiến Trường, cập nhật 22/12/2026; đối chiếu 19 trang: kênh tự làm",
+            "items": [
+              {
+                "name": "Chiến Dịch",
+                "value": 300,
+                "label": "300",
+                "note": ""
+              },
+              {
+                "name": "Chiến Trường",
+                "value": 400,
+                "label": "400",
+                "note": "chỉ S12K tăng"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cả bảng mười chín khẩu",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Cả bảng theo mức. Sáu trăm năm mươi: một khẩu. Sáu trăm ba mươi: bốn. Năm trăm bảy mươi lăm: sáu.",
+          "data": {
+            "title": "CẢ BẢNG: NỬA TRÊN",
+            "columns": [
+              "MỨC",
+              "KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "650",
+                  "M700"
+                ]
+              },
+              {
+                "cells": [
+                  "630",
+                  "M7, MDR, M250, PKM"
+                ]
+              },
+              {
+                "cells": [
+                  "575",
+                  "K416, CAR-15, CI-19, KC17, M249, SG552"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Nửa dưới: M82, ba khẩu bốn trăm năm mươi, hai khẩu bốn trăm, khẩu chấm ba năm bảy, và S12K.",
+          "data": {
+            "title": "CẢ BẢNG: NỬA DƯỚI",
+            "columns": [
+              "MỨC",
+              "KHẨU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "525",
+                  "M82"
+                ]
+              },
+              {
+                "cells": [
+                  "450",
+                  "MP7, MP5, M1014"
+                ]
+              },
+              {
+                "cells": [
+                  "400",
+                  "93R, M870"
+                ]
+              },
+              {
+                "cells": [
+                  "340",
+                  ".357"
+                ]
+              },
+              {
+                "cells": [
+                  "300",
+                  "S12K"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Đông nhất là mức năm trăm bảy mươi lăm, sáu khẩu. Bốn mức chỉ có một khẩu.",
+          "data": {
+            "title": "SỐ KHẨU MỖI MỨC",
+            "metric": "Số khẩu, kênh tự đếm",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "items": [
+              {
+                "name": "575",
+                "value": 6,
+                "label": "6",
+                "note": ""
+              },
+              {
+                "name": "630",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "450",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "400",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              },
+              {
+                "name": "650, 525, 340, 300",
+                "value": 1,
+                "label": "1",
+                "note": "mỗi mức"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Đầu bảng và cuối bảng: M700 sáu trăm năm mươi, S12K ba trăm. Hơn gấp đôi.",
+          "data": {
+            "title": "ĐẦU VÀ CUỐI",
+            "metric": "Tốc độ đạn theo GameWith",
+            "unit": "",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp; phép chia kênh tự tính",
+            "items": [
+              {
+                "name": "M700",
+                "value": 650,
+                "label": "650",
+                "note": "thứ 1"
+              },
+              {
+                "name": "S12K",
+                "value": 300,
+                "label": "300",
+                "note": "thứ 19"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Bảng này cho thấy hai điều. Cùng cỡ đạn vẫn có thể khác tốc độ. Và khác cỡ đạn vẫn có thể cùng một số.",
+          "data": {
+            "title": "HAI ĐIỀU",
+            "kicker": "TỪ 19 KHẨU",
+            "center": "2",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "CÙNG ĐẠN",
+                "range": "khác số"
+              },
+              {
+                "name": "KHÁC ĐẠN",
+                "range": "cùng số"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ba ví dụ cùng đạn mà khác số: M700 và MDR, MP5 và 93R, và ba khẩu mười hai Gauge.",
+          "data": {
+            "title": "CÙNG ĐẠN, KHÁC SỐ",
+            "kicker": "3 VÍ DỤ",
+            "center": "≠",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "7.62×51",
+                "range": "650 và 630"
+              },
+              {
+                "name": "9×19",
+                "range": "450 và 400"
+              },
+              {
+                "name": "12 GAUGE",
+                "range": "450, 400, 300"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Còn khác đạn mà cùng số: ba nhóm sáu trăm ba mươi, năm trăm bảy mươi lăm và bốn trăm năm mươi, mỗi nhóm ba cỡ đạn.",
+          "data": {
+            "title": "KHÁC ĐẠN, CÙNG SỐ",
+            "kicker": "3 NHÓM",
+            "center": "=",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+            "layers": [
+              {
+                "name": "NHÓM 630",
+                "range": "3 cỡ đạn"
+              },
+              {
+                "name": "NHÓM 575",
+                "range": "3 cỡ đạn"
+              },
+              {
+                "name": "NHÓM 450",
+                "range": "3 cỡ đạn"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Đọc số này thế nào?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Không có đơn vị, nên kênh không tính đạn bay bao lâu, cũng không suy ra khẩu nào dễ trúng xa.",
+          "data": {
+            "title": "KÊNH KHÔNG NÓI",
+            "kicker": "VÌ KHÔNG CÓ ĐƠN VỊ",
+            "center": "×",
+            "on": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+            "layers": [
+              {
+                "name": "ĐƠN VỊ",
+                "range": "GameWith không ghi"
+              },
+              {
+                "name": "THỜI GIAN",
+                "range": "không tính"
+              },
+              {
+                "name": "TRÚNG XA",
+                "range": "không suy ra"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Điều nói được là thứ hạng trong mười chín khẩu, và mỗi cặp chênh nhau bao nhiêu.",
+          "data": {
+            "title": "KÊNH NÓI ĐƯỢC",
+            "columns": [
+              "ĐIỀU",
+              "CHI TIẾT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Thứ hạng",
+                  "trong 19 khẩu"
+                ]
+              },
+              {
+                "cells": [
+                  "So cặp",
+                  "chênh bao nhiêu"
+                ]
+              },
+              {
+                "cells": [
+                  "Nguồn",
+                  "GameWith, 22/12/2026"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Tóm lại: M700 sáu trăm năm mươi đứng đầu, M82 năm trăm hai mươi lăm thứ mười hai, S12K ba trăm cuối bảng.",
+          "data": {
+            "title": "BA CON SỐ",
+            "columns": [
+              "KHẨU",
+              "TỐC ĐỘ",
+              "XẾP HẠNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "M700",
+                  "650",
+                  "1 trên 19"
+                ]
+              },
+              {
+                "cells": [
+                  "M82",
+                  "525",
+                  "12 trên 19"
+                ]
+              },
+              {
+                "cells": [
+                  "S12K",
+                  "300",
+                  "19 trên 19"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Trước video này, bạn có đoán M82 nhanh nhất không? Comment CÓ hoặc KHÔNG cho kênh biết nhé.",
+          "data": {
+            "kicker": "BẠN ĐOÁN",
+            "big": "?",
+            "label": "comment CÓ hoặc KHÔNG",
+            "rows": [],
+            "source": "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng; phép trừ kênh tự tính",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn trên trang từng súng",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp; phép trừ kênh tự tính",
+    "GameWith, trang S12K, Chiến Dịch và Chiến Trường, cập nhật 22/12/2026; đối chiếu 19 trang: kênh tự làm",
+    "GameWith (Chiến Dịch), cập nhật 22/12/2026: tốc độ đạn và cỡ đạn trên trang từng súng; kênh tự xếp; phép chia kênh tự tính"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/df_wiki_sung/trim/18060000009_m700.png",
+    "kicker": "TỐC ĐỘ ĐẠN",
+    "line1": "M700: 650",
+    "line2": "M82 CHỈ 525",
+    "badge": "",
+    "note": "Biên kịch đề xuất; Thiết kế quyết. Ảnh lớn M700 (Official Wiki, nền trong → nền tối). M82 là súng chính a04 (07/01): không đặt ảnh M82 to trên bìa (assets chưa có ảnh M82). Số 650 và 525 có trong mô tả."
+  },
+  "sample": false,
+  "description": "Đạn to có phải đạn nhanh? Theo GameWith (Chiến Dịch, cập nhật 22/12/2026), khẩu bắn tỉa M82 dùng đạn .50 BMG nhưng tốc độ đạn chỉ 525, thấp hơn M700 (650) và thấp hơn 10 khẩu khác trong 19 khẩu của bài.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (nguyên văn GameWith, tốc độ đạn; GameWith không ghi đơn vị nên kênh không đổi ra m/s và không tính thời gian bay):\n- 650: M700 (7.62×51mm).\n- 630: M7 (6.8×51mm), MDR (7.62×51mm), M250 (6.8×51mm), PKM (7.62×54mm).\n- 575: K416, CAR-15, M249, SG552 (5.56×45mm); CI-19 (5.8×42mm); KC17 (5.45×39mm).\n- 525: M82 (.50 BMG).\n- 450: MP7 (4.6×30mm), MP5 (9×19mm), M1014 (12 Gauge).\n- 400: 93R (9×19mm), M870 (12 Gauge).\n- 340: .357. 300: S12K (12 Gauge).\n- S12K ở chế độ Chiến Trường: 400. Trong 19 khẩu, chỉ S12K có số Chiến Trường cao hơn Chiến Dịch (kênh tự đối chiếu).\n- Xếp hạng, phép trừ, phép chia và đếm theo mức là kênh tự tính; chỉ đúng trong 19 khẩu đã đọc. Bản vá sau 22/12/2026 có thể đổi số.\n\nTrước video này, bạn có đoán M82 nhanh nhất không? Comment CÓ hoặc KHÔNG.\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang từng súng, chế độ Chiến Dịch (cập nhật 22/12/2026): tốc độ đạn, cỡ đạn. M700: https://gamewith.jp/deltaforce/475876; M82 556175; S12K 475881; MDR 575544; PKM 475879; M249 475445; MP5 475449; 93R 475874; M1014 475446; M870 475880.\nẢnh súng: Delta Force Official Wiki (playdeltaforce.com). © Proxima Beta Pte. Limited. Hình game © TiMi Studio Group / Team Jade.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith, trang S12K, Chiến Dịch và Chiến Trường, cập nhật 22/12/2026; đối chiếu 19 trang: kênh tự làm"
+}
