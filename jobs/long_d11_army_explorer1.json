@@ -1,0 +1,1285 @@
+{
+  "id": "long_d11_army_explorer1",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d11",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Before NASA: How the Army Launched America's First Satellite",
+  "hashtags": [
+    "usarmy",
+    "explorer1",
+    "nasa",
+    "spacehistory",
+    "redstone"
+  ],
+  "description_intro": "America's first satellite, Explorer 1, reached orbit on Jan. 31, 1958, on a Jupiter-C rocket designed, built and launched by the Army Ballistic Missile Agency (ABMA). NASA did not open until Oct. 1, 1958.\n\nKey facts (per NASA):\n- The Army's Project Orbiter began in 1954 and was canceled in 1955 in favor of Project Vanguard.\n- After Sputnik (Oct. 4, 1957) and the Vanguard explosion (Dec. 6, 1957), ABMA was directed to launch a satellite; ABMA and JPL modified the Jupiter-C and built Explorer 1 in 84 days.\n- Explorer 1 weighed 30.66 pounds; with the rocket, the vehicle stood 71.25 feet.\n- Launch: Jan. 31, 1958, 10:48 p.m. EST, Cape Canaveral, after two days of delays for high winds.\n- On July 1, 1960, ABMA's team transferred to NASA's Marshall Space Flight Center.\n\nWho deserves more credit: the Army rocket team, or the JPL satellite builders? Comment ROCKET or SATELLITE.\n[[CHAPTERS]]\n\nSources:\n- NASA, Explorer 1: https://science.nasa.gov/mission/explorer-1/\n- NASA History, Explorer-I and Jupiter-C: https://www.nasa.gov/history/sputnik/expinfo.html\n\nImages: NASA Marshall Space Flight Center archive (public domain), listed below. The Vanguard, nose-cone and orbit scenes are illustrations, not to scale. Use does not imply NASA or U.S. Army endorsement.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "The Army's satellite",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_01.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Jupiter-C launches Explorer 1, Jan. 31, 1958 · NASA/MSFC",
+          "narration": "January 1958: an Army rocket lifts America's first satellite, Explorer 1, into orbit.",
+          "source": {
+            "id": "nasa:0100074",
+            "url": "https://images.nasa.gov/details/0100074",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 0100074 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_01.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_02.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a Redstone missile painted \"U S ARMY REDSTONE\" · NASA/MSFC",
+          "narration": "Not a NASA rocket. NASA didn't exist yet. It came from the Army Ballistic Missile Agency.",
+          "source": {
+            "id": "nasa:9248167",
+            "url": "https://images.nasa.gov/details/9248167",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 9248167 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_02.mp4 31/12"
+        },
+        {
+          "type": "timeline",
+          "narration": "Explorer 1 flew in January 1958. NASA opened that October.",
+          "data": {
+            "title": "WHO CAME FIRST",
+            "kicker": "1958",
+            "focus": 1,
+            "reveal": "cue",
+            "source": "NASA Explorer 1 About page",
+            "items": [
+              {
+                "when": "Jan. 31",
+                "text": "Explorer 1, on an Army rocket",
+                "cue": "Explorer"
+              },
+              {
+                "when": "July 29",
+                "text": "Space Act signed"
+              },
+              {
+                "when": "Oct. 1",
+                "text": "NASA opens",
+                "cue": "October"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_03.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Heimburg, von Braun and Maj. Gen. Medaris with a test stand model (date not given) · NASA/MSFC",
+          "narration": "The Jupiter-C rocket was designed, built and launched by the Army Ballistic Missile Agency, under Wernher von Braun.",
+          "source": {
+            "id": "nasa:0100057",
+            "url": "https://images.nasa.gov/details/0100057",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 0100057 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); ảnh mô hình bệ thử S-1B thời Saturn: KHÔNG gắn năm 1958",
+          "note": "QA 2 gán xpl_03.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_04.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Jupiter-C No. 27 is assembled at ABMA · NASA/MSFC",
+          "narration": "The Army got the job only after a Navy rocket blew up in front of the world press.",
+          "source": {
+            "id": "nasa:5700940",
+            "url": "https://images.nasa.gov/details/5700940",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5700940 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_04.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_05.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the ABMA blockhouse during a Jupiter launch · NASA/MSFC",
+          "narration": "Here's how the Army got to orbit, step by step.",
+          "source": {
+            "id": "nasa:5900027",
+            "url": "https://images.nasa.gov/details/5900027",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5900027 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); boong-ke lần phóng Jupiter CM-21 (1959): không đặt liền 5800245",
+          "note": "QA 2 gán xpl_05.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "An Army plan, shelved",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "It began as the Army's Project Orbiter, in 1954. It was canceled in 1955, when the decision was made to go with Project Vanguard.",
+          "data": {
+            "title": "PROJECT ORBITER",
+            "kicker": "U.S. ARMY",
+            "center": "ARMY",
+            "on": "all",
+            "source": "NASA History, Explorer-I and Jupiter-C data",
+            "layers": [
+              {
+                "name": "STARTED",
+                "range": "1954"
+              },
+              {
+                "name": "CANCELED",
+                "range": "1955"
+              },
+              {
+                "name": "REASON",
+                "range": "Project Vanguard chosen"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "The Eisenhower administration preferred a civilian-led effort, so Vanguard got priority.",
+          "data": {
+            "title": "TWO PLANS",
+            "columns": [
+              "",
+              "ORBITER",
+              "VANGUARD"
+            ],
+            "reveal": "cue",
+            "source": "NASA History, Explorer-I and Jupiter-C data; NASA History, Space Act at 65",
+            "widths": [
+              0.9,
+              1.2,
+              1.7
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Led by",
+                  "Army",
+                  "civilian-led"
+                ],
+                "cue": "civilian"
+              },
+              {
+                "cells": [
+                  "Status",
+                  "canceled, 1955",
+                  "given priority"
+                ],
+                "cue": "priority"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Vanguard, led by the National Academy of Sciences, used a three-stage Navy research rocket for a 3-pound satellite.",
+          "data": {
+            "title": "TWO PLANS",
+            "columns": [
+              "",
+              "ORBITER",
+              "VANGUARD"
+            ],
+            "reveal": "all",
+            "source": "NASA History, Explorer-I and Jupiter-C data; NASA History, Space Act at 65",
+            "widths": [
+              0.9,
+              1.2,
+              1.7
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Led by",
+                  "Army",
+                  "National Academy of Sciences"
+                ]
+              },
+              {
+                "cells": [
+                  "Status",
+                  "canceled, 1955",
+                  "given priority"
+                ]
+              },
+              {
+                "cells": [
+                  "Rocket",
+                  "Army",
+                  "Naval Research Laboratory, 3 stages"
+                ]
+              },
+              {
+                "cells": [
+                  "Satellite",
+                  "—",
+                  "3 pounds"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_06.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a Jupiter missile launch (Jupiter, not Jupiter-C) · NASA/MSFC",
+          "narration": "Meanwhile, the military services kept up their own projects.",
+          "source": {
+            "id": "nasa:5700514",
+            "url": "https://images.nasa.gov/details/5700514",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5700514 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); tên lửa JUPITER, không phải Jupiter-C: không đặt vào câu đêm phóng",
+          "note": "QA 2 gán xpl_06.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "The Army's Jupiter-C was a special modification of the Redstone missile, first developed in 1955 and 1956 as a high-performance test rocket.",
+          "data": {
+            "title": "JUPITER-C",
+            "kicker": "PER NASA",
+            "center": "ABMA",
+            "on": "all",
+            "source": "NASA History, Explorer-I and Jupiter-C data",
+            "layers": [
+              {
+                "name": "BASE",
+                "range": "Redstone missile"
+              },
+              {
+                "name": "BUILT",
+                "range": "1955–1956"
+              },
+              {
+                "name": "JOB",
+                "range": "high-performance tests"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_07.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a Jupiter missile is placed in an ABMA test stand, Jan. 16, 1957 · NASA/MSFC",
+          "narration": "Von Braun's team and JPL used it to test reentry vehicles, on sub-orbital launches.",
+          "source": {
+            "id": "nasa:5705666",
+            "url": "https://images.nasa.gov/details/5705666",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5705666 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); cùng buổi với 5705665: không đặt gần nhau (5705665 ở chương 3)",
+          "note": "QA 2 gán xpl_07.mp4 31/12"
+        },
+        {
+          "type": "flight",
+          "narration": "Those flights went up and came back down, testing nose cones for the Jupiter missile.",
+          "data": {
+            "title": "NOSE-CONE TESTS",
+            "kicker": "SUB-ORBITAL",
+            "source": "NASA History, Explorer-I and Jupiter-C data; NASA History, Explorer 1 at 60",
+            "ground": 82,
+            "ground_label": "",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "r",
+                "kind": "launcher",
+                "label": "Jupiter-C",
+                "sub": "Army rocket",
+                "x": 16,
+                "y": "ground",
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "id": "n",
+                "kind": "dot",
+                "label": "Nose cone",
+                "sub": "reentry test",
+                "x": 82,
+                "y": "ground",
+                "size": 60,
+                "pos": "down",
+                "cue": "nose"
+              }
+            ],
+            "paths": [
+              {
+                "from": "r",
+                "to": "n",
+                "shape": "arc",
+                "lift": 40,
+                "arrow": true,
+                "label": "up and back down",
+                "cue": "flights"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_08.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: an Army Redstone missile test, early 1950s · NASA/MSFC",
+          "narration": "NASA traces the rocket's ancestry to the German V-2, which von Braun had also designed.",
+          "source": {
+            "id": "nasa:9513303",
+            "url": "https://images.nasa.gov/details/9513303",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 9513303 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_08.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "Sputnik, then a fireball",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "On Oct. 4, 1957, the Soviet Union announced that Sputnik was in orbit.",
+          "data": {
+            "title": "FALL 1957",
+            "kicker": "PER NASA HISTORY",
+            "focus": 1,
+            "reveal": "cue",
+            "source": "NASA History, Space Act at 65; NASA Explorer 1 About page",
+            "items": [
+              {
+                "when": "Oct. 4",
+                "text": "Sputnik in orbit",
+                "cue": "Oct"
+              },
+              {
+                "when": "Nov. 3",
+                "text": "Sputnik 2, with Laika"
+              },
+              {
+                "when": "Dec. 6",
+                "text": "Vanguard test launch"
+              },
+              {
+                "when": "Jan. 31",
+                "text": "Explorer 1"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "On Nov. 3, the Soviets launched the 1,120-pound Sputnik 2, carrying a dog named Laika.",
+          "data": {
+            "title": "FALL 1957",
+            "kicker": "PER NASA HISTORY",
+            "focus": 2,
+            "reveal": "all",
+            "source": "NASA History, Space Act at 65; NASA Explorer 1 About page",
+            "items": [
+              {
+                "when": "Oct. 4",
+                "text": "Sputnik in orbit"
+              },
+              {
+                "when": "Nov. 3",
+                "text": "Sputnik 2, with Laika"
+              },
+              {
+                "when": "Dec. 6",
+                "text": "Vanguard test launch"
+              },
+              {
+                "when": "Jan. 31",
+                "text": "Explorer 1"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_09.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Redstone missile 1002 on its pad at Cape Canaveral · NASA/MSFC",
+          "narration": "Soviet launches took place in secrecy. America's next try would happen in front of the world press.",
+          "source": {
+            "id": "nasa:5800669",
+            "url": "https://images.nasa.gov/details/5800669",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5800669 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_09.mp4 31/12"
+        },
+        {
+          "type": "timeline",
+          "narration": "Dec. 6, 1957: the White House invited the news media to a Vanguard test launch, hoping to restore public confidence.",
+          "data": {
+            "title": "FALL 1957",
+            "kicker": "PER NASA HISTORY",
+            "focus": 3,
+            "reveal": "all",
+            "source": "NASA History, Space Act at 65; NASA Explorer 1 About page",
+            "items": [
+              {
+                "when": "Oct. 4",
+                "text": "Sputnik in orbit"
+              },
+              {
+                "when": "Nov. 3",
+                "text": "Sputnik 2, with Laika"
+              },
+              {
+                "when": "Dec. 6",
+                "text": "Vanguard test launch"
+              },
+              {
+                "when": "Jan. 31",
+                "text": "Explorer 1"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The Navy's Vanguard rose only a few feet, fell back onto the pad and exploded.",
+          "data": {
+            "title": "VANGUARD TV3",
+            "kicker": "DEC. 6, 1957",
+            "center": "TV3",
+            "on": "all",
+            "source": "NASA Explorer 1 About page; NASA History, Space Act at 65",
+            "layers": [
+              {
+                "name": "ROSE",
+                "range": "only a few feet"
+              },
+              {
+                "name": "THEN",
+                "range": "fell back onto the pad"
+              },
+              {
+                "name": "RESULT",
+                "range": "exploded"
+              }
+            ]
+          },
+          "note": "Biên kịch: 'barely 3 feet' (e2) và 'about 4 feet' (e6) lệch → lời/hình chỉ nói 'a few feet'"
+        },
+        {
+          "type": "quote",
+          "narration": "Historian Launius, quoted by NASA, called it a disaster of the first order.",
+          "data": {
+            "kicker": "DEC. 6, 1957",
+            "text": "\"…it was a disaster of the first order.\"",
+            "who": "Launius, quoted on NASA's Explorer 1 page",
+            "source": "NASA Explorer 1 About page"
+          },
+          "note": "Biên kịch: câu Launius trích trên trang NASA e2 (mục C3 gói SN1); không nêu tên đầu/chức danh vì nguồn không ghi"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_10.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a Jupiter missile in an ABMA test stand, Jan. 16, 1957 · NASA/MSFC",
+          "narration": "Now it was the Army's turn.",
+          "source": {
+            "id": "nasa:5705665",
+            "url": "https://images.nasa.gov/details/5705665",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5705665 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); cùng buổi với 5705666 (chương 2): đã cách xa",
+          "note": "QA 2 gán xpl_10.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "ABMA was directed to launch a satellite on the Jupiter-C, which had already flown nose-cone reentry tests for the Jupiter missile.",
+          "data": {
+            "title": "THE ORDER",
+            "kicker": "AFTER SPUTNIK",
+            "center": "ABMA",
+            "on": "all",
+            "source": "NASA History, Explorer-I and Jupiter-C data",
+            "layers": [
+              {
+                "name": "WHO",
+                "range": "ABMA (U.S. Army)"
+              },
+              {
+                "name": "TASK",
+                "range": "launch a satellite"
+              },
+              {
+                "name": "ROCKET",
+                "range": "Jupiter-C, already flight-tested"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Same rocket, same partners. Before, it tested nose cones. Now, it would carry a satellite.",
+          "data": {
+            "title": "NEW JOB",
+            "columns": [
+              "",
+              "BEFORE",
+              "AFTER SPUTNIK"
+            ],
+            "reveal": "cue",
+            "source": "NASA History, Explorer-I and Jupiter-C data; NASA History, Explorer 1 at 60",
+            "widths": [
+              0.8,
+              1.5,
+              1.5
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Team",
+                  "ABMA + JPL",
+                  "ABMA + JPL"
+                ],
+                "cue": "partners"
+              },
+              {
+                "cells": [
+                  "Job",
+                  "nose-cone tests",
+                  "carry a satellite"
+                ],
+                "cue": "nose"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Built in 84 days",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_11.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Army Secretary Wilber Brucker at an ABMA shop · NASA/MSFC",
+          "narration": "The Army agency was in Huntsville, Alabama. The satellite came from the Jet Propulsion Laboratory.",
+          "source": {
+            "id": "nasa:9806945",
+            "url": "https://images.nasa.gov/details/9806945",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 9806945 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_11.mp4 31/12"
+        },
+        {
+          "type": "geo",
+          "narration": "Rocket: Huntsville, Alabama. Satellite: JPL, in Pasadena, California. Science instruments: James Van Allen, University of Iowa.",
+          "data": {
+            "title": "WHO BUILT WHAT",
+            "kicker": "EXPLORER 1",
+            "source": "NASA Explorer 1 About page",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Huntsville",
+                "sub": "rocket (ABMA)",
+                "lat": 34.73,
+                "lon": -86.59,
+                "kind": "base",
+                "pos": "down",
+                "cue": "Huntsville"
+              },
+              {
+                "name": "Pasadena",
+                "sub": "satellite (JPL)",
+                "lat": 34.15,
+                "lon": -118.14,
+                "kind": "base",
+                "pos": "down",
+                "cue": "Pasadena"
+              },
+              {
+                "name": "Iowa City",
+                "sub": "science (Van Allen)",
+                "lat": 41.66,
+                "lon": -91.53,
+                "kind": "dot",
+                "pos": "up",
+                "cue": "Iowa"
+              },
+              {
+                "name": "Cape Canaveral",
+                "sub": "launch",
+                "lat": 28.39,
+                "lon": -80.6,
+                "kind": "launcher",
+                "pos": "left"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Working closely together, ABMA and JPL modified the Jupiter-C and built Explorer 1 in 84 days.",
+          "data": {
+            "title": "84 DAYS",
+            "kicker": "PER NASA",
+            "center": "84",
+            "on": "all",
+            "source": "NASA History, Explorer-I and Jupiter-C data",
+            "layers": [
+              {
+                "name": "ROCKET",
+                "range": "Jupiter-C modified (ABMA)"
+              },
+              {
+                "name": "SATELLITE",
+                "range": "Explorer 1 built (JPL)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_12.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Explorer 1 being installed on its Jupiter-C, January 1958 · NASA/MSFC",
+          "narration": "In January 1958, Explorer 1 was installed on its Jupiter-C.",
+          "source": {
+            "id": "nasa:6414024",
+            "url": "https://images.nasa.gov/details/6414024",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 6414024 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_12.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_13.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: cutaway drawing of Explorer I · NASA/MSFC",
+          "narration": "The satellite was 80.75 inches long and weighed 30.66 pounds.",
+          "source": {
+            "id": "nasa:0200146",
+            "url": "https://images.nasa.gov/details/0200146",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 0200146 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); QA 2: chỉ nhận nếu khung giữ trọn nhãn và bỏ được dấu 'GE 142-59 / 21 OCT 59'; không được → báo Biên kịch đổi thành cảnh vẽ",
+          "note": "QA 2 gán xpl_13.mp4 31/12"
+        },
+        {
+          "type": "compare",
+          "narration": "Next to Sputnik 2's 1,120 pounds, Explorer 1 was small. Vanguard's planned satellite: 3 pounds.",
+          "data": {
+            "title": "SATELLITE WEIGHT",
+            "metric": "Pounds",
+            "unit": "lb",
+            "source": "NASA History, Space Act at 65; NASA Explorer 1 About page",
+            "items": [
+              {
+                "name": "Sputnik 2",
+                "value": 1120,
+                "label": "1,120"
+              },
+              {
+                "name": "Explorer 1",
+                "value": 30.66,
+                "label": "30.66"
+              },
+              {
+                "name": "Vanguard satellite",
+                "value": 3,
+                "label": "3"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "More than 18 pounds of that was instruments. The science parts came from James Van Allen of the University of Iowa.",
+          "data": {
+            "title": "INSIDE",
+            "kicker": "EXPLORER 1",
+            "center": "30.66 LB",
+            "on": "all",
+            "source": "NASA Explorer 1 About page",
+            "layers": [
+              {
+                "name": "LENGTH",
+                "range": "80.75 inches"
+              },
+              {
+                "name": "INSTRUMENT",
+                "range": "18.35 pounds"
+              },
+              {
+                "name": "SCIENCE",
+                "range": "Van Allen, Univ. of Iowa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The rocket: a modified Redstone, topped by three solid-propellant upper stages.",
+          "data": {
+            "title": "THE STACK",
+            "kicker": "JUPITER-C, PER NASA",
+            "center": "J-C",
+            "on": "all",
+            "source": "NASA Explorer 1 mission page; NASA Explorer 1 About page",
+            "layers": [
+              {
+                "name": "BASE",
+                "range": "modified Redstone"
+              },
+              {
+                "name": "UPPER",
+                "range": "three solid-propellant stages"
+              },
+              {
+                "name": "TOP",
+                "range": "Explorer 1"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_14.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Explorer 1 atop a Jupiter-C in its gantry · NASA/MSFC",
+          "narration": "Loaded for launch, with the satellite, it stood 71.25 feet tall and weighed 64,000 pounds.",
+          "source": {
+            "id": "nasa:6414025",
+            "url": "https://images.nasa.gov/details/6414025",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 6414025 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); chú thích ảnh ghi 'two upper stages': lời KHÔNG nêu số tầng ở cảnh này",
+          "note": "QA 2 gán xpl_14.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "Launch night",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_15.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Jupiter-C launches Explorer 1, Cape Canaveral, Jan. 31, 1958 · NASA/MSFC",
+          "narration": "Jan. 31, 1958, 10:48 p.m. Eastern: liftoff from Pad 26 at Cape Canaveral.",
+          "source": {
+            "id": "nasa:0100075",
+            "url": "https://images.nasa.gov/details/0100075",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 0100075 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); KHÔNG dùng câu 'four weeks after Sputnik' của chú thích",
+          "note": "QA 2 gán xpl_15.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_16.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the blockhouse during the Jupiter-C/Explorer 1 launch, Jan. 31, 1958 · NASA/MSFC",
+          "narration": "The launch had slipped two days because of high winds.",
+          "source": {
+            "id": "nasa:5800245",
+            "url": "https://images.nasa.gov/details/5800245",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 5800245 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_16.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_17.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Explorer I launch, Jan. 31, 1958 · NASA",
+          "narration": "Explorer 1 reached orbit: 224 miles up at its lowest, and 1,575 miles at its highest.",
+          "source": {
+            "id": "nasa:116-KSC-68P-17",
+            "url": "https://images.nasa.gov/details/116-KSC-68P-17",
+            "credit": "NASA",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 116-KSC-68P-17 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_17.mp4 31/12"
+        },
+        {
+          "type": "geo",
+          "narration": "Each trip around Earth took about 115 minutes, in a somewhat higher orbit than planned.",
+          "data": {
+            "title": "ONE LAP",
+            "kicker": "EXPLORER 1",
+            "source": "NASA Explorer 1 About page; NASA History, Space Act at 65",
+            "base": "none",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Earth",
+                "x": 50,
+                "y": 52,
+                "kind": "dot",
+                "pos": "down"
+              }
+            ],
+            "rings": [
+              {
+                "at": "Earth",
+                "r": 26,
+                "label": "about 115 minutes a lap",
+                "tone": "gold",
+                "orbit": "dot"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "JPL director William Pickering waited for contact. He called it the longest 8 minutes he'd ever spent in his life.",
+          "data": {
+            "kicker": "WAITING FOR CONTACT",
+            "text": "\"…the longest 8 minutes I've ever spent in my life.\"",
+            "who": "William Pickering, JPL director",
+            "source": "NASA Explorer 1 About page"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_18.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a lecture on satellite orbits at ABMA (not the JPL team) · NASA/MSFC",
+          "narration": "A team of women mathematicians at JPL computed the trajectory, and confirmed it had reached orbit.",
+          "source": {
+            "id": "nasa:9131099",
+            "url": "https://images.nasa.gov/details/9131099",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 9131099 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_18.mp4 31/12"
+        },
+        {
+          "type": "layers",
+          "narration": "At a 1 a.m. press conference, Pickering, Van Allen and von Braun broke the news.",
+          "data": {
+            "title": "1 A.M.",
+            "kicker": "THE ANNOUNCEMENT",
+            "center": "1 A.M.",
+            "on": "all",
+            "source": "NASA Explorer 1 mission page",
+            "layers": [
+              {
+                "name": "WHERE",
+                "range": "National Academy of Sciences"
+              },
+              {
+                "name": "WHO",
+                "range": "Pickering, Van Allen, von Braun"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "From Army to NASA",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "In orbit, Explorer 1's cosmic ray equipment showed a much lower count than anticipated.",
+          "data": {
+            "title": "FIRST RESULT",
+            "kicker": "EXPLORER 1",
+            "center": "?",
+            "on": "all",
+            "source": "NASA History, Explorer-I and Jupiter-C data",
+            "layers": [
+              {
+                "name": "MEASURED",
+                "range": "cosmic rays"
+              },
+              {
+                "name": "RESULT",
+                "range": "much lower than anticipated"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Explorer 1's success helped lead Congress to pass the Space Act, signed July 29, 1958. NASA opened on Oct. 1.",
+          "data": {
+            "title": "ARMY TO NASA",
+            "kicker": "1958–1960",
+            "focus": 1,
+            "reveal": "cue",
+            "source": "NASA Explorer 1 About page; NASA/MSFC photo captions",
+            "items": [
+              {
+                "when": "July 1958",
+                "text": "Space Act signed",
+                "cue": "Congress"
+              },
+              {
+                "when": "Oct. 1958",
+                "text": "NASA opens"
+              },
+              {
+                "when": "Oct. 1959",
+                "text": "Transfer ordered"
+              },
+              {
+                "when": "July 1960",
+                "text": "ABMA team to Marshall"
+              },
+              {
+                "when": "Sept. 1960",
+                "text": "Marshall dedicated"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_19.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: ABMA and NASA officials negotiate, Aug. 11, 1959 · NASA/MSFC",
+          "narration": "On Aug. 11, 1959, ABMA and NASA officials were in negotiations.",
+          "source": {
+            "id": "nasa:6007391",
+            "url": "https://images.nasa.gov/details/6007391",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 6007391 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_19.mp4 31/12"
+        },
+        {
+          "type": "timeline",
+          "narration": "That October, Eisenhower ordered ABMA's development staff moved to NASA.",
+          "data": {
+            "title": "ARMY TO NASA",
+            "kicker": "1958–1960",
+            "focus": 3,
+            "reveal": "all",
+            "source": "NASA Explorer 1 About page; NASA/MSFC photo captions",
+            "items": [
+              {
+                "when": "July 1958",
+                "text": "Space Act signed"
+              },
+              {
+                "when": "Oct. 1958",
+                "text": "NASA opens"
+              },
+              {
+                "when": "Oct. 1959",
+                "text": "Transfer ordered"
+              },
+              {
+                "when": "July 1960",
+                "text": "ABMA team to Marshall"
+              },
+              {
+                "when": "Sept. 1960",
+                "text": "Marshall dedicated"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_20.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: von Braun and Maj. Gen. August Schomburg at the ABMA-to-Marshall transfer, July 1, 1960 · NASA/MSFC",
+          "narration": "On July 1, 1960, von Braun and Army Maj. Gen. August Schomburg officiated the transfer to NASA's Marshall Space Flight Center.",
+          "source": {
+            "id": "nasa:8005456",
+            "url": "https://images.nasa.gov/details/8005456",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 8005456 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_20.mp4 31/12"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_21.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Marshall Space Flight Center dedication, Sept. 8, 1960 · NASA/MSFC",
+          "narration": "Dedication ceremonies followed on Sept. 8, 1960.",
+          "source": {
+            "id": "nasa:9131490",
+            "url": "https://images.nasa.gov/details/9131490",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 9131490 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg)",
+          "note": "QA 2 gán xpl_21.mp4 31/12"
+        }
+      ]
+    },
+    {
+      "title": "Who gets the credit?",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Explorer 1 stopped transmitting when its batteries ran out on May 23, 1958. It stayed in orbit until March 31, 1970, after 58,376 orbits.",
+          "data": {
+            "title": "AFTERWARD",
+            "kicker": "EXPLORER 1",
+            "center": "1970",
+            "on": "all",
+            "source": "NASA Explorer 1 About page",
+            "layers": [
+              {
+                "name": "SIGNAL",
+                "range": "until May 23, 1958"
+              },
+              {
+                "name": "IN ORBIT",
+                "range": "until March 31, 1970"
+              },
+              {
+                "name": "ORBITS",
+                "range": "58,376"
+              }
+            ]
+          },
+          "note": "Nguyên văn e2 Fast Facts (SN1 gửi 31/12): 'Explorer 1 stopped transmitting when its batteries ran out on May 23, 1958, although it stayed in orbit until March 31, 1970, completing 58,376 orbits.' Chu kỳ: e2 114.8 phút, e3 114.9 → lời nói 'about 115 minutes'"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_explorer1/xpl_22.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: von Braun before a display of Army missiles at an ABMA open house · NASA/MSFC",
+          "narration": "An Army rocket, an Army team, and 84 days. America's first satellite flew before NASA existed.",
+          "source": {
+            "id": "nasa:9806972",
+            "url": "https://images.nasa.gov/details/9806972",
+            "credit": "NASA/MSFC",
+            "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "ảnh 9806972 (tờ ảnh SN1 to_anh_chon_D.jpg / to_anh_them_D.jpg); ảnh open house ABMA (1960?): không gắn đêm phóng",
+          "note": "QA 2 gán xpl_22.mp4 31/12"
+        },
+        {
+          "type": "stat",
+          "narration": "Who deserves more credit: the Army rocket team, or the JPL satellite builders? Comment ROCKET or SATELLITE.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment ROCKET or SATELLITE",
+            "rows": [
+              {
+                "value": "ROCKET",
+                "label": "Army Ballistic Missile Agency"
+              },
+              {
+                "value": "SATELLITE",
+                "label": "Jet Propulsion Laboratory"
+              }
+            ],
+            "source": "NASA"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:0100074",
+      "url": "https://images.nasa.gov/details/0100074",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:9248167",
+      "url": "https://images.nasa.gov/details/9248167",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:0100057",
+      "url": "https://images.nasa.gov/details/0100057",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5700940",
+      "url": "https://images.nasa.gov/details/5700940",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5900027",
+      "url": "https://images.nasa.gov/details/5900027",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5700514",
+      "url": "https://images.nasa.gov/details/5700514",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5705666",
+      "url": "https://images.nasa.gov/details/5705666",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:9513303",
+      "url": "https://images.nasa.gov/details/9513303",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5800669",
+      "url": "https://images.nasa.gov/details/5800669",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5705665",
+      "url": "https://images.nasa.gov/details/5705665",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:9806945",
+      "url": "https://images.nasa.gov/details/9806945",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:6414024",
+      "url": "https://images.nasa.gov/details/6414024",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:0200146",
+      "url": "https://images.nasa.gov/details/0200146",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:6414025",
+      "url": "https://images.nasa.gov/details/6414025",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:0100075",
+      "url": "https://images.nasa.gov/details/0100075",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:5800245",
+      "url": "https://images.nasa.gov/details/5800245",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:116-KSC-68P-17",
+      "url": "https://images.nasa.gov/details/116-KSC-68P-17",
+      "credit": "NASA",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:9131099",
+      "url": "https://images.nasa.gov/details/9131099",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:6007391",
+      "url": "https://images.nasa.gov/details/6007391",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:8005456",
+      "url": "https://images.nasa.gov/details/8005456",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:9131490",
+      "url": "https://images.nasa.gov/details/9131490",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:9806972",
+      "url": "https://images.nasa.gov/details/9806972",
+      "credit": "NASA/MSFC",
+      "license": "Ảnh lưu trữ NASA (MSFC/KSC; phần lớn là ảnh ABMA – Lục quân Mỹ thời 1950–60) — chính phủ Mỹ, public domain ở Mỹ; ghi credit NASA; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    }
+  ],
+  "data_sources": [
+    "NASA Explorer 1 About page",
+    "NASA History, Explorer-I and Jupiter-C data",
+    "NASA History, Explorer-I and Jupiter-C data; NASA History, Space Act at 65",
+    "NASA History, Explorer-I and Jupiter-C data; NASA History, Explorer 1 at 60",
+    "NASA History, Space Act at 65; NASA Explorer 1 About page",
+    "NASA Explorer 1 About page; NASA History, Space Act at 65",
+    "NASA Explorer 1 mission page; NASA Explorer 1 About page",
+    "NASA Explorer 1 mission page",
+    "NASA Explorer 1 About page; NASA/MSFC photo captions",
+    "NASA"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "kicker": "",
+    "line1": "ARMY ROCKET",
+    "line2": "FIRST U.S. SATELLITE",
+    "badge": "",
+    "note": "Biên kịch đề xuất; Thiết kế quyết. Gợi ý: ảnh phóng 0100075 (màu, đêm).",
+    "bg_image": "assets/long_thumbs/long_d11_army_explorer1_bg.jpg",
+    "text_scale": 1.0
+  },
+  "sample": false,
+  "description": "America's first satellite, Explorer 1, reached orbit on Jan. 31, 1958, on a Jupiter-C rocket designed, built and launched by the Army Ballistic Missile Agency (ABMA). NASA did not open until Oct. 1, 1958.\n\nKey facts (per NASA):\n- The Army's Project Orbiter began in 1954 and was canceled in 1955 in favor of Project Vanguard.\n- After Sputnik (Oct. 4, 1957) and the Vanguard explosion (Dec. 6, 1957), ABMA was directed to launch a satellite; ABMA and JPL modified the Jupiter-C and built Explorer 1 in 84 days.\n- Explorer 1 weighed 30.66 pounds; with the rocket, the vehicle stood 71.25 feet.\n- Launch: Jan. 31, 1958, 10:48 p.m. EST, Cape Canaveral, after two days of delays for high winds.\n- On July 1, 1960, ABMA's team transferred to NASA's Marshall Space Flight Center.\n\nWho deserves more credit: the Army rocket team, or the JPL satellite builders? Comment ROCKET or SATELLITE.\n[[CHAPTERS]]\n\nSources:\n- NASA, Explorer 1: https://science.nasa.gov/mission/explorer-1/\n- NASA History, Explorer-I and Jupiter-C: https://www.nasa.gov/history/sputnik/expinfo.html\n\nImages: NASA Marshall Space Flight Center archive (public domain), listed below. The Vanguard, nose-cone and orbit scenes are illustrations, not to scale. Use does not imply NASA or U.S. Army endorsement.\n\nSources & credits:\n- NASA/MSFC | nasa:0100074 | https://images.nasa.gov/details/0100074\n- NASA/MSFC | nasa:9248167 | https://images.nasa.gov/details/9248167\n- NASA/MSFC | nasa:0100057 | https://images.nasa.gov/details/0100057\n- NASA/MSFC | nasa:5700940 | https://images.nasa.gov/details/5700940\n- NASA/MSFC | nasa:5900027 | https://images.nasa.gov/details/5900027\n- NASA/MSFC | nasa:5700514 | https://images.nasa.gov/details/5700514\n- NASA/MSFC | nasa:5705666 | https://images.nasa.gov/details/5705666\n- NASA/MSFC | nasa:9513303 | https://images.nasa.gov/details/9513303\n- NASA/MSFC | nasa:5800669 | https://images.nasa.gov/details/5800669\n- NASA/MSFC | nasa:5705665 | https://images.nasa.gov/details/5705665\n- NASA/MSFC | nasa:9806945 | https://images.nasa.gov/details/9806945\n- NASA/MSFC | nasa:6414024 | https://images.nasa.gov/details/6414024\n- NASA/MSFC | nasa:0200146 | https://images.nasa.gov/details/0200146\n- NASA/MSFC | nasa:6414025 | https://images.nasa.gov/details/6414025\n- NASA/MSFC | nasa:0100075 | https://images.nasa.gov/details/0100075\n- NASA/MSFC | nasa:5800245 | https://images.nasa.gov/details/5800245\n- NASA | nasa:116-KSC-68P-17 | https://images.nasa.gov/details/116-KSC-68P-17\n- NASA/MSFC | nasa:9131099 | https://images.nasa.gov/details/9131099\n- NASA/MSFC | nasa:6007391 | https://images.nasa.gov/details/6007391\n- NASA/MSFC | nasa:8005456 | https://images.nasa.gov/details/8005456\n- NASA/MSFC | nasa:9131490 | https://images.nasa.gov/details/9131490\n- NASA/MSFC | nasa:9806972 | https://images.nasa.gov/details/9806972\n- Data: NASA Explorer 1 About page; NASA History, Explorer-I and Jupiter-C data; NASA History, Space Act at 65; NASA History, Explorer 1 at 60; NASA Explorer 1 mission page; NASA/MSFC photo captions"
+}
