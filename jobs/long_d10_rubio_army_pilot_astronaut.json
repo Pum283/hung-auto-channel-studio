@@ -1,0 +1,1261 @@
+{
+  "id": "long_d10_rubio_army_pilot_astronaut",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d10",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Black Hawk Pilot, Army Doctor, Astronaut: The Colonel Who Spent 371 Days in Space",
+  "hashtags": [
+    "usarmy",
+    "blackhawk",
+    "nasa",
+    "astronaut",
+    "military"
+  ],
+  "description_intro": "Frank Rubio is a NASA astronaut and a U.S. Army colonel: a Black Hawk pilot, skydiver and Army doctor who flew a 371-day mission to the International Space Station in 2022 and 2023.\n\nKey facts:\n- West Point: he graduated from the U.S. Military Academy in 1998 with a bachelor's degree in International Relations. He was a member of the West Point Parachute Team, the \"Black Knights,\" and is a Jumpmaster with over 650 freefall skydives, PRO-rating, and D-license holder.\n- The pilot: a UH-60 Black Hawk pilot, he flew more than 1,100 hours, including more than 600 hours of combat and imminent danger time during deployments to Bosnia, Afghanistan and Iraq. He was a platoon leader in A Company, 2-82nd Assault Aviation (REDHAWKS), and a company commander in A Company, 2-3rd Aviation (STORM).\n- The doctor: he earned a Doctorate of Medicine from the Uniformed Services University of the Health Sciences in 2010 and did his family medicine residency at Martin Army Community Hospital, Fort Benning, Georgia. He served as a clinic supervisor, an executive medicine provider and a flight surgeon at Redstone Arsenal, Alabama.\n- Selection: in June 2017, he was a battalion surgeon for the 3rd Battalion of the 10th Special Forces Group (Airborne) at Fort Carson, Colorado. NASA selected him for its 2017 astronaut class; he reported to Johnson Space Center in August 2017.\n- The mission: he launched on Sept. 21, 2022 on Soyuz MS-22 from Kazakhstan's Baikonur Cosmodrome, with cosmonauts Sergey Prokopyev and Dmitry Petelin. The crew landed on Sept. 27, 2023. Per NASA, his 371-day mission broke the record for the longest single-duration spaceflight by a U.S. astronaut.\n- By the numbers: he traveled 157,412,306 statute miles, saw the arrival of 15 visiting vehicles, and flew with 28 different crewmates aboard the ISS. He conducted three spacewalks totaling 21 hours, 24 minutes, and installed two new IROSA solar arrays.\n- Badges and medals: his badges include the Senior Aviator Badge with Astronaut Device, Senior Space Badge, Flight Surgeon Badge, Parachutist Badge and Combat Action Badge. His medals include the Bronze Star with two oak leaf clusters and the Army Commendation Medal with four.\n- Next: he most recently served as Class Advisor for NASA's 2025 astronaut class and is assigned as a mission specialist for Artemis III, a mission to low Earth orbit designed to test rendezvous and docking between Orion and commercial spacecraft needed to land astronauts on the Moon.\n\nOver 600 hours of combat and imminent danger flying, or 371 days in space: which takes more grit? Comment COMBAT or SPACE.\n[[CHAPTERS]]\n\nSources:\n- NASA, \"Frank Rubio\" astronaut biography (page last updated Oct. 1, 2026): https://www.nasa.gov/people/frank-rubio/\n\nFootage: NASA (public domain), listed below. Suited astronauts in spacewalk, airlock and pool scenes are not identified by name. The Black Hawk photos are illustrative NASA research images, not Rubio or his units. Use does not imply NASA endorsement. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "An Army colonel in orbit",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_01.mp4",
+          "clip_offset": 1.0,
+          "label": "Shown: Earth and a solar array through the Cupola windows, from Frank Rubio's ISS tour (2023) · NASA",
+          "narration": "A U.S. Army colonel flew a 371-day mission to the International Space Station.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_02.mp4",
+          "clip_offset": 2.4,
+          "label": "Shown: Frank Rubio in an orange spacesuit, portrait from NASA's 2026 Artemis III crew reel · NASA",
+          "narration": "Meet Frank Rubio, NASA astronaut.",
+          "note": "QA 2 gán 30/12. | 30/12 Biên kịch (theo Săn nguồn 2): rubio_02 dài 5,7 s, TỐI 0–2,4 s → lời rút còn 5 từ (ước ~2,5 s giọng) để dùng phần sáng 2,45–5,7 s clip (gốc 11,25–14,5). Offset cũ 0,8 + lời cũ ~5,3 s vượt cuối clip (quay vòng).",
+          "source": {
+            "id": "nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "url": "https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Before NASA, he was a Black Hawk pilot, a skydiver and an Army doctor.",
+          "data": {
+            "title": "ONE OFFICER, FOUR JOBS",
+            "kicker": "FRANK RUBIO",
+            "center": "4",
+            "on": "all",
+            "layers": [
+              {
+                "name": "PILOT",
+                "range": "UH-60 Black Hawk"
+              },
+              {
+                "name": "SKYDIVER",
+                "range": "650+ freefall skydives"
+              },
+              {
+                "name": "DOCTOR",
+                "range": "family physician, flight surgeon"
+              },
+              {
+                "name": "ASTRONAUT",
+                "range": "371-day mission"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Nguyên văn: 'UH-60 Black Hawk helicopter pilot'; 'over 650 freefall skydives'; 'board-certified family physician and flight surgeon'; 'mission duration of 371 days'."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_03.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: moving through the station's connecting nodes, from Frank Rubio's ISS tour (2023) · NASA",
+          "narration": "He served in the Army as an aviator and a physician for over 28 years.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "So how does an Army helicopter pilot end up in orbit for a year? It starts at West Point.",
+          "data": {
+            "title": "FROM WEST POINT TO ORBIT",
+            "kicker": "FRANK RUBIO",
+            "reveal": "all",
+            "items": [
+              {
+                "when": "1998",
+                "text": "Graduates from the U.S. Military Academy, West Point"
+              },
+              {
+                "when": "2010",
+                "text": "Earns a Doctorate of Medicine"
+              },
+              {
+                "when": "2017",
+                "text": "Selected by NASA"
+              },
+              {
+                "when": "2022–23",
+                "text": "371-day mission to the International Space Station"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "West Point and the Black Knights",
+      "scenes": [
+        {
+          "type": "geo",
+          "narration": "Born in Los Angeles, he considers Miami, Florida, his hometown. After high school there, he headed north to West Point.",
+          "data": {
+            "title": "FROM MIAMI TO WEST POINT",
+            "kicker": "HOMETOWN AND ACADEMY",
+            "base": "us",
+            "places": [
+              {
+                "name": "Los Angeles",
+                "sub": "born here",
+                "lat": 34.05,
+                "lon": -118.24,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Miami, Fla.",
+                "sub": "hometown",
+                "lat": 25.76,
+                "lon": -80.19,
+                "kind": "dot",
+                "pos": "left"
+              },
+              {
+                "name": "West Point, N.Y.",
+                "sub": "U.S. Military Academy",
+                "lat": 41.39,
+                "lon": -73.96,
+                "kind": "base",
+                "pos": "lu"
+              }
+            ],
+            "links": [
+              {
+                "from": "Miami, Fla.",
+                "to": "West Point, N.Y.",
+                "tone": "accent",
+                "arrow": true
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Nguyên văn: 'born in Los Angeles, California, but considers Miami, Florida, his hometown'; 'Graduated from Miami Sunset Senior High School in Miami, Florida' rồi cử nhân ở West Point."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_19.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: West Point, N.Y., home of the U.S. Military Academy, photographed from the International Space Station, Nov. 20, 2005 · NASA",
+          "narration": "He graduated from the U.S. Military Academy in 1998, with a bachelor's degree in International Relations.",
+          "note": "QA 2 gán 31/12. | Clip rubio_19 (ảnh NASA iss012e08797, KB 10 s; DVIDS từ chối đội sáng 31/12 nên bỏ dvids:742911). Biên kịch 31/12 07:18 đổi nhãn/nguồn theo Săn nguồn 2.",
+          "source": {
+            "id": "nasa:iss012e08797",
+            "url": "https://images.nasa.gov/details/iss012e08797",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "He was also a member of the West Point Parachute Team, known as the Black Knights.",
+          "data": {
+            "kicker": "BLACK KNIGHTS",
+            "text": "COL Rubio was a member of the West Point Parachute Team, the “Black Knights.”",
+            "who": "NASA biography",
+            "role": "Frank Rubio, nasa.gov",
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Bản tiểu sử KHÔNG nói năm nào ở đội dù → lời không nói 'khi còn là học viên'."
+        },
+        {
+          "type": "layers",
+          "narration": "He is a jumpmaster, with more than 650 freefall skydives, a PRO rating and a D license.",
+          "data": {
+            "title": "IN THE AIR",
+            "kicker": "PARACHUTING",
+            "center": "650+",
+            "on": "all",
+            "layers": [
+              {
+                "name": "ROLE",
+                "range": "Jumpmaster"
+              },
+              {
+                "name": "FREEFALLS",
+                "range": "650+ skydives"
+              },
+              {
+                "name": "RATING",
+                "range": "PRO-rating"
+              },
+              {
+                "name": "LICENSE",
+                "range": "D-license holder"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Nguyên văn: 'He is a Jumpmaster with over 650 freefall skydives, PRO-rating, and D-license holder.'"
+        }
+      ]
+    },
+    {
+      "title": "Black Hawk pilot",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_20.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: pilots in the cockpit of the RASCAL UH-60 Black Hawk research helicopter at NASA Ames, 2003 · NASA/Dominic Hart (illustrative, not Rubio)",
+          "narration": "As an Army aviator, he served as a UH-60 Black Hawk helicopter pilot.",
+          "note": "QA 2 gán 31/12. | Clip rubio_20 (ảnh NASA ARC-2003-AC03-0112-11, KB 10 s; DVIDS từ chối đội sáng 31/12 nên bỏ dvids:963500). Biên kịch 31/12 07:18 đổi nhãn/nguồn theo Săn nguồn 2.",
+          "source": {
+            "id": "nasa:ARC-2003-AC03-0112-11",
+            "url": "https://images.nasa.gov/details/ARC-2003-AC03-0112-11",
+            "credit": "NASA/Dominic Hart",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "He flew more than 1,100 hours. More than 600 of those hours were combat and imminent danger time.",
+          "data": {
+            "title": "FLIGHT HOURS",
+            "metric": "UH-60 Black Hawk flight hours (more than)",
+            "unit": "h",
+            "items": [
+              {
+                "name": "All flight hours",
+                "value": 1100,
+                "label": "1,100+",
+                "note": ""
+              },
+              {
+                "name": "Combat & imminent danger",
+                "value": 600,
+                "label": "600+",
+                "note": ""
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "That combat and imminent danger time came during deployments to Bosnia, Afghanistan and Iraq.",
+          "data": {
+            "title": "DEPLOYMENTS",
+            "kicker": "COMBAT AND IMMINENT DANGER TIME",
+            "base": "none",
+            "places": [
+              {
+                "name": "United States",
+                "x": 12,
+                "y": 52,
+                "kind": "base",
+                "pos": "down"
+              },
+              {
+                "name": "Bosnia",
+                "x": 56,
+                "y": 30,
+                "kind": "dot",
+                "pos": "up"
+              },
+              {
+                "name": "Iraq",
+                "x": 72,
+                "y": 64,
+                "kind": "dot",
+                "pos": "down"
+              },
+              {
+                "name": "Afghanistan",
+                "x": 88,
+                "y": 44,
+                "kind": "dot",
+                "pos": "up"
+              }
+            ],
+            "links": [
+              {
+                "from": "United States",
+                "to": "Bosnia",
+                "tone": "accent",
+                "arrow": true
+              },
+              {
+                "from": "United States",
+                "to": "Iraq",
+                "tone": "accent",
+                "arrow": true
+              },
+              {
+                "from": "United States",
+                "to": "Afghanistan",
+                "tone": "accent",
+                "arrow": true
+              }
+            ],
+            "note": "Illustrative, not to scale",
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Tiểu sử không ghi năm, số lần hay thứ tự các đợt triển khai → sơ đồ không ghi năm, không đánh số."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_21.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: a U.S. Army UH-60 Black Hawk carries a sling load in a NASA Ames test, 1997 · NASA/Sue Bowling (illustrative, not Rubio)",
+          "narration": "In Army aviation units, he was a platoon leader with the Redhawks and a company commander with Storm.",
+          "note": "QA 2 gán 31/12. | Clip rubio_21 (ảnh NASA ARC-1997-AC97-0292-9, KB 10 s; DVIDS từ chối đội sáng 31/12 nên bỏ dvids:530729). Biên kịch 31/12 07:18 đổi nhãn/nguồn theo Săn nguồn 2.",
+          "source": {
+            "id": "nasa:ARC-1997-AC97-0292-9",
+            "url": "https://images.nasa.gov/details/ARC-1997-AC97-0292-9",
+            "credit": "NASA/Sue Bowling",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Army doctor",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "He also became a doctor. In 2010, he earned a Doctorate of Medicine from the Uniformed Services University of the Health Sciences.",
+          "data": {
+            "title": "MEDICAL SCHOOL",
+            "kicker": "ARMY MEDICINE",
+            "center": "2010",
+            "on": "all",
+            "layers": [
+              {
+                "name": "DEGREE",
+                "range": "Doctorate of Medicine"
+              },
+              {
+                "name": "SCHOOL",
+                "range": "Uniformed Services University"
+              },
+              {
+                "name": "WHERE",
+                "range": "Bethesda, Maryland"
+              },
+              {
+                "name": "YEAR",
+                "range": "2010"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Không nói học y trước hay sau các đợt bay chiến đấu (tiểu sử không ghi năm triển khai)."
+        },
+        {
+          "type": "geo",
+          "narration": "His family medicine residency was at Martin Army Community Hospital, at Fort Benning, Georgia.",
+          "data": {
+            "title": "ARMY MEDICINE, POST BY POST",
+            "kicker": "BEFORE NASA",
+            "base": "us",
+            "places": [
+              {
+                "name": "Bethesda, Md.",
+                "sub": "medical school",
+                "lat": 38.98,
+                "lon": -77.1,
+                "kind": "dot",
+                "pos": "right"
+              },
+              {
+                "name": "Fort Benning, Ga.",
+                "sub": "family medicine residency",
+                "lat": 32.36,
+                "lon": -84.95,
+                "kind": "base",
+                "pos": "rd"
+              },
+              {
+                "name": "Redstone Arsenal, Ala.",
+                "sub": "clinic supervisor",
+                "lat": 34.68,
+                "lon": -86.65,
+                "kind": "base",
+                "pos": "lu"
+              },
+              {
+                "name": "Fort Carson, Colo.",
+                "sub": "battalion surgeon, 2017",
+                "lat": 38.74,
+                "lon": -104.79,
+                "kind": "base",
+                "pos": "up"
+              }
+            ],
+            "links": [
+              {
+                "from": "Bethesda, Md.",
+                "to": "Fort Benning, Ga.",
+                "tone": "accent",
+                "arrow": true
+              },
+              {
+                "from": "Fort Benning, Ga.",
+                "to": "Redstone Arsenal, Ala.",
+                "tone": "accent",
+                "arrow": true
+              },
+              {
+                "from": "Redstone Arsenal, Ala.",
+                "to": "Fort Carson, Colo.",
+                "tone": "accent",
+                "arrow": true
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Thứ tự theo tiểu sử: MD 2010 → 'completed his residency at Ft. Benning, GA and subsequently served as a clinic supervisor at Redstone Arsenal' → Fort Carson 'at the time of his selection'."
+        },
+        {
+          "type": "table",
+          "narration": "After that, at Redstone Arsenal, Alabama, he served as a clinic supervisor, an executive medicine provider and a flight surgeon.",
+          "data": {
+            "title": "AT REDSTONE ARSENAL",
+            "columns": [
+              "ROLE",
+              "WHERE"
+            ],
+            "reveal": "all",
+            "rows": [
+              {
+                "cells": [
+                  "Clinic supervisor",
+                  "Redstone Arsenal, Alabama"
+                ]
+              },
+              {
+                "cells": [
+                  "Executive medicine provider",
+                  "Redstone Arsenal, Alabama"
+                ]
+              },
+              {
+                "cells": [
+                  "Flight surgeon",
+                  "Redstone Arsenal, Alabama"
+                ]
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_22.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: Frank Rubio after landing, Sept. 27, 2023, with NASA flight surgeon Josef Schmid (red hat) · NASA/Bill Ingalls",
+          "narration": "He's a board-certified family physician. Here, after landing in 2023, he talks with a NASA flight surgeon.",
+          "note": "QA 2 gán 31/12. | Clip rubio_22 (ảnh NASA NHQ202309270043, KB 10 s; DVIDS từ chối đội sáng 31/12 nên bỏ dvids:CHO_SN2). Biên kịch 31/12 07:18 đổi nhãn/nguồn theo Săn nguồn 2. Lời đổi để khớp ảnh (Rubio là người được bác sĩ bay NASA chăm, theo mô tả NASA: 'resting and talking with … NASA Flight Surgeon Josef Schmid'); bỏ ý 'Army Flight Surgeon Course'.",
+          "source": {
+            "id": "nasa:NHQ202309270043",
+            "url": "https://images.nasa.gov/details/NHQ202309270043",
+            "credit": "NASA/Bill Ingalls",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "When NASA selected him in June 2017, he was a battalion surgeon. His unit: the 3rd Battalion, 10th Special Forces Group, Airborne, at Fort Carson, Colorado.",
+          "data": {
+            "title": "SPECIAL FORCES SURGEON",
+            "kicker": "JUNE 2017",
+            "center": "10th",
+            "on": "all",
+            "layers": [
+              {
+                "name": "ROLE",
+                "range": "battalion surgeon"
+              },
+              {
+                "name": "UNIT",
+                "range": "3rd Bn, 10th SFG (Airborne)"
+              },
+              {
+                "name": "POST",
+                "range": "Fort Carson, Colorado"
+              },
+              {
+                "name": "WHEN",
+                "range": "selected by NASA, June 2017"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Medical school, residency, Redstone Arsenal, then a Special Forces battalion: that is the doctor's side of his Army career.",
+          "data": {
+            "title": "THE DOCTOR'S PATH",
+            "kicker": "U.S. ARMY MEDICINE",
+            "reveal": "all",
+            "items": [
+              {
+                "when": "2010",
+                "text": "Doctorate of Medicine, Uniformed Services University"
+              },
+              {
+                "when": "RESIDENCY",
+                "text": "Family medicine, Martin Army Community Hospital"
+              },
+              {
+                "when": "NEXT",
+                "text": "Clinic supervisor, Redstone Arsenal, Alabama"
+              },
+              {
+                "when": "JUNE 2017",
+                "text": "Battalion surgeon, 3rd Bn, 10th SFG (Airborne)"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "NASA picks an Army officer",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_04.mp4",
+          "clip_offset": 0.02,
+          "label": "Shown: Frank Rubio works on a hatch mockup during NASA training, from NASA's 2026 Artemis III crew reel · NASA",
+          "narration": "In June 2017, NASA picked that pilot, jumper and doctor for its 2017 astronaut candidate class.",
+          "note": "QA 2 gán 30/12. | 31/12 QA 2 đổi offset theo giọng thật.",
+          "source": {
+            "id": "nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "url": "https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "In August 2017, he reported for duty at NASA's Johnson Space Center.",
+          "data": {
+            "title": "FROM FORT CARSON TO NASA",
+            "kicker": "2017",
+            "base": "us",
+            "places": [
+              {
+                "name": "Fort Carson, Colo.",
+                "sub": "battalion surgeon",
+                "lat": 38.74,
+                "lon": -104.79,
+                "kind": "base",
+                "pos": "up"
+              },
+              {
+                "name": "Johnson Space Center",
+                "sub": "reported Aug. 2017",
+                "lat": 29.56,
+                "lon": -95.09,
+                "kind": "station",
+                "pos": "rd"
+              }
+            ],
+            "links": [
+              {
+                "from": "Fort Carson, Colo.",
+                "to": "Johnson Space Center",
+                "label": "selected June 2017",
+                "tone": "accent",
+                "arrow": true
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Không ghi 'Houston' (trang tiểu sử chỉ ghi Johnson Space Center)."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_05.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Frank Rubio in a suspended training rig with a tool, from NASA's 2026 Artemis III crew reel · NASA",
+          "narration": "About five years later, it was his turn to fly.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "url": "https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "On September 21, 2022, he launched on the Soyuz MS-22 spacecraft from the Baikonur Cosmodrome in Kazakhstan.",
+          "data": {
+            "title": "LAUNCH DAY",
+            "kicker": "SEPT. 21, 2022",
+            "center": "MS-22",
+            "on": "all",
+            "layers": [
+              {
+                "name": "CRAFT",
+                "range": "Soyuz MS-22"
+              },
+              {
+                "name": "FROM",
+                "range": "Baikonur Cosmodrome, Kazakhstan"
+              },
+              {
+                "name": "TO",
+                "range": "International Space Station"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Không dùng phim phóng Soyuz (luồng Roscosmos, quyền không rõ) → chỉ đồ họa."
+        },
+        {
+          "type": "table",
+          "narration": "Two Roscosmos cosmonauts flew with him: Sergey Prokopyev and Dmitry Petelin.",
+          "data": {
+            "title": "THE SOYUZ MS-22 CREW",
+            "columns": [
+              "CREW MEMBER",
+              "AGENCY"
+            ],
+            "reveal": "all",
+            "rows": [
+              {
+                "cells": [
+                  "Frank Rubio",
+                  "NASA"
+                ]
+              },
+              {
+                "cells": [
+                  "Sergey Prokopyev",
+                  "Roscosmos"
+                ]
+              },
+              {
+                "cells": [
+                  "Dmitry Petelin",
+                  "Roscosmos"
+                ]
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_06.mp4",
+          "clip_offset": 0.9,
+          "label": "Shown: flying down the length of a U.S. lab module, from Frank Rubio's ISS tour (2023) · NASA",
+          "narration": "Their destination was the International Space Station, for a mission that would last 371 days.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "371 days",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_07.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Frank Rubio floats with a treadmill harness near the T2 treadmill, from his NASA treadmill video (2023) · NASA",
+          "narration": "He would stay for more than a year: 371 days from launch to landing.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000211_Frank Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000211_Frank%20Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "He launched on September 21, 2022. The crew landed on September 27, 2023.",
+          "data": {
+            "title": "LAUNCH TO LANDING",
+            "kicker": "SOYUZ MS-22",
+            "reveal": "all",
+            "items": [
+              {
+                "when": "SEPT. 21, 2022",
+                "text": "Launch on Soyuz MS-22 from Baikonur, Kazakhstan"
+              },
+              {
+                "when": "SEPT. 27, 2023",
+                "text": "The crew lands"
+              },
+              {
+                "when": "TOTAL",
+                "text": "Mission duration: 371 days"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "With that landing, Rubio broke the record for the longest single-duration spaceflight by a U.S. astronaut.",
+          "data": {
+            "title": "THE RECORD",
+            "kicker": "PER NASA",
+            "center": "371",
+            "on": "all",
+            "layers": [
+              {
+                "name": "RECORD",
+                "range": "longest single-duration spaceflight"
+              },
+              {
+                "name": "BY",
+                "range": "a U.S. astronaut"
+              },
+              {
+                "name": "DAYS",
+                "range": "371-day mission"
+              },
+              {
+                "name": "LANDED",
+                "range": "Sept. 27, 2023"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Nguyên văn: 'The crew landed on Sept. 27, 2023, with Rubio breaking the record for the longest single duration spaceflight by a U.S. astronaut with a mission duration of 371 days.' Nói 'broke' (quá khứ), KHÔNG nói 'still holds'."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_08.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: cargo bags packed in a station storage module, from Frank Rubio's ISS tour (2023) · NASA",
+          "narration": "During the mission, he saw the arrival of 15 visiting vehicles.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "And he flew with 28 different crewmates aboard the station.",
+          "data": {
+            "title": "WHO AND WHAT HE SAW",
+            "metric": "Counted during his 371-day mission",
+            "unit": "",
+            "items": [
+              {
+                "name": "Visiting vehicles arrived",
+                "value": 15,
+                "label": "15",
+                "note": ""
+              },
+              {
+                "name": "Different crewmates",
+                "value": 28,
+                "label": "28",
+                "note": ""
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "In all, he traveled more than 157 million statute miles.",
+          "data": {
+            "title": "371 DAYS BY THE NUMBERS",
+            "columns": [
+              "MEASURE",
+              "NUMBER"
+            ],
+            "reveal": "all",
+            "rows": [
+              {
+                "cells": [
+                  "Mission duration",
+                  "371 days"
+                ]
+              },
+              {
+                "cells": [
+                  "Distance traveled",
+                  "157,412,306 statute miles"
+                ]
+              },
+              {
+                "cells": [
+                  "Visiting vehicles",
+                  "15 arrivals"
+                ]
+              },
+              {
+                "cells": [
+                  "Different crewmates",
+                  "28"
+                ]
+              },
+              {
+                "cells": [
+                  "Spacewalks",
+                  "3, totaling 21 h 24 min"
+                ]
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Three spacewalks",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_09.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: two spacesuits stowed in the station's airlock, from Frank Rubio's ISS tour (2023) · NASA",
+          "narration": "The mission also took him outside. Rubio conducted three spacewalks.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_10.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Frank Rubio adjusts a spacesuit in the Quest airlock, from his NASA airlock video (2023) · NASA",
+          "narration": "Here, inside the airlock, he works on one of the station's spacesuits.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000217_Frank Rubio_Airlock Tour_Spanish_Una puerta al espacio_HighQuality1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000217_Frank%20Rubio_Airlock%20Tour_Spanish_Una%20puerta%20al%20espacio_HighQuality1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_11b.mp4",
+          "clip_offset": 0.03,
+          "label": "Shown: a suited astronaut with helmet lights on in the station's airlock, from Frank Rubio's NASA airlock video (2023) · NASA",
+          "narration": "Three spacewalks: 21 hours, 24 minutes.",
+          "note": "QA 2 gán 30/12. | 30/12 Biên kịch (theo Săn nguồn 2): rubio_11 chỉ 4,15 s (take EMU A 53,2–57,35; sau đó là hòa hình) → lời rút còn 6 từ (ước ~3,4 s giọng; bỏ 'His/totaled/and'). Số 21 h 24 min vẫn nguyên văn tiểu sử.",
+          "source": {
+            "id": "nasa:jsc2023m000217_Frank Rubio_Airlock Tour_Spanish_Una puerta al espacio_HighQuality1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000217_Frank%20Rubio_Airlock%20Tour_Spanish_Una%20puerta%20al%20espacio_HighQuality1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "He also installed two new IROSA solar arrays for the station.",
+          "data": {
+            "title": "OUTSIDE THE STATION",
+            "kicker": "THREE SPACEWALKS",
+            "center": "3",
+            "on": "all",
+            "layers": [
+              {
+                "name": "WALKS",
+                "range": "3 spacewalks"
+              },
+              {
+                "name": "TOTAL",
+                "range": "21 h 24 min"
+              },
+              {
+                "name": "ARRAYS",
+                "range": "2 new IROSA solar arrays"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Nguyên văn: 'Rubio conducted three spacewalks totaling 21 hours, 24 minutes and installed two new IROSA Solar Arrays for the ISS.' Không giải nghĩa chữ IROSA (trang không ghi)."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_12.mp4",
+          "clip_offset": 0.4,
+          "label": "Shown: a NASA astronaut on a spacewalk outside the station · NASA",
+          "narration": "This is what that work looks like: a NASA astronaut, outside the station.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000217_Frank Rubio_Airlock Tour_Spanish_Una puerta al espacio_HighQuality1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000217_Frank%20Rubio_Airlock%20Tour_Spanish_Una%20puerta%20al%20espacio_HighQuality1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Still a U.S. Army colonel",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_13.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: looking from Node 1 through a hatch into the U.S. lab module, from Frank Rubio's ISS tour (2023) · NASA",
+          "narration": "Today, NASA still lists him as a U.S. Army colonel. His badges trace the whole career.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Senior Aviator Badge with Astronaut Device. Senior Space Badge. Flight Surgeon Badge. Parachutist Badge. And a Combat Action Badge.",
+          "data": {
+            "title": "FIVE OF HIS BADGES",
+            "kicker": "PER NASA",
+            "center": "COL",
+            "on": "all",
+            "layers": [
+              {
+                "name": "AVIATOR",
+                "range": "Senior Aviator, Astronaut Device"
+              },
+              {
+                "name": "SPACE",
+                "range": "Senior Space Badge"
+              },
+              {
+                "name": "SURGEON",
+                "range": "Flight Surgeon Badge"
+              },
+              {
+                "name": "PARACHUTE",
+                "range": "Parachutist Badge"
+              },
+              {
+                "name": "COMBAT",
+                "range": "Combat Action Badge"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Tiểu sử liệt kê 7 phù hiệu; chọn 5, tiêu đề ghi 'FIVE OF HIS BADGES'. Bỏ Pathfinder, Air Assault (khuôn tối đa 5 lớp)."
+        },
+        {
+          "type": "compare",
+          "narration": "His medals include the Bronze Star with two oak leaf clusters, and the Army Commendation Medal with four.",
+          "data": {
+            "title": "OAK LEAF CLUSTERS",
+            "metric": "Oak leaf clusters on four of his medals",
+            "unit": "",
+            "items": [
+              {
+                "name": "Bronze Star",
+                "value": 2,
+                "label": "2",
+                "note": ""
+              },
+              {
+                "name": "Meritorious Service Medal",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "Army Commendation Medal",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Army Achievement Medal",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_14.mp4",
+          "clip_offset": 2.5,
+          "label": "Shown: Frank Rubio suits up beside a NASA training pool, from NASA's 2026 Artemis III crew reel · NASA",
+          "narration": "Most recently, he served as class advisor for NASA's 2025 astronaut candidate class.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "url": "https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Next: Artemis III",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_15.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: a suited astronaut is lowered into a NASA training pool, from NASA's 2026 Frank Rubio Artemis III reel · NASA",
+          "narration": "Next, NASA has assigned him as a mission specialist for Artemis III.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "url": "https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Artemis III is a mission to low Earth orbit, designed to test rendezvous and docking between Orion and commercial spacecraft.",
+          "data": {
+            "title": "ARTEMIS III",
+            "kicker": "HIS NEXT ASSIGNMENT",
+            "center": "III",
+            "on": "all",
+            "layers": [
+              {
+                "name": "ORBIT",
+                "range": "low Earth orbit"
+              },
+              {
+                "name": "TEST",
+                "range": "rendezvous and docking"
+              },
+              {
+                "name": "CRAFT",
+                "range": "Orion + commercial spacecraft"
+              },
+              {
+                "name": "ROLE",
+                "range": "Rubio: mission specialist"
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          },
+          "note": "Theo tiểu sử (cập nhật 01/10/2026): Artemis III = quỹ đạo thấp, thử ghép nối. KHÔNG nói Artemis III đáp Mặt Trăng. Không dùng chữ 'lander specialist' (chỉ có trong mô tả reel, chưa lưu)."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_16.mp4",
+          "clip_offset": 0.2,
+          "label": "Shown: an astronaut inside a rocket engine nozzle, Artemis III crew tour of the Vehicle Assembly Building, Nov. 17, 2026 · NASA",
+          "narration": "Those are the spacecraft needed to land astronauts on the Moon.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+            "url": "https://images.nasa.gov/details/KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_17.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: astronauts in blue flight suits walk through the Vehicle Assembly Building, Artemis III crew tour, Nov. 17, 2026 · NASA",
+          "narration": "The Black Hawk pilot from West Point is now on an Artemis crew.",
+          "note": "QA 2 gán 30/12.",
+          "source": {
+            "id": "nasa:KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+            "url": "https://images.nasa.gov/details/KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Jumpmaster, Black Hawk pilot, Army doctor, astronaut: one officer, over 28 years in uniform.",
+          "data": {
+            "title": "ONE ARMY OFFICER",
+            "columns": [
+              "ROLE",
+              "BY THE NUMBERS"
+            ],
+            "reveal": "all",
+            "rows": [
+              {
+                "cells": [
+                  "Jumpmaster",
+                  "650+ freefall skydives"
+                ]
+              },
+              {
+                "cells": [
+                  "UH-60 Black Hawk pilot",
+                  "1,100+ hours, 600+ combat/danger"
+                ]
+              },
+              {
+                "cells": [
+                  "Army physician",
+                  "Doctorate of Medicine, 2010"
+                ]
+              },
+              {
+                "cells": [
+                  "NASA astronaut",
+                  "371-day mission, 3 spacewalks"
+                ]
+              }
+            ],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_rubio/rubio_18.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: astronauts and escorts walk toward the camera in the Vehicle Assembly Building, Artemis III crew tour, Nov. 17, 2026 · NASA",
+          "narration": "Two numbers stand out: 600 and 371.",
+          "note": "QA 2 gán 30/12. | 31/12 QA 2 đổi offset theo giọng thật.",
+          "source": {
+            "id": "nasa:KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+            "url": "https://images.nasa.gov/details/KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+            "credit": "NASA",
+            "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Over 600 hours of combat and imminent danger flying, or 371 days in space: which takes more grit? Comment COMBAT or SPACE.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment COMBAT or SPACE",
+            "rows": [],
+            "source": "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+      "url": "https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+      "url": "https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:iss012e08797",
+      "url": "https://images.nasa.gov/details/iss012e08797",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+    },
+    {
+      "id": "nasa:ARC-2003-AC03-0112-11",
+      "url": "https://images.nasa.gov/details/ARC-2003-AC03-0112-11",
+      "credit": "NASA/Dominic Hart",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+    },
+    {
+      "id": "nasa:ARC-1997-AC97-0292-9",
+      "url": "https://images.nasa.gov/details/ARC-1997-AC97-0292-9",
+      "credit": "NASA/Sue Bowling",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+    },
+    {
+      "id": "nasa:NHQ202309270043",
+      "url": "https://images.nasa.gov/details/NHQ202309270043",
+      "credit": "NASA/Bill Ingalls",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi nguồn như cột credit; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không tiếng."
+    },
+    {
+      "id": "nasa:jsc2023m000211_Frank Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4",
+      "url": "https://images.nasa.gov/details/jsc2023m000211_Frank%20Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:jsc2023m000217_Frank Rubio_Airlock Tour_Spanish_Una puerta al espacio_HighQuality1080p_MP4",
+      "url": "https://images.nasa.gov/details/jsc2023m000217_Frank%20Rubio_Airlock%20Tour_Spanish_Una%20puerta%20al%20espacio_HighQuality1080p_MP4",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+      "url": "https://images.nasa.gov/details/KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501",
+      "credit": "NASA",
+      "license": "Tư liệu NASA (chính phủ Mỹ) — public domain ở Mỹ; ghi 'NASA'; không ngụ ý NASA bảo trợ; né logo/chữ NASA. Clip không kèm tiếng."
+    }
+  ],
+  "data_sources": [
+    "NASA, “Frank Rubio” astronaut biography (nasa.gov; page last updated Oct. 1, 2026)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_d10_rubio_army_pilot_astronaut_bg.jpg",
+    "kicker": "",
+    "line1": "ARMY PILOT",
+    "line2": "371 DAYS IN SPACE",
+    "badge": "",
+    "text_scale": 1.0,
+    "note": "Biên kịch 30/12: chữ đề xuất, trọng tâm là sĩ quan/phi công Lục quân. Thiết kế chọn nền: khung chân dung RB jsc2026m000115 ~12–14 s (bộ đồ cam, nền xanh) hoặc khung Cupola T jsc2023m000204 ~294–300 s (Trái Đất + tấm pin). KHÔNG dùng thẻ chữ reel 0–5 s, không khung có chữ Tây Ban Nha. Không có ảnh Black Hawk riêng (A5 đã dùng ở long_d09). Mở output/<id>_thumb.png kiểm nền đen nửa dưới."
+  },
+  "sample": false,
+  "description": "Frank Rubio is a NASA astronaut and a U.S. Army colonel: a Black Hawk pilot, skydiver and Army doctor who flew a 371-day mission to the International Space Station in 2022 and 2023.\n\nKey facts:\n- West Point: he graduated from the U.S. Military Academy in 1998 with a bachelor's degree in International Relations. He was a member of the West Point Parachute Team, the \"Black Knights,\" and is a Jumpmaster with over 650 freefall skydives, PRO-rating, and D-license holder.\n- The pilot: a UH-60 Black Hawk pilot, he flew more than 1,100 hours, including more than 600 hours of combat and imminent danger time during deployments to Bosnia, Afghanistan and Iraq. He was a platoon leader in A Company, 2-82nd Assault Aviation (REDHAWKS), and a company commander in A Company, 2-3rd Aviation (STORM).\n- The doctor: he earned a Doctorate of Medicine from the Uniformed Services University of the Health Sciences in 2010 and did his family medicine residency at Martin Army Community Hospital, Fort Benning, Georgia. He served as a clinic supervisor, an executive medicine provider and a flight surgeon at Redstone Arsenal, Alabama.\n- Selection: in June 2017, he was a battalion surgeon for the 3rd Battalion of the 10th Special Forces Group (Airborne) at Fort Carson, Colorado. NASA selected him for its 2017 astronaut class; he reported to Johnson Space Center in August 2017.\n- The mission: he launched on Sept. 21, 2022 on Soyuz MS-22 from Kazakhstan's Baikonur Cosmodrome, with cosmonauts Sergey Prokopyev and Dmitry Petelin. The crew landed on Sept. 27, 2023. Per NASA, his 371-day mission broke the record for the longest single-duration spaceflight by a U.S. astronaut.\n- By the numbers: he traveled 157,412,306 statute miles, saw the arrival of 15 visiting vehicles, and flew with 28 different crewmates aboard the ISS. He conducted three spacewalks totaling 21 hours, 24 minutes, and installed two new IROSA solar arrays.\n- Badges and medals: his badges include the Senior Aviator Badge with Astronaut Device, Senior Space Badge, Flight Surgeon Badge, Parachutist Badge and Combat Action Badge. His medals include the Bronze Star with two oak leaf clusters and the Army Commendation Medal with four.\n- Next: he most recently served as Class Advisor for NASA's 2025 astronaut class and is assigned as a mission specialist for Artemis III, a mission to low Earth orbit designed to test rendezvous and docking between Orion and commercial spacecraft needed to land astronauts on the Moon.\n\nOver 600 hours of combat and imminent danger flying, or 371 days in space: which takes more grit? Comment COMBAT or SPACE.\n[[CHAPTERS]]\n\nSources:\n- NASA, \"Frank Rubio\" astronaut biography (page last updated Oct. 1, 2026): https://www.nasa.gov/people/frank-rubio/\n\nFootage: NASA (public domain), listed below. Suited astronauts in spacewalk, airlock and pool scenes are not identified by name. The Black Hawk photos are illustrative NASA research images, not Rubio or his units. Use does not imply NASA endorsement. Diagrams are not to scale.\n\nSources & credits:\n- NASA | nasa:jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4 | https://images.nasa.gov/details/jsc2023m000204_Frank_Rubio_Tour_of_ISS_In_Spanish_Full_Tour_HighQuality_1080p_MP4\n- NASA | nasa:jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609 | https://images.nasa.gov/details/jsc2026m000115_Frank_Rubio_Artemis_III_Crew_Announcement_Resource_Reel_260609\n- NASA | nasa:iss012e08797 | https://images.nasa.gov/details/iss012e08797\n- NASA/Dominic Hart | nasa:ARC-2003-AC03-0112-11 | https://images.nasa.gov/details/ARC-2003-AC03-0112-11\n- NASA/Sue Bowling | nasa:ARC-1997-AC97-0292-9 | https://images.nasa.gov/details/ARC-1997-AC97-0292-9\n- NASA/Bill Ingalls | nasa:NHQ202309270043 | https://images.nasa.gov/details/NHQ202309270043\n- NASA | nasa:jsc2023m000211_Frank Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4 | https://images.nasa.gov/details/jsc2023m000211_Frank%20Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4\n- NASA | nasa:jsc2023m000217_Frank Rubio_Airlock Tour_Spanish_Una puerta al espacio_HighQuality1080p_MP4 | https://images.nasa.gov/details/jsc2023m000217_Frank%20Rubio_Airlock%20Tour_Spanish_Una%20puerta%20al%20espacio_HighQuality1080p_MP4\n- NASA | nasa:KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501 | https://images.nasa.gov/details/KSC-20261117-MH--CSH02-0002-Artemis_III_High_Bay_3_Tour_VAB-M28501"
+}
