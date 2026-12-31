@@ -1,0 +1,216 @@
+{
+  "id": "mil_d38_orion_yuma_drops",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "U.S. ARMY • YUMA PROVING GROUND",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FF6D00",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_d38_orion_yuma_drops_bg.jpg",
+    "kicker": "U.S. ARMY RANGE",
+    "line1": "NASA DROPS",
+    "line2": "A SPACE CAPSULE",
+    "cta": "WOULD YOU WATCH?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "NASA Drops Space Capsules Over an Army Range",
+  "niche": "military",
+  "description": "NASA has tested the parachutes of its Orion spacecraft at the U.S. Army Yuma Proving Ground in Arizona. The Orion team performed the first of a series of development tests there on Sept. 27, 2011 (NASA).\nFor a 2015 test, a C-17 aircraft was to carry a representative Orion capsule to 35,000 feet and drop it from its cargo bay. The test version has a similar mass but is shorter on top to fit inside the aircraft (NASA).\nOn Sept. 13, 2017, the capsule was dropped out of a C-17 at more than 4.7 miles in altitude and allowed to free fall for 20 seconds, longer than ever before. Orion's full parachute system includes 11 total parachutes (NASA).\nOn March 16, 2018, engineers intentionally failed one of the system's three Forward Bay Cover parachutes, for the first time (NASA).\n\nWould you watch? Comment YES or NO.\n\nSources (NASA captions):\n- First development test, Sept. 27, 2011: https://images.nasa.gov/details/jsc2022e046285\n- C-17 drop test preparations, 2015: https://images.nasa.gov/details/jsc2022e044624\n- 20-second free fall, 11 parachutes, 2017: https://images.nasa.gov/details/jsc2022e045300\n- Forward Bay Cover parachute failed on purpose, 2018: https://images.nasa.gov/details/jsc2022e045393\n\nFootage: NASA photos (public domain) of Orion parachute tests at U.S. Army Yuma Proving Ground, 2011–2018. People shown are not identified by name. Use does not imply NASA or U.S. Army endorsement.",
+  "hashtags": [
+    "#usarmy",
+    "#nasa",
+    "#orion",
+    "#parachute",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_16.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "U.S. ARMY • ARIZONA",
+        "title": "CAPSULE DROP",
+        "sub": "Orion parachute test, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "A NASA capsule falls over an Army range.",
+      "goi_y_hinh": "MỞ ĐẦU chuyển động mạnh: dù vừa bung / khoang rời máy bay (vd. nhóm 2017-09-13 hoặc 2012-12-20)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_06.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "WHERE",
+        "title": "YUMA PROVING GROUND",
+        "sub": "U.S. Army test range, Arizona, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "Here: U.S. Army Yuma Proving Ground.",
+      "goi_y_hinh": "cảnh sa mạc rộng + dù/khoang (cỡ khung khác s1)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_05.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE JOB",
+        "title": "ORION'S PARACHUTES",
+        "sub": "Tested for NASA's Orion spacecraft",
+        "color": "#00E5FF"
+      },
+      "narration": "NASA tests Orion's parachutes here.",
+      "goi_y_hinh": "dù cam trắng trên trời"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_03.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE GOAL",
+        "title": "FOR FLIGHTS WITH CREW",
+        "sub": "Qualifying Orion's parachutes, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "Goal: flights with astronauts.",
+      "goi_y_hinh": "ảnh nhóm 30/09/2016 ('An Orion parachute test to qualify for mission with crew') hoặc 08/03/2017 ('certify Orion's parachutes for human space flight'); KHÔNG ảnh 2011 (jsc2022e046285 chỉ 1024 px)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_13.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEPT. 13, 2017",
+        "title": "4.7+ MILES UP",
+        "sub": "Carried by a C-17, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "A C-17 carries it over 4.7 miles up,",
+      "goi_y_hinh": "nhóm 2017-09-13 / ED12-0223-203: C-17 trên trời"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_02.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HOW IT STARTS",
+        "title": "OUT OF THE CARGO BAY",
+        "sub": "Dropped out of a C-17, per NASA",
+        "color": "#00E5FF"
+      },
+      "narration": "then drops it from its cargo bay.",
+      "goi_y_hinh": "khoang vừa rời cửa khoang hàng C-17 (ED12-0223-203, 2012) hoặc nhóm 2017"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_11.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEPT. 13, 2017",
+        "title": "20-SECOND FREE FALL",
+        "sub": "Longer than ever before, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "It free-fell 20 seconds, longer than ever.",
+      "goi_y_hinh": "nhóm 2017-09-13 (khoang rơi trước khi bung dù)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_10.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AUG. 2015",
+        "title": "SHORTER ON TOP",
+        "sub": "To fit inside the C-17, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "One test capsule was shorter on top, to fit.",
+      "goi_y_hinh": "nhóm 2015-08-24: khoang thử trên bệ / nạp vào C-17"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_08.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MARCH 16, 2018",
+        "title": "FAILED ON PURPOSE",
+        "sub": "A Forward Bay Cover parachute, a first, per NASA",
+        "color": "#00E5FF"
+      },
+      "narration": "In 2018, one chute failed on purpose.",
+      "goi_y_hinh": "nhóm 2018-03-16"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE FULL SET",
+        "title": "11 PARACHUTES",
+        "sub": "Including 3 mains, per NASA",
+        "color": "#FF6D00"
+      },
+      "narration": "Orion has 11 parachutes in all.",
+      "goi_y_hinh": "cảnh thấy nhiều dù"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_15.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE MAINS",
+        "title": "ORANGE AND WHITE",
+        "sub": "Three main parachutes, per NASA",
+        "color": "#FFE600"
+      },
+      "narration": "Three orange-and-white mains slow it down.",
+      "goi_y_hinh": "ba dù chính cam trắng rõ (nhóm 2017-09-13)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d3/w38d3_07.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "WOULD YOU WATCH?",
+        "sub": "Comment YES or NO below",
+        "color": "#00E5FF"
+      },
+      "narration": "Would you watch? Comment YES or NO.",
+      "goi_y_hinh": "khoang dưới ba dù chính, cú cuối (khác s1/s11)"
+    }
+  ]
+}
