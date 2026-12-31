@@ -1,0 +1,1545 @@
+{
+  "id": "long_a14_phong_the_3_ban_do",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a14",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "13 Chỗ Dùng Thẻ Ở Cả 3 Bản Đồ: Phòng Nào Có 2 Két?",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "ZeroDam"
+  ],
+  "description_intro": "Mỗi bản đồ có bao nhiêu chỗ dùng thẻ, và phòng nào có 2 két? Theo trang bản đồ của GameWith, Đập Nước Zero (cập nhật 24/12/2026), Trạm Không Gian Haavk và Ngục Giam Thủy Triều (cùng cập nhật 26/11/2026) đều có 13 chỗ dùng thẻ, và mỗi bản đồ có một phòng thẻ 2 két.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (GameWith; chỗ ghi «kênh» là kênh tự đếm hoặc tự tính):\n- 13 chỗ dùng thẻ mỗi bản đồ: GameWith ghi tổng 13; kênh đếm lại danh sách trên trang hai lần, đều 13. Cộng 3 bản đồ: 39 (kênh tự cộng).\n- Đập Nước Zero: Khu hành chính 5 chỗ (tòa tây 3, tòa đông 2), Nhà máy xi măng 2, Trạm biến áp trung tâm 2, tòa giữa 2, Doanh trại 1, lối hầm 1 (kênh đếm theo tên). Phòng 2 két: phòng quản lý tòa đông Khu hành chính, phòng thẻ duy nhất của bản đồ có 2 két. 5 phòng GameWith gợi ý: 2 phòng 5 sao, 2 phòng 4 sao, 1 phòng 3 sao. Vào Khu hành chính từ phía nam qua đường hầm cần thẻ lối hầm. Thẻ nhặt được cất vào hộp đựng thẻ để mang vào trận.\n- Trạm Không Gian Haavk: 9 phòng thẻ (đỏ 3, vàng 1, tím 5) và 4 chỗ mở lối tắt vào giữa bản đồ (cổng chính khu tây, lối nhân viên phía tây và phía đông, cầu treo khu đông). Mọi thẻ bền 40, mỗi lần dùng ở chế độ Khó mất 4, tức dùng được 10 lần ở chế độ Khó (kênh tự tính; GameWith không ghi mức trừ ở chế độ Thường). Phòng 2 két: phòng tiếp khách ở Văn Phòng CEO, phòng duy nhất của bản đồ có 2 két.\n- Ngục Giam Thủy Triều (một chế độ): mở buồng giam, gỡ cơ quan cần thẻ truy cập trại giam cấp 1–3; thẻ cấp 3 bền 80 (trang không ghi mức trừ mỗi lần dùng); 4 cửa mở bằng thẻ cấp 3, phòng nào cũng có két; 4 két miễn phí. 3 trong 13 chỗ dùng chung một loại thẻ. Phòng 2 két: phòng sưu tập của giám đốc trại (tính cả két nhỏ là 3).\n- Tên bản đồ, khu và chế độ theo Garena VN; tên phòng là kênh dịch nghĩa từ GameWith, tên trong game có thể khác. Không gồm các bản đồ khác (Layali, AZ3, Brakkesh). Bản vá sau ngày cập nhật của trang có thể đổi số.\n\nBạn hay mở phòng 2 két ở bản đồ nào? Comment 1 (Đập Nước Zero), 2 (Trạm Không Gian Haavk) hoặc 3 (Ngục Giam Thủy Triều).\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang bản đồ: Zero Dam https://gamewith.jp/deltaforce/article/show/471092 (cập nhật 24/12/2026); Space City 471100 và Tide Prison 506858 (cập nhật 26/11/2026). Tên bản đồ, khu và chế độ: Garena VN (thông báo 15/10/2026 và 25/11/2026; bài 16/03/2026; Văn Phòng CEO: bài 15/01/2026 và bản vá 28/01/2026).\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "13, 13, 13",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Đập Nước Zero có mười ba chỗ dùng thẻ. Trạm Không Gian Haavk cũng mười ba. Ngục Giam Thủy Triều, lại mười ba.",
+          "data": {
+            "title": "CHỖ DÙNG THẺ Ở 3 BẢN ĐỒ",
+            "metric": "Chỗ dùng thẻ (GameWith ghi tổng; kênh đếm lại)",
+            "unit": "",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại; tên khu: Garena VN",
+            "items": [
+              {
+                "name": "Đập Nước Zero",
+                "value": 13,
+                "label": "13",
+                "note": ""
+              },
+              {
+                "name": "Trạm Không Gian Haavk",
+                "value": 13,
+                "label": "13",
+                "note": ""
+              },
+              {
+                "name": "Ngục Giam Thủy Triều",
+                "value": 13,
+                "label": "13",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Và ở cả ba bản đồ, GameWith đều chỉ ra một phòng thẻ có hai két.",
+          "data": {
+            "title": "PHÒNG 2 KÉT",
+            "kicker": "MỖI BẢN ĐỒ MỘT PHÒNG",
+            "center": "2",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "ZERO DAM",
+                "range": "tòa đông Khu hành chính"
+              },
+              {
+                "name": "HAAVK",
+                "range": "Văn Phòng CEO"
+              },
+              {
+                "name": "NGỤC GIAM",
+                "range": "phòng sưu tập giám đốc trại"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Số lấy từ trang bản đồ của GameWith. Trang Đập Nước Zero cập nhật hai mươi tư tháng mười hai, hai trang kia cập nhật hai mươi sáu tháng mười một.",
+          "data": {
+            "title": "NGUỒN SỐ",
+            "kicker": "GAMEWITH • TRANG BẢN ĐỒ",
+            "center": "3",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026)",
+            "layers": [
+              {
+                "name": "ZERO DAM",
+                "range": "24/12/2026"
+              },
+              {
+                "name": "HAAVK",
+                "range": "26/11/2026"
+              },
+              {
+                "name": "NGỤC GIAM",
+                "range": "26/11/2026"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Con số mười ba là kênh đếm lại danh sách trên từng trang, hai lần, và khớp với tổng GameWith ghi.",
+          "data": {
+            "title": "CÁCH ĐẾM",
+            "kicker": "KÊNH ĐẾM LẠI",
+            "center": "13",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại",
+            "layers": [
+              {
+                "name": "LẦN 1",
+                "range": "bản chữ: 13"
+              },
+              {
+                "name": "LẦN 2",
+                "range": "bảng: 13"
+              },
+              {
+                "name": "GAMEWITH",
+                "range": "ghi tổng 13"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mỗi trang xếp phòng một kiểu: Đập Nước Zero và Ngục Giam chấm sao, còn Trạm Không Gian Haavk chia theo màu thẻ.",
+          "data": {
+            "title": "BA CÁCH XẾP",
+            "kicker": "GAMEWITH",
+            "center": "★",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại",
+            "layers": [
+              {
+                "name": "ZERO DAM",
+                "range": "chấm sao 5 phòng"
+              },
+              {
+                "name": "HAAVK",
+                "range": "chia màu 9 phòng"
+              },
+              {
+                "name": "NGỤC GIAM",
+                "range": "chấm sao 6 phòng"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Sắp tới: phòng hai két ở từng bản đồ, thẻ bền bao lâu, và những thẻ mở lối tắt.",
+          "data": {
+            "title": "SẮP TỚI",
+            "kicker": "3 BẢN ĐỒ",
+            "reveal": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026)",
+            "items": [
+              {
+                "when": "2 két",
+                "text": "mỗi bản đồ một phòng"
+              },
+              {
+                "when": "40 và 80",
+                "text": "độ bền thẻ"
+              },
+              {
+                "when": "3 thẻ",
+                "text": "mở lối tắt ở Haavk"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Đập Nước Zero: 13 chỗ",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Ở Đập Nước Zero, mười ba chỗ chia theo khu. Khu hành chính nhiều nhất, năm chỗ.",
+          "data": {
+            "title": "ZERO DAM: 13 CHỖ THEO KHU",
+            "columns": [
+              "KHU",
+              "CHỖ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Khu hành chính",
+                  "5"
+                ]
+              },
+              {
+                "cells": [
+                  "Nhà máy xi măng",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Trạm biến áp trung tâm",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Tòa giữa",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Doanh trại",
+                  "1"
+                ]
+              },
+              {
+                "cells": [
+                  "Lối hầm",
+                  "1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); kênh đếm theo tên chỗ; tên khu: Garena VN"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Khu hành chính: ba phòng ở tòa tây, hai phòng ở tòa đông.",
+          "data": {
+            "title": "KHU HÀNH CHÍNH: 5 CHỖ",
+            "columns": [
+              "PHÒNG",
+              "TÒA"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Phòng điều khiển",
+                  "tây"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng y tế",
+                  "tây"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng giám sát",
+                  "tây"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng quản lý",
+                  "đông"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng nhận thiết bị",
+                  "đông"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Hai phòng ở Nhà máy xi măng, hai ở Trạm biến áp trung tâm, hai ở tòa giữa.",
+          "data": {
+            "title": "6 CHỖ KHÁC",
+            "columns": [
+              "KHU",
+              "PHÒNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Nhà máy xi măng",
+                  "ký túc 201, văn phòng"
+                ]
+              },
+              {
+                "cells": [
+                  "Trạm biến áp trung tâm",
+                  "ký túc, phòng kỹ thuật"
+                ]
+              },
+              {
+                "cells": [
+                  "Tòa giữa",
+                  "phòng VIP, phòng bán vé"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Còn lại là phòng kho ở Doanh trại, và thẻ lối hầm. Muốn vào Khu hành chính từ phía nam bằng đường hầm, bạn cần thẻ này.",
+          "data": {
+            "title": "THẺ LỐI HẦM",
+            "kicker": "ZERO DAM",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN",
+            "layers": [
+              {
+                "name": "HƯỚNG",
+                "range": "từ phía nam"
+              },
+              {
+                "name": "VÀO",
+                "range": "Khu hành chính"
+              },
+              {
+                "name": "CẦN",
+                "range": "thẻ lối hầm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Phòng hai két nằm ở tòa đông Khu hành chính: phòng quản lý. GameWith ghi đây là phòng thẻ duy nhất ở Đập Nước Zero có hai két.",
+          "data": {
+            "title": "PHÒNG 2 KÉT • ZERO DAM",
+            "kicker": "DUY NHẤT Ở ZERO DAM",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+            "note": "sơ đồ ý, không theo vị trí thật",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "TÒA ĐÔNG",
+                "sub": "Khu hành chính",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "2 KÉT",
+                "sub": "phòng quản lý",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "duy nhất",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ngoài hai két, phòng còn có một máy tính, hai cặp tài liệu, một hòm vũ khí lớn và một tủ đồ.",
+          "data": {
+            "title": "TRONG PHÒNG QUẢN LÝ",
+            "columns": [
+              "ĐỒ",
+              "SỐ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Két",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Máy tính",
+                  "1"
+                ]
+              },
+              {
+                "cells": [
+                  "Cặp tài liệu",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Hòm vũ khí lớn",
+                  "1"
+                ]
+              },
+              {
+                "cells": [
+                  "Tủ đồ",
+                  "1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "GameWith chấm sao năm phòng nên mở. Hai phòng năm sao là phòng quản lý ấy và phòng kỹ thuật ở Trạm biến áp.",
+          "data": {
+            "title": "5 PHÒNG GAMEWITH GỢI Ý",
+            "metric": "Số sao GameWith chấm",
+            "unit": "",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Phòng quản lý (đông)",
+                "value": 5,
+                "label": "5",
+                "note": "2 két"
+              },
+              {
+                "name": "Phòng kỹ thuật (biến áp)",
+                "value": 5,
+                "label": "5",
+                "note": ""
+              },
+              {
+                "name": "Phòng giám sát (tây)",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Phòng điều khiển (tây)",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Phòng bán vé (giữa)",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ba trong năm phòng GameWith gợi ý nằm ở Khu hành chính: phòng quản lý tòa đông, và hai phòng bốn sao ở tòa tây.",
+          "data": {
+            "title": "KHU HÀNH CHÍNH",
+            "kicker": "3 TRONG 5 PHÒNG GỢI Ý",
+            "center": "3/5",
+            "on": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026); kênh đếm; tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "ĐÔNG",
+                "range": "1 phòng, 5 sao"
+              },
+              {
+                "name": "TÂY",
+                "range": "2 phòng, 4 sao"
+              },
+              {
+                "name": "KHU KHÁC",
+                "range": "2 phòng"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Thẻ nhặt được có thể cất vào hộp đựng thẻ để mang vào trận.",
+          "data": {
+            "title": "HỘP ĐỰNG THẺ",
+            "kicker": "ZERO DAM",
+            "center": "HỘP",
+            "on": "all",
+            "source": "GameWith, trang Zero Dam (cập nhật 24/12/2026)",
+            "layers": [
+              {
+                "name": "TÊN",
+                "range": "hộp đựng thẻ"
+              },
+              {
+                "name": "DÙNG ĐỂ",
+                "range": "mang thẻ vào trận"
+              },
+              {
+                "name": "NGUỒN",
+                "range": "GameWith, trang Zero Dam"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Trạm Không Gian Haavk: 9 phòng thẻ",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Trạm Không Gian Haavk cũng mười ba chỗ: chín phòng thẻ, và bốn chỗ mở lối đi.",
+          "data": {
+            "title": "HAAVK: 13 CHỖ",
+            "columns": [
+              "LOẠI",
+              "CHỖ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Phòng thẻ đỏ",
+                  "3"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng thẻ vàng",
+                  "1"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng thẻ tím",
+                  "5"
+                ]
+              },
+              {
+                "cells": [
+                  "Lối tắt",
+                  "4"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm lại"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Chín phòng chia theo màu thẻ: ba phòng đỏ, một phòng vàng, năm phòng tím.",
+          "data": {
+            "title": "9 PHÒNG THEO MÀU",
+            "metric": "Số phòng (GameWith; kênh đếm lại)",
+            "unit": "",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm lại",
+            "items": [
+              {
+                "name": "Đỏ",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              },
+              {
+                "name": "Vàng",
+                "value": 1,
+                "label": "1",
+                "note": ""
+              },
+              {
+                "name": "Tím",
+                "value": 5,
+                "label": "5",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Ba phòng đỏ: phòng tiếp khách ở Văn Phòng CEO, phòng máy chủ ở Ban Cơ Yếu, và phòng lõi ở Viện Kiểm Định.",
+          "data": {
+            "title": "3 PHÒNG THẺ ĐỎ",
+            "columns": [
+              "PHÒNG",
+              "KHU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Phòng tiếp khách",
+                  "Văn Phòng CEO"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng máy chủ",
+                  "Ban Cơ Yếu"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng lõi",
+                  "Viện Kiểm Định"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Phòng vàng là trung tâm dữ liệu ở Viện Kiểm Định. Năm phòng tím nằm rải khắp bản đồ.",
+          "data": {
+            "title": "1 PHÒNG VÀNG, 5 PHÒNG TÍM",
+            "columns": [
+              "PHÒNG",
+              "MÀU"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Trung tâm dữ liệu (Viện Kiểm Định)",
+                  "vàng"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng kính (Viện Kiểm Định)",
+                  "tím"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng thí nghiệm, xưởng lắp ráp tầng 2",
+                  "tím"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng trong cùng, ký túc số 3",
+                  "tím"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng điều khiển trung tâm, tầng 3",
+                  "tím"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng y tế (Viện Thí Nghiệm)",
+                  "tím"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Riêng Viện Kiểm Định có đủ ba màu: phòng lõi thẻ đỏ, trung tâm dữ liệu thẻ vàng, phòng kính thẻ tím.",
+          "data": {
+            "title": "VIỆN KIỂM ĐỊNH",
+            "kicker": "ĐỦ 3 MÀU THẺ",
+            "center": "3",
+            "on": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm; tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "ĐỎ",
+                "range": "phòng lõi"
+              },
+              {
+                "name": "VÀNG",
+                "range": "trung tâm dữ liệu"
+              },
+              {
+                "name": "TÍM",
+                "range": "phòng kính"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Phòng hai két của bản đồ này là phòng tiếp khách ở Văn Phòng CEO. GameWith cũng ghi đây là phòng duy nhất có hai két.",
+          "data": {
+            "title": "PHÒNG 2 KÉT • HAAVK",
+            "kicker": "DUY NHẤT Ở HAAVK",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa",
+            "note": "sơ đồ ý, không theo vị trí thật",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "VĂN PHÒNG CEO",
+                "sub": "phòng tiếp khách",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "2 KÉT",
+                "sub": "thẻ đỏ",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "duy nhất",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Trong phòng có hai két, hai áo blouse trắng và một hòm vũ khí lớn.",
+          "data": {
+            "title": "TRONG PHÒNG TIẾP KHÁCH",
+            "columns": [
+              "ĐỒ",
+              "SỐ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Két",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Áo blouse trắng",
+                  "2"
+                ]
+              },
+              {
+                "cells": [
+                  "Hòm vũ khí lớn",
+                  "1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mọi thẻ ở đây bền bốn mươi. Mỗi lần dùng ở chế độ Khó mất bốn, tức dùng được mười lần.",
+          "data": {
+            "title": "ĐỘ BỀN THẺ",
+            "kicker": "HAAVK",
+            "center": "40",
+            "on": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); chế độ Khó: Garena VN; 40 ÷ 4 kênh tự tính",
+            "layers": [
+              {
+                "name": "ĐỘ BỀN",
+                "range": "40, mọi thẻ"
+              },
+              {
+                "name": "KHÓ",
+                "range": "mất 4 mỗi lần"
+              },
+              {
+                "name": "KÊNH TÍNH",
+                "range": "10 lần (Khó)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "GameWith không ghi mức mất độ bền ở chế độ Thường, nên kênh không tính số lần cho chế độ này.",
+          "data": {
+            "title": "CHẾ ĐỘ THƯỜNG",
+            "kicker": "HAAVK",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026)",
+            "layers": [
+              {
+                "name": "GAMEWITH",
+                "range": "không ghi mức trừ"
+              },
+              {
+                "name": "KÊNH",
+                "range": "không tính số lần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Bốn chỗ còn lại dùng ba loại thẻ mở lối tắt vào giữa bản đồ: cổng chính khu tây, lối nhân viên ở cả hai phía, và cầu treo khu đông.",
+          "data": {
+            "title": "3 THẺ LỐI TẮT, 4 CHỖ",
+            "columns": [
+              "THẺ",
+              "CHỖ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Cổng chính khu tây",
+                  "1"
+                ]
+              },
+              {
+                "cells": [
+                  "Lối nhân viên",
+                  "2 (tây, đông)"
+                ]
+              },
+              {
+                "cells": [
+                  "Cầu treo khu đông",
+                  "1"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm lại; tên phòng: kênh dịch nghĩa"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ngục Giam Thủy Triều: thẻ cấp 1 đến 3",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Ngục Giam Thủy Triều cũng mười ba chỗ dùng thẻ. Bản đồ này chỉ có một chế độ.",
+          "data": {
+            "title": "NGỤC GIAM THỦY TRIỀU",
+            "kicker": "13 CHỖ",
+            "center": "13",
+            "on": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); kênh đếm lại",
+            "layers": [
+              {
+                "name": "CHỖ THẺ",
+                "range": "13"
+              },
+              {
+                "name": "CHẾ ĐỘ",
+                "range": "chỉ một"
+              },
+              {
+                "name": "CẬP NHẬT",
+                "range": "26/11/2026"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Mười chỗ là mười nơi khác nhau. Ba chỗ còn lại dùng chung một loại thẻ, ở ba nơi. Vậy là mười ba chỗ, không phải mười ba loại thẻ.",
+          "data": {
+            "title": "13 CHỖ, KHÔNG PHẢI 13 LOẠI THẺ",
+            "metric": "Số chỗ (kênh đếm lại)",
+            "unit": "",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); kênh đếm lại",
+            "items": [
+              {
+                "name": "10 nơi khác nhau",
+                "value": 10,
+                "label": "10",
+                "note": ""
+              },
+              {
+                "name": "1 loại thẻ, 3 nơi",
+                "value": 3,
+                "label": "3",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Năm chỗ đầu: phòng giám sát khu kho, máy chủ trại giam, văn phòng tầng trên cùng, phòng nhân bản hình nộm, và phòng sưu tập của giám đốc trại.",
+          "data": {
+            "title": "NGỤC GIAM: 5 CHỖ ĐẦU",
+            "columns": [
+              "#",
+              "CHỖ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1",
+                  "Phòng giám sát khu kho"
+                ]
+              },
+              {
+                "cells": [
+                  "2",
+                  "Máy chủ trại giam"
+                ]
+              },
+              {
+                "cells": [
+                  "3",
+                  "Văn phòng tầng trên cùng"
+                ]
+              },
+              {
+                "cells": [
+                  "4",
+                  "Phòng nhân bản hình nộm"
+                ]
+              },
+              {
+                "cells": [
+                  "5",
+                  "Phòng sưu tập của giám đốc trại"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Năm chỗ tiếp: phòng khám sức khỏe, phòng thẩm vấn, phòng mẫu sinh học, khu rửa bát nhà ăn, và phòng điều khiển mực nước.",
+          "data": {
+            "title": "NGỤC GIAM: 5 CHỖ TIẾP",
+            "columns": [
+              "#",
+              "CHỖ"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "6",
+                  "Phòng khám sức khỏe"
+                ]
+              },
+              {
+                "cells": [
+                  "7",
+                  "Phòng thẩm vấn"
+                ]
+              },
+              {
+                "cells": [
+                  "8",
+                  "Phòng mẫu sinh học"
+                ]
+              },
+              {
+                "cells": [
+                  "9",
+                  "Khu rửa bát nhà ăn"
+                ]
+              },
+              {
+                "cells": [
+                  "10",
+                  "Phòng điều khiển mực nước"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ngoài ra, muốn mở buồng giam hay gỡ cơ quan, bạn cần thẻ truy cập trại giam, từ cấp một đến cấp ba.",
+          "data": {
+            "title": "THẺ TRUY CẬP",
+            "kicker": "CẤP 1 ĐẾN 3",
+            "center": "1–3",
+            "on": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "MỞ",
+                "range": "buồng giam"
+              },
+              {
+                "name": "GỠ",
+                "range": "cơ quan"
+              },
+              {
+                "name": "CẦN",
+                "range": "thẻ cấp 1 đến 3"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Thẻ cấp ba bền tám mươi. Cửa mở bằng thẻ cấp ba có bốn cái, và phòng nào cũng có két.",
+          "data": {
+            "title": "THẺ CẤP 3",
+            "kicker": "NGỤC GIAM",
+            "center": "80",
+            "on": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026)",
+            "layers": [
+              {
+                "name": "ĐỘ BỀN",
+                "range": "80"
+              },
+              {
+                "name": "CỬA CẤP 3",
+                "range": "4 cửa"
+              },
+              {
+                "name": "MỖI PHÒNG",
+                "range": "đều có két"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trang không ghi mỗi lần dùng mất bao nhiêu độ bền, nên kênh không tính số lần dùng thẻ cấp ba.",
+          "data": {
+            "title": "THẺ CẤP 3: SỐ LẦN?",
+            "kicker": "NGỤC GIAM",
+            "center": "?",
+            "on": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026)",
+            "layers": [
+              {
+                "name": "MỨC TRỪ",
+                "range": "trang không ghi"
+              },
+              {
+                "name": "SỐ LẦN",
+                "range": "kênh không tính"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Còn két không cần thẻ: bản đồ có bốn két miễn phí.",
+          "data": {
+            "title": "KÉT Ở NGỤC GIAM",
+            "metric": "Số theo GameWith",
+            "unit": "",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026)",
+            "items": [
+              {
+                "name": "Cửa cấp 3, mỗi phòng có két",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              },
+              {
+                "name": "Két miễn phí",
+                "value": 4,
+                "label": "4",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Phòng hai két ở đây là phòng sưu tập của giám đốc trại. Tính cả két nhỏ thì có ba két.",
+          "data": {
+            "title": "PHÒNG 2 KÉT • NGỤC GIAM",
+            "kicker": "CỘNG KÉT NHỎ LÀ 3",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa",
+            "note": "sơ đồ ý, không theo vị trí thật",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "PHÒNG SƯU TẬP",
+                "sub": "giám đốc trại",
+                "x": 22,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "2 KÉT",
+                "sub": "+1 két nhỏ = 3",
+                "x": 78,
+                "y": 52,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "label": "2 két lớn",
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "GameWith gợi ý sáu phòng. Hai phòng năm sao là phòng sưu tập ấy và phòng mẫu sinh học.",
+          "data": {
+            "title": "6 PHÒNG GAMEWITH GỢI Ý",
+            "columns": [
+              "PHÒNG",
+              "SAO"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Phòng sưu tập (2 két)",
+                  "5"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng mẫu sinh học",
+                  "5"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng nhân bản hình nộm",
+                  "4"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng thẩm vấn",
+                  "4"
+                ]
+              },
+              {
+                "cells": [
+                  "Khu rửa bát nhà ăn",
+                  "3"
+                ]
+              },
+              {
+                "cells": [
+                  "Phòng điều khiển mực nước",
+                  "3"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang Tide Prison (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ba phòng hai két",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Đặt ba phòng hai két cạnh nhau. Hai phòng được GameWith ghi là duy nhất trên bản đồ. Phòng ở Ngục Giam thì có thêm một két nhỏ.",
+          "data": {
+            "title": "BA PHÒNG 2 KÉT",
+            "columns": [
+              "BẢN ĐỒ",
+              "PHÒNG",
+              "KÉT"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đập Nước Zero",
+                  "phòng quản lý, tòa đông",
+                  "2, duy nhất"
+                ]
+              },
+              {
+                "cells": [
+                  "Trạm Không Gian Haavk",
+                  "phòng tiếp khách, Văn Phòng CEO",
+                  "2, duy nhất"
+                ]
+              },
+              {
+                "cells": [
+                  "Ngục Giam Thủy Triều",
+                  "phòng sưu tập",
+                  "2, thêm 1 két nhỏ"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Phòng ở Đập Nước Zero và Ngục Giam đều được chấm năm sao. Ở Trạm Không Gian Haavk, GameWith xếp theo màu, và phòng này dùng thẻ đỏ.",
+          "data": {
+            "title": "XẾP HẠNG",
+            "kicker": "3 PHÒNG 2 KÉT",
+            "center": "★",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên phòng: kênh dịch nghĩa",
+            "layers": [
+              {
+                "name": "ZERO DAM",
+                "range": "5 sao"
+              },
+              {
+                "name": "HAAVK",
+                "range": "thẻ đỏ"
+              },
+              {
+                "name": "NGỤC GIAM",
+                "range": "5 sao"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Ngoài két, GameWith liệt kê năm món khác trong phòng ở Đập Nước Zero, và ba món trong phòng ở Haavk.",
+          "data": {
+            "title": "ĐỒ NGOÀI KÉT",
+            "metric": "Số món GameWith liệt kê (kênh đếm)",
+            "unit": "",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm; tên phòng: kênh dịch nghĩa",
+            "items": [
+              {
+                "name": "Đập Nước Zero",
+                "value": 5,
+                "label": "5",
+                "note": "máy tính, cặp, hòm, tủ"
+              },
+              {
+                "name": "Trạm Không Gian Haavk",
+                "value": 3,
+                "label": "3",
+                "note": "áo blouse, hòm"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cộng cả ba bản đồ: ba mươi chín chỗ dùng thẻ, và ba phòng hai két.",
+          "data": {
+            "title": "CỘNG 3 BẢN ĐỒ",
+            "metric": "Chỗ dùng thẻ (kênh tự cộng)",
+            "unit": "",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại",
+            "items": [
+              {
+                "name": "Đập Nước Zero",
+                "value": 13,
+                "label": "13",
+                "note": ""
+              },
+              {
+                "name": "Trạm Không Gian Haavk",
+                "value": 13,
+                "label": "13",
+                "note": ""
+              },
+              {
+                "name": "Ngục Giam Thủy Triều",
+                "value": 13,
+                "label": "13",
+                "note": ""
+              },
+              {
+                "name": "Cộng",
+                "value": 39,
+                "label": "39",
+                "note": "kênh tự cộng"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Độ bền thẻ: 40 và 80",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Độ bền thẻ: Trạm Không Gian Haavk bốn mươi cho mọi thẻ, Ngục Giam tám mươi cho thẻ cấp ba. Trang Đập Nước Zero không ghi độ bền.",
+          "data": {
+            "title": "ĐỘ BỀN THẺ",
+            "metric": "Độ bền theo GameWith",
+            "unit": "",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); GameWith, trang Tide Prison (cập nhật 26/11/2026)",
+            "items": [
+              {
+                "name": "Haavk, mọi thẻ",
+                "value": 40,
+                "label": "40",
+                "note": ""
+              },
+              {
+                "name": "Ngục Giam, thẻ cấp 3",
+                "value": 80,
+                "label": "80",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trong ba trang, chỉ trang Trạm Không Gian Haavk ghi mức trừ: bốn mỗi lần ở chế độ Khó.",
+          "data": {
+            "title": "MỨC TRỪ ĐỘ BỀN",
+            "kicker": "TRONG 3 TRANG",
+            "center": "4",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026)",
+            "layers": [
+              {
+                "name": "HAAVK",
+                "range": "4 mỗi lần (Khó)"
+              },
+              {
+                "name": "NGỤC GIAM",
+                "range": "không ghi"
+              },
+              {
+                "name": "ZERO DAM",
+                "range": "không ghi"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Vì vậy số lần dùng chỉ tính được ở một chỗ: thẻ Haavk, chế độ Khó, mười lần.",
+          "data": {
+            "title": "SỐ LẦN DÙNG",
+            "kicker": "CHỈ TÍNH ĐƯỢC 1 CHỖ",
+            "center": "10",
+            "on": "all",
+            "source": "GameWith, trang Space City (cập nhật 26/11/2026); 40 ÷ 4 kênh tự tính",
+            "layers": [
+              {
+                "name": "HAAVK KHÓ",
+                "range": "10 lần"
+              },
+              {
+                "name": "CÒN LẠI",
+                "range": "không tính"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Gọn lại",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "Gọn lại: mỗi bản đồ mười ba chỗ dùng thẻ, mỗi bản đồ một phòng hai két, mỗi trang một kiểu riêng.",
+          "data": {
+            "title": "GỌN LẠI",
+            "columns": [
+              "BẢN ĐỒ",
+              "CHỖ THẺ",
+              "ĐIỂM RIÊNG"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Đập Nước Zero",
+                  "13",
+                  "Khu hành chính 5 chỗ"
+                ]
+              },
+              {
+                "cells": [
+                  "Trạm Không Gian Haavk",
+                  "13",
+                  "9 phòng, thẻ bền 40"
+                ]
+              },
+              {
+                "cells": [
+                  "Ngục Giam Thủy Triều",
+                  "13",
+                  "thẻ cấp 3 bền 80"
+                ]
+              }
+            ],
+            "reveal": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại; tên khu: Garena VN"
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Tên khu trong video theo Garena. Tên phòng là kênh dịch nghĩa từ GameWith, tên trong game có thể khác.",
+          "data": {
+            "title": "VỀ TÊN GỌI",
+            "kicker": "LƯU Ý",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên khu: Garena VN",
+            "layers": [
+              {
+                "name": "TÊN KHU",
+                "range": "theo Garena"
+              },
+              {
+                "name": "TÊN PHÒNG",
+                "range": "kênh dịch nghĩa"
+              },
+              {
+                "name": "TRONG GAME",
+                "range": "có thể khác"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Và nhớ: trang Đập Nước Zero cập nhật hai mươi tư tháng mười hai, hai trang kia hai mươi sáu tháng mười một. Bản vá sau đó có thể đổi.",
+          "data": {
+            "title": "SỐ CÓ NGÀY",
+            "kicker": "LƯU Ý",
+            "center": "!",
+            "on": "all",
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026)",
+            "layers": [
+              {
+                "name": "ZERO DAM",
+                "range": "24/12/2026"
+              },
+              {
+                "name": "HAAVK",
+                "range": "26/11/2026"
+              },
+              {
+                "name": "NGỤC GIAM",
+                "range": "26/11/2026"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn hay mở phòng hai két ở bản đồ nào? Comment một là Đập Nước Zero, hai là Trạm Không Gian Haavk, ba là Ngục Giam Thủy Triều.",
+          "data": {
+            "kicker": "BẠN HAY MỞ",
+            "big": "?",
+            "label": "comment 1, 2 hoặc 3",
+            "rows": [
+              {
+                "value": "1",
+                "label": "Đập Nước Zero"
+              },
+              {
+                "value": "2",
+                "label": "Trạm Không Gian Haavk"
+              },
+              {
+                "value": "3",
+                "label": "Ngục Giam Thủy Triều"
+              }
+            ],
+            "source": "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại; tên khu: Garena VN",
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026)",
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm lại",
+    "GameWith, trang Zero Dam (cập nhật 24/12/2026); kênh đếm theo tên chỗ; tên khu: Garena VN",
+    "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên khu: Garena VN",
+    "GameWith, trang Zero Dam (cập nhật 24/12/2026); tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Zero Dam (cập nhật 24/12/2026); kênh đếm; tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Zero Dam (cập nhật 24/12/2026)",
+    "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm lại",
+    "GameWith, trang Space City (cập nhật 26/11/2026); tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm; tên khu: Garena VN; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Space City (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Space City (cập nhật 26/11/2026); chế độ Khó: Garena VN; 40 ÷ 4 kênh tự tính",
+    "GameWith, trang Space City (cập nhật 26/11/2026)",
+    "GameWith, trang Space City (cập nhật 26/11/2026); kênh đếm lại; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Tide Prison (cập nhật 26/11/2026); kênh đếm lại",
+    "GameWith, trang Tide Prison (cập nhật 26/11/2026); tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Tide Prison (cập nhật 26/11/2026)",
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên phòng: kênh dịch nghĩa",
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); kênh đếm; tên phòng: kênh dịch nghĩa",
+    "GameWith, trang Space City (cập nhật 26/11/2026); GameWith, trang Tide Prison (cập nhật 26/11/2026)",
+    "GameWith, trang Space City (cập nhật 26/11/2026); 40 ÷ 4 kênh tự tính",
+    "GameWith, trang 3 bản đồ (Zero Dam 24/12/2026; Space City, Tide Prison 26/11/2026); tên khu: Garena VN"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_a14_phong_the_3_ban_do_bg.jpg",
+    "kicker": "PHÒNG THẺ • 3 BẢN ĐỒ",
+    "line1": "13 • 13 • 13",
+    "line2": "PHÒNG NÀO 2 KÉT?",
+    "badge": "",
+    "note": "Biên kịch đề xuất chữ; Thiết kế giữ nguyên. Nền tự vẽ bằng mã (cửa phòng thẻ + đầu đọc + thẻ đỏ + 2 két; xem long_a14_phong_the_3_ban_do_bg.source.json): không ảnh bản đồ/Map Tool, không cảnh chơi, không chữ/số/logo trên hình vẽ. Số 13, 3 và 2 có trong mô tả và cảnh 0.0–0.1."
+  },
+  "sample": false,
+  "description": "Mỗi bản đồ có bao nhiêu chỗ dùng thẻ, và phòng nào có 2 két? Theo trang bản đồ của GameWith, Đập Nước Zero (cập nhật 24/12/2026), Trạm Không Gian Haavk và Ngục Giam Thủy Triều (cùng cập nhật 26/11/2026) đều có 13 chỗ dùng thẻ, và mỗi bản đồ có một phòng thẻ 2 két.\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (GameWith; chỗ ghi «kênh» là kênh tự đếm hoặc tự tính):\n- 13 chỗ dùng thẻ mỗi bản đồ: GameWith ghi tổng 13; kênh đếm lại danh sách trên trang hai lần, đều 13. Cộng 3 bản đồ: 39 (kênh tự cộng).\n- Đập Nước Zero: Khu hành chính 5 chỗ (tòa tây 3, tòa đông 2), Nhà máy xi măng 2, Trạm biến áp trung tâm 2, tòa giữa 2, Doanh trại 1, lối hầm 1 (kênh đếm theo tên). Phòng 2 két: phòng quản lý tòa đông Khu hành chính, phòng thẻ duy nhất của bản đồ có 2 két. 5 phòng GameWith gợi ý: 2 phòng 5 sao, 2 phòng 4 sao, 1 phòng 3 sao. Vào Khu hành chính từ phía nam qua đường hầm cần thẻ lối hầm. Thẻ nhặt được cất vào hộp đựng thẻ để mang vào trận.\n- Trạm Không Gian Haavk: 9 phòng thẻ (đỏ 3, vàng 1, tím 5) và 4 chỗ mở lối tắt vào giữa bản đồ (cổng chính khu tây, lối nhân viên phía tây và phía đông, cầu treo khu đông). Mọi thẻ bền 40, mỗi lần dùng ở chế độ Khó mất 4, tức dùng được 10 lần ở chế độ Khó (kênh tự tính; GameWith không ghi mức trừ ở chế độ Thường). Phòng 2 két: phòng tiếp khách ở Văn Phòng CEO, phòng duy nhất của bản đồ có 2 két.\n- Ngục Giam Thủy Triều (một chế độ): mở buồng giam, gỡ cơ quan cần thẻ truy cập trại giam cấp 1–3; thẻ cấp 3 bền 80 (trang không ghi mức trừ mỗi lần dùng); 4 cửa mở bằng thẻ cấp 3, phòng nào cũng có két; 4 két miễn phí. 3 trong 13 chỗ dùng chung một loại thẻ. Phòng 2 két: phòng sưu tập của giám đốc trại (tính cả két nhỏ là 3).\n- Tên bản đồ, khu và chế độ theo Garena VN; tên phòng là kênh dịch nghĩa từ GameWith, tên trong game có thể khác. Không gồm các bản đồ khác (Layali, AZ3, Brakkesh). Bản vá sau ngày cập nhật của trang có thể đổi số.\n\nBạn hay mở phòng 2 két ở bản đồ nào? Comment 1 (Đập Nước Zero), 2 (Trạm Không Gian Haavk) hoặc 3 (Ngục Giam Thủy Triều).\n[[CHAPTERS]]\n\nNguồn: GameWith Delta Force, trang bản đồ: Zero Dam https://gamewith.jp/deltaforce/article/show/471092 (cập nhật 24/12/2026); Space City 471100 và Tide Prison 506858 (cập nhật 26/11/2026). Tên bản đồ, khu và chế độ: Garena VN (thông báo 15/10/2026 và 25/11/2026; bài 16/03/2026; Văn Phòng CEO: bài 15/01/2026 và bản vá 28/01/2026).\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: GameWith, trang 3 bản đồ (Zero Dam 24/12/2026"
+}
