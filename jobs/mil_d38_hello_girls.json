@@ -1,0 +1,219 @@
+{
+  "id": "mil_d38_hello_girls",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ARMY HISTORY • 1918",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_d38_hello_girls_bg.jpg",
+    "kicker": "SIGNAL CORPS · 1918",
+    "line1": "THEY BEAT",
+    "line2": "THE INFANTRY!",
+    "cta": "SOLDIERS?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "Army Phone Operators Reached France Before Most Infantry",
+  "niche": "military",
+  "description": "In 1918, the Army sent women telephone operators of the Signal Corps to France, known as the \"Hello Girls.\" More than 7,600 women volunteered for the first 100 positions; the first recruits took the Army oath on Jan. 15, 1918. The Army found the average male operator needed 60 seconds to make a connection; the average female operator, 10 seconds. The first contingent began duties in France on March 24, 1918, arriving before most infantrymen, and spent its first night in Paris under German bombardment. By Nov. 11, 1918, 223 operators had served in France and connected 26 million calls.\nBack home, the Army told them they had served as civilians, not soldiers, and denied them veterans' benefits. For 60 years, led by Merle Egan of Montana, they petitioned Congress more than 50 times. They were granted veteran status in 1979; only 33 were still alive to receive their Victory Medals and discharge papers. All figures per a Senate bill (S. 815, Hello Girls Congressional Gold Medal Act of 2024, as passed by the Senate on Sept. 24, 2024).\nWere they soldiers? Comment YES or NO.\n\nSources: S. 815 (118th Congress), engrossed in Senate, via govinfo; National Archives photo captions (111-SC).\nPhotos: U.S. Army Signal Corps (111-SC), National Archives, taken in France from March 1918 to February 1919; they do not show the exact moments described.\n\n#hellogirls #ww1 #womeninhistory #usarmy #Shorts",
+  "hashtags": [
+    "#hellogirls",
+    "#ww1",
+    "#womeninhistory",
+    "#usarmy",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "MARCH 1918 • FRANCE",
+        "title": "BEFORE MOST INFANTRY",
+        "sub": "Signal Corps telephone operators, per a Senate bill (S. 815, 2024)",
+        "color": "#ffe600"
+      },
+      "narration": "1918: Army phone operators beat most infantry to France.",
+      "goi_y_hinh": "SHOT 1 ĐỘNG: DVIDS (tổng đài/lính thông tin hiện đại, Săn nguồn 2 chọn) hoặc 111-SC-8445 'on arrival for hello duty in France' (03/1918) kbpan nếu QA nhận ảnh tĩnh"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_02.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SIGNAL CORPS",
+        "title": "THE HELLO GIRLS",
+        "sub": "Women who swore the Army oath, per a Senate bill (S. 815, 2024)",
+        "color": "#00e5ff"
+      },
+      "narration": "They were women: the Hello Girls.",
+      "goi_y_hinh": "111-SC-8445 (03/1918, thẻ: 'They all can speak both English and French'), khung khác shot 1"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_06.mp4",
+      "clip_offset": 2.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "MARCH 1918",
+        "title": "FIRST NIGHT: BOMBS",
+        "sub": "First contingent, per a Senate bill (S. 815, 2024)",
+        "color": "#ff3b30"
+      },
+      "narration": "Their first night in Paris: German bombardment.",
+      "goi_y_hinh": "111-SC-46187 (bến Bassens, 10/01/1919; thẻ có tên: không chú tên)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_02.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "GEN. PERSHING, NOV. 1917",
+        "title": "FRENCH + ENGLISH",
+        "sub": "'Equally well,' he cabled, per a Senate bill (S. 815, 2024)",
+        "color": "#00e5ff"
+      },
+      "narration": "The Army needed operators who spoke French.",
+      "goi_y_hinh": "111-SC-11409 (Tours, 19/04/1918: '37 girls and five officers')"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_10.mp4",
+      "clip_offset": 4.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "VOLUNTEERS",
+        "name": "7,600+",
+        "fx": "For 100 positions, per a Senate bill (S. 815, 2024)",
+        "color": "#00e676",
+        "stat_pct": 100
+      },
+      "narration": "Thousands volunteered for 100 spots.",
+      "goi_y_hinh": "111-SC-11409 khung khác"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_03.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "MALE OPERATOR",
+        "name": "60 sec / call",
+        "fx": "Average, per a Senate bill (S. 815, 2024)",
+        "color": "#ff3b30",
+        "stat_pct": 100
+      },
+      "narration": "A man needed 60 seconds a call.",
+      "goi_y_hinh": "111-SC-48534 (tổng đài, Paris, 10/01/1919)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_05.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "attachment",
+      "data": {
+        "slot": "FEMALE OPERATOR",
+        "name": "10 sec / call",
+        "fx": "Average, per a Senate bill (S. 815, 2024)",
+        "color": "#00e676",
+        "stat_pct": 17
+      },
+      "narration": "A woman took 10.",
+      "goi_y_hinh": "111-SC-48535 (tổng đài, cùng phòng, khung khác)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_07.mp4",
+      "clip_offset": 0.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AFTER THEY ARRIVED",
+        "title": "13,000 → 36,000",
+        "sub": "Calls per day, per a Senate bill (S. 815, 2024)",
+        "color": "#ff9100"
+      },
+      "narration": "Daily calls tripled.",
+      "goi_y_hinh": "111-SC-49637 ('Girls who handle Toul Central', 17/01/1919)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_08.mp4",
+      "clip_offset": 0.3,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "NOV. 11, 1918",
+        "title": "223 IN FRANCE",
+        "sub": "26 million calls connected, per a Senate bill (S. 815, 2024)",
+        "color": "#ffe600"
+      },
+      "narration": "223 served in France.",
+      "goi_y_hinh": "111-SC-52744 (Tổng hành dinh Chaumont, 18/02/1919)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_09.mp4",
+      "clip_offset": 0.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BACK HOME",
+        "title": "\"CIVILIANS\"",
+        "sub": "Denied veterans' benefits and Victory Medals, per a Senate bill (S. 815, 2024)",
+        "color": "#ff3b30"
+      },
+      "narration": "Back home, the Army called them civilians.",
+      "goi_y_hinh": "111-SC-49625 (khu ở, uống trà, 15/01/1919; có tên: không chú tên)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_03.mp4",
+      "clip_offset": 6.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "1979",
+        "title": "ONLY 33 LEFT",
+        "sub": "After 60 years and 50+ petitions, per a Senate bill (S. 815, 2024)",
+        "color": "#ffe600"
+      },
+      "narration": "Veterans at last, 1979: only 33 left.",
+      "goi_y_hinh": "111-SC-48534 khung khác (cận tổng đài)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d2/w38d2_08.mp4",
+      "clip_offset": 8.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "SOLDIERS?",
+        "sub": "Shown: Signal Corps operators, 1919 · NARA",
+        "color": "#ff9100"
+      },
+      "narration": "Were they soldiers? Comment YES or NO.",
+      "goi_y_hinh": "111-SC-155197 (Bordeaux, 02/02/1919) nếu bản số đủ nét; không thì 111-SC-52744 khung khác"
+    }
+  ]
+}
