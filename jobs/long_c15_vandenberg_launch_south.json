@@ -637,9 +637,9 @@
       "scenes": [
         {
           "type": "clip",
-          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_12.mp4",
-          "clip_offset": 0.1,
-          "label": "Shown: arrival of the Atlas V first stage booster for Landsat 9 at Vandenberg, June 28, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_30.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: arrival and offload of the Atlas V first stage booster for Landsat 9 at Vandenberg, June 28–29, 2021 · USSF 30th Space Wing/Mark Mackley",
           "narration": "June 28, 2021: the first stage booster of an Atlas V arrives, for Landsat 9.",
           "source": {
             "id": "nasa:KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
@@ -654,7 +654,7 @@
           "type": "clip",
           "source_clip": "assets/wave38/pool_long_vandenberg/vdb_13.mp4",
           "clip_offset": 0.1,
-          "label": "Shown: the Landsat 9 booster is offloaded and transported, Vandenberg, June 28, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "label": "Shown: the Landsat 9 booster is offloaded and transported, Vandenberg, June 28–29, 2021 · USSF 30th Space Wing/Mark Mackley",
           "narration": "It's offloaded and taken to the Horizontal Integration Facility, the HIF.",
           "source": {
             "id": "nasa:KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
