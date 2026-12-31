@@ -1,0 +1,1328 @@
+{
+  "id": "long_c15_vandenberg_launch_south",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c15",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Why Rockets Launch South From a California Space Force Base",
+  "hashtags": [
+    "spaceforce",
+    "vandenberg",
+    "nasa",
+    "atlasv",
+    "rocketlaunch"
+  ],
+  "description_intro": "At Vandenberg Space Force Base, California, rockets launch south toward polar orbits. Follow two Atlas V rockets stacked there, for Landsat 9 (2021) and JPSS-2 (2022), and a pad that waited 30 years for a launch.\n\nKey facts (per NASA):\n- Why here: the base juts out into the Pacific, so rockets can launch south without flying over populated areas; preferred for north-south and polar orbits.\n- History: Camp Cooke, an Army training facility, dates to 1941; in 1958 it was renamed Vandenberg Air Force Base, after Gen. Hoyt S. Vandenberg. It is now a Space Force base.\n- SLC-6: built from 1966 for the Manned Orbiting Laboratory, converted for the space shuttle (Enterprise fit checks in 1985), first used by Athena rockets in 1995.\n- Landsat 9: booster arrived June 28, 2021; launched Sept. 27, 2021, from Space Launch Complex 3.\n- JPSS-2: launched Nov. 10, 2022, the 100th mission of NASA's Launch Services Program.\n\nWhich job would you take: stacking the rocket, or calling the launch weather? Comment STACK or WEATHER.\n[[CHAPTERS]]\n\nFootage: NASA Image and Video Library (public domain), much of it filmed by U.S. Space Force 30th Space Wing (30th SW) videographers. People are not identified unless the NASA caption names them. No NASA, Space Force or DoD endorsement implied. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Rockets that fly south",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_03.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: the Atlas V booster for Landsat 9 is lifted onto its stand, Vandenberg, July 13, 2021 · USSF 30th Space Wing/Chris Okula & NASA/Randy Beaudoin",
+          "narration": "In California, an Atlas V booster is lifted onto its stand at the launch pad.",
+          "source": {
+            "id": "nasa:KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442",
+            "url": "https://images.nasa.gov/details/KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442",
+            "credit": "USSF 30th SW/Chris Okula & NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442 (4K 3:33, 13/07/2021: tầng một Landsat 9 được cẩu lên bệ); MỞ ĐẦU: cần cú đang cẩu/chuyển động rõ ngay giây 1, không bảng chữ, không khung đen",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_23.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: an Atlas V 401 lifts off from Space Launch Complex 3 with JPSS-2, Vandenberg, November 2022 · USSF 30th Space Wing/Joe Davila",
+          "narration": "From Florida, rockets usually fly east, into west-east orbits. From here, they launch south.",
+          "source": {
+            "id": "nasa:KSC-20221110-PH-JND01_0002_",
+            "url": "https://images.nasa.gov/details/KSC-20221110-PH-JND01_0002_",
+            "credit": "USSF 30th SW/Joe Davila",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20221110-PH-JND01_0002_ (ảnh 2832 px, 10/11/2022: Atlas V 401 cất cánh ban đêm (caption ảnh ghi nhầm \"Nov. 1\", giờ 2:25 a.m. PDT → KHÔNG đọc ngày/giờ theo ảnh này))",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 6.5 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "geo",
+          "narration": "The reason is the orbit. This is NASA's preferred site for satellites headed into polar orbits, which run north to south.",
+          "data": {
+            "title": "SOUTH, NOT EAST",
+            "kicker": "TWO LAUNCH COASTS",
+            "source": "NASA Earth Observatory (2013); NASA LSP, Launch Operations",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Vandenberg",
+                "sub": "California",
+                "lat": 34.74,
+                "lon": -120.57,
+                "kind": "base",
+                "pos": "left"
+              },
+              {
+                "name": "Cape Canaveral",
+                "sub": "Florida",
+                "lat": 28.49,
+                "lon": -80.58,
+                "kind": "base",
+                "pos": "left"
+              }
+            ],
+            "links": [
+              {
+                "from": "Cape Canaveral",
+                "to": [
+                  28.6,
+                  -74.5
+                ],
+                "label": "west-east",
+                "tone": "blue",
+                "arrow": true
+              },
+              {
+                "from": "Vandenberg",
+                "to": [
+                  29.2,
+                  -121.4
+                ],
+                "label": "north-south",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "north to south"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_06.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the Atlas V booster for JPSS-2 at Space Launch Complex 3, Sept. 28, 2022 · USSF 30th Space Wing/Chris Okula & NASA/Randy Beaudoin",
+          "narration": "This is Vandenberg Space Force Base, and the rockets are stacked right here, at the pad.",
+          "source": {
+            "id": "nasa:KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213",
+            "url": "https://images.nasa.gov/details/KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213",
+            "credit": "USSF 30th SW/Chris Okula & NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213 (4K 3:08, 28/09/2022: Atlas V cẩu lên bệ phóng di động ở SLC-3)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_24.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: an Atlas V launches Landsat 9 from Space Launch Complex 3, Vandenberg, Sept. 27, 2021 · NASA/Bill Ingalls",
+          "narration": "Coming up: how an Atlas V is built here, and a pad that waited 30 years for its first launch.",
+          "source": {
+            "id": "nasa:NHQ202109270010",
+            "url": "https://images.nasa.gov/details/NHQ202109270010",
+            "credit": "NASA/Bill Ingalls",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA NHQ202109270010 (ảnh 4830x3493, 27/09/2021: Atlas V phóng Landsat 9 từ SLC-3)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 8.5 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        }
+      ]
+    },
+    {
+      "title": "Why the West Coast",
+      "scenes": [
+        {
+          "type": "geo",
+          "narration": "Vandenberg is on California's Central Coast, about 150 miles northwest of Los Angeles.",
+          "data": {
+            "title": "CENTRAL COAST",
+            "kicker": "WHERE THE BASE IS",
+            "source": "NASA caption KSC-99PP-1051",
+            "base": "us",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "Vandenberg",
+                "sub": "Space Force base",
+                "lat": 34.74,
+                "lon": -120.57,
+                "kind": "base",
+                "pos": "left",
+                "cue": "Central Coast"
+              },
+              {
+                "name": "Los Angeles",
+                "lat": 34.05,
+                "lon": -118.24,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "Los Angeles"
+              }
+            ],
+            "links": [
+              {
+                "from": "Los Angeles",
+                "to": "Vandenberg",
+                "label": "about 150 miles",
+                "tone": "gold",
+                "arrow": true,
+                "cue": "150 miles"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The base sits on land that juts out into the Pacific. So rockets can launch south without flying over populated areas.",
+          "data": {
+            "title": "WHY HERE",
+            "kicker": "PER NASA",
+            "center": "VSFB",
+            "on": "all",
+            "source": "NASA Earth Observatory (2013)",
+            "layers": [
+              {
+                "name": "LAND",
+                "range": "juts into the Pacific"
+              },
+              {
+                "name": "LAUNCH",
+                "range": "to the south"
+              },
+              {
+                "name": "BELOW",
+                "range": "no populated areas"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_07.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Atlas V fairings for Landsat 9 are lifted to vertical in the Integrated Processing Facility, Vandenberg, June 2021 · USSF 30th Space Wing/Mark Mackley",
+          "narration": "As of 2013, NASA said most of the Earth science satellites it had developed or operated in recent decades launched from Vandenberg.",
+          "source": {
+            "id": "nasa:KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356",
+            "url": "https://images.nasa.gov/details/KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356",
+            "credit": "USSF 30th SW/Mark Mackley",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356 (4K 7:14, 18/06/2021: vỏ chụp mũi dựng đứng trong IPF); cú rộng thấy cả hai nửa vỏ",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 9.5 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "geo",
+          "narration": "A polar orbit runs from pole to pole. The JPSS weather satellites fly that way, circling Earth 14 times a day.",
+          "data": {
+            "title": "POLAR ORBIT",
+            "kicker": "NORTH POLE TO SOUTH POLE",
+            "source": "NASA JPSS-2 media advisory",
+            "base": "none",
+            "note": "Illustrative, not to scale",
+            "places": [
+              {
+                "name": "North Pole",
+                "x": 50,
+                "y": 30,
+                "kind": "dot",
+                "pos": "up",
+                "cue": "pole to pole"
+              },
+              {
+                "name": "Earth",
+                "x": 50,
+                "y": 58,
+                "kind": "dot",
+                "pos": "right"
+              },
+              {
+                "name": "South Pole",
+                "x": 50,
+                "y": 86,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "pole to pole"
+              }
+            ],
+            "rings": [
+              {
+                "at": "Earth",
+                "r": 28,
+                "label": "14 times a day",
+                "tone": "accent",
+                "orbit": "station",
+                "cue": "14 times"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The result, per NASA: a full view of the entire globe, twice daily.",
+          "data": {
+            "title": "WHAT A POLAR ORBIT GIVES",
+            "kicker": "JPSS SATELLITES",
+            "center": "JPSS",
+            "on": "all",
+            "source": "NASA JPSS-2 media advisory",
+            "layers": [
+              {
+                "name": "ORBIT",
+                "range": "North Pole to South Pole"
+              },
+              {
+                "name": "LAPS",
+                "range": "14 a day"
+              },
+              {
+                "name": "VIEW",
+                "range": "entire globe, twice daily"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "So equatorial missions typically launch from Florida, closer to the equator. North-south and polar missions: Vandenberg.",
+          "data": {
+            "title": "FLORIDA OR CALIFORNIA?",
+            "columns": [
+              "",
+              "FLORIDA",
+              "VANDENBERG"
+            ],
+            "reveal": "cue",
+            "source": "NASA LSP, Launch Operations",
+            "widths": [
+              0.9,
+              1.4,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Best for",
+                  "equatorial, west-east",
+                  "north-south, polar"
+                ],
+                "cue": "equatorial"
+              },
+              {
+                "cells": [
+                  "Why",
+                  "closer to the equator",
+                  "south, away from populated areas"
+                ],
+                "cue": "closer"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_09.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: the Atlas V Centaur stage is lifted at Space Launch Complex 3, Vandenberg, July 15, 2021 · USSF 30th Space Wing/Joe Davila",
+          "narration": "NASA's two primary launch sites: Cape Canaveral Space Force Station in Florida, and Vandenberg in California.",
+          "source": {
+            "id": "nasa:KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447",
+            "url": "https://images.nasa.gov/details/KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447",
+            "credit": "USSF 30th SW/Joe Davila",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447 (4K 1:45, 15/07/2021: Centaur cẩu lên, ráp); KHÁC cú/đoạn cảnh chương 4",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s; lần dùng 1 của nguồn này"
+        }
+      ]
+    },
+    {
+      "title": "From Army camp to air base",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "In 1941, this was Camp Cooke, an Army training facility for armored and infantry troops. The main camp closed in 1946 and reopened in 1950, after the Korean War broke out.",
+          "data": {
+            "title": "CAMP COOKE TO VANDENBERG",
+            "kicker": "PER A NASA CAPTION",
+            "focus": 1,
+            "reveal": "cue",
+            "source": "NASA caption KSC-99PP-1051",
+            "items": [
+              {
+                "when": "1941",
+                "text": "Camp Cooke: Army training",
+                "cue": "1941"
+              },
+              {
+                "when": "1946",
+                "text": "Main camp closes",
+                "cue": "1946"
+              },
+              {
+                "when": "1950",
+                "text": "Reopens: Korean War",
+                "cue": "1950"
+              },
+              {
+                "when": "1958",
+                "text": "Renamed for Gen. Hoyt S. Vandenberg"
+              },
+              {
+                "when": "Today",
+                "text": "Vandenberg Space Force Base"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Two armored divisions trained at Cooke, the 13th and 20th, plus four infantry divisions: the 40th, 44th, 86th and 91st.",
+          "data": {
+            "title": "TRAINED AT CAMP COOKE",
+            "columns": [
+              "",
+              "DIVISIONS"
+            ],
+            "reveal": "cue",
+            "source": "NASA caption KSC-99PP-1051",
+            "widths": [
+              0.9,
+              1.8
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Armored",
+                  "13th, 20th"
+                ],
+                "cue": "armored"
+              },
+              {
+                "cells": [
+                  "Infantry",
+                  "40th, 44th, 86th, 91st"
+                ],
+                "cue": "infantry"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In the missile age, 64,000 acres of North Camp Cooke went to the Air Force. In 1958, the camp was renamed Vandenberg Air Force Base, after General Hoyt S. Vandenberg.",
+          "data": {
+            "title": "CAMP COOKE TO VANDENBERG",
+            "kicker": "PER A NASA CAPTION",
+            "focus": 4,
+            "reveal": "all",
+            "source": "NASA caption KSC-99PP-1051; NASA History: MOL",
+            "items": [
+              {
+                "when": "1941",
+                "text": "Camp Cooke: Army training"
+              },
+              {
+                "when": "1946",
+                "text": "Main camp closes"
+              },
+              {
+                "when": "1950",
+                "text": "Reopens: Korean War"
+              },
+              {
+                "when": "1958",
+                "text": "Renamed for Gen. Hoyt S. Vandenberg",
+                "cue": "1958"
+              },
+              {
+                "when": "Today",
+                "text": "Vandenberg Space Force Base"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_25.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Capt. Ross Malugani, 30th Space Wing launch weather officer, at a prelaunch news conference, Nov. 12, 2017 · NASA/Kim Shiflett",
+          "narration": "In 2017, Air Force Capt. Ross Malugani briefed the media as launch weather officer for Vandenberg's 30th Space Wing.",
+          "source": {
+            "id": "nasa:VAFB-20171112-PH_KLS01_0004",
+            "url": "https://images.nasa.gov/details/VAFB-20171112-PH_KLS01_0004",
+            "credit": "NASA/Kim Shiflett",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA VAFB-20171112-PH_KLS01_0004 (ảnh 6720x4480, 12/11/2017: Đại úy Ross Malugani nói ở họp báo trước phóng JPSS-1 (không đè mặt)); ông đứng nói: KB lia chậm, KHÔNG để thẻ/nhãn đè mặt",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 8.0 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        }
+      ]
+    },
+    {
+      "title": "The pad that waited",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_26.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: Space Shuttle Enterprise at Vandenberg Air Force Base, March 1985 · NASA",
+          "narration": "One pad here has a stranger story: Space Launch Complex 6, or SLC-6.",
+          "source": {
+            "id": "nasa:KSC-85P-287",
+            "url": "https://images.nasa.gov/details/KSC-85P-287",
+            "credit": "NASA",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-85P-287 (ảnh quét 3000x2400, 01/03/1985: Enterprise ở VAFB ban đêm (caption: \"night landing test\")); ảnh quét cũ: soát vết bẩn/xước, chữ in trên ảnh",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 6.0 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "layers",
+          "narration": "Construction began in March 1966, for the Manned Orbiting Laboratory: military space stations carrying a reconnaissance telescope with a 72-inch mirror.",
+          "data": {
+            "title": "BUILT FOR MOL",
+            "kicker": "SPACE LAUNCH COMPLEX 6",
+            "center": "SLC-6",
+            "on": "all",
+            "source": "NASA History: MOL",
+            "layers": [
+              {
+                "name": "STARTED",
+                "range": "March 1966"
+              },
+              {
+                "name": "ROCKET",
+                "range": "Titan IIIM"
+              },
+              {
+                "name": "PAYLOAD",
+                "range": "recon telescope, 72-inch mirror"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "MOL was canceled, and the nearly finished pad was mothballed. Then it was picked for the space shuttle, and in 1979, workers began converting it.",
+          "data": {
+            "title": "PAD 6, PART 1",
+            "kicker": "PER NASA HISTORY",
+            "focus": 3,
+            "reveal": "cue",
+            "source": "NASA History: MOL",
+            "items": [
+              {
+                "when": "1966",
+                "text": "Construction starts, for MOL",
+                "cue": "MOL"
+              },
+              {
+                "when": "1975",
+                "text": "Chosen for the shuttle",
+                "cue": "space shuttle"
+              },
+              {
+                "when": "1979",
+                "text": "Shuttle conversion starts",
+                "cue": "1979"
+              },
+              {
+                "when": "1985",
+                "text": "Enterprise fit checks"
+              },
+              {
+                "when": "1986",
+                "text": "Challenger: plans canceled"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_27.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: Space Shuttle Enterprise during fit checks at a tower at Vandenberg, 1980s · NASA",
+          "narration": "In 1985, the shuttle Enterprise used the pad for fit checks. Enterprise was a test vehicle, not equipped for spaceflight.",
+          "source": {
+            "id": "nasa:KSC-99PP-1051",
+            "url": "https://images.nasa.gov/details/KSC-99PP-1051",
+            "credit": "NASA",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-99PP-1051 (ảnh quét 3000x2400: Enterprise thử khớp (Pathfinder fit checks) ở tháp, VAFB); ảnh quét cũ: soát vết bẩn/xước",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 8.5 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "timeline",
+          "narration": "But after the Challenger accident the following year, the Air Force canceled its plans to launch polar satellites on the shuttle. The pad was mothballed again.",
+          "data": {
+            "title": "PAD 6, PART 1",
+            "kicker": "PER NASA HISTORY",
+            "focus": 5,
+            "reveal": "all",
+            "source": "NASA History: MOL",
+            "items": [
+              {
+                "when": "1966",
+                "text": "Construction starts, for MOL"
+              },
+              {
+                "when": "1975",
+                "text": "Chosen for the shuttle"
+              },
+              {
+                "when": "1979",
+                "text": "Shuttle conversion starts"
+              },
+              {
+                "when": "1985",
+                "text": "Enterprise fit checks"
+              },
+              {
+                "when": "1986",
+                "text": "Challenger: plans canceled",
+                "cue": "Challenger"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Small Athena rockets finally flew from it in 1995, its first launches after 30 years. Delta IV rockets flew from 2006 to 2022. In 2023, SpaceX leased the pad.",
+          "data": {
+            "title": "PAD 6, PART 2",
+            "kicker": "PER NASA HISTORY",
+            "focus": 1,
+            "reveal": "cue",
+            "source": "NASA History: MOL",
+            "items": [
+              {
+                "when": "1995",
+                "text": "First launches: Athena (to 1999)",
+                "cue": "1995"
+              },
+              {
+                "when": "2006",
+                "text": "Delta IV rockets",
+                "cue": "2006"
+              },
+              {
+                "when": "2022",
+                "text": "Last Delta IV flight",
+                "cue": "2022"
+              },
+              {
+                "when": "2023",
+                "text": "Leased to SpaceX",
+                "cue": "SpaceX"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Stacking an Atlas V",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_12.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: arrival of the Atlas V first stage booster for Landsat 9 at Vandenberg, June 28, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "narration": "June 28, 2021: the first stage booster of an Atlas V arrives, for Landsat 9.",
+          "source": {
+            "id": "nasa:KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
+            "url": "https://images.nasa.gov/details/KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
+            "credit": "USSF 30th SW/Mark Mackley",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3 (4K 4:43, 28/06/2021: tầng một tới, dỡ, chở về HIF); phần tới nơi/dỡ",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_13.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the Landsat 9 booster is offloaded and transported, Vandenberg, June 28, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "narration": "It's offloaded and taken to the Horizontal Integration Facility, the HIF.",
+          "source": {
+            "id": "nasa:KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
+            "url": "https://images.nasa.gov/details/KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
+            "credit": "USSF 30th SW/Mark Mackley",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3 (4K 4:43, 28/06/2021: tầng một tới, dỡ, chở về HIF); phần chở đi; KHÁC cú/đoạn lần 1",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 5.5 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_02.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: the Landsat 9 booster is lifted onto its stand at the launch pad, July 13, 2021 · USSF 30th Space Wing/Chris Okula & NASA/Randy Beaudoin",
+          "narration": "July 13: the booster is lifted onto the stand at the launch pad.",
+          "source": {
+            "id": "nasa:KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442",
+            "url": "https://images.nasa.gov/details/KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442",
+            "credit": "USSF 30th SW/Chris Okula & NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442 (4K 3:33, 13/07/2021: tầng một Landsat 9 được cẩu lên bệ); KHÁC cú/đoạn cảnh mở đầu",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 6.0 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_14.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: the ISA-ASA is lifted and mated to the booster at Space Launch Complex 3, July 14, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "narration": "July 14: adapters linking the booster to the Centaur are lifted and mated.",
+          "source": {
+            "id": "nasa:KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446",
+            "url": "https://images.nasa.gov/details/KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446",
+            "credit": "USSF 30th SW/Mark Mackley",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446 (4K 2:49, 14/07/2021: ISA-ASA cẩu lên, ráp vào tầng một)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s; lần dùng 1 của nguồn này | Biên kịch 31/12: lời đổi theo QA 2. Định nghĩa NASA (chú thích ảnh KSC-20220728-PH-RNB01_0010): \"The ISA is the connecting piece of hardware between the Atlas V booster and the rocket's Centaur upper stage.\" Ảnh KSC-20220929-PH-RNB01_0029 gọi ISA/ASA là \"interstage adapter and aft stub adapter\"."
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_11.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: the Atlas V Centaur stage is lifted and mated at Space Launch Complex 3, July 15, 2021 · USSF 30th Space Wing/Joe Davila",
+          "narration": "July 15: the Centaur second stage is lifted and mated on top.",
+          "source": {
+            "id": "nasa:KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447",
+            "url": "https://images.nasa.gov/details/KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447",
+            "credit": "USSF 30th SW/Joe Davila",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447 (4K 1:45, 15/07/2021: Centaur cẩu lên, ráp)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 5.5 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "table",
+          "narration": "Three pieces in three days. The satellite would go on last, two months later.",
+          "data": {
+            "title": "THE STACK, 2021",
+            "columns": [
+              "DATE",
+              "PIECE"
+            ],
+            "reveal": "all",
+            "source": "NASA video captions",
+            "widths": [
+              0.9,
+              1.8
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "July 13",
+                  "Booster (first stage)"
+                ]
+              },
+              {
+                "cells": [
+                  "July 14",
+                  "Adapters (ISA-ASA)"
+                ]
+              },
+              {
+                "cells": [
+                  "July 15",
+                  "Centaur second stage"
+                ]
+              },
+              {
+                "cells": [
+                  "Sept. 15",
+                  "Landsat 9, in its fairing"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_08.mp4",
+          "clip_offset": 0.5,
+          "label": "Shown: the Atlas V fairings for Landsat 9 are lifted to vertical, Integrated Processing Facility, June 18, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "narration": "The fairings were already here. On June 18, they were lifted to vertical in the Integrated Processing Facility.",
+          "source": {
+            "id": "nasa:KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356",
+            "url": "https://images.nasa.gov/details/KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356",
+            "credit": "USSF 30th SW/Mark Mackley",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356 (4K 7:14, 18/06/2021: vỏ chụp mũi dựng đứng trong IPF); KHÁC cú/đoạn cảnh chương 1",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 8.0 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_18.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: Landsat 9 during encapsulation in the Atlas V fairings, Integrated Processing Facility, Aug. 16, 2021 · NASA/Randy Beaudoin",
+          "narration": "Aug. 16: Landsat 9 is encapsulated inside them.",
+          "source": {
+            "id": "nasa:KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662",
+            "url": "https://images.nasa.gov/details/KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662",
+            "credit": "NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662 (4K 2:32, 16/08/2021: đóng Landsat 9 vào vỏ chụp mũi)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 4.0 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_19.mp4",
+          "clip_offset": 3.0,
+          "label": "Shown: Landsat 9, inside its fairing, is lifted and mated to the Atlas V at Space Launch Complex 3, Sept. 15, 2021 · USSF 30th Space Wing/Pedro Carrillo",
+          "narration": "Sept. 15: the satellite is lifted and mated to the Atlas V at Space Launch Complex 3.",
+          "source": {
+            "id": "nasa:KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226",
+            "url": "https://images.nasa.gov/details/KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226",
+            "credit": "USSF 30th SW/Pedro Carrillo",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226 (4K 0:55, 15/09/2021: vệ tinh (trong vỏ) cẩu lên đỉnh tên lửa ở SLC-3)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.5 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "timeline",
+          "narration": "From the booster's arrival to launch: June 28 to Sept. 27, about three months.",
+          "data": {
+            "title": "LANDSAT 9, 2021",
+            "kicker": "PER NASA VIDEO CAPTIONS",
+            "focus": 6,
+            "reveal": "all",
+            "source": "NASA video captions; NASA Landsat 9 release",
+            "items": [
+              {
+                "when": "June 28",
+                "text": "Booster arrives"
+              },
+              {
+                "when": "July 13",
+                "text": "Booster on the stand"
+              },
+              {
+                "when": "July 15",
+                "text": "Centaur mated"
+              },
+              {
+                "when": "Aug. 16",
+                "text": "Landsat 9 encapsulated"
+              },
+              {
+                "when": "Sept. 15",
+                "text": "Satellite mated"
+              },
+              {
+                "when": "Sept. 27",
+                "text": "Launch",
+                "cue": "Sept. 27"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_28.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: an Atlas V launches Landsat 9 from Space Launch Complex 3, Vandenberg, Sept. 27, 2021 · NASA/Bill Ingalls",
+          "narration": "Sept. 27, 2021, 11:12 a.m. Pacific time: Landsat 9 lifts off from Space Launch Complex 3.",
+          "source": {
+            "id": "nasa:NHQ202109270014",
+            "url": "https://images.nasa.gov/details/NHQ202109270014",
+            "credit": "NASA/Bill Ingalls",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA NHQ202109270014 (ảnh 3280x3096, 27/09/2021: Atlas V phóng Landsat 9 từ SLC-3 (KHÁC ảnh 0010)); KHÁC ảnh cảnh mở bài (0010)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "flight",
+          "narration": "Just over 16 minutes into flight, the Centaur put Landsat 9 into a near-polar, sun-synchronous orbit. Its final altitude: 438 miles.",
+          "data": {
+            "title": "TO ORBIT",
+            "kicker": "LANDSAT 9, SEPT. 27, 2021",
+            "source": "NASA Landsat 9 blog; NASA Landsat 9 release",
+            "ground": 82,
+            "ground_label": "",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "p",
+                "kind": "launcher",
+                "label": "SLC-3",
+                "sub": "Vandenberg",
+                "x": 16,
+                "y": "ground",
+                "size": 84,
+                "pos": "down"
+              },
+              {
+                "id": "s",
+                "kind": "station",
+                "label": "Landsat 9",
+                "sub": "438 miles (705 km)",
+                "x": 80,
+                "y": 24,
+                "size": 90,
+                "pos": "down",
+                "cue": "438 miles"
+              }
+            ],
+            "paths": [
+              {
+                "from": "p",
+                "to": "s",
+                "shape": "arc",
+                "lift": 30,
+                "label": "just over 16 minutes",
+                "arrow": true,
+                "cue": "16 minutes"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "About 83 minutes after launch, a ground station in Svalbard, Norway, picked up its signals.",
+          "data": {
+            "title": "FIRST SIGNAL",
+            "kicker": "LANDSAT 9",
+            "center": "L9",
+            "on": "all",
+            "source": "NASA Landsat 9 release",
+            "layers": [
+              {
+                "name": "WHERE",
+                "range": "Svalbard, Norway"
+              },
+              {
+                "name": "WHEN",
+                "range": "about 83 minutes after launch"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Again, for JPSS-2",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_20.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: arrival of the JPSS-2 Atlas V booster at Vandenberg, July 11, 2022 · USSF 30th Space Wing/Josh Duffy and NASA/Randy Beaudoin",
+          "narration": "A year later, the same routine, for JPSS-2. July 11, 2022: its booster arrives.",
+          "source": {
+            "id": "nasa:KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293",
+            "url": "https://images.nasa.gov/details/KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293",
+            "credit": "USSF 30th SW/Josh Duffy and NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293 (4K 3:26, 11/07/2022: tầng một JPSS-2 tới, dỡ, chở về HIF); phần tới nơi",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.0 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_21.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the JPSS-2 booster is offloaded and transported to the HIF, July 11, 2022 · USSF 30th Space Wing/Josh Duffy and NASA/Randy Beaudoin",
+          "narration": "Offload, then the road to the HIF.",
+          "source": {
+            "id": "nasa:KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293",
+            "url": "https://images.nasa.gov/details/KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293",
+            "credit": "USSF 30th SW/Josh Duffy and NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293 (4K 3:26, 11/07/2022: tầng một JPSS-2 tới, dỡ, chở về HIF); phần chở trên đường; KHÁC cú lần 1",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 4.0 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_04.mp4",
+          "clip_offset": 0.1,
+          "label": "Shown: the Atlas V for JPSS-2 is lifted onto the mobile launcher, Space Launch Complex 3, Sept. 28, 2022 · USSF 30th Space Wing/Chris Okula & NASA/Randy Beaudoin",
+          "narration": "Sept. 28: the Atlas V is lifted onto the mobile launcher at SLC-3.",
+          "source": {
+            "id": "nasa:KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213",
+            "url": "https://images.nasa.gov/details/KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213",
+            "credit": "USSF 30th SW/Chris Okula & NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213 (4K 3:08, 28/09/2022: Atlas V cẩu lên bệ phóng di động ở SLC-3); KHÁC cú/đoạn cảnh mở bài",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 6.0 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_22.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: JPSS-2 is transported to Space Launch Complex 3 and lifted for mating, Oct. 18, 2022 · NASA/Randy Beaudoin and USSF 30th Space Wing/David Holman",
+          "narration": "Oct. 18: JPSS-2 is driven to the pad, then lifted and mated.",
+          "source": {
+            "id": "nasa:KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-3316645",
+            "url": "https://images.nasa.gov/details/KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-3316645",
+            "credit": "NASA/Randy Beaudoin and USSF 30th SW/David Holman",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-331 (4K 4:54, 18/10/2022: JPSS-2 chở ra bệ, cẩu lên, ráp)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 5.5 s; lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "table",
+          "narration": "Side by side, the two campaigns ran on a similar clock.",
+          "data": {
+            "title": "SAME PAD, TWO SATELLITES",
+            "columns": [
+              "",
+              "LANDSAT 9",
+              "JPSS-2"
+            ],
+            "reveal": "all",
+            "source": "NASA video captions; NASA Landsat 9 release; NASA JPSS-2 liftoff article",
+            "widths": [
+              1.1,
+              1.2,
+              1.2
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Booster arrives",
+                  "June 28, 2021",
+                  "July 11, 2022"
+                ]
+              },
+              {
+                "cells": [
+                  "Satellite mated",
+                  "Sept. 15, 2021",
+                  "Oct. 18, 2022"
+                ]
+              },
+              {
+                "cells": [
+                  "Launch",
+                  "Sept. 27, 2021",
+                  "Nov. 10, 2022"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_29.mp4",
+          "clip_offset": 1.5,
+          "label": "Shown: an Atlas V 401 soars after liftoff from Space Launch Complex 3 with JPSS-2 and LOFTID, Nov. 10, 2022 · NASA/Randy Beaudoin",
+          "narration": "Nov. 10, 2022, in the early hours: the Atlas V lifts off with JPSS-2 and a NASA test called LOFTID.",
+          "source": {
+            "id": "nasa:KSC-20221110-PH-RNB01_0001",
+            "url": "https://images.nasa.gov/details/KSC-20221110-PH-RNB01_0001",
+            "credit": "NASA/Randy Beaudoin",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20221110-PH-RNB01_0001 (ảnh 2682 px, 10/11/2022: Atlas V 401 bay lên sau khi rời bệ SLC-3)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 8.5 s (ảnh tĩnh → kbpan H=1080 ngang, đủ dài); lần dùng 1 của nguồn này"
+        },
+        {
+          "type": "layers",
+          "narration": "NASA said JPSS-2 would be renamed NOAA-21 in orbit, circling the globe 14 times a day, 512 miles above Earth.",
+          "data": {
+            "title": "JPSS-2 IN ORBIT",
+            "kicker": "PER NASA",
+            "center": "JPSS-2",
+            "on": "all",
+            "source": "NASA JPSS-2 media advisory; NASA JPSS-2 liftoff article",
+            "layers": [
+              {
+                "name": "NEW NAME",
+                "range": "NOAA-21"
+              },
+              {
+                "name": "LAPS",
+                "range": "14 a day"
+              },
+              {
+                "name": "HEIGHT",
+                "range": "512 miles"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "That's higher than Landsat 9, at 438 miles.",
+          "data": {
+            "title": "ORBIT HEIGHT",
+            "metric": "Miles above Earth",
+            "unit": "mi",
+            "source": "NASA JPSS-2 liftoff article; NASA Landsat 9 release",
+            "items": [
+              {
+                "name": "Landsat 9",
+                "value": 438,
+                "label": "438"
+              },
+              {
+                "name": "JPSS-2",
+                "value": 512,
+                "label": "512"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "JPSS-2 was also the 100th mission of NASA's Launch Services Program. Its tally since 1998: 55 missions from Florida, 40 from Vandenberg.",
+          "data": {
+            "title": "NASA LSP MISSIONS BY SITE",
+            "metric": "Missions since 1998",
+            "unit": "",
+            "source": "NASA LSP 100th mission",
+            "items": [
+              {
+                "name": "Florida's Space Coast",
+                "value": 55,
+                "label": "55"
+              },
+              {
+                "name": "Vandenberg",
+                "value": 40,
+                "label": "40"
+              },
+              {
+                "name": "Kwajalein Atoll",
+                "value": 3,
+                "label": "3"
+              },
+              {
+                "name": "Kodiak, Alaska",
+                "value": 1,
+                "label": "1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Built here, flown south",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_vandenberg/vdb_15.mp4",
+          "clip_offset": 0.3,
+          "label": "Shown: the ISA-ASA is lifted at Space Launch Complex 3, July 14, 2021 · USSF 30th Space Wing/Mark Mackley",
+          "narration": "Much of the footage in this video was filmed by the base's own 30th Space Wing videographers.",
+          "source": {
+            "id": "nasa:KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446",
+            "url": "https://images.nasa.gov/details/KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446",
+            "credit": "USSF 30th SW/Mark Mackley",
+            "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+          },
+          "goi_y_hinh": "NASA KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446 (4K 2:49, 14/07/2021: ISA-ASA cẩu lên, ráp vào tầng một); KHÁC cú/đoạn lần 1 (cú rộng, thấy tháp)",
+          "note": "QA 2 gán 31/12. | THIẾU: chờ Săn nguồn 1/QA 2 cắt + gán; cần đoạn liền ≥ 7.5 s; lần dùng 2 của nguồn này"
+        },
+        {
+          "type": "layers",
+          "narration": "Arrive, stack, encapsulate, mate, launch. For Landsat 9 and JPSS-2, the steps ran in that order.",
+          "data": {
+            "title": "THE ROUTINE",
+            "kicker": "LANDSAT 9 AND JPSS-2",
+            "center": "ATLAS V",
+            "on": "all",
+            "source": "NASA video captions",
+            "layers": [
+              {
+                "name": "1",
+                "range": "booster arrives"
+              },
+              {
+                "name": "2",
+                "range": "stacked at the pad"
+              },
+              {
+                "name": "3",
+                "range": "satellite in its fairing"
+              },
+              {
+                "name": "4",
+                "range": "mated, then launch"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Which job would you take here: stacking the rocket, or calling the launch weather? Comment STACK or WEATHER.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment STACK or WEATHER",
+            "rows": [
+              {
+                "value": "STACK",
+                "label": "lift and mate the rocket"
+              },
+              {
+                "value": "WEATHER",
+                "label": "launch weather officer"
+              }
+            ],
+            "source": "NASA captions"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442",
+      "url": "https://images.nasa.gov/details/KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442",
+      "credit": "USSF 30th SW/Chris Okula & NASA/Randy Beaudoin",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20221110-PH-JND01_0002_",
+      "url": "https://images.nasa.gov/details/KSC-20221110-PH-JND01_0002_",
+      "credit": "USSF 30th SW/Joe Davila",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213",
+      "url": "https://images.nasa.gov/details/KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213",
+      "credit": "USSF 30th SW/Chris Okula & NASA/Randy Beaudoin",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:NHQ202109270010",
+      "url": "https://images.nasa.gov/details/NHQ202109270010",
+      "credit": "NASA/Bill Ingalls",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356",
+      "url": "https://images.nasa.gov/details/KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356",
+      "credit": "USSF 30th SW/Mark Mackley",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447",
+      "url": "https://images.nasa.gov/details/KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447",
+      "credit": "USSF 30th SW/Joe Davila",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:VAFB-20171112-PH_KLS01_0004",
+      "url": "https://images.nasa.gov/details/VAFB-20171112-PH_KLS01_0004",
+      "credit": "NASA/Kim Shiflett",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-85P-287",
+      "url": "https://images.nasa.gov/details/KSC-85P-287",
+      "credit": "NASA",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-99PP-1051",
+      "url": "https://images.nasa.gov/details/KSC-99PP-1051",
+      "credit": "NASA",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
+      "url": "https://images.nasa.gov/details/KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1",
+      "credit": "USSF 30th SW/Mark Mackley",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446",
+      "url": "https://images.nasa.gov/details/KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446",
+      "credit": "USSF 30th SW/Mark Mackley",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662",
+      "url": "https://images.nasa.gov/details/KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662",
+      "credit": "NASA/Randy Beaudoin",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226",
+      "url": "https://images.nasa.gov/details/KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226",
+      "credit": "USSF 30th SW/Pedro Carrillo",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:NHQ202109270014",
+      "url": "https://images.nasa.gov/details/NHQ202109270014",
+      "credit": "NASA/Bill Ingalls",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293",
+      "url": "https://images.nasa.gov/details/KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293",
+      "credit": "USSF 30th SW/Josh Duffy and NASA/Randy Beaudoin",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-3316645",
+      "url": "https://images.nasa.gov/details/KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-3316645",
+      "credit": "NASA/Randy Beaudoin and USSF 30th SW/David Holman",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    },
+    {
+      "id": "nasa:KSC-20221110-PH-RNB01_0001",
+      "url": "https://images.nasa.gov/details/KSC-20221110-PH-RNB01_0001",
+      "credit": "NASA/Randy Beaudoin",
+      "license": "Tư liệu NASA / Lực lượng Không gian Mỹ (chính phủ Mỹ) — public domain ở Mỹ; ghi credit; không ngụ ý NASA hay Bộ Quốc phòng bảo trợ; né logo/chữ NASA làm điểm nhấn. Clip không kèm tiếng."
+    }
+  ],
+  "data_sources": [
+    "NASA Earth Observatory (2013); NASA LSP, Launch Operations",
+    "NASA caption KSC-99PP-1051",
+    "NASA Earth Observatory (2013)",
+    "NASA JPSS-2 media advisory",
+    "NASA LSP, Launch Operations",
+    "NASA caption KSC-99PP-1051; NASA History: MOL",
+    "NASA History: MOL",
+    "NASA video captions",
+    "NASA video captions; NASA Landsat 9 release",
+    "NASA Landsat 9 blog; NASA Landsat 9 release",
+    "NASA Landsat 9 release",
+    "NASA video captions; NASA Landsat 9 release; NASA JPSS-2 liftoff article",
+    "NASA JPSS-2 media advisory; NASA JPSS-2 liftoff article",
+    "NASA JPSS-2 liftoff article; NASA Landsat 9 release",
+    "NASA LSP 100th mission",
+    "NASA captions"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_c15_vandenberg_launch_south_bg.jpg",
+    "kicker": "",
+    "line1": "ROCKETS FLY SOUTH",
+    "line2": "VANDENBERG",
+    "badge": "",
+    "text_scale": 1.15,
+    "note": "Biên kịch đề xuất chữ; Thiết kế chọn khung + quyết chữ. Gợi ý khung: ảnh phóng Landsat 9 NHQ202109270010 hoặc cú cẩu tầng một (LVOS). Không khung có logo ULA to giữa, không chữ chèn."
+  },
+  "sample": false,
+  "description": "At Vandenberg Space Force Base, California, rockets launch south toward polar orbits. Follow two Atlas V rockets stacked there, for Landsat 9 (2021) and JPSS-2 (2022), and a pad that waited 30 years for a launch.\n\nKey facts (per NASA):\n- Why here: the base juts out into the Pacific, so rockets can launch south without flying over populated areas; preferred for north-south and polar orbits.\n- History: Camp Cooke, an Army training facility, dates to 1941; in 1958 it was renamed Vandenberg Air Force Base, after Gen. Hoyt S. Vandenberg. It is now a Space Force base.\n- SLC-6: built from 1966 for the Manned Orbiting Laboratory, converted for the space shuttle (Enterprise fit checks in 1985), first used by Athena rockets in 1995.\n- Landsat 9: booster arrived June 28, 2021; launched Sept. 27, 2021, from Space Launch Complex 3.\n- JPSS-2: launched Nov. 10, 2022, the 100th mission of NASA's Launch Services Program.\n\nWhich job would you take: stacking the rocket, or calling the launch weather? Comment STACK or WEATHER.\n[[CHAPTERS]]\n\nFootage: NASA Image and Video Library (public domain), much of it filmed by U.S. Space Force 30th Space Wing (30th SW) videographers. People are not identified unless the NASA caption names them. No NASA, Space Force or DoD endorsement implied. Diagrams are not to scale.\n\nSources & credits:\n- USSF 30th SW/Chris Okula & NASA/Randy Beaudoin | nasa:KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442 | https://images.nasa.gov/details/KSC-20210713-MH-CSO01_0002-Landsat-9_Atlas_V_Booster_LVOS-3281442\n- USSF 30th SW/Joe Davila | nasa:KSC-20221110-PH-JND01_0002_ | https://images.nasa.gov/details/KSC-20221110-PH-JND01_0002_\n- USSF 30th SW/Chris Okula & NASA/Randy Beaudoin | nasa:KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213 | https://images.nasa.gov/details/KSC-20220928-MH-CNO01-0002-JPSS-2_Launch_Vehicle_on_Stand-3315213\n- NASA/Bill Ingalls | nasa:NHQ202109270010 | https://images.nasa.gov/details/NHQ202109270010\n- USSF 30th SW/Mark Mackley | nasa:KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356 | https://images.nasa.gov/details/KSC-20210618-MH-MPM01_0002-Landsat_9_Fairings_Lift_to_Vertical-3279356\n- USSF 30th SW/Joe Davila | nasa:KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447 | https://images.nasa.gov/details/KSC-20210715-MH-JDV01_0002-Landsat-9_Atlas_V_Centaur_Lift_and_Mate-3281447\n- NASA/Kim Shiflett | nasa:VAFB-20171112-PH_KLS01_0004 | https://images.nasa.gov/details/VAFB-20171112-PH_KLS01_0004\n- NASA | nasa:KSC-85P-287 | https://images.nasa.gov/details/KSC-85P-287\n- NASA | nasa:KSC-99PP-1051 | https://images.nasa.gov/details/KSC-99PP-1051\n- USSF 30th SW/Mark Mackley | nasa:KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1 | https://images.nasa.gov/details/KSC-20210628-MH-MPM01-0001-Landsat_9_Atlas_V_Booster_Arrival_Offload_Transport-3279969_1\n- USSF 30th SW/Mark Mackley | nasa:KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446 | https://images.nasa.gov/details/KSC-20210714-MH-MPM01_0002-Landsat-9_Atlas_V_ISA_Lift_and_Mate-3281446\n- NASA/Randy Beaudoin | nasa:KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662 | https://images.nasa.gov/details/KSC-20210816-MH-MKM01_0001-Landsat-9_Encapsulation-3283662\n- USSF 30th SW/Pedro Carrillo | nasa:KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226 | https://images.nasa.gov/details/KSC-20210915-MH-PPC01_0001-Landsat_9_Spacecraft_Lift_and_Mate_SLC_3-3286226\n- NASA/Bill Ingalls | nasa:NHQ202109270014 | https://images.nasa.gov/details/NHQ202109270014\n- USSF 30th SW/Josh Duffy and NASA/Randy Beaudoin | nasa:KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293 | https://images.nasa.gov/details/KSC-20220711-MH-JND01-0002-JPSS_2_Booster_Arrival_Offload_Transport-3309293\n- NASA/Randy Beaudoin and USSF 30th SW/David Holman | nasa:KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-3316645 | https://images.nasa.gov/details/KSC-20221018-MH-DNH01-0002-JPSS_2_Spacecraft_Transport_to_Pad_Lift_Mate_VSFB-3316645\n- NASA/Randy Beaudoin | nasa:KSC-20221110-PH-RNB01_0001 | https://images.nasa.gov/details/KSC-20221110-PH-RNB01_0001\n- Data: NASA Earth Observatory (2013); NASA LSP, Launch Operations; NASA caption KSC-99PP-1051; NASA JPSS-2 media advisory; NASA History: MOL; NASA video captions; NASA Landsat 9 release; NASA Landsat 9 blog; NASA JPSS-2 liftoff article; NASA LSP 100th mission"
+}
