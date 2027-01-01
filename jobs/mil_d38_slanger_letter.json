@@ -1,0 +1,204 @@
+{
+  "id": "mil_d38_slanger_letter",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_1",
+  "series_badge": "ARMY HISTORY • 1944",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFD54F",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_d38_slanger_letter_bg.jpg",
+    "kicker": "ARMY NURSE CORPS • 1944",
+    "line1": "\"WE DOFF",
+    "line2": "OUR HELMETS\"",
+    "cta": "WHO WOULD YOU THANK?",
+    "sub": "",
+    "bang": " "
+  },
+  "title": "Army Nurses Wrote to Every G.I. Hundreds Replied",
+  "niche": "military",
+  "description": "In 1944, Army nurses signed a letter to Stars and Stripes, addressed to every G.I. One of them was Lt. Frances Y. Slanger, in her tent in Belgium, far from home in Roxbury, Massachusetts. \"Sure we rough it. But compared to the way you men are taking it we can't complain, nor do we feel that bouquets are due us ... it is to you we doff our helmets. To every G.I. wearing the American uniform, for you we have the greatest admiration and respect.\"\nOn Oct. 21, 1944, Lt. Slanger died of wounds caused by the shelling of her tented hospital area. Through the same newspaper, hundreds of soldiers replied: \"To all Army nurses overseas: ... You are here because you felt you were needed.\"\nOn Feb. 13, 1945, the Army's hospital ship with the largest patient capacity (1,628 patients) was named The Frances Y. Slanger. Facts and quotes per the U.S. Army Center of Military History.\nWho would you thank? Comment below.\n\nSource: \"Highlights in the History of the Army Nurse Corps,\" U.S. Army Center of Military History (1981), via govinfo: https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo184609\nPhotos: U.S. Army Signal Corps (111-SC), National Archives. Taken in France in June and July 1944, except one in Liège, Belgium, on Oct. 2, 1944, and one in France with no date given. They do not show the events described; only one photo shows Lt. Slanger. Two scenes are illustrations. Use does not imply U.S. Army endorsement.\n\n#armynurse #ww2 #usarmy #history #Shorts",
+  "hashtags": [
+    "#armynurse",
+    "#ww2",
+    "#usarmy",
+    "#history",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "1944 • ARMY NURSE CORPS",
+        "title": "A LETTER TO EVERY G.I.",
+        "sub": "Sent to Stars and Stripes, per CMH • shown: France, June 1944",
+        "color": "#FFD54F"
+      },
+      "narration": "1944: Army nurses signed a letter to every G.I."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_02.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ONE SIGNER",
+        "title": "LT. FRANCES Y. SLANGER",
+        "sub": "In her tent in Belgium, per CMH • shown: Slanger, France, June 1944",
+        "color": "#80D8FF"
+      },
+      "narration": "One signer: Lieutenant Frances Slanger."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_03.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LETTER",
+        "title": "\"SURE WE ROUGH IT.\"",
+        "sub": "Shown: Army nurse, Omaha Beach, June 1944",
+        "color": "#FFD54F"
+      },
+      "narration": "\"Sure we rough it.\""
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_04.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LETTER",
+        "title": "\"WE CAN'T COMPLAIN\"",
+        "sub": "Shown: Normandy, July 1944",
+        "color": "#FFD54F"
+      },
+      "narration": "\"But compared to the way you men are taking it, we can't complain.\""
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_05.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LETTER",
+        "title": "\"WE DOFF OUR HELMETS\"",
+        "sub": "\"It is to you,\" per CMH • shown: Normandy, July 1944",
+        "color": "#FFD54F"
+      },
+      "narration": "\"It is to you we doff our helmets.\""
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_09.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE LETTER",
+        "title": "ADMIRATION AND RESPECT",
+        "sub": "To every G.I. in uniform, per CMH • shown: Normandy, July 1944",
+        "color": "#FFD54F"
+      },
+      "narration": "\"For you we have the greatest admiration and respect.\""
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_06.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BELGIUM",
+        "title": "OCT. 21, 1944",
+        "sub": "Died of wounds from shelling, per CMH • shown: France, June 1944",
+        "color": "#B0BEC5"
+      },
+      "narration": "On October 21, 1944, shelling took her life."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_11.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "STARS AND STRIPES",
+        "title": "HUNDREDS REPLIED",
+        "sub": "Illustration. Through the same newspaper, per CMH",
+        "color": "#80D8FF"
+      },
+      "narration": "Hundreds of soldiers replied:"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_07.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REPLY",
+        "title": "\"TO ALL ARMY NURSES\"",
+        "sub": "Soldiers to Army nurses, per CMH • shown: hospital in France",
+        "color": "#80D8FF"
+      },
+      "narration": "\"To all Army nurses overseas.\""
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_08.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "THE REPLY",
+        "title": "\"YOU WERE NEEDED\"",
+        "sub": "The soldiers' reply, per CMH • shown: Liège, Belgium, Oct. 1944",
+        "color": "#80D8FF"
+      },
+      "narration": "\"You are here because you felt you were needed.\""
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_12.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FEB. 13, 1945",
+        "title": "THE FRANCES Y. SLANGER",
+        "sub": "Illustration. Ship for 1,628 patients, per CMH",
+        "color": "#FFFFFF"
+      },
+      "narration": "1945: an Army hospital ship took her name."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_d5/w38d5_10.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR TURN",
+        "title": "WHO WOULD YOU THANK?",
+        "sub": "Comment below • shown: Normandy, July 1944",
+        "color": "#FFD54F"
+      },
+      "narration": "Who would you thank? Comment below."
+    }
+  ]
+}
