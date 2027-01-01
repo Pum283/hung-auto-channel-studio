@@ -1,0 +1,1180 @@
+{
+  "id": "long_c17_kc135_zero_g",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_c17",
+  "channel_id": "yt_us_mil_4",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "The Air Force Tanker That Taught Astronauts to Float",
+  "hashtags": [
+    "kc135",
+    "nasa",
+    "airforce",
+    "astronaut",
+    "zerogravity"
+  ],
+  "description_intro": "For decades, NASA trained astronauts to float inside a KC-135, a version of the Air Force's Stratotanker refueling jet. Flying parabolic arcs, it gave Gemini, Apollo and shuttle crews short stretches of weightlessness, and even rehearsed Moon walks at one-sixth gravity.\n\nKey facts (per NASA):\n- 1963: NASA's nine new astronauts completed zero-gravity training at Wright-Patterson Air Force Base, Ohio. A modified KC-135 flew each twice; a flight included 20 zero-gravity parabolas, each lasting 30 seconds.\n- 1966: Gemini 10 and Gemini 12 crews trained aboard an Air Force KC-135.\n- 1968: a NASA caption gives weightless periods of 20 to 25 seconds and a test area about 60 feet long, 10 feet wide and 7 feet high.\n- 1969–1972: Apollo 11, 14 and 17 astronauts trained aboard Air Force KC-135s; for Apollo 14 the training simulated the Moon's 1/6 gravity.\n- 1979–1980: winglets tested on an Air Force KC-135 reduced drag by as much as 7 percent.\n- 1979: a NASA caption describes a series of 30-second weightless sessions.\n- 1998: NASA compared ZBLAN glass fibers pulled aboard the KC-135 with fibers pulled in normal gravity.\n- 2004: based at Ellington Field near Johnson Space Center, it often flew parabolas over the Gulf of Mexico.\n\nWould you ride it? Comment FLOAT or PASS.\n[[CHAPTERS]]\n\nPhotos: NASA Image and Video Library (public domain). People are identified only as NASA's captions name them. Float times differ by year because NASA's captions differ. No NASA or U.S. Air Force endorsement implied. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Floating inside a tanker",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s87_44950.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: astronaut candidates N. Jan Davis (left) and Mae C. Jemison free-float aboard the KC-135 NASA 930, 1987 · NASA",
+          "narration": "These two astronaut candidates, Jan Davis and Mae Jemison, are floating in 1987. Not in space: inside a jet.",
+          "source": {
+            "id": "nasa:S87-44950",
+            "url": "https://images.nasa.gov/details/S87-44950",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "The jet flew arcs: up, over the top, and down. For a few seconds on each arc, everyone inside floats.",
+          "data": {
+            "title": "A PARABOLIC ARC",
+            "kicker": "HOW THE JET MADE WEIGHTLESSNESS",
+            "source": "NASA photo caption s66-28583 (1966)",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "s",
+                "kind": "aircraft",
+                "label": "",
+                "x": 10,
+                "y": 74,
+                "size": 70
+              },
+              {
+                "id": "t",
+                "kind": "dot",
+                "label": "FLOAT",
+                "sub": "weightless",
+                "x": 50,
+                "y": 35,
+                "pos": "up",
+                "cue": "floats"
+              },
+              {
+                "id": "e",
+                "kind": "dot",
+                "label": "",
+                "x": 90,
+                "y": 74
+              }
+            ],
+            "paths": [
+              {
+                "from": "s",
+                "to": "e",
+                "shape": "arc",
+                "lift": 52,
+                "tone": "gold",
+                "arrow": true,
+                "cue": "arcs"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_6870371.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Dr. Wernher von Braun inside the KC-135 in flight, 1968 · NASA",
+          "narration": "It was a KC-135, the Air Force's Stratotanker, a plane built to refuel other aircraft in flight.",
+          "source": {
+            "id": "nasa:6870371",
+            "url": "https://images.nasa.gov/details/6870371",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Coming up: nine astronauts in 1963, Moon walk rehearsals, and glass fibers pulled in low gravity.",
+          "data": {
+            "title": "COMING UP",
+            "kicker": "PER NASA",
+            "reveal": "cue",
+            "source": "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption S70-53479 (1970); NASA photo caption 0003771 (1998)",
+            "items": [
+              {
+                "when": "1963",
+                "text": "Nine astronauts, 20 arcs a flight",
+                "cue": "nine"
+              },
+              {
+                "when": "1970",
+                "text": "Rehearsing the Moon",
+                "cue": "Moon"
+              },
+              {
+                "when": "1998",
+                "text": "Glass fibers in low gravity",
+                "cue": "glass"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "A tanker on loan",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_e_4123.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Boeing KC-135 Stratotanker on the runway at Edwards, Calif., 1958 · NASA",
+          "narration": "In 1957 and 1958, a KC-135, the military version of Boeing's 707, flew approach tests at Edwards, California.",
+          "source": {
+            "id": "nasa:E-4123",
+            "url": "https://images.nasa.gov/details/E-4123",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "NASA used it for something else: making people weightless.",
+          "data": {
+            "title": "THE KC-135",
+            "kicker": "PER NASA CAPTIONS",
+            "center": "KC-135",
+            "on": "all",
+            "source": "NASA photo caption E-4123 (1958); NASA photo caption S89-33292 (1989)",
+            "layers": [
+              {
+                "name": "FAMILY",
+                "range": "military 707"
+              },
+              {
+                "name": "MAIN JOB",
+                "range": "refueling"
+              },
+              {
+                "name": "FOR NASA",
+                "range": "weightless trainer"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Gemini: nine astronauts, 20 arcs",
+      "scenes": [
+        {
+          "type": "geo",
+          "narration": "May 1963, Wright-Patterson Air Force Base, Ohio: a modified KC-135 flew NASA's nine new astronauts, two flights each.",
+          "data": {
+            "title": "MAY 1963",
+            "kicker": "ZERO-GRAVITY TRAINING",
+            "source": "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963)",
+            "base": "us",
+            "places": [
+              {
+                "name": "Wright-Patterson AFB",
+                "sub": "Ohio",
+                "lat": 39.82,
+                "lon": -84.05,
+                "kind": "base",
+                "pos": "up",
+                "cue": "Wright-Patterson"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Each flight: 20 parabolas, each lasting 30 seconds. About ten minutes of floating.",
+          "data": {
+            "title": "ONE FLIGHT, 1963",
+            "kicker": "20 PARABOLAS × 30 SECONDS",
+            "source": "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); ten minutes = channel math",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "aircraft",
+                "label": "",
+                "x": 25.0,
+                "y": 62,
+                "size": 60
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "",
+                "x": 75.0,
+                "y": 62
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "wave",
+                "tone": "gold",
+                "arrow": true,
+                "label": "20 parabolas, 30 s each",
+                "pos": "down",
+                "cue": "20"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s66_28583.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Gemini 10 crew John W. Young (left) and Michael Collins in zero-gravity egress training aboard an Air Force KC-135, April 1966 · NASA",
+          "narration": "By 1966, Gemini crews rehearsed on it. Here, John Young and Michael Collins practice egress, climbing out of a spacecraft.",
+          "source": {
+            "id": "nasa:s66-28583",
+            "url": "https://images.nasa.gov/details/s66-28583",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "In NASA's words, the airplane, flying a parabolic curve, creates a weightless environment.",
+          "data": {
+            "kicker": "APRIL 1966",
+            "text": "The airplane, flying a parabolic curve, creates a weightless environment as a training exercise in preparation for spaceflight.",
+            "who": "NASA photo caption",
+            "role": "Gemini 10 training",
+            "source": "NASA photo caption s66-28583 (1966)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s66_40098.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Michael Collins trains with micrometeorite experiment-type equipment aboard an Air Force KC-135, June 1966 · NASA",
+          "narration": "Collins also practiced with experiment gear for his Gemini 10 spacewalk.",
+          "source": {
+            "id": "nasa:s66-40098",
+            "url": "https://images.nasa.gov/details/s66-40098",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s66_57365.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Edwin E. Aldrin Jr., Gemini 12 pilot, in a mock-up of the Gemini adapter section aboard an Air Force KC-135, Oct. 1966 · NASA",
+          "narration": "In October 1966, Buzz Aldrin practiced work tasks in a mock-up of part of the Gemini spacecraft, inside the jet.",
+          "source": {
+            "id": "nasa:s66-57365",
+            "url": "https://images.nasa.gov/details/s66-57365",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "So KC-135s trained new astronauts in 1963, then Gemini crews in 1966.",
+          "data": {
+            "title": "GEMINI ON THE KC-135",
+            "kicker": "PER NASA",
+            "reveal": "cue",
+            "source": "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption s66-28583 (1966); NASA photo caption s66-40098 (1966); NASA photo caption s66-57365 (1966)",
+            "items": [
+              {
+                "when": "May 1963",
+                "text": "Nine new astronauts",
+                "cue": "new astronauts"
+              },
+              {
+                "when": "Apr. 1966",
+                "text": "Gemini 10 egress",
+                "cue": "Gemini crews"
+              },
+              {
+                "when": "Oct. 1966",
+                "text": "Gemini 12 work tasks",
+                "cue": "1966"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rehearsing the Moon",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "In 1968, NASA gave the KC-135A's weightless periods as 20 to 25 seconds each.",
+          "data": {
+            "title": "THE KC-135A IN 1968",
+            "columns": [
+              "",
+              "PER NASA"
+            ],
+            "reveal": "cue",
+            "source": "NASA photo caption 6870371 (1968)",
+            "widths": [
+              1.2,
+              2.0
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Each float",
+                  "20 to 25 seconds"
+                ],
+                "cue": "1968"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Its test area was about 60 feet long, 10 feet wide and 7 feet high.",
+          "data": {
+            "title": "THE KC-135A IN 1968",
+            "columns": [
+              "",
+              "PER NASA"
+            ],
+            "reveal": "cue",
+            "source": "NASA photo caption 6870371 (1968)",
+            "widths": [
+              1.2,
+              2.0
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Each float",
+                  "20 to 25 seconds"
+                ]
+              },
+              {
+                "cells": [
+                  "Test area length",
+                  "about 60 ft"
+                ],
+                "cue": "60 feet"
+              },
+              {
+                "cells": [
+                  "Width",
+                  "10 ft"
+                ],
+                "cue": "10 feet"
+              },
+              {
+                "cells": [
+                  "Height",
+                  "7 ft"
+                ],
+                "cue": "7 feet"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s69_39269.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Edwin E. Aldrin Jr., Apollo 11 lunar module pilot, in zero-gravity training aboard a U.S. Air Force KC-135, July 10, 1969 · NASA",
+          "narration": "July 1969: Aldrin, Apollo 11's lunar module pilot, trains in the type of suit he would wear on the Moon.",
+          "source": {
+            "id": "nasa:S69-39269",
+            "url": "https://images.nasa.gov/details/S69-39269",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "For Apollo 11 and Apollo 14, NASA's captions say the Air Force KC-135 flew out of Patrick Air Force Base, Florida.",
+          "data": {
+            "title": "APOLLO TRAINING FLIGHTS",
+            "kicker": "PER NASA CAPTIONS",
+            "source": "NASA photo caption S69-39269 (1969); NASA photo caption S70-53479 (1970)",
+            "base": "us",
+            "places": [
+              {
+                "name": "Patrick AFB",
+                "sub": "Florida",
+                "lat": 28.23,
+                "lon": -80.61,
+                "kind": "base",
+                "pos": "left",
+                "cue": "Patrick"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s70_53479.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Alan B. Shepard Jr. pulls the modular equipment transporter (MET); Edgar D. Mitchell behind it, aboard an Air Force KC-135, Nov. 1970 · NASA",
+          "narration": "For Apollo 14, Alan Shepard pulled the equipment cart called the MET, with Edgar Mitchell behind it.",
+          "source": {
+            "id": "nasa:S70-53479",
+            "url": "https://images.nasa.gov/details/S70-53479",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "For the Moon walks, NASA says this training simulated the one-sixth gravity the astronauts would meet there.",
+          "data": {
+            "title": "MOON PRACTICE, 1970",
+            "metric": "Gravity, Earth = 1",
+            "unit": "",
+            "source": "NASA photo caption S70-53479 (1970)",
+            "items": [
+              {
+                "name": "Earth",
+                "value": 1,
+                "label": "1"
+              },
+              {
+                "name": "Moon, simulated",
+                "value": 0.167,
+                "label": "1/6"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s72_50270.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Eugene A. Cernan simulates removing an experiment package from the aft end of a Lunar Roving Vehicle, aboard a U.S. Air Force KC-135, Sept. 1972 · NASA",
+          "narration": "In 1972, Gene Cernan of Apollo 17 practiced removing an experiment package from a lunar rover.",
+          "source": {
+            "id": "nasa:S72-50270",
+            "url": "https://images.nasa.gov/details/S72-50270",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Moon crews rehearsed in it, like Apollo 11, 14 and 17.",
+          "data": {
+            "title": "APOLLO ON THE KC-135",
+            "kicker": "PER NASA CAPTIONS",
+            "reveal": "cue",
+            "source": "NASA photo caption S69-39269 (1969); NASA photo caption S70-53479 (1970); NASA photo caption S72-50270 (1972)",
+            "items": [
+              {
+                "when": "1969",
+                "text": "Apollo 11: Aldrin's suit",
+                "cue": "Moon"
+              },
+              {
+                "when": "1970",
+                "text": "Apollo 14: the MET cart",
+                "cue": "14"
+              },
+              {
+                "when": "1972",
+                "text": "Apollo 17: rover tasks",
+                "cue": "17"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wingtips and new astronauts",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_ec79_11481.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a chase-plane view of tufts on the KC-135 winglet, 1979 · NASA",
+          "narration": "In 1979, a KC-135 tested something else: winglets, developed by NASA Langley's Richard Whitcomb.",
+          "source": {
+            "id": "nasa:EC79-11481",
+            "url": "https://images.nasa.gov/details/EC79-11481",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Those strings are tufts. Neat rows mean smooth airflow. Moving violently suggests turbulence. Pointing forward means the flow reversed.",
+          "data": {
+            "title": "READING TUFTS",
+            "columns": [
+              "TUFTS",
+              "AIRFLOW"
+            ],
+            "reveal": "cue",
+            "source": "NASA photo caption EC79-11481 (1979)",
+            "widths": [
+              1.4,
+              1.6
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Neat rows",
+                  "smooth"
+                ],
+                "cue": "Neat"
+              },
+              {
+                "cells": [
+                  "Moving violently",
+                  "turbulent"
+                ],
+                "cue": "violently"
+              },
+              {
+                "cells": [
+                  "Pointing forward",
+                  "reversed"
+                ],
+                "cue": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_ec79_11484.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: the KC-135 with winglets in flight over the San Gabriel Mountains, south of Edwards AFB, 1979 · NASA",
+          "narration": "Flights in 1979 and 1980 showed drag reduced by as much as 7 percent. Winglets soon appeared on production aircraft.",
+          "source": {
+            "id": "nasa:EC79-11484",
+            "url": "https://images.nasa.gov/details/EC79-11484",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "NASA also reported a 7 percent improvement in range over the standard KC-135.",
+          "data": {
+            "title": "WINGLETS, 1979–80",
+            "kicker": "PER NASA",
+            "center": "KC-135",
+            "on": "all",
+            "source": "NASA photo caption EC79-11484 (1979); NASA photo caption EC79-11314 (1979)",
+            "layers": [
+              {
+                "name": "DRAG",
+                "range": "up to 7% less"
+              },
+              {
+                "name": "RANGE",
+                "range": "up 7%"
+              },
+              {
+                "name": "LATER",
+                "range": "production aircraft"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s79_28602.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: astronaut candidate Guion S. Bluford and Aviation Safety Officer Charles F. Hayes during a zero-gravity flight, March 1979 · NASA",
+          "narration": "Back to floating. In 1979, astronaut candidate Guion Bluford flew 30-second weightless sessions. The flight included a motion sickness experiment.",
+          "source": {
+            "id": "nasa:S79-28602",
+            "url": "https://images.nasa.gov/details/S79-28602",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "NASA's captions give different float times: 30 seconds per parabola in 1963, 20 to 25 seconds in 1968, and 30-second sessions in 1979.",
+          "data": {
+            "title": "HOW LONG IS ONE FLOAT?",
+            "kicker": "PER NASA, BY YEAR",
+            "reveal": "cue",
+            "source": "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption 6870371 (1968); NASA photo caption S79-28602 (1979)",
+            "items": [
+              {
+                "when": "1963",
+                "text": "30 seconds per parabola",
+                "cue": "1963"
+              },
+              {
+                "when": "1968",
+                "text": "20 to 25 seconds",
+                "cue": "1968"
+              },
+              {
+                "when": "1979",
+                "text": "30-second sessions",
+                "cue": "1979"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s79_32260.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: astronaut candidate Daniel C. Brandenstein flying in midair on the KC-135, May 1979 · NASA",
+          "narration": "Another 1979 candidate, Daniel Brandenstein, flies midair on the KC-135.",
+          "source": {
+            "id": "nasa:S79-32260",
+            "url": "https://images.nasa.gov/details/S79-32260",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s81_34467.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Joe H. Engle, STS-2 commander, practices donning and doffing his EMU aboard a KC-135 zero-gravity aircraft, 1981 · NASA",
+          "narration": "In 1981, Joe Engle, commanding the second shuttle flight, practiced getting in and out of his spacesuit.",
+          "source": {
+            "id": "nasa:S81-34467",
+            "url": "https://images.nasa.gov/details/S81-34467",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "A flying lab",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s83_42869.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: weightless testing of a Marshall Space Flight Center materials processing experiment aboard KC-135 NASA 930, Oct. 1983 · NASA",
+          "narration": "It tested hardware too. In October 1983, a Marshall materials processing experiment flew on the KC-135 called NASA 930.",
+          "source": {
+            "id": "nasa:S83-42869",
+            "url": "https://images.nasa.gov/details/S83-42869",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s84_37514.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Marc Garneau, 41-G payload specialist for Canada's National Research Council, aboard the KC-135, July 1984 · NASA",
+          "narration": "In 1984, Marc Garneau, soon to be Canada's first representative in space, got the feel of zero gravity aboard.",
+          "source": {
+            "id": "nasa:s84-37514",
+            "url": "https://images.nasa.gov/details/s84-37514",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "His shuttle flight, 41-G on Challenger, would carry five astronauts, a Navy oceanographer and Canada's first representative.",
+          "data": {
+            "title": "MISSION 41-G, 1984",
+            "kicker": "PER NASA",
+            "center": "41-G",
+            "on": "all",
+            "source": "NASA photo caption s84-37514 (1984)",
+            "layers": [
+              {
+                "name": "NASA",
+                "range": "5 astronauts"
+              },
+              {
+                "name": "U.S. NAVY",
+                "range": "1 oceanographer"
+              },
+              {
+                "name": "CANADA",
+                "range": "Marc Garneau"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "NASA's caption added: the KC-135 is used extensively for evaluation of equipment and experiments scheduled for future missions.",
+          "data": {
+            "kicker": "JULY 1984",
+            "text": "This KC-135 aircraft is used extensively for evaluation of equipment and experiments scheduled for future missions.",
+            "who": "NASA photo caption",
+            "role": "41-G training",
+            "source": "NASA photo caption s84-37514 (1984)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s84_40540.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Paul Scully-Power, 41-G payload specialist, links arms with two others aboard the KC-135, Aug. 1984 · NASA",
+          "narration": "His fellow payload specialist, Paul Scully-Power, linked arms with two others as they floated.",
+          "source": {
+            "id": "nasa:s84-40540",
+            "url": "https://images.nasa.gov/details/s84-40540",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s84_46948.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: vestibular study testing during zero-g flights on the KC-135, Dec. 1984 · NASA",
+          "narration": "Researchers also ran vestibular studies, on the body's sense of balance, during zero-g flights.",
+          "source": {
+            "id": "nasa:s84-46948",
+            "url": "https://images.nasa.gov/details/s84-46948",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s89_33292.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: KC-135 NASA 930 taking off at Ellington Field, with T-38s on the apron, 1989 · NASA",
+          "narration": "In 1989, NASA 930 takes off from Ellington Field. NASA called it a weightless environment trainer.",
+          "source": {
+            "id": "nasa:S89-33292",
+            "url": "https://images.nasa.gov/details/S89-33292",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_s94_26350.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Catherine G. Coleman with fellow 1992-class astronauts aboard NASA's KC-135, Jan. 1994 · NASA",
+          "narration": "In January 1994, Catherine Coleman floated with fellow members of the 1992 astronaut class.",
+          "source": {
+            "id": "nasa:S94-26350",
+            "url": "https://images.nasa.gov/details/S94-26350",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Behind her: Lopez-Alegria, Kregel and Scott. Kregel was later named to STS-70, Scott to STS-72.",
+          "data": {
+            "title": "THE 1992 CLASS, ON BOARD",
+            "columns": [
+              "ASTRONAUT",
+              "PER NASA"
+            ],
+            "reveal": "cue",
+            "source": "NASA photo caption S94-26350 (1994)",
+            "widths": [
+              1.6,
+              1.4
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Catherine Coleman",
+                  "in front"
+                ]
+              },
+              {
+                "cells": [
+                  "Michael Lopez-Alegria",
+                  "behind her"
+                ],
+                "cue": "Lopez-Alegria"
+              },
+              {
+                "cells": [
+                  "Kevin Kregel",
+                  "named to STS-70"
+                ],
+                "cue": "STS-70"
+              },
+              {
+                "cells": [
+                  "Winston Scott",
+                  "named to STS-72"
+                ],
+                "cue": "STS-72"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_0003771.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: ZBLAN fibers pulled aboard NASA's KC-135 low-gravity aircraft (left) and in a conventional 1-g process (right), 1998 · NASA",
+          "narration": "In 1998, NASA compared glass fibers called ZBLAN. Left: pulled aboard the KC-135. Right: pulled in normal gravity.",
+          "source": {
+            "id": "nasa:0003771",
+            "url": "https://images.nasa.gov/details/0003771",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "The normal-gravity fiber's rough surface shows defects that would scatter a signal. NASA's aim: prevent the crystallization that limits ZBLAN.",
+          "data": {
+            "title": "ZBLAN FIBERS, 1998",
+            "columns": [
+              "",
+              "PER NASA"
+            ],
+            "reveal": "cue",
+            "source": "NASA photo caption 0003771 (1998)",
+            "widths": [
+              1.2,
+              2.0
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Normal gravity",
+                  "rough surface, defects"
+                ],
+                "cue": "rough"
+              },
+              {
+                "cells": [
+                  "Result",
+                  "scatters the signal"
+                ],
+                "cue": "scatter"
+              },
+              {
+                "cells": [
+                  "Low-gravity aim",
+                  "prevent crystallization"
+                ],
+                "cue": "crystallization"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Landings and Return to Flight",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "In 2002, it had another job for shuttle commanders like Jeffrey Ashby: landings.",
+          "data": {
+            "title": "JULY 2002: LANDINGS",
+            "kicker": "STS-112 COMMANDER JEFFREY ASHBY",
+            "source": "NASA photo caption jsc2002e31360 (2002)",
+            "ground": 80,
+            "ground_label": "runway",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "aircraft",
+                "label": "KC-135",
+                "x": 16,
+                "y": 36,
+                "size": 62,
+                "pos": "up"
+              },
+              {
+                "id": "t",
+                "kind": "dot",
+                "label": "",
+                "x": 84,
+                "y": "ground"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "t",
+                "shape": "straight",
+                "tone": "gold",
+                "arrow": true,
+                "label": "landing practice",
+                "pos": "down",
+                "cue": "landings"
+              }
+            ]
+          },
+          "note": "Biên kịch 01/01: ảnh jsc2002e31360 gốc 1728x1152 (khung 16:9 chỉ 1728x972) dưới chuẩn 1080 → sơ đồ vẽ; lời giữ nguyên; thẻ quote 6.1 vẫn trích chú thích ảnh (Săn nguồn đọc trọn)."
+        },
+        {
+          "type": "quote",
+          "narration": "NASA's caption: astronauts practice landings in the KC-135 since it is more similar in gross weight to a shuttle.",
+          "data": {
+            "kicker": "JULY 2002",
+            "text": "Astronauts practice landings in the KC-135 since it is more similar in gross weight to a Shuttle.",
+            "who": "NASA photo caption",
+            "role": "heavy aircraft familiarization",
+            "source": "NASA photo caption jsc2002e31360 (2002)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_c17_kc135/kc_jsc2004e24534.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: STS-114 mission specialist Charles J. Camarda in Return to Flight training aboard NASA's KC-135, June 2004 · NASA",
+          "narration": "In June 2004, Charles Camarda trained on it for the shuttle's Return to Flight mission, STS-114.",
+          "source": {
+            "id": "nasa:jsc2004e24534",
+            "url": "https://images.nasa.gov/details/jsc2004e24534",
+            "credit": "NASA",
+            "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "By 2004 it was based at Ellington Field, near Johnson Space Center, often flying parabolas over the Gulf of Mexico.",
+          "data": {
+            "title": "HOME BASE, 2004",
+            "kicker": "PER NASA",
+            "source": "NASA photo caption jsc2004e24534 (2004)",
+            "base": "us",
+            "places": [
+              {
+                "name": "Ellington Field",
+                "sub": "near Johnson Space Center",
+                "lat": 29.61,
+                "lon": -95.16,
+                "kind": "base",
+                "pos": "up",
+                "cue": "Ellington"
+              },
+              {
+                "name": "Gulf of Mexico",
+                "lat": 27.2,
+                "lon": -91.0,
+                "kind": "dot",
+                "pos": "right",
+                "cue": "Gulf"
+              }
+            ],
+            "links": [
+              {
+                "from": "Ellington Field",
+                "to": "Gulf of Mexico",
+                "label": "parabolas",
+                "tone": "gold",
+                "arrow": true,
+                "cue": "parabolas"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Would you ride a jet that flies arcs until you float? Comment FLOAT or PASS.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment FLOAT or PASS",
+            "rows": [
+              {
+                "value": "FLOAT",
+                "label": "ride the arcs"
+              },
+              {
+                "value": "PASS",
+                "label": "stay grounded"
+              }
+            ],
+            "source": "NASA photo captions"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nasa:S87-44950",
+      "url": "https://images.nasa.gov/details/S87-44950",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:6870371",
+      "url": "https://images.nasa.gov/details/6870371",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:E-4123",
+      "url": "https://images.nasa.gov/details/E-4123",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:s66-28583",
+      "url": "https://images.nasa.gov/details/s66-28583",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:s66-40098",
+      "url": "https://images.nasa.gov/details/s66-40098",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:s66-57365",
+      "url": "https://images.nasa.gov/details/s66-57365",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S69-39269",
+      "url": "https://images.nasa.gov/details/S69-39269",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S70-53479",
+      "url": "https://images.nasa.gov/details/S70-53479",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S72-50270",
+      "url": "https://images.nasa.gov/details/S72-50270",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:EC79-11481",
+      "url": "https://images.nasa.gov/details/EC79-11481",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:EC79-11484",
+      "url": "https://images.nasa.gov/details/EC79-11484",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S79-28602",
+      "url": "https://images.nasa.gov/details/S79-28602",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S79-32260",
+      "url": "https://images.nasa.gov/details/S79-32260",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S81-34467",
+      "url": "https://images.nasa.gov/details/S81-34467",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S83-42869",
+      "url": "https://images.nasa.gov/details/S83-42869",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:s84-37514",
+      "url": "https://images.nasa.gov/details/s84-37514",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:s84-40540",
+      "url": "https://images.nasa.gov/details/s84-40540",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:s84-46948",
+      "url": "https://images.nasa.gov/details/s84-46948",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S89-33292",
+      "url": "https://images.nasa.gov/details/S89-33292",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:S94-26350",
+      "url": "https://images.nasa.gov/details/S94-26350",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:0003771",
+      "url": "https://images.nasa.gov/details/0003771",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    },
+    {
+      "id": "nasa:jsc2004e24534",
+      "url": "https://images.nasa.gov/details/jsc2004e24534",
+      "credit": "NASA",
+      "license": "Ảnh NASA — public domain (NASA media usage guidelines); không hàm ý NASA bảo trợ."
+    }
+  ],
+  "data_sources": [
+    "NASA photo caption s66-28583 (1966)",
+    "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption S70-53479 (1970); NASA photo caption 0003771 (1998)",
+    "NASA photo caption E-4123 (1958); NASA photo caption S89-33292 (1989)",
+    "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963)",
+    "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); ten minutes = channel math",
+    "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption s66-28583 (1966); NASA photo caption s66-40098 (1966); NASA photo caption s66-57365 (1966)",
+    "NASA photo caption 6870371 (1968)",
+    "NASA photo caption S69-39269 (1969); NASA photo caption S70-53479 (1970)",
+    "NASA photo caption S70-53479 (1970)",
+    "NASA photo caption S69-39269 (1969); NASA photo caption S70-53479 (1970); NASA photo caption S72-50270 (1972)",
+    "NASA photo caption EC79-11481 (1979)",
+    "NASA photo caption EC79-11484 (1979); NASA photo caption EC79-11314 (1979)",
+    "NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption 6870371 (1968); NASA photo caption S79-28602 (1979)",
+    "NASA photo caption s84-37514 (1984)",
+    "NASA photo caption S94-26350 (1994)",
+    "NASA photo caption 0003771 (1998)",
+    "NASA photo caption jsc2002e31360 (2002)",
+    "NASA photo caption jsc2004e24534 (2004)",
+    "NASA photo captions"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_c17_kc135_zero_g_bg.jpg",
+    "kicker": "INSIDE A KC-135",
+    "line1": "NO ROCKET",
+    "line2": "STILL WEIGHTLESS",
+    "badge": "",
+    "note": "Nền: ảnh NASA S87-44950 (1987, hai học viên trôi trong KC-135 NASA 930), cắt 16:9 + tăng sáng gamma 0,78, không lật; xem long_c17_kc135_zero_g_bg.source.json. Kicker «INSIDE A KC-135» (QA 2 01/01: máy bay trong ảnh là của NASA, không gọi Không quân trên ảnh). Không ghi tên người, chữ không che mặt, không ảnh McAuliffe/51-L. Số 135 có trong mô tả (KC-135)."
+  },
+  "sample": false,
+  "description": "For decades, NASA trained astronauts to float inside a KC-135, a version of the Air Force's Stratotanker refueling jet. Flying parabolic arcs, it gave Gemini, Apollo and shuttle crews short stretches of weightlessness, and even rehearsed Moon walks at one-sixth gravity.\n\nKey facts (per NASA):\n- 1963: NASA's nine new astronauts completed zero-gravity training at Wright-Patterson Air Force Base, Ohio. A modified KC-135 flew each twice; a flight included 20 zero-gravity parabolas, each lasting 30 seconds.\n- 1966: Gemini 10 and Gemini 12 crews trained aboard an Air Force KC-135.\n- 1968: a NASA caption gives weightless periods of 20 to 25 seconds and a test area about 60 feet long, 10 feet wide and 7 feet high.\n- 1969–1972: Apollo 11, 14 and 17 astronauts trained aboard Air Force KC-135s; for Apollo 14 the training simulated the Moon's 1/6 gravity.\n- 1979–1980: winglets tested on an Air Force KC-135 reduced drag by as much as 7 percent.\n- 1979: a NASA caption describes a series of 30-second weightless sessions.\n- 1998: NASA compared ZBLAN glass fibers pulled aboard the KC-135 with fibers pulled in normal gravity.\n- 2004: based at Ellington Field near Johnson Space Center, it often flew parabolas over the Gulf of Mexico.\n\nWould you ride it? Comment FLOAT or PASS.\n[[CHAPTERS]]\n\nPhotos: NASA Image and Video Library (public domain). People are identified only as NASA's captions name them. Float times differ by year because NASA's captions differ. No NASA or U.S. Air Force endorsement implied. Diagrams are not to scale.\n\nSources & credits:\n- NASA | nasa:S87-44950 | https://images.nasa.gov/details/S87-44950\n- NASA | nasa:6870371 | https://images.nasa.gov/details/6870371\n- NASA | nasa:E-4123 | https://images.nasa.gov/details/E-4123\n- NASA | nasa:s66-28583 | https://images.nasa.gov/details/s66-28583\n- NASA | nasa:s66-40098 | https://images.nasa.gov/details/s66-40098\n- NASA | nasa:s66-57365 | https://images.nasa.gov/details/s66-57365\n- NASA | nasa:S69-39269 | https://images.nasa.gov/details/S69-39269\n- NASA | nasa:S70-53479 | https://images.nasa.gov/details/S70-53479\n- NASA | nasa:S72-50270 | https://images.nasa.gov/details/S72-50270\n- NASA | nasa:EC79-11481 | https://images.nasa.gov/details/EC79-11481\n- NASA | nasa:EC79-11484 | https://images.nasa.gov/details/EC79-11484\n- NASA | nasa:S79-28602 | https://images.nasa.gov/details/S79-28602\n- NASA | nasa:S79-32260 | https://images.nasa.gov/details/S79-32260\n- NASA | nasa:S81-34467 | https://images.nasa.gov/details/S81-34467\n- NASA | nasa:S83-42869 | https://images.nasa.gov/details/S83-42869\n- NASA | nasa:s84-37514 | https://images.nasa.gov/details/s84-37514\n- NASA | nasa:s84-40540 | https://images.nasa.gov/details/s84-40540\n- NASA | nasa:s84-46948 | https://images.nasa.gov/details/s84-46948\n- NASA | nasa:S89-33292 | https://images.nasa.gov/details/S89-33292\n- NASA | nasa:S94-26350 | https://images.nasa.gov/details/S94-26350\n- NASA | nasa:0003771 | https://images.nasa.gov/details/0003771\n- NASA | nasa:jsc2004e24534 | https://images.nasa.gov/details/jsc2004e24534\n- Data: NASA photo caption s66-28583 (1966); NASA SP-4002, Project Gemini: A Chronology (May 20, 1963); NASA photo caption S70-53479 (1970); NASA photo caption 0003771 (1998); NASA photo caption E-4123 (1958); NASA photo caption S89-33292 (1989); ten minutes = channel math; NASA photo caption s66-40098 (1966); NASA photo caption s66-57365 (1966); NASA photo caption 6870371 (1968); NASA photo caption S69-39269 (1969); NASA photo caption S72-50270 (1972); NASA photo caption EC79-11481 (1979); NASA photo caption EC79-11484 (1979); NASA photo caption EC79-11314 (1979); NASA photo caption S79-28602 (1979); NASA photo caption s84-37514 (1984); NASA photo caption S94-26350 (1994); NASA photo caption jsc2002e31360 (2002); NASA photo caption jsc2004e24534 (2004); NASA photo captions"
+}
