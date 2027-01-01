@@ -1,0 +1,1238 @@
+{
+  "id": "long_a16_ruong_toi_thuong",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_a16",
+  "channel_id": "yt_hunghr6_deltaforce",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+15%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "gaming",
+  "title": "Rương Tối Thượng Mùa Aurora Còn Kịp Không? Một Hợp Đồng Dễ Không Cần Hạ Ai",
+  "hashtags": [
+    "tricklordeltaforce",
+    "GarenaDeltaForceVN",
+    "GarenaDeltaForce",
+    "DeltaForce",
+    "DeltaForceVN"
+  ],
+  "description_intro": "Hộp an toàn ba nhân ba, chín ô, lấy bằng nhiệm vụ mùa. Theo GameWith, Đặc quyền Rương Tối Thượng Mùa Giải mùa Aurora cần xong Chỉ Thị Chiến Dịch, Nhà Sưu Tầm hai lần và hai trong bảy Hợp Đồng Số Mệnh. Giữa tháng một, còn kịp không và nên làm gì trước? (Các tên Đặc quyền Rương Tối Thượng Mùa Giải, Chỉ Thị Chiến Dịch, Hợp Đồng Số Mệnh, Nhà Sưu Tầm là tên Garena dùng ở các mùa trước; kênh dùng lại cho mùa Aurora.)\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (GameWith; chỗ ghi «kênh» là kênh tự đếm/tính):\n- Hộp an toàn: 2×2 từ sự kiện, 2×3 mở qua Game Pass, 3×3 (9 ô) lấy bằng nhiệm vụ mùa (trang hộp an toàn, cập nhật 03/07/2026).\n- Đặc quyền: xong Chỉ Thị Chiến Dịch + Nhà Sưu Tầm 2 lần + 2 Hợp Đồng Số Mệnh; skin: Nhà Sưu Tầm 6 lần + 7 hợp đồng (trang hợp đồng, 10/12/2026). Trang nhiệm vụ mùa (09/12/2026) ghi ít điều kiện hơn (chỉ Chỉ Thị Chiến Dịch) cho Đặc quyền; kênh theo trang hợp đồng vì ghi đủ hơn.\n- Chỉ Thị Chiến Dịch: 4 giai đoạn; sao phụ 6 / 12 / 14; nhiệm vụ chính 7 / 8 / 8 / 6, tổng 29 (kênh đếm); mốc rút trong một trận 300.000 / 750.000 / 500.000 ở Brakkesh / 1.000.000 hai lần. Nhiệm vụ phụ mở muộn nhất 24/11.\n- Hợp Đồng Số Mệnh: nhận 1 mỗi lần; mở 3, mỗi tuần thêm 1, khoảng một tháng mở hết; hợp đồng rút tiền cần 3.000.000 ở mỗi nhóm bản đồ (kênh tính tổng 6.000.000), rút thất bại về 0.\n\nBạn làm cặp nào? Comment 1 (thiên chiến đấu) hoặc 2 (thiên khám phá).\n[[CHAPTERS]]\n\nNguồn: GameWith trang Hợp Đồng Số Mệnh S12 https://gamewith.jp/deltaforce/article/show/595005 (cập nhật 10/12/2026); trang nhiệm vụ mùa S12 https://gamewith.jp/deltaforce/article/show/587941 (cập nhật 09/12/2026); trang hộp an toàn https://gamewith.jp/deltaforce/article/show/482309 (cập nhật 03/07/2026). Garena VN: bài cập nhật S7 (12/11/2025) cho tên Chỉ Thị Chiến Dịch và Hợp Đồng Số Mệnh; bài mùa 11 cho tên Đặc quyền Rương Tối Thượng Mùa Giải và Nhà Sưu Tầm.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Hộp chín ô, còn kịp không?",
+      "card": false,
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Hộp an toàn lớn nhất có chín ô, ba nhân ba, và phải lấy bằng nhiệm vụ mùa. Giữa tháng một rồi, còn kịp không?",
+          "data": {
+            "title": "HỘP 3×3",
+            "kicker": "THEO GAMEWITH",
+            "center": "9 Ô",
+            "on": "all",
+            "source": "GameWith, trang hộp an toàn (cập nhật 03/07/2026)",
+            "layers": [
+              {
+                "name": "LẤY BẰNG",
+                "range": "nhiệm vụ mùa"
+              },
+              {
+                "name": "CÂU HỎI",
+                "range": "còn kịp không?"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Theo GameWith, hộp hai nhân hai lấy từ sự kiện, hộp hai nhân ba mở qua Game Pass, còn hộp ba nhân ba là phần thưởng nhiệm vụ mùa.",
+          "data": {
+            "title": "HỘP AN TOÀN: MẤY Ô?",
+            "metric": "số ô",
+            "unit": "",
+            "source": "GameWith, trang hộp an toàn (cập nhật 03/07/2026)",
+            "items": [
+              {
+                "name": "2×2",
+                "value": 4,
+                "label": "4 ô",
+                "note": "sự kiện, đăng nhập"
+              },
+              {
+                "name": "2×3",
+                "value": 6,
+                "label": "6 ô",
+                "note": "Game Pass"
+              },
+              {
+                "name": "3×3",
+                "value": 9,
+                "label": "9 ô",
+                "note": "nhiệm vụ mùa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "GameWith cũng nói thẳng: nhiệm vụ này khó hơn các nhiệm vụ khác.",
+          "data": {
+            "kicker": "GAMEWITH VIẾT",
+            "text": "Hộp chín ô, sức chứa lớn nhất, có được khi hoàn thành nhiệm vụ mùa. Độ khó cao hơn các nhiệm vụ khác.",
+            "who": "GameWith",
+            "role": "Trang hộp an toàn (kênh dịch)",
+            "source": "GameWith, trang hộp an toàn (cập nhật 03/07/2026)"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Kênh dùng tên Garena ở các mùa trước: phần thưởng là Đặc quyền Rương Tối Thượng, nhiệm vụ là Chỉ Thị Chiến Dịch, hợp đồng là Hợp Đồng Số Mệnh.",
+          "data": {
+            "title": "TÊN GỌI TRONG BÀI",
+            "columns": [
+              "",
+              "TÊN GARENA MÙA TRƯỚC"
+            ],
+            "reveal": "cue",
+            "source": "Garena VN: tên Chỉ Thị Chiến Dịch, Hợp Đồng Số Mệnh (bài S7, 12/11/2025); Đặc quyền Rương Tối Thượng Mùa Giải, Nhà Sưu Tầm (bài mùa 11)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Phần thưởng",
+                  "Đặc quyền Rương Tối Thượng (mùa 11)"
+                ],
+                "cue": "Đặc quyền"
+              },
+              {
+                "cells": [
+                  "Nhiệm vụ",
+                  "Chỉ Thị Chiến Dịch (mùa S7)"
+                ],
+                "cue": "Chỉ Thị"
+              },
+              {
+                "cells": [
+                  "Hợp đồng",
+                  "Hợp Đồng Số Mệnh (mùa S7)"
+                ],
+                "cue": "Số Mệnh"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Số trong video lấy từ ba trang GameWith, cập nhật ngày ba tháng bảy, chín và mười tháng mười hai.",
+          "data": {
+            "title": "NGUỒN SỐ: 3 TRANG GAMEWITH",
+            "kicker": "GAMEWITH",
+            "reveal": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026); GameWith, trang hộp an toàn (cập nhật 03/07/2026)",
+            "items": [
+              {
+                "when": "03/07/2026",
+                "text": "trang hộp an toàn"
+              },
+              {
+                "when": "09/12/2026",
+                "text": "trang nhiệm vụ mùa"
+              },
+              {
+                "when": "10/12/2026",
+                "text": "trang Hợp Đồng Số Mệnh"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Sắp tới: cần những gì, bốn giai đoạn Chỉ Thị Chiến Dịch, bảy Hợp Đồng Số Mệnh, và nên làm cặp nào trước.",
+          "data": {
+            "title": "SẮP TỚI",
+            "kicker": "THEO GAMEWITH",
+            "reveal": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "items": [
+              {
+                "when": "Cần gì",
+                "text": "3 việc"
+              },
+              {
+                "when": "Chỉ Thị",
+                "text": "4 giai đoạn"
+              },
+              {
+                "when": "Hợp đồng",
+                "text": "7 cái"
+              },
+              {
+                "when": "Làm trước",
+                "text": "2 cặp"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cần những gì",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Trang hợp đồng của GameWith ghi: muốn có Đặc quyền, cần xong Chỉ Thị Chiến Dịch, xong Nhà Sưu Tầm hai lần, và xong hai Hợp Đồng Số Mệnh.",
+          "data": {
+            "title": "ĐẶC QUYỀN CẦN",
+            "kicker": "THEO GAMEWITH",
+            "center": "3 VIỆC",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "CHỈ THỊ",
+                "range": "xong"
+              },
+              {
+                "name": "SƯU TẦM",
+                "range": "2 lần"
+              },
+              {
+                "name": "HỢP ĐỒNG",
+                "range": "2 cái"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Nhà Sưu Tầm sáu lần và đủ cả bảy hợp đồng: đó là điều kiện để có thêm skin cho Rương Tối Thượng.",
+          "data": {
+            "title": "ĐẶC QUYỀN VÀ SKIN",
+            "columns": [
+              "",
+              "THEO GAMEWITH"
+            ],
+            "reveal": "cue",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Nhà Sưu Tầm",
+                  "2 lần → 6 lần"
+                ],
+                "cue": "sáu lần"
+              },
+              {
+                "cells": [
+                  "Hợp Đồng Số Mệnh",
+                  "2 → cả 7"
+                ],
+                "cue": "bảy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Có Đặc quyền, bạn luôn dùng được hộp ba nhân ba, nên rút thất bại cũng đỡ mất đồ hơn.",
+          "data": {
+            "title": "ĐƯỢC GÌ",
+            "kicker": "THEO GAMEWITH",
+            "center": "ĐẶC QUYỀN",
+            "on": "all",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "layers": [
+              {
+                "name": "HỘP",
+                "range": "luôn dùng hộp 3×3"
+              },
+              {
+                "name": "LỢI",
+                "range": "rút hỏng đỡ mất hơn"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Xong Chỉ Thị Chiến Dịch còn có một huy hiệu giới hạn. GameWith ghi: sang mùa là không lấy được nữa.",
+          "data": {
+            "title": "KÈM THEO",
+            "kicker": "THEO GAMEWITH",
+            "center": "HUY HIỆU",
+            "on": "all",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "layers": [
+              {
+                "name": "LOẠI",
+                "range": "huy hiệu giới hạn"
+              },
+              {
+                "name": "SANG MÙA",
+                "range": "không lấy được nữa"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Trang nhiệm vụ mùa của GameWith ghi ít điều kiện hơn cho Đặc quyền. Kênh theo trang hợp đồng, vì trang đó ghi đủ cả ba việc.",
+          "data": {
+            "title": "HAI TRANG",
+            "kicker": "THEO GAMEWITH",
+            "center": "GAMEWITH",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "layers": [
+              {
+                "name": "TRANG MÙA",
+                "range": "ghi 1 việc"
+              },
+              {
+                "name": "HỢP ĐỒNG",
+                "range": "ghi 3 việc"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Chỉ Thị Chiến Dịch: bốn giai đoạn",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Chỉ Thị Chiến Dịch có bốn giai đoạn. Ba giai đoạn đầu gồm nhiệm vụ chính và nhiệm vụ phụ. Giai đoạn bốn chỉ có nhiệm vụ chính.",
+          "data": {
+            "title": "4 GIAI ĐOẠN",
+            "kicker": "THEO GAMEWITH",
+            "reveal": "all",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "items": [
+              {
+                "when": "Giai đoạn 1",
+                "text": "chính + phụ"
+              },
+              {
+                "when": "Giai đoạn 2",
+                "text": "chính + phụ"
+              },
+              {
+                "when": "Giai đoạn 3",
+                "text": "chính + phụ"
+              },
+              {
+                "when": "Giai đoạn 4",
+                "text": "chỉ nhiệm vụ chính"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Nhiệm vụ phụ tính bằng sao, và số sao phải gom tăng dần: sáu, mười hai, rồi mười bốn.",
+          "data": {
+            "title": "SAO PHỤ PHẢI GOM",
+            "metric": "sao",
+            "unit": "",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "items": [
+              {
+                "name": "Giai đoạn 1",
+                "value": 6,
+                "label": "6 sao",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 2",
+                "value": 12,
+                "label": "12 sao",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 3",
+                "value": 14,
+                "label": "14 sao",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Kênh đếm trên trang: bảy, tám, tám và sáu nhiệm vụ chính. Tổng cộng hai mươi chín.",
+          "data": {
+            "title": "NHIỆM VỤ CHÍNH",
+            "metric": "nhiệm vụ (kênh đếm)",
+            "unit": "",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026); kênh đếm",
+            "items": [
+              {
+                "name": "Giai đoạn 1",
+                "value": 7,
+                "label": "7",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 2",
+                "value": 8,
+                "label": "8",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 3",
+                "value": 8,
+                "label": "8",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 4",
+                "value": 6,
+                "label": "6",
+                "note": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Mỗi giai đoạn có nhiệm vụ rút với số tiền trong một trận: ba trăm nghìn, bảy trăm năm mươi nghìn, năm trăm nghìn ở Brakkesh, và một triệu, làm hai lần.",
+          "data": {
+            "title": "MỐC RÚT TRONG MỘT TRẬN",
+            "metric": "giá trị rút ra",
+            "unit": "",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "items": [
+              {
+                "name": "Giai đoạn 1",
+                "value": 300000,
+                "label": "300.000",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 2",
+                "value": 750000,
+                "label": "750.000",
+                "note": ""
+              },
+              {
+                "name": "Giai đoạn 3",
+                "value": 500000,
+                "label": "500.000",
+                "note": "ở Brakkesh"
+              },
+              {
+                "name": "Giai đoạn 4",
+                "value": 1000000,
+                "label": "1.000.000",
+                "note": "2 lần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Mốc một triệu làm ở AZ3, Brakkesh hoặc Trạm Không Gian Haavk.",
+          "data": {
+            "title": "MỐC CUỐI",
+            "kicker": "THEO GAMEWITH",
+            "center": "1 TRIỆU",
+            "on": "all",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "layers": [
+              {
+                "name": "BẢN ĐỒ",
+                "range": "AZ3, Brakkesh, Haavk"
+              },
+              {
+                "name": "SỐ LẦN",
+                "range": "2 lần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhiều nhiệm vụ phải làm trọn trong một trận, hỏng là mất tiến độ. Chỉ hai nhiệm vụ phụ bắt nộp đồ, và đồ mua ở chợ cũng nộp được.",
+          "data": {
+            "title": "CẨN THẬN",
+            "kicker": "THEO GAMEWITH",
+            "center": "1 TRẬN",
+            "on": "all",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "layers": [
+              {
+                "name": "HỎNG",
+                "range": "mất tiến độ"
+              },
+              {
+                "name": "NỘP ĐỒ",
+                "range": "2 nhiệm vụ"
+              },
+              {
+                "name": "CHỢ",
+                "range": "mua nộp được"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Với nhiệm vụ mang đồ về, đồ do đồng đội mang vào trận cũng được tính.",
+          "data": {
+            "title": "MẸO ĐỒNG ĐỘI",
+            "kicker": "THEO GAMEWITH",
+            "center": "ĐỘI",
+            "on": "all",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "layers": [
+              {
+                "name": "MANG VỀ",
+                "range": "đồ đồng đội mang vào cũng tính"
+              },
+              {
+                "name": "ÁP DỤNG",
+                "range": "nhiệm vụ mang đồ về"
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Nhiệm vụ phụ mở muộn nhất vào hai mươi bốn tháng mười một. Theo đó, kênh suy ra: tới giữa tháng một, mọi nhiệm vụ đều đã mở.",
+          "data": {
+            "title": "CÒN KỊP?",
+            "kicker": "THEO GAMEWITH",
+            "reveal": "cue",
+            "source": "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026); kênh suy ra",
+            "items": [
+              {
+                "when": "24/11",
+                "text": "nhiệm vụ phụ cuối cùng mở",
+                "cue": "hai mươi bốn"
+              },
+              {
+                "when": "12/01",
+                "text": "đã mở hết (kênh suy ra)",
+                "cue": "tháng một"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hợp Đồng Số Mệnh: luật chơi",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Hợp Đồng Số Mệnh chỉ nhận được một cái mỗi lần. Lúc đầu mở ba, mỗi tuần thêm một, khoảng một tháng là mở hết.",
+          "data": {
+            "title": "LUẬT",
+            "kicker": "THEO GAMEWITH",
+            "center": "HỢP ĐỒNG",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "MỖI LẦN",
+                "range": "chỉ nhận 1"
+              },
+              {
+                "name": "LÚC ĐẦU",
+                "range": "mở 3"
+              },
+              {
+                "name": "MỖI TUẦN",
+                "range": "thêm 1"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "GameWith khuyên: cái nào cũng khó, nên chọn một cái làm được rồi thử.",
+          "data": {
+            "kicker": "GAMEWITH KHUYÊN",
+            "text": "Cái nào cũng khó, hãy chọn một cái làm được rồi thử.",
+            "who": "GameWith",
+            "role": "Trang Hợp Đồng Số Mệnh (kênh dịch)",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)"
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "GameWith chia bảy hợp đồng theo độ khó: hai dễ, ba vừa, hai khó.",
+          "data": {
+            "title": "7 HỢP ĐỒNG THEO ĐỘ KHÓ",
+            "metric": "số hợp đồng",
+            "unit": "",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "items": [
+              {
+                "name": "Dễ",
+                "value": 2,
+                "label": "2",
+                "note": "một sao"
+              },
+              {
+                "name": "Vừa",
+                "value": 3,
+                "label": "3",
+                "note": "hai sao"
+              },
+              {
+                "name": "Khó",
+                "value": 2,
+                "label": "2",
+                "note": "ba sao"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hai cái khó nhất mở muộn hơn: một cái về kỹ năng tám đặc vụ, một cái về sáu nhóm súng.",
+          "data": {
+            "title": "HAI CÁI KHÓ NHẤT",
+            "kicker": "THEO GAMEWITH",
+            "center": "MỞ SAU",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "KỸ NĂNG",
+                "range": "8 đặc vụ"
+              },
+              {
+                "name": "SÚNG",
+                "range": "6 nhóm súng"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hai hợp đồng dễ",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Hợp đồng dễ thứ nhất: rút ra tổng cộng ba triệu ở nhóm Zero Dam, Thung Lũng Layali, AZ3, và ba triệu nữa ở nhóm Trạm Không Gian Haavk, Brakkesh, Ngục Giam Thủy Triều.",
+          "data": {
+            "title": "DỄ 1: RÚT TIỀN",
+            "kicker": "THEO GAMEWITH",
+            "center": "3 TRIỆU",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "NHÓM 1",
+                "range": "Zero Dam, Layali, AZ3"
+              },
+              {
+                "name": "NHÓM 2",
+                "range": "Haavk, Brakkesh, Ngục Giam"
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "Cộng lại là sáu triệu, và không điều kiện nào bắt phải hạ ai.",
+          "data": {
+            "title": "CỘNG LẠI",
+            "metric": "giá trị rút ra, cộng dồn",
+            "unit": "",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); kênh tính",
+            "items": [
+              {
+                "name": "Nhóm 1",
+                "value": 3000000,
+                "label": "3.000.000",
+                "note": ""
+              },
+              {
+                "name": "Nhóm 2",
+                "value": 3000000,
+                "label": "3.000.000",
+                "note": ""
+              },
+              {
+                "name": "Tổng",
+                "value": 6000000,
+                "label": "6.000.000",
+                "note": "kênh tính"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nhưng rút thất bại thì tiến độ về không.",
+          "data": {
+            "title": "BẪY",
+            "kicker": "THEO GAMEWITH",
+            "center": "RÚT HỎNG",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "TIẾN ĐỘ",
+                "range": "về 0"
+              },
+              {
+                "name": "ÁP DỤNG",
+                "range": "hợp đồng rút tiền"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "GameWith gợi ý rút ở Brakkesh trước, rồi tới AZ3.",
+          "data": {
+            "title": "GAMEWITH GỢI Ý",
+            "kicker": "THEO GAMEWITH",
+            "center": "RÚT TIỀN",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "TRƯỚC",
+                "range": "Brakkesh"
+              },
+              {
+                "name": "SAU",
+                "range": "AZ3"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hợp đồng dễ thứ hai: cầm MandelBrick chưa giải mã mà hạ một địch, giải mã một lần, rồi rút. Cả ba phải xong trong một trận, không thì mất tiến độ.",
+          "data": {
+            "title": "DỄ 2: MANDELBRICK",
+            "kicker": "THEO GAMEWITH",
+            "center": "1 TRẬN",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "HẠ",
+                "range": "1 địch khi cầm MandelBrick"
+              },
+              {
+                "name": "GIẢI MÃ",
+                "range": "1 lần"
+              },
+              {
+                "name": "RÚT",
+                "range": "1 lần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "MandelBrick xuất hiện ngẫu nhiên. Độ khó càng cao càng dễ gặp, nên GameWith gợi ý chơi chế độ Khó.",
+          "data": {
+            "kicker": "GAMEWITH VIẾT",
+            "text": "MandelBrick xuất hiện ngẫu nhiên, không thể nhắm cho nó ra. Độ khó càng cao, tỉ lệ xuất hiện càng tăng.",
+            "who": "GameWith",
+            "role": "Trang Hợp Đồng Số Mệnh (kênh dịch)",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ba hợp đồng vừa",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Hợp đồng vừa thứ nhất: GameWith ghi, xong hai lần loại hợp đồng trong trận tên flagship ở Zero Dam, Layali hoặc AZ3 là đủ. Nhưng phần chi tiết còn ghi thêm ở Haavk, Brakkesh và Ngục Giam, mỗi nơi một chiến dịch.",
+          "data": {
+            "title": "VỪA 1: FLAGSHIP",
+            "kicker": "THEO GAMEWITH",
+            "center": "2 LẦN",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "GAMEWITH",
+                "range": "2 lần là xong"
+              },
+              {
+                "name": "CHI TIẾT",
+                "range": "3 map, mỗi map +1"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "GameWith gợi ý làm ở AZ3, vì ở Zero Dam hợp đồng flagship ra ngẫu nhiên, còn Layali chế độ Thường chỉ mở cuối tuần.",
+          "data": {
+            "title": "NÊN LÀM Ở AZ3",
+            "kicker": "THEO GAMEWITH",
+            "center": "AZ3",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "ZERO DAM",
+                "range": "flagship ra ngẫu nhiên"
+              },
+              {
+                "name": "LAYALI",
+                "range": "Thường chỉ cuối tuần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hợp đồng vừa thứ hai: hạ ba địch, xong một hợp đồng flagship, rồi rút với một triệu hai trăm năm mươi nghìn, tất cả trong một trận ở Zero Dam, Thung Lũng Layali hoặc AZ3. GameWith gợi ý làm đúng thứ tự đó.",
+          "data": {
+            "title": "VỪA 2: BA VIỆC",
+            "kicker": "THEO GAMEWITH",
+            "center": "1 TRẬN",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "1",
+                "range": "hạ 3 địch"
+              },
+              {
+                "name": "2",
+                "range": "xong 1 flagship"
+              },
+              {
+                "name": "3",
+                "range": "rút 1.250.000"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hợp đồng vừa thứ ba là săn boss: ba lần ở nhóm có Saeed, một lần ở nhóm có Hudson, và một lần ở nhóm thứ ba.",
+          "data": {
+            "title": "VỪA 3: SĂN BOSS",
+            "kicker": "THEO GAMEWITH",
+            "center": "BOSS",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "SAEED",
+                "range": "nhóm 1: 3 lần"
+              },
+              {
+                "name": "HUDSON",
+                "range": "nhóm 2: 1 lần"
+              },
+              {
+                "name": "NHÓM 3",
+                "range": "1 lần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Ở nhóm đầu, GameWith gợi ý nhắm Saeed, và nhắc rằng boss nào cũng mang đồ mạnh, máu cao.",
+          "data": {
+            "title": "NÊN NHẮM",
+            "kicker": "THEO GAMEWITH",
+            "center": "BOSS",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "NHÓM 1",
+                "range": "nhắm Saeed"
+              },
+              {
+                "name": "VÌ SAO",
+                "range": "boss nào cũng đồ tốt, máu cao"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nếu nhiều người trong đội cùng nhận săn boss, tiến độ được tính chung cho cả đội.",
+          "data": {
+            "title": "MẸO SĂN BOSS",
+            "kicker": "THEO GAMEWITH",
+            "center": "ĐỘI",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "TIẾN ĐỘ",
+                "range": "chung cả đội"
+              },
+              {
+                "name": "CẦN",
+                "range": "nhận cùng lúc"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Hai hợp đồng khó",
+      "scenes": [
+        {
+          "type": "layers",
+          "narration": "Hợp đồng khó thứ nhất gồm tám nhiệm vụ kỹ năng đặc vụ, với Deep Blue, Rover, Raptor, Martelo, Flinders và Morse.",
+          "data": {
+            "title": "KHÓ 1: ĐẶC VỤ",
+            "kicker": "THEO GAMEWITH",
+            "center": "8 VIỆC",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "ĐẶC VỤ",
+                "range": "Deep Blue, Rover, Raptor…"
+              },
+              {
+                "name": "THÊM",
+                "range": "Martelo, Flinders, Morse"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hai việc còn lại: N-2 làm chiến dịch lò phản ứng ở AZ3, và Gizmo phải hạ Saeed.",
+          "data": {
+            "title": "HAI VIỆC CUỐI",
+            "kicker": "THEO GAMEWITH",
+            "center": "KHÓ 1",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "N-2",
+                "range": "chiến dịch lò phản ứng AZ3"
+              },
+              {
+                "name": "GIZMO",
+                "range": "hạ Saeed"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Hợp đồng khó thứ hai: hạ một địch bằng mỗi nhóm trong sáu nhóm súng. Năm nhóm có điều kiện thêm, như shotgun phải trong mười lăm mét, súng bắn tỉa khóa nòng phải trúng đầu.",
+          "data": {
+            "title": "KHÓ 2: SÁU NHÓM SÚNG",
+            "kicker": "THEO GAMEWITH",
+            "center": "6 NHÓM",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "NHÓM",
+                "range": "5 nhóm có điều kiện"
+              },
+              {
+                "name": "SHOTGUN",
+                "range": "trong 15 m"
+              },
+              {
+                "name": "BẮN TỈA",
+                "range": "trúng đầu"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Cái này cũng vậy: rút thất bại là tiến độ về không.",
+          "data": {
+            "title": "BẪY",
+            "kicker": "THEO GAMEWITH",
+            "center": "RÚT HỎNG",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "TIẾN ĐỘ",
+                "range": "về 0"
+              },
+              {
+                "name": "ÁP DỤNG",
+                "range": "hợp đồng 6 nhóm súng"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Làm gì trước",
+      "scenes": [
+        {
+          "type": "compare",
+          "narration": "Muốn Đặc quyền, chỉ cần hai trong bảy hợp đồng. Skin mới cần cả bảy.",
+          "data": {
+            "title": "TỐI THIỂU",
+            "metric": "Hợp Đồng Số Mệnh",
+            "unit": "",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "items": [
+              {
+                "name": "Đặc quyền",
+                "value": 2,
+                "label": "2 hợp đồng",
+                "note": "+ Sưu Tầm 2 lần"
+              },
+              {
+                "name": "Skin",
+                "value": 7,
+                "label": "7 hợp đồng",
+                "note": "+ Sưu Tầm 6 lần"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "GameWith gợi ý hai cặp. Thiên chiến đấu: hợp đồng MandelBrick, cộng hợp đồng hạ ba địch, xong flagship rồi rút.",
+          "data": {
+            "title": "CẶP 1: CHIẾN ĐẤU",
+            "kicker": "THEO GAMEWITH",
+            "center": "CẶP 1",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "DỄ",
+                "range": "MandelBrick"
+              },
+              {
+                "name": "VỪA",
+                "range": "hạ 3, flagship, rút"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Thiên khám phá: hợp đồng rút ba triệu mỗi nhóm bản đồ, cộng hợp đồng flagship, nhưng đọc kỹ điều kiện trong game.",
+          "data": {
+            "title": "CẶP 2: KHÁM PHÁ",
+            "kicker": "THEO GAMEWITH",
+            "center": "CẶP 2",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "DỄ",
+                "range": "rút đủ 3 triệu mỗi nhóm"
+              },
+              {
+                "name": "VỪA",
+                "range": "flagship, đọc kỹ điều kiện"
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Nếu rút tiền ở Brakkesh chế độ Khó, nhớ rằng chế độ đó chỉ mở thứ Bảy và Chủ Nhật.",
+          "data": {
+            "title": "LƯU Ý BRAKKESH",
+            "kicker": "THEO GAMEWITH",
+            "center": "KHÓ",
+            "on": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "layers": [
+              {
+                "name": "CHẾ ĐỘ",
+                "range": "Khó"
+              },
+              {
+                "name": "MỞ",
+                "range": "thứ Bảy, Chủ Nhật"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Tóm lại đường đi: xong Chỉ Thị Chiến Dịch, xong Nhà Sưu Tầm hai lần, rồi hai hợp đồng, là có hộp chín ô.",
+          "data": {
+            "title": "ĐƯỜNG TỚI HỘP 9 Ô",
+            "kicker": "THEO GAMEWITH",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+            "note": "",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "dot",
+                "label": "CHỈ THỊ",
+                "sub": "4 giai đoạn",
+                "x": 14,
+                "y": 58,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "dot",
+                "label": "SƯU TẦM",
+                "sub": "2 lần",
+                "x": 40,
+                "y": 58,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "c",
+                "kind": "dot",
+                "label": "HỢP ĐỒNG",
+                "sub": "2 trong 7",
+                "x": 64,
+                "y": 58,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "d",
+                "kind": "dot",
+                "label": "HỘP 3×3",
+                "sub": "Đặc quyền",
+                "x": 88,
+                "y": 58,
+                "size": 96,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "straight",
+                "arrow": true,
+                "label": ""
+              },
+              {
+                "from": "b",
+                "to": "c",
+                "shape": "straight",
+                "arrow": true,
+                "label": ""
+              },
+              {
+                "from": "c",
+                "to": "d",
+                "shape": "straight",
+                "tone": "gold",
+                "arrow": true,
+                "label": "",
+                "cue": "hộp chín ô"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Gọn lại",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "Gọn lại: hộp chín ô cần Chỉ Thị Chiến Dịch, Nhà Sưu Tầm hai lần và hai trong bảy hợp đồng. Một hợp đồng dễ chỉ cần rút đủ tiền, không cần hạ ai.",
+          "data": {
+            "title": "GỌN LẠI",
+            "kicker": "THEO GAMEWITH",
+            "reveal": "all",
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+            "items": [
+              {
+                "when": "Hộp 3×3",
+                "text": "nhiệm vụ mùa"
+              },
+              {
+                "when": "Đặc quyền",
+                "text": "Chỉ Thị + Sưu Tầm ×2 + 2 hợp đồng"
+              },
+              {
+                "when": "Dễ",
+                "text": "rút 3 triệu mỗi nhóm"
+              },
+              {
+                "when": "Cặp",
+                "text": "chiến đấu hoặc khám phá"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Bạn làm cặp nào? Comment một là thiên chiến đấu, hai là thiên khám phá.",
+          "data": {
+            "kicker": "BẠN CHỌN CẶP NÀO",
+            "big": "?",
+            "label": "comment 1 hoặc 2",
+            "rows": [
+              {
+                "value": "1",
+                "label": "Thiên chiến đấu"
+              },
+              {
+                "value": "2",
+                "label": "Thiên khám phá"
+              }
+            ],
+            "source": "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "data_sources": [
+    "GameWith, trang hộp an toàn (cập nhật 03/07/2026)",
+    "Garena VN: tên Chỉ Thị Chiến Dịch, Hợp Đồng Số Mệnh (bài S7, 12/11/2025); Đặc quyền Rương Tối Thượng Mùa Giải, Nhà Sưu Tầm (bài mùa 11)",
+    "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026); GameWith, trang hộp an toàn (cập nhật 03/07/2026)",
+    "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+    "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026)",
+    "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026)",
+    "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026); kênh đếm",
+    "GameWith, trang nhiệm vụ mùa S12 (cập nhật 09/12/2026); kênh suy ra",
+    "GameWith, trang Hợp Đồng Số Mệnh S12 (cập nhật 10/12/2026); kênh tính"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_a16_ruong_toi_thuong_bg.jpg",
+    "kicker": "HỘP AN TOÀN 9 Ô",
+    "line1": "2 TRONG 7",
+    "line2": "HỢP ĐỒNG NÀO?",
+    "badge": "",
+    "note": "Biên kịch đề xuất chữ; Thiết kế đổi line1/line2 (bỏ «CÒN KỊP?» vì lặp tiêu đề). QA 2 duyệt 01/01 (xem_b md5 c2a8df8e). Nền tự vẽ bằng mã: hộp 2×2 xếp trên 2×3 (thép xám) cạnh hộp 3×3 viền vàng (xem long_a16_ruong_toi_thuong_bg.source.json). Không ảnh game, không chữ/số/logo/dấu thập/CJK trên hình; không tên Chỉ Thị Chiến Dịch / Hợp Đồng Số Mệnh trên bìa. 9, 2 và 7 có trong mô tả."
+  },
+  "sample": false,
+  "description": "Hộp an toàn ba nhân ba, chín ô, lấy bằng nhiệm vụ mùa. Theo GameWith, Đặc quyền Rương Tối Thượng Mùa Giải mùa Aurora cần xong Chỉ Thị Chiến Dịch, Nhà Sưu Tầm hai lần và hai trong bảy Hợp Đồng Số Mệnh. Giữa tháng một, còn kịp không và nên làm gì trước? (Các tên Đặc quyền Rương Tối Thượng Mùa Giải, Chỉ Thị Chiến Dịch, Hợp Đồng Số Mệnh, Nhà Sưu Tầm là tên Garena dùng ở các mùa trước; kênh dùng lại cho mùa Aurora.)\nVideo do người chơi tự làm, không phải nội dung chính thức của Proxima Beta và không được Proxima Beta bảo trợ hay phê duyệt.\n\nSố trong bài (GameWith; chỗ ghi «kênh» là kênh tự đếm/tính):\n- Hộp an toàn: 2×2 từ sự kiện, 2×3 mở qua Game Pass, 3×3 (9 ô) lấy bằng nhiệm vụ mùa (trang hộp an toàn, cập nhật 03/07/2026).\n- Đặc quyền: xong Chỉ Thị Chiến Dịch + Nhà Sưu Tầm 2 lần + 2 Hợp Đồng Số Mệnh; skin: Nhà Sưu Tầm 6 lần + 7 hợp đồng (trang hợp đồng, 10/12/2026). Trang nhiệm vụ mùa (09/12/2026) ghi ít điều kiện hơn (chỉ Chỉ Thị Chiến Dịch) cho Đặc quyền; kênh theo trang hợp đồng vì ghi đủ hơn.\n- Chỉ Thị Chiến Dịch: 4 giai đoạn; sao phụ 6 / 12 / 14; nhiệm vụ chính 7 / 8 / 8 / 6, tổng 29 (kênh đếm); mốc rút trong một trận 300.000 / 750.000 / 500.000 ở Brakkesh / 1.000.000 hai lần. Nhiệm vụ phụ mở muộn nhất 24/11.\n- Hợp Đồng Số Mệnh: nhận 1 mỗi lần; mở 3, mỗi tuần thêm 1, khoảng một tháng mở hết; hợp đồng rút tiền cần 3.000.000 ở mỗi nhóm bản đồ (kênh tính tổng 6.000.000), rút thất bại về 0.\n\nBạn làm cặp nào? Comment 1 (thiên chiến đấu) hoặc 2 (thiên khám phá).\n[[CHAPTERS]]\n\nNguồn: GameWith trang Hợp Đồng Số Mệnh S12 https://gamewith.jp/deltaforce/article/show/595005 (cập nhật 10/12/2026); trang nhiệm vụ mùa S12 https://gamewith.jp/deltaforce/article/show/587941 (cập nhật 09/12/2026); trang hộp an toàn https://gamewith.jp/deltaforce/article/show/482309 (cập nhật 03/07/2026). Garena VN: bài cập nhật S7 (12/11/2025) cho tên Chỉ Thị Chiến Dịch và Hợp Đồng Số Mệnh; bài mùa 11 cho tên Đặc quyền Rương Tối Thượng Mùa Giải và Nhà Sưu Tầm.\n\nPortions of the content provided here, including trademarks and copyrights and any other intellectual property rights, are owned or held by Proxima Beta Pte. Limited or its licensor(s) (“Proxima Beta Pte. Limited”) and all rights in and to the same are reserved by Proxima Beta Pte. Limited. This content is not official Proxima Beta Pte. Limited content and is not endorsed or approved by Proxima Beta Pte. Limited.\n\nNguồn hình và số liệu:\n- Số liệu: kênh suy ra"
+}
