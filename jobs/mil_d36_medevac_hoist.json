@@ -16,7 +16,7 @@
     "sub": "",
     "bang": "!!"
   },
-  "title": "Army Medics Drop 160 Feet on a Cable",
+  "title": "Nowhere to Land: An Army 160-Foot Hoist",
   "niche": "military",
   "description": "June 17, 2026, Ajo, Arizona: service members with Joint Task Force–Southern Border hoisted a civilian contractor off a remote mountainside after a medical emergency, per DVIDS. The contractor was supporting border barrier construction in terrain that conventional emergency vehicles could not reach. \"Civilian aeromedical and ground teams were unable to respond due to the remote location of the patient,\" said Master Sgt. Andrew VanMeter, the task force's chief medical noncommissioned officer, who also cited the lack of landing zones.\nOn a hoist, the medic goes in with minimal equipment. \"Executing a 160-foot hoist mission requires a layered approach to training well before the actual mission occurs,\" said flight medic Sgt. 1st Class Christian Castillo. Bad weather near Tucson forced the aircraft to land at an alternate location, where the patient was handed to civilian emergency medical services. For the junior pilot, it was his very first operational flight after finishing training with the unit.\nCable or wait? Comment CABLE or WAIT.\n\nSources: DVIDS news 568466, \"JTF-SB crew executes dramatic 160-foot hoist rescue in Arizona mountains\" (Sgt. 1st Class Alon Humphrey, June 24, 2026); DVIDS video captions 985803 (Nov. 2025), 967546 (June 2025), 999121 (Feb. 2026) and 867049.\nFootage: U.S. Army and Army National Guard via DVIDS (public domain; use does not imply DoD endorsement). The Arizona rescue exists in photos only; all scenes are training: Fort Indiantown Gap, Pa. (Nov. 2025); K Hill, Hungary (June 2025); Oregon (July 2025); Camp Bondsteel, Kosovo (Feb. 2026); Vermont (2022); D.C. National Guard at Davison Army Airfield (Nov. 2023).\n\n#medevac #usarmy #blackhawk #dustoff #army #Shorts",
   "hashtags": [
@@ -38,14 +38,15 @@
       "clip_offset": 0.1,
       "framing": "clean_fill",
       "flash": true,
-      "overlay": "card",
+      "overlay": "attachment",
       "data": {
-        "kicker": "AJO, ARIZONA • JUNE 17, 2026",
-        "title": "NOWHERE TO LAND",
-        "sub": "Army hoist rescue, per DVIDS • shown: training, D.C. Guard, 2023",
-        "color": "#ff3b30"
+        "slot": "ARIZONA • JUNE 2026",
+        "name": "Nowhere to Land",
+        "fx": "Rescue per DVIDS • shown: D.C. Guard training, 2023",
+        "color": "#ff3b30",
+        "stat_pct": 80
       },
-      "narration": "Nowhere to land, so an Army medic rides a cable down. Arizona, June 2026."
+      "narration": "Nowhere to land, so an Army medic rides a cable. Arizona, June 2026."
     },
     {
       "source_clip": "assets/wave36/pool_w36_d1/w36d1_02.mp4",
@@ -128,7 +129,7 @@
         "sub": "Per the flight medic • shown: training, Pennsylvania, 2025",
         "color": "#00e5ff"
       },
-      "narration": "Medics ride down with minimal gear,"
+      "narration": "Medics work with minimal gear,"
     },
     {
       "source_clip": "assets/wave36/pool_w36_d1/w36d1_08.mp4",
@@ -184,7 +185,7 @@
         "text": "CABLE OR WAIT?",
         "color": "#ff3b30"
       },
-      "narration": "Ride the cable down, or wait for a place to land?"
+      "narration": "Ride the cable, or wait for a place to land?"
     },
     {
       "source_clip": "assets/wave36/pool_w36_d1/w36d1_12.mp4",
