@@ -1,0 +1,1861 @@
+{
+  "id": "long_d07_artillery_duel",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d07",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Microphones, Radar, Drones: How the Army Hunts Enemy Guns",
+  "hashtags": [
+    "usarmy",
+    "artillery",
+    "fieldartillery"
+  ],
+  "description_intro": "How do armies find enemy guns, and how do gunners avoid being found? From WWI sound ranging to counterfire radar and drones.\n\nKey facts\n- WWI: the AEF adopted sound ranging from France and Britain; in August 1918 its engineer crews became sound and flash ranging battalions (CMH, 1988, 2007).\n- Nov. 11, 1918: a U.S. sound-ranging record near the Moselle shows the guns falling silent at 11 a.m. (National Archives).\n- 2015 doctrine (ATP 3-09.12): the AN/TPQ-53 can be run from up to 1,000 m away; a radar should not transmit over two minutes at a time when the enemy can listen.\n- Feb. 27, 1991: in one two-hour fight, 1st Armored Division artillery fired on 21 Iraqi artillery positions; that day U.S. counterfire came on average within six minutes of radar acquisition (Artillery Strong, 2018).\n- Shoot and scoot arrived with the M109A6 Paladin in 1993; the M109A7, named in 2015, uses the Bradley's engine, transmission and tracks.\n- March 2003: drones gave Marine artillery accurate targets after a sandstorm; 2015 doctrine says drones can feed near-real-time targeting information to counterfire.\n\nWhat matters more in the duel: better sensors, or faster guns? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- ATP 3-09.12 (U.S. Army, 2015): https://www.govinfo.gov/app/details/GOVPUB-D101-PURL-gpo130847\n- Dastrup, Artillery Strong (CSI Press, 2018): https://www.govinfo.gov/app/details/GOVPUB-D110-PURL-gpo90442\n- McKenney, Organizational History of Field Artillery (CMH, 2007): https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo89275\n- Organization of the AEF (CMH, 1988): https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo113323\n- Bureau of Standards annual report, FY 1919: https://www.govinfo.gov/app/details/GOVPUB-C13-f15a4040047d004d4a33e4851cc826fc\n- Congressional Record, July 31, 2009, E2108: https://www.govinfo.gov/content/pkg/CREC-2009-07-31/html/CREC-2009-07-31-pt1-PgE2108.htm\n\nPhotos and footage: U.S. Army via DVIDS; 1990-91 photos: U.S. Department of Defense, National Archives; WWI photos: U.S. Army Signal Corps, National Archives (other U.S. units, not the sound rangers). People quoted on screen are not pictured. Diagrams are not to scale.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "The artillery duel",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_12.mp4",
+          "clip_offset": 0.3,
+          "label": "M109A7 Paladin fires, Artillery Gunnery Table VI · B Battery, 2-82 FA, Nov. 2025 · DVIDS 988369",
+          "narration": "Every shot can give a gun away.",
+          "source": {
+            "id": "dvids:988369",
+            "url": "https://www.dvidshub.net/video/988369",
+            "credit": "U.S. Army Soldiers conduct the Artillery Gunnery Table VI — Video by Pfc. Gabriel Martinez, 100th Mobile Public Affairs Detachment",
+            "license": "public domain – US gov (DVIDS 988369); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Each shot makes a flash and a bang, and its shell flies where enemy radar can track it.",
+          "data": {
+            "title": "ONE SHOT, MANY CLUES",
+            "kicker": "WHAT A FIRING GUN GIVES AWAY",
+            "source": "ATP 3-09.12 (2015)",
+            "nodes": [
+              {
+                "id": "g",
+                "kind": "gun",
+                "label": "Friendly gun",
+                "x": 14,
+                "y": 72,
+                "sub": "flash + bang",
+                "size": 100,
+                "pos": "down",
+                "cue": "flash"
+              },
+              {
+                "id": "t",
+                "kind": "target",
+                "label": "Target",
+                "x": 86,
+                "y": 72,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "r",
+                "kind": "station",
+                "label": "Enemy radar",
+                "x": 74,
+                "y": 30,
+                "sub": "tracking",
+                "size": 90,
+                "pos": "up",
+                "cue": "radar"
+              }
+            ],
+            "paths": [
+              {
+                "from": "g",
+                "to": "t",
+                "shape": "arc",
+                "tone": "accent",
+                "label": "shell in flight",
+                "cue": "flies",
+                "lift": 34
+              },
+              {
+                "from": "r",
+                "to": [
+                  50,
+                  38
+                ],
+                "shape": "wave",
+                "tone": "red",
+                "label": "tracks it",
+                "cue": "track it",
+                "dash": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_04.mp4",
+          "clip_offset": 1.3,
+          "label": "M109A7 Paladin, 2-82 Field Artillery, Table 11-12 qualification, 2025 · DVIDS 991679",
+          "narration": "And somewhere, enemy gunners are waiting for that clue.",
+          "source": {
+            "id": "dvids:991679",
+            "url": "https://www.dvidshub.net/video/991679",
+            "credit": "B-Roll of 2-82 Field Artillery Regiment conducting Table 11-12 Qualifications 2025 — 2nd Bn, 82nd FA Regt, 1st Cav Div",
+            "license": "public domain – US gov (DVIDS 991679); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "This is the artillery duel, what gunners call the counterfire battle: each side trying to find the other's guns first.",
+          "data": {
+            "title": "THE ARTILLERY DUEL",
+            "kicker": "THE COUNTERFIRE BATTLE",
+            "source": "CMH (2007); Artillery Strong (2018)",
+            "nodes": [
+              {
+                "id": "b",
+                "kind": "gun",
+                "label": "Your guns",
+                "x": 16,
+                "y": 66,
+                "sub": "hide, find, fire",
+                "size": 110,
+                "pos": "down"
+              },
+              {
+                "id": "e",
+                "kind": "gun",
+                "label": "Their guns",
+                "x": 84,
+                "y": 66,
+                "sub": "hide, find, fire",
+                "size": 110,
+                "pos": "down",
+                "flip": true
+              }
+            ],
+            "paths": [
+              {
+                "from": "b",
+                "to": "e",
+                "shape": "arc",
+                "tone": "blue",
+                "label": "who finds first?",
+                "cue": "find",
+                "dash": true,
+                "lift": 30
+              },
+              {
+                "from": "e",
+                "to": "b",
+                "shape": "arc",
+                "tone": "red",
+                "cue": "first",
+                "dash": true,
+                "lift": 18
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In World War One, the Army listened for guns. Then came radar. Now drones help, too.",
+          "data": {
+            "title": "HOW ARMIES HUNT GUNS",
+            "kicker": "1917 TO TODAY",
+            "items": [
+              {
+                "when": "1917",
+                "text": "AEF turns to French and British sound ranging",
+                "cue": "World War One"
+              },
+              {
+                "when": "LATE WWII",
+                "text": "radars watch the battlefield at night",
+                "cue": "radar"
+              },
+              {
+                "when": "1991",
+                "text": "Firefinder radars guide counterfire"
+              },
+              {
+                "when": "2015",
+                "text": "doctrine: drones feed counterfire",
+                "cue": "drones"
+              }
+            ],
+            "focus": 1,
+            "reveal": "cue",
+            "source": "CMH (1988); CMH (2007); Artillery Strong (2018); ATP 3-09.12 (2015)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Listening for guns, 1918",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_01.mp4",
+          "clip_offset": 0.3,
+          "label": "Battery A, 149th Field Artillery · Domjevin, France, March 1918 · U.S. Army Signal Corps photo, National Archives",
+          "narration": "World War One. The big problem was silencing enemy guns, and first, you had to find them.",
+          "source": {
+            "id": "nara:55176184",
+            "url": "https://catalog.archives.gov/id/55176184",
+            "credit": "Battery A, 149th Field Artillery, firing first shell of the 42nd Division Artillery, Domjevin, France, 3/6/18 — Signal Corps, U.S.A.",
+            "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, 1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+          }
+        },
+        {
+          "type": "clip",
+          "narration": "The Army borrowed the answer from France and Britain: sound ranging, finding guns by their sound.",
+          "label": "American observation and listening post, WWI (undated) · U.S. Army Signal Corps photo, National Archives (111-SC-50434)",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_05.mp4",
+          "clip_offset": 0.0,
+          "source": {
+            "id": "nara:86706670",
+            "url": "https://catalog.archives.gov/id/86706670",
+            "credit": "American observation and listening post — Signal Corps",
+            "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, Thế chiến I) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+          }
+        },
+        {
+          "type": "clip",
+          "narration": "In 1917, an Army mission to France urged buying 20 sound-ranging sets from Paris makers, at once.",
+          "label": "American ammunition wagon stuck in the mud · St. Baussant, France, Sept. 13, 1918 · U.S. Army Signal Corps photo, National Archives (111-SC-20902)",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_03.mp4",
+          "clip_offset": 0.0,
+          "source": {
+            "id": "nara:530743",
+            "url": "https://catalog.archives.gov/id/530743",
+            "credit": "Mules hauling an American ammunition wagon stuck in the road, St. Baussant, east of St. Mihiel, France, Sept. 13, 1918 — Signal Corps, U.S.A.",
+            "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, 1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Listening stations behind the front picked up the boom of each enemy gun.",
+          "data": {
+            "title": "SOUND RANGING",
+            "kicker": "LISTENING STATIONS",
+            "source": "Bureau of Standards (1919)",
+            "nodes": [
+              {
+                "id": "g",
+                "kind": "gun",
+                "label": "Enemy gun",
+                "x": 50,
+                "y": 30,
+                "sub": "fires",
+                "size": 90,
+                "pos": "up",
+                "flip": true
+              },
+              {
+                "id": "s1",
+                "kind": "station",
+                "label": "Station",
+                "x": 14,
+                "y": 76,
+                "size": 60,
+                "pos": "down"
+              },
+              {
+                "id": "s2",
+                "kind": "station",
+                "label": "Station",
+                "x": 38,
+                "y": 79,
+                "size": 60,
+                "pos": "down"
+              },
+              {
+                "id": "s3",
+                "kind": "station",
+                "label": "Station",
+                "x": 62,
+                "y": 79,
+                "size": 60,
+                "pos": "down"
+              },
+              {
+                "id": "s4",
+                "kind": "station",
+                "label": "Station",
+                "x": 86,
+                "y": 76,
+                "size": 60,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "g",
+                "to": "s1",
+                "shape": "wave",
+                "tone": "gold",
+                "cue": "boom",
+                "dash": true
+              },
+              {
+                "from": "g",
+                "to": "s2",
+                "shape": "wave",
+                "tone": "gold",
+                "cue": "boom",
+                "dash": true
+              },
+              {
+                "from": "g",
+                "to": "s3",
+                "shape": "wave",
+                "tone": "gold",
+                "cue": "boom",
+                "dash": true
+              },
+              {
+                "from": "g",
+                "to": "s4",
+                "shape": "wave",
+                "tone": "gold",
+                "cue": "boom",
+                "dash": true
+              }
+            ],
+            "ground": 88,
+            "ground_label": "behind the front"
+          }
+        },
+        {
+          "type": "clip",
+          "narration": "An electric recorder logged the exact moment the sound reached each station.",
+          "label": "\"The End of the War\": graphic record, Nov. 11, 1918, from a U.S. sound-ranging section · National Archives (111-SC-92401)",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_04b.mp4",
+          "clip_offset": 0.0,
+          "source": {
+            "id": "nara:405224147",
+            "url": "https://catalog.archives.gov/id/405224147",
+            "credit": "\"The End of the War.\" A graphic record, Nov. 11, 1918, 11 A.M. — sound-ranging record, American front near the River Moselle — Signal Corps, U.S.A.",
+            "license": "Tư liệu chính phủ Mỹ (1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "From those tiny differences in time, the crews worked out where the gun had fired from.",
+          "data": {
+            "title": "FROM TIME GAPS TO A MAP SPOT",
+            "kicker": "SOUND RANGING",
+            "source": "Bureau of Standards (1919)",
+            "base": "none",
+            "places": [
+              {
+                "name": "Station A",
+                "x": 20,
+                "y": 80,
+                "kind": "dot"
+              },
+              {
+                "name": "Station B",
+                "x": 50,
+                "y": 82,
+                "kind": "dot"
+              },
+              {
+                "name": "Station C",
+                "x": 80,
+                "y": 80,
+                "kind": "dot"
+              },
+              {
+                "name": "Enemy gun",
+                "x": 58,
+                "y": 30,
+                "kind": "target",
+                "sub": "located",
+                "pos": "up",
+                "cue": "worked out"
+              }
+            ],
+            "links": [
+              {
+                "from": "Station A",
+                "to": "Enemy gun",
+                "tone": "gold",
+                "dash": true,
+                "cue": "differences"
+              },
+              {
+                "from": "Station B",
+                "to": "Enemy gun",
+                "tone": "gold",
+                "dash": true,
+                "cue": "differences"
+              },
+              {
+                "from": "Station C",
+                "to": "Enemy gun",
+                "tone": "gold",
+                "dash": true,
+                "cue": "differences"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "narration": "The crews were engineers. In August 1918, the AEF formed them into sound and flash ranging battalions.",
+          "label": "Signal Corps linemen stringing telephone wire to the front · Menil-la-Tour, France, Feb. 1918 · U.S. Army Signal Corps photo, National Archives (111-SC-7556)",
+          "caption": {
+            "text": "Engineers",
+            "sub": "sound and flash ranging battalions, Aug. 1918 (not pictured)",
+            "source": "CMH (1988)",
+            "cue": "engineers"
+          },
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_02.mp4",
+          "clip_offset": 0.0,
+          "source": {
+            "id": "nara:55175894",
+            "url": "https://catalog.archives.gov/id/55175894",
+            "credit": "Signal Corps linemen stringing telephone wires to the front, Menil-la-Tour, France, Feb. 17, 1918 — Signal Corps, U.S.A.",
+            "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, 1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "At home, the Bureau of Standards built better, mobile sets. They reached France and Italy just as the war ended.",
+          "data": {
+            "title": "MOBILE SETS, JUST IN TIME?",
+            "kicker": "BUREAU OF STANDARDS, 1919 REPORT",
+            "source": "Bureau of Standards (1919)",
+            "base": "none",
+            "places": [
+              {
+                "name": "Washington",
+                "x": 20,
+                "y": 56,
+                "kind": "base",
+                "sub": "better, mobile sets",
+                "pos": "left",
+                "cue": "mobile"
+              },
+              {
+                "name": "France",
+                "x": 70,
+                "y": 40,
+                "kind": "dot",
+                "pos": "up",
+                "cue": "France",
+                "sub": "as the war ends"
+              },
+              {
+                "name": "Italy",
+                "x": 82,
+                "y": 74,
+                "kind": "dot",
+                "pos": "down",
+                "cue": "Italy"
+              }
+            ],
+            "links": [
+              {
+                "from": "Washington",
+                "to": "France",
+                "tone": "gold",
+                "arrow": true,
+                "cue": "reached"
+              },
+              {
+                "from": "Washington",
+                "to": "Italy",
+                "tone": "gold",
+                "arrow": true,
+                "cue": "Italy"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "On November 11, 1918, an American sound-ranging recorder near the Moselle was running at 11 a.m., when the guns ceased fire.",
+          "data": {
+            "kicker": "NOV. 11, 1918 · 11 A.M.",
+            "text": "“the last record by sound ranging of artillery activity on the American front”",
+            "who": "U.S. Army Signal Corps caption",
+            "role": "photo 111-SC-92401, near the River Moselle",
+            "source": "National Archives 111-SC-92401"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "In 1925, the field artillery took over part of the job. In World War Two, sound ranging was often the best way to find enemy batteries.",
+          "data": {
+            "title": "WHAT CAME NEXT",
+            "kicker": "SOUND RANGING AFTER 1918",
+            "items": [
+              {
+                "when": "AUG 1918",
+                "text": "sound and flash ranging battalions"
+              },
+              {
+                "when": "1922",
+                "text": "1st Observation Battery (Flash)"
+              },
+              {
+                "when": "1925",
+                "text": "field artillery takes over part of sound ranging",
+                "cue": "1925"
+              },
+              {
+                "when": "1940",
+                "text": "two field artillery observation battalions"
+              },
+              {
+                "when": "WWII",
+                "text": "often the best counterbattery source",
+                "cue": "World War Two"
+              }
+            ],
+            "focus": 3,
+            "reveal": "cue",
+            "source": "CMH (2007); CMH (1988)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "1991: The duel for real",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_07.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: U.S. Marine Corps M198 howitzer fires, 2nd Marine Expeditionary Force · Saudi Arabia, Feb. 24, 1991 · DoD photo, National Archives (330-CFD-DM-ST-91-11583)",
+          "narration": "In 1991, the Gulf War put the duel to a real test.",
+          "source": {
+            "id": "nara:6463593",
+            "url": "https://catalog.archives.gov/id/6463593",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (National Archives) — Access: Unrestricted, Use: Unrestricted (Săn nguồn 1 soát catalog 26/12/2026)."
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "A counterfire radar tracks a round across its search fence. Then a computer runs the path backward to the gun, and forward to where the round will land.",
+          "data": {
+            "title": "RUN THE PATH BACKWARD",
+            "kicker": "POINT OF ORIGIN · POINT OF IMPACT",
+            "source": "ATP 3-09.12 (2015)",
+            "nodes": [
+              {
+                "id": "o",
+                "kind": "gun",
+                "label": "Point of origin",
+                "x": 12,
+                "y": 74,
+                "size": 90,
+                "pos": "down",
+                "cue": "gun"
+              },
+              {
+                "id": "i",
+                "kind": "target",
+                "label": "Point of impact",
+                "x": 88,
+                "y": 74,
+                "size": 80,
+                "pos": "down",
+                "cue": "land"
+              },
+              {
+                "id": "r",
+                "kind": "station",
+                "label": "Radar",
+                "x": 50,
+                "y": 84,
+                "size": 80,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": [
+                  38,
+                  36
+                ],
+                "to": [
+                  62,
+                  36
+                ],
+                "shape": "arc",
+                "tone": "blue",
+                "label": "tracked part",
+                "cue": "path",
+                "lift": 8
+              },
+              {
+                "from": [
+                  38,
+                  36
+                ],
+                "to": "o",
+                "shape": "arc",
+                "tone": "red",
+                "label": "run backward",
+                "cue": "backward",
+                "dash": true,
+                "lift": 10
+              },
+              {
+                "from": [
+                  62,
+                  36
+                ],
+                "to": "i",
+                "shape": "arc",
+                "tone": "gold",
+                "label": "run forward",
+                "cue": "forward",
+                "dash": true,
+                "lift": 10
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Firefinder radars, developed in the 1970s, spotted Iraqi guns and sent their locations to American cannons and rocket launchers.",
+          "data": {
+            "title": "FIND, THEN FIRE",
+            "kicker": "GULF WAR, 1991",
+            "source": "Artillery Strong (2018)",
+            "nodes": [
+              {
+                "id": "r",
+                "kind": "station",
+                "label": "Firefinder radar",
+                "x": 12,
+                "y": 74,
+                "sub": "1970s design",
+                "size": 90,
+                "pos": "down",
+                "cue": "Firefinder"
+              },
+              {
+                "id": "c",
+                "kind": "gun",
+                "label": "Cannons",
+                "x": 40,
+                "y": 80,
+                "size": 70,
+                "pos": "down",
+                "cue": "cannons"
+              },
+              {
+                "id": "m",
+                "kind": "launcher",
+                "label": "MLRS",
+                "x": 60,
+                "y": 80,
+                "size": 70,
+                "pos": "down",
+                "cue": "rocket launchers"
+              },
+              {
+                "id": "e",
+                "kind": "gun",
+                "label": "Iraqi guns",
+                "x": 88,
+                "y": 70,
+                "size": 80,
+                "pos": "down",
+                "flip": true,
+                "cue": "Iraqi guns"
+              }
+            ],
+            "paths": [
+              {
+                "from": "r",
+                "to": "e",
+                "shape": "wave",
+                "tone": "red",
+                "label": "spotted",
+                "cue": "spotted",
+                "dash": true
+              },
+              {
+                "from": "r",
+                "to": "c",
+                "shape": "straight",
+                "tone": "gold",
+                "label": "data or voice",
+                "cue": "sent",
+                "arrow": true
+              },
+              {
+                "from": "c",
+                "to": "e",
+                "shape": "arc",
+                "tone": "blue",
+                "cue": "cannons",
+                "lift": 22
+              },
+              {
+                "from": "m",
+                "to": "e",
+                "shape": "arc",
+                "tone": "accent",
+                "cue": "rocket launchers",
+                "lift": 14
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_08.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: M270 rocket launcher (left) and M88, 2nd Armored Division, near the Kuwaiti border · Feb. 16, 1991 · DoD photo, National Archives (330-CFD-DM-SC-92-03653)",
+          "narration": "One armored division made its rocket launchers its main counterfire weapon. An officer said they silenced all enemy artillery that fired at them.",
+          "source": {
+            "id": "nara:6474238",
+            "url": "https://catalog.archives.gov/id/6474238",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (National Archives) — Access: Unrestricted, Use: Unrestricted (Săn nguồn 1 soát catalog 26/12/2026)."
+          },
+          "caption": {
+            "text": "MLRS for counterfire",
+            "sub": "1st Armored Div. officer (not pictured), 1991",
+            "source": "Artillery Strong (2018)",
+            "cue": "silenced"
+          }
+        },
+        {
+          "type": "table",
+          "narration": "On February 27, 1991, in one two-hour fight, that division's guns and rockets fired on 21 Iraqi artillery positions.",
+          "data": {
+            "title": "ONE AFTERNOON OF COUNTERFIRE",
+            "columns": [
+              "FEB. 27, 1991",
+              "1ST ARMORED DIVISION"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Date",
+                  "Feb. 27, 1991"
+                ],
+                "cue": "February 27"
+              },
+              {
+                "cells": [
+                  "Length",
+                  "2 hours"
+                ],
+                "cue": "two-hour"
+              },
+              {
+                "cells": [
+                  "Targets",
+                  "21 artillery positions"
+                ],
+                "cue": "21"
+              },
+              {
+                "cells": [
+                  "U.S. response that day",
+                  "~6 min avg after radar"
+                ]
+              },
+              {
+                "cells": [
+                  "Credited after the war",
+                  "70 guns or crews"
+                ]
+              }
+            ],
+            "reveal": "cue",
+            "source": "Artillery Strong (2018)",
+            "widths": [
+              1.1,
+              1.4
+            ],
+            "upto": 3
+          }
+        },
+        {
+          "type": "table",
+          "narration": "That day, U.S. counterfire came, on average, within six minutes of radar finding the guns. After the war, 70 Iraqi guns or their crews were credited as destroyed in that fight.",
+          "data": {
+            "title": "ONE AFTERNOON OF COUNTERFIRE",
+            "columns": [
+              "FEB. 27, 1991",
+              "1ST ARMORED DIVISION"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Date",
+                  "Feb. 27, 1991"
+                ]
+              },
+              {
+                "cells": [
+                  "Length",
+                  "2 hours"
+                ]
+              },
+              {
+                "cells": [
+                  "Targets",
+                  "21 artillery positions"
+                ]
+              },
+              {
+                "cells": [
+                  "U.S. response that day",
+                  "~6 min avg after radar"
+                ],
+                "cue": "six minutes"
+              },
+              {
+                "cells": [
+                  "Credited after the war",
+                  "70 guns or crews"
+                ],
+                "cue": "70"
+              }
+            ],
+            "reveal": "cue",
+            "source": "Artillery Strong (2018)",
+            "widths": [
+              1.1,
+              1.4
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Still, the radars had limits. The smaller Q-36 often picked up false targets.",
+          "data": {
+            "title": "NOT PERFECT",
+            "kicker": "FIREFINDER AFTER THE GULF WAR",
+            "source": "CMH (2007)",
+            "nodes": [
+              {
+                "id": "r",
+                "kind": "station",
+                "label": "AN/TPQ-36",
+                "x": 14,
+                "y": 76,
+                "sub": "limited range",
+                "size": 90,
+                "pos": "down",
+                "cue": "radars"
+              },
+              {
+                "id": "s",
+                "kind": "dot",
+                "label": "Real round",
+                "x": 56,
+                "y": 44,
+                "size": 50,
+                "pos": "up",
+                "cue": "limits"
+              },
+              {
+                "id": "f1",
+                "kind": "dot",
+                "label": "False target",
+                "x": 82,
+                "y": 36,
+                "size": 50,
+                "pos": "up",
+                "cue": "false targets"
+              },
+              {
+                "id": "f2",
+                "kind": "dot",
+                "label": "False target",
+                "x": 34,
+                "y": 34,
+                "size": 50,
+                "pos": "up",
+                "cue": "false targets"
+              }
+            ],
+            "paths": [
+              {
+                "from": "r",
+                "to": "s",
+                "shape": "wave",
+                "tone": "blue",
+                "label": "tracked",
+                "cue": "limits"
+              },
+              {
+                "from": "r",
+                "to": "f1",
+                "shape": "wave",
+                "tone": "red",
+                "dash": true,
+                "cue": "false targets"
+              },
+              {
+                "from": "r",
+                "to": "f2",
+                "shape": "wave",
+                "tone": "red",
+                "dash": true,
+                "cue": "false targets"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "The Field Artillery School's verdict: an aggressive hunt for enemy guns pays tremendous dividends.",
+          "data": {
+            "kicker": "AFTER THE 1991 GULF WAR",
+            "text": "“The most important lesson here is that an aggressive proactive CB [counterbattery] policy pays tremendous dividends.”",
+            "who": "U.S. Army Field Artillery School",
+            "role": "after reviewing Gulf War action reports",
+            "source": "Artillery Strong (2018)"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Shoot and scoot",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_03.mp4",
+          "clip_offset": 8.75,
+          "label": "M109A7 Paladins, 3-29 Field Artillery, 4th Infantry Division, 2026 · DVIDS 1006934",
+          "narration": "So the guns keep moving.",
+          "source": {
+            "id": "dvids:1006934",
+            "url": "https://www.dvidshub.net/video/1006934",
+            "credit": "Ivy Mass: 3-29 FA Paladin Final Training Exercise — 3rd Bn, 29th FA Regt, 4th Inf Div",
+            "license": "public domain – US gov (DVIDS 1006934); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_06.mp4",
+          "clip_offset": 0.1,
+          "label": "M109A7 Paladins, 3-29 Field Artillery, 4th Infantry Division, 2026 · DVIDS 1006934",
+          "narration": "The M109 howitzer has served since the 1960s. Its newest version was named the M109A7 in 2015.",
+          "source": {
+            "id": "dvids:1006934",
+            "url": "https://www.dvidshub.net/video/1006934",
+            "credit": "Ivy Mass: 3-29 FA Paladin Final Training Exercise — 3rd Bn, 29th FA Regt, 4th Inf Div",
+            "license": "public domain – US gov (DVIDS 1006934); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_01.mp4",
+          "clip_offset": 11.5,
+          "label": "M109A7 Paladin live fire · III Armored Corps, Fort Hood, Texas, April 2026 · DVIDS 1005278",
+          "narration": "Its engine, transmission and tracks come from the Bradley.",
+          "source": {
+            "id": "dvids:1005278",
+            "url": "https://www.dvidshub.net/video/1005278",
+            "credit": "Paladin Live Fire 4-29 — III Armored Corps",
+            "license": "public domain – US gov (DVIDS 1005278); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_04.mp4",
+          "clip_offset": 23.1,
+          "label": "M109A7 Paladin, 2-82 Field Artillery, Table 11-12 qualification, 2025 · DVIDS 991679",
+          "narration": "Electric drives replace the old hydraulics that aimed the gun, and the crew is better protected.",
+          "source": {
+            "id": "dvids:991679",
+            "url": "https://www.dvidshub.net/video/991679",
+            "credit": "B-Roll of 2-82 Field Artillery Regiment conducting Table 11-12 Qualifications 2025 — 2nd Bn, 82nd FA Regt, 1st Cav Div",
+            "license": "public domain – US gov (DVIDS 991679); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Shoot and scoot came with the Paladin in 1993. Older M109s took up to 11 minutes to answer a call for fire on the move.",
+          "data": {
+            "title": "SHOOT AND SCOOT",
+            "kicker": "M109A6 PALADIN, 1993",
+            "source": "Artillery Strong (2018)",
+            "nodes": [
+              {
+                "id": "p",
+                "kind": "tank",
+                "label": "Paladin",
+                "x": 46,
+                "y": 70,
+                "sub": "fire, then move out",
+                "size": 90,
+                "pos": "down",
+                "cue": "Paladin"
+              },
+              {
+                "id": "n",
+                "kind": "dot",
+                "label": "Next position",
+                "x": 86,
+                "y": 78,
+                "size": 50,
+                "pos": "down",
+                "cue": "scoot"
+              },
+              {
+                "id": "o",
+                "kind": "tank",
+                "label": "Older M109s",
+                "x": 12,
+                "y": 70,
+                "sub": "up to 11 min",
+                "size": 80,
+                "pos": "down",
+                "cue": "Older"
+              }
+            ],
+            "paths": [
+              {
+                "from": "p",
+                "to": "n",
+                "shape": "straight",
+                "tone": "green",
+                "label": "scoot",
+                "cue": "scoot",
+                "dash": true,
+                "arrow": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_03.mp4",
+          "clip_offset": 3.7,
+          "label": "M109A7 Paladins, 3-29 Field Artillery, 4th Infantry Division, 2026 · DVIDS 1006934",
+          "narration": "The goal: fire, then be gone before counterfire arrives.",
+          "source": {
+            "id": "dvids:1006934",
+            "url": "https://www.dvidshub.net/video/1006934",
+            "credit": "Ivy Mass: 3-29 FA Paladin Final Training Exercise — 3rd Bn, 29th FA Regt, 4th Inf Div",
+            "license": "public domain – US gov (DVIDS 1006934); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Fire, then drive to a new hide. If counterfire comes, it lands on an empty spot.",
+          "data": {
+            "title": "FIRE, THEN MOVE",
+            "kicker": "PROTECT THE CREW",
+            "source": "Artillery Strong (2018)",
+            "nodes": [
+              {
+                "id": "f",
+                "kind": "dot",
+                "label": "Firing point",
+                "x": 20,
+                "y": 70,
+                "sub": "now empty",
+                "size": 60,
+                "pos": "down",
+                "cue": "empty"
+              },
+              {
+                "id": "h",
+                "kind": "tank",
+                "label": "New hide",
+                "x": 46,
+                "y": 84,
+                "size": 80,
+                "pos": "down",
+                "cue": "new hide"
+              },
+              {
+                "id": "t",
+                "kind": "target",
+                "label": "Their target",
+                "x": 50,
+                "y": 18,
+                "size": 70,
+                "pos": "up"
+              },
+              {
+                "id": "e",
+                "kind": "gun",
+                "label": "Enemy gun",
+                "x": 88,
+                "y": 70,
+                "size": 90,
+                "pos": "down",
+                "flip": true
+              }
+            ],
+            "paths": [
+              {
+                "from": "f",
+                "to": "t",
+                "shape": "arc",
+                "tone": "blue",
+                "label": "outgoing",
+                "cue": "Fire",
+                "lift": 14
+              },
+              {
+                "from": "f",
+                "to": "h",
+                "shape": "straight",
+                "tone": "green",
+                "label": "scoot",
+                "cue": "drive",
+                "dash": true
+              },
+              {
+                "from": "e",
+                "to": "f",
+                "shape": "arc",
+                "tone": "red",
+                "label": "counterfire",
+                "cue": "counterfire",
+                "lift": 26
+              }
+            ]
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "Rocket artillery had it first, with the M270 launcher. After the Gulf War, the Army wanted it on every artillery system.",
+          "data": {
+            "title": "SHOOT AND SCOOT SPREADS",
+            "kicker": "LESSON OF THE GULF WAR",
+            "items": [
+              {
+                "when": "FIRST",
+                "text": "M270 rocket launcher",
+                "cue": "M270"
+              },
+              {
+                "when": "AFTER 1991",
+                "text": "required for all field artillery",
+                "cue": "Gulf War"
+              }
+            ],
+            "focus": 2,
+            "reveal": "cue",
+            "source": "Artillery Strong (2018)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_01.mp4",
+          "clip_offset": 16.9,
+          "label": "M109A7 Paladin live fire · III Armored Corps, Fort Hood, Texas, April 2026 · DVIDS 1005278",
+          "narration": "Then they do it again.",
+          "source": {
+            "id": "dvids:1005278",
+            "url": "https://www.dvidshub.net/video/1005278",
+            "credit": "Paladin Live Fire 4-29 — III Armored Corps",
+            "license": "public domain – US gov (DVIDS 1005278); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Radar today: hunt, then hide",
+      "scenes": [
+        {
+          "type": "flight",
+          "narration": "The newer AN/TPQ-53 can watch the Army's own rounds land while it keeps hunting enemy ones. The older Q-36 and Q-37 couldn't do both at once, 2015 doctrine notes.",
+          "data": {
+            "title": "TWO JOBS AT ONCE",
+            "kicker": "FRIENDLY AND HOSTILE ROUNDS",
+            "source": "ATP 3-09.12 (2015)",
+            "nodes": [
+              {
+                "id": "q",
+                "kind": "station",
+                "label": "AN/TPQ-53",
+                "x": 50,
+                "y": 84,
+                "size": 90,
+                "pos": "down"
+              },
+              {
+                "id": "f",
+                "kind": "gun",
+                "label": "Friendly gun",
+                "x": 12,
+                "y": 72,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "e",
+                "kind": "gun",
+                "label": "Enemy gun",
+                "x": 88,
+                "y": 72,
+                "size": 80,
+                "pos": "down",
+                "flip": true
+              }
+            ],
+            "paths": [
+              {
+                "from": "f",
+                "to": [
+                  66,
+                  46
+                ],
+                "shape": "arc",
+                "tone": "blue",
+                "label": "own round",
+                "cue": "own rounds",
+                "lift": 18
+              },
+              {
+                "from": "q",
+                "to": [
+                  66,
+                  46
+                ],
+                "shape": "wave",
+                "tone": "green",
+                "label": "watches it land",
+                "cue": "land",
+                "dash": true
+              },
+              {
+                "from": "e",
+                "to": [
+                  34,
+                  46
+                ],
+                "shape": "arc",
+                "tone": "red",
+                "label": "enemy round",
+                "cue": "enemy ones",
+                "lift": 18
+              },
+              {
+                "from": "q",
+                "to": [
+                  34,
+                  46
+                ],
+                "shape": "wave",
+                "tone": "red",
+                "label": "keeps hunting",
+                "cue": "hunting",
+                "dash": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "Its crew can run it by wireless or fiber-optic link from up to 1,000 meters away, because the radar's own signal can give it away to enemy direction finding.",
+          "data": {
+            "title": "SIGNALS ARE CLUES",
+            "kicker": "DIRECTION FINDING",
+            "source": "ATP 3-09.12 (2015)",
+            "base": "none",
+            "places": [
+              {
+                "name": "Radar",
+                "x": 34,
+                "y": 62,
+                "kind": "station",
+                "sub": "transmitting",
+                "pos": "down"
+              },
+              {
+                "name": "Enemy direction finder",
+                "x": 78,
+                "y": 34,
+                "kind": "station",
+                "sub": "listening",
+                "pos": "up",
+                "cue": "direction finding"
+              }
+            ],
+            "rings": [
+              {
+                "at": "Radar",
+                "r": 24,
+                "tone": "red",
+                "cue": "own signal"
+              }
+            ],
+            "links": [
+              {
+                "from": "Enemy direction finder",
+                "to": "Radar",
+                "tone": "red",
+                "dash": true,
+                "label": "found",
+                "cue": "give it away"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "So a 2015 rule said: when the enemy can listen, don't transmit for more than two minutes at a time.",
+          "data": {
+            "title": "TWO MINUTES, THEN SILENCE",
+            "kicker": "WHEN THE ENEMY CAN LISTEN",
+            "source": "ATP 3-09.12 (2015)",
+            "nodes": [
+              {
+                "id": "r",
+                "kind": "station",
+                "label": "Radar",
+                "x": 16,
+                "y": 72,
+                "sub": "transmit ≤ 2 min",
+                "size": 100,
+                "pos": "down",
+                "cue": "transmit"
+              },
+              {
+                "id": "e",
+                "kind": "station",
+                "label": "Enemy listener",
+                "x": 84,
+                "y": 40,
+                "size": 80,
+                "pos": "up",
+                "cue": "listen"
+              }
+            ],
+            "paths": [
+              {
+                "from": "r",
+                "to": "e",
+                "shape": "wave",
+                "tone": "red",
+                "label": "no more than 2 minutes",
+                "cue": "two minutes",
+                "dash": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Eyes in the sky: drones as sensors",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/long_d07_artillery_duel/nara_09.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: U.S. Navy Pioneer drone launched from USS Wisconsin · Nov. 1990 · DoD photo, National Archives (DN-ST-91-02639)",
+          "narration": "After the Gulf War, many thought drones, like the ones the British used, would have helped find targets before enemy guns fired.",
+          "source": {
+            "id": "nara:6467193",
+            "url": "https://catalog.archives.gov/id/6467193",
+            "credit": "",
+            "license": "Tư liệu chính phủ Mỹ (National Archives) — Access: Unrestricted, Use: Unrestricted (Săn nguồn 1 soát catalog 26/12/2026)."
+          },
+          "caption": {
+            "text": "Find guns first",
+            "sub": "what many thought drones could add, after 1991",
+            "source": "CMH (2007)",
+            "cue": "before"
+          }
+        },
+        {
+          "type": "geo",
+          "narration": "In Iraq in 2003, a sandstorm grounded the drones. When they flew again on March 26, they gave Marine artillery accurate targets, and an enemy attack was broken up.",
+          "data": {
+            "title": "DRONES BACK IN THE AIR",
+            "kicker": "AN NASIRIYAH, IRAQ, MARCH 2003",
+            "source": "Artillery Strong (2018)",
+            "base": "none",
+            "places": [
+              {
+                "name": "Sandstorm",
+                "x": 30,
+                "y": 36,
+                "kind": "dot",
+                "sub": "Mar. 25",
+                "pos": "up",
+                "cue": "sandstorm"
+              },
+              {
+                "name": "Drone",
+                "x": 56,
+                "y": 32,
+                "kind": "drone",
+                "sub": "up again Mar. 26",
+                "pos": "up",
+                "cue": "flew again"
+              },
+              {
+                "name": "Marine artillery",
+                "x": 16,
+                "y": 64,
+                "kind": "base",
+                "sub": "1st Bn, 10th Marines",
+                "pos": "up",
+                "cue": "Marine artillery"
+              },
+              {
+                "name": "Enemy attack",
+                "x": 82,
+                "y": 64,
+                "kind": "target",
+                "pos": "right",
+                "cue": "enemy attack",
+                "sub": "broken up"
+              }
+            ],
+            "links": [
+              {
+                "from": "Drone",
+                "to": "Enemy attack",
+                "tone": "gold",
+                "dash": true,
+                "label": "accurate targets",
+                "cue": "accurate targets"
+              },
+              {
+                "from": "Marine artillery",
+                "to": "Enemy attack",
+                "tone": "accent",
+                "arrow": true,
+                "cue": "enemy attack"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "In 2004, the Army's plan for new fires brigades gave each one a drone company, alongside its gun-finding radars.",
+          "data": {
+            "title": "SENSORS IN EVERY FIRES BRIGADE",
+            "kicker": "ARMY TRANSFORMATION ROADMAP, 2004",
+            "source": "Artillery Strong (2018)",
+            "nodes": [
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Fires brigade",
+                "x": 12,
+                "y": 62,
+                "sub": "2004 plan",
+                "size": 90,
+                "pos": "down",
+                "cue": "fires brigades"
+              },
+              {
+                "id": "u",
+                "kind": "drone",
+                "label": "UAV company",
+                "x": 50,
+                "y": 40,
+                "size": 70,
+                "pos": "up",
+                "cue": "drone company"
+              },
+              {
+                "id": "t",
+                "kind": "station",
+                "label": "Radar battery",
+                "x": 50,
+                "y": 80,
+                "sub": "target acquisition",
+                "size": 70,
+                "pos": "down",
+                "cue": "gun-finding radars"
+              },
+              {
+                "id": "g",
+                "kind": "launcher",
+                "label": "Rockets + cannons",
+                "x": 88,
+                "y": 62,
+                "size": 80,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "b",
+                "to": "u",
+                "shape": "straight",
+                "tone": "gold",
+                "cue": "drone company"
+              },
+              {
+                "from": "b",
+                "to": "t",
+                "shape": "straight",
+                "tone": "gold",
+                "cue": "gun-finding radars"
+              },
+              {
+                "from": "u",
+                "to": "g",
+                "shape": "straight",
+                "tone": "green",
+                "arrow": true,
+                "cue": "gun-finding radars"
+              },
+              {
+                "from": "t",
+                "to": "g",
+                "shape": "straight",
+                "tone": "green",
+                "arrow": true,
+                "cue": "gun-finding radars"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_07.mp4",
+          "clip_offset": 1.0,
+          "label": "M109A7 Paladin, 2-82 Field Artillery, Table 11-12 qualification, 2025 · DVIDS 991679",
+          "narration": "Drone launch sites are counterfire targets too.",
+          "source": {
+            "id": "dvids:991679",
+            "url": "https://www.dvidshub.net/video/991679",
+            "credit": "B-Roll of 2-82 Field Artillery Regiment conducting Table 11-12 Qualifications 2025 — 2nd Bn, 82nd FA Regt, 1st Cav Div",
+            "license": "public domain – US gov (DVIDS 991679); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "Before the enemy fires, a drone can fly over the places where enemy guns are expected.",
+          "data": {
+            "title": "LOOK BEFORE THEY SHOOT",
+            "kicker": "PROACTIVE COUNTERFIRE · ATP 3-09.12 (2015)",
+            "source": "ATP 3-09.12 (2015)",
+            "nodes": [
+              {
+                "id": "d",
+                "kind": "drone",
+                "label": "Drone",
+                "x": 30,
+                "y": 36,
+                "size": 70,
+                "pos": "up",
+                "cue": "drone"
+              },
+              {
+                "id": "a",
+                "kind": "target",
+                "label": "Suspected firing area",
+                "x": 76,
+                "y": 72,
+                "sub": "picked during planning",
+                "size": 80,
+                "pos": "down",
+                "cue": "expected"
+              },
+              {
+                "id": "f",
+                "kind": "gun",
+                "label": "Friendly guns",
+                "x": 12,
+                "y": 76,
+                "size": 80,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "d",
+                "to": "a",
+                "shape": "curve",
+                "tone": "gold",
+                "label": "flies over",
+                "cue": "fly over",
+                "dash": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "After a radar picks up a shot, a drone can go and look, to confirm or deny it.",
+          "data": {
+            "title": "CONFIRM OR DENY",
+            "kicker": "REACTIVE COUNTERFIRE · ATP 3-09.12 (2015)",
+            "source": "ATP 3-09.12 (2015)",
+            "nodes": [
+              {
+                "id": "r",
+                "kind": "station",
+                "label": "Radar",
+                "x": 14,
+                "y": 76,
+                "sub": "acquisition",
+                "size": 90,
+                "pos": "down",
+                "cue": "picks up"
+              },
+              {
+                "id": "e",
+                "kind": "gun",
+                "label": "Enemy gun",
+                "x": 86,
+                "y": 76,
+                "size": 80,
+                "pos": "down",
+                "flip": true
+              },
+              {
+                "id": "d",
+                "kind": "drone",
+                "label": "Drone",
+                "x": 60,
+                "y": 36,
+                "sub": "confirm or deny",
+                "size": 70,
+                "pos": "up",
+                "cue": "confirm"
+              }
+            ],
+            "paths": [
+              {
+                "from": "e",
+                "to": "r",
+                "shape": "arc",
+                "tone": "red",
+                "label": "shot",
+                "cue": "shot",
+                "lift": 20
+              },
+              {
+                "from": "d",
+                "to": "e",
+                "shape": "curve",
+                "tone": "green",
+                "label": "go and look",
+                "cue": "go and look",
+                "dash": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Who wins the duel?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_05.mp4",
+          "clip_offset": 8.0,
+          "label": "M109A7 Paladins, 3-29 Field Artillery, 4th Infantry Division, 2026 · DVIDS 1006934",
+          "narration": "So who wins the duel?",
+          "source": {
+            "id": "dvids:1006934",
+            "url": "https://www.dvidshub.net/video/1006934",
+            "credit": "Ivy Mass: 3-29 FA Paladin Final Training Exercise — 3rd Bn, 29th FA Regt, 4th Inf Div",
+            "license": "public domain – US gov (DVIDS 1006934); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/fix_d/mil_d25_m109a7_paladin_excalibur_2026/fix_10.mp4",
+          "clip_offset": 0.1,
+          "label": "M109A7 Paladin fires, B Battery, 1-9 Field Artillery · Pabrade, Lithuania, Oct. 2023 · DVIDS 902138",
+          "narration": "The side that finds the other first, fires fast, and is gone before the reply lands.",
+          "source": {
+            "id": "dvids:902138",
+            "url": "https://www.dvidshub.net/video/902138",
+            "credit": "1-9 Field Artillery conducts artillery live fire exercise in Lithuania — Video by Sgt. Bernabe Lopez, 3rd Infantry Division",
+            "license": "public domain – US gov (DVIDS 902138); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "From listening stations in 1918 to radar and drones today, the hunt for guns keeps changing, and so do the ways to hide.",
+          "data": {
+            "title": "THE DUEL KEEPS CHANGING",
+            "kicker": "FINDERS VS. HIDERS",
+            "items": [
+              {
+                "when": "1918",
+                "text": "sound ranging",
+                "cue": "1918"
+              },
+              {
+                "when": "LATE WWII",
+                "text": "radar at night",
+                "cue": "radar"
+              },
+              {
+                "when": "1991",
+                "text": "Firefinder counterfire"
+              },
+              {
+                "when": "1993",
+                "text": "Paladin shoot and scoot"
+              },
+              {
+                "when": "2003",
+                "text": "drones spot for artillery",
+                "cue": "drones"
+              },
+              {
+                "when": "2015",
+                "text": "Q-53 + drones in doctrine",
+                "cue": "today"
+              }
+            ],
+            "focus": 6,
+            "reveal": "cue",
+            "source": "CMH (2007); Artillery Strong (2018); ATP 3-09.12 (2015)"
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "What matters more in the duel: better sensors, or faster guns? Tell us in the comments.",
+          "data": {
+            "kicker": "THE ARTILLERY DUEL",
+            "big": "SENSORS OR SPEED?",
+            "label": "Tell us in the comments",
+            "rows": [
+              {
+                "value": "SENSORS",
+                "label": "1991: counterfire ~6 min after radar found the guns"
+              },
+              {
+                "value": "SPEED",
+                "label": "shoot and scoot protects crews from counterbattery fire"
+              }
+            ],
+            "source": "Artillery Strong (2018)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dvids:988369",
+      "url": "https://www.dvidshub.net/video/988369",
+      "credit": "U.S. Army Soldiers conduct the Artillery Gunnery Table VI — Video by Pfc. Gabriel Martinez, 100th Mobile Public Affairs Detachment",
+      "license": "public domain – US gov (DVIDS 988369); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+    },
+    {
+      "id": "dvids:991679",
+      "url": "https://www.dvidshub.net/video/991679",
+      "credit": "B-Roll of 2-82 Field Artillery Regiment conducting Table 11-12 Qualifications 2025 — 2nd Bn, 82nd FA Regt, 1st Cav Div",
+      "license": "public domain – US gov (DVIDS 991679); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+    },
+    {
+      "id": "nara:55176184",
+      "url": "https://catalog.archives.gov/id/55176184",
+      "credit": "Battery A, 149th Field Artillery, firing first shell of the 42nd Division Artillery, Domjevin, France, 3/6/18 — Signal Corps, U.S.A.",
+      "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, 1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+    },
+    {
+      "id": "nara:86706670",
+      "url": "https://catalog.archives.gov/id/86706670",
+      "credit": "American observation and listening post — Signal Corps",
+      "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, Thế chiến I) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+    },
+    {
+      "id": "nara:530743",
+      "url": "https://catalog.archives.gov/id/530743",
+      "credit": "Mules hauling an American ammunition wagon stuck in the road, St. Baussant, east of St. Mihiel, France, Sept. 13, 1918 — Signal Corps, U.S.A.",
+      "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, 1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+    },
+    {
+      "id": "nara:405224147",
+      "url": "https://catalog.archives.gov/id/405224147",
+      "credit": "\"The End of the War.\" A graphic record, Nov. 11, 1918, 11 A.M. — sound-ranging record, American front near the River Moselle — Signal Corps, U.S.A.",
+      "license": "Tư liệu chính phủ Mỹ (1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+    },
+    {
+      "id": "nara:55175894",
+      "url": "https://catalog.archives.gov/id/55175894",
+      "credit": "Signal Corps linemen stringing telephone wires to the front, Menil-la-Tour, France, Feb. 17, 1918 — Signal Corps, U.S.A.",
+      "license": "Tư liệu chính phủ Mỹ (U.S. Army Signal Corps, 1918) — phạm vi công cộng; NARA ghi Use: Unrestricted; ghi credit."
+    },
+    {
+      "id": "nara:6463593",
+      "url": "https://catalog.archives.gov/id/6463593",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (National Archives) — Access: Unrestricted, Use: Unrestricted (Săn nguồn 1 soát catalog 26/12/2026)."
+    },
+    {
+      "id": "nara:6474238",
+      "url": "https://catalog.archives.gov/id/6474238",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (National Archives) — Access: Unrestricted, Use: Unrestricted (Săn nguồn 1 soát catalog 26/12/2026)."
+    },
+    {
+      "id": "dvids:1006934",
+      "url": "https://www.dvidshub.net/video/1006934",
+      "credit": "Ivy Mass: 3-29 FA Paladin Final Training Exercise — 3rd Bn, 29th FA Regt, 4th Inf Div",
+      "license": "public domain – US gov (DVIDS 1006934); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+    },
+    {
+      "id": "dvids:1005278",
+      "url": "https://www.dvidshub.net/video/1005278",
+      "credit": "Paladin Live Fire 4-29 — III Armored Corps",
+      "license": "public domain – US gov (DVIDS 1005278); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+    },
+    {
+      "id": "nara:6467193",
+      "url": "https://catalog.archives.gov/id/6467193",
+      "credit": "",
+      "license": "Tư liệu chính phủ Mỹ (National Archives) — Access: Unrestricted, Use: Unrestricted (Săn nguồn 1 soát catalog 26/12/2026)."
+    },
+    {
+      "id": "dvids:902138",
+      "url": "https://www.dvidshub.net/video/902138",
+      "credit": "1-9 Field Artillery conducts artillery live fire exercise in Lithuania — Video by Sgt. Bernabe Lopez, 3rd Infantry Division",
+      "license": "public domain – US gov (DVIDS 902138); ghi credit; hình DoD không hàm ý DoD bảo trợ"
+    }
+  ],
+  "data_sources": [
+    "ATP 3-09.12 (2015)",
+    "CMH (2007); Artillery Strong (2018)",
+    "CMH (1988); CMH (2007); Artillery Strong (2018); ATP 3-09.12 (2015)",
+    "Bureau of Standards (1919)",
+    "CMH (1988)",
+    "National Archives 111-SC-92401",
+    "CMH (2007); CMH (1988)",
+    "Artillery Strong (2018)",
+    "CMH (2007)",
+    "CMH (2007); Artillery Strong (2018); ATP 3-09.12 (2015)"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "kicker": "1918 TO TODAY",
+    "line1": "HUNTING",
+    "line2": "ENEMY GUNS",
+    "badge": "",
+    "note": "Thumbnail 25/12: nền = khung DVIDS 991679 (fix_04 @3,5 pool d25, phát bắn trong sương, crop phóng to Paladin bên phải); khác bìa Short d25 (ảnh Commons; video d25 dùng fix_04 @19,4) và Short Q-53 (radar). Chữ theo tiêu đề mới, cỡ ×1.3; số 1918 có trong mô tả. Credit trong .source.json cạnh ảnh. Bìa: exports/custom_thumbnails/yt_us_mil_1/long_d07_artillery_duel_custom.jpg.",
+    "bg_image": "assets/long_thumbs/long_d07_artillery_duel_bg.jpg",
+    "text_scale": 1.3
+  },
+  "sample": false,
+  "description": "How do armies find enemy guns, and how do gunners avoid being found? From WWI sound ranging to counterfire radar and drones.\n\nKey facts\n- WWI: the AEF adopted sound ranging from France and Britain; in August 1918 its engineer crews became sound and flash ranging battalions (CMH, 1988, 2007).\n- Nov. 11, 1918: a U.S. sound-ranging record near the Moselle shows the guns falling silent at 11 a.m. (National Archives).\n- 2015 doctrine (ATP 3-09.12): the AN/TPQ-53 can be run from up to 1,000 m away; a radar should not transmit over two minutes at a time when the enemy can listen.\n- Feb. 27, 1991: in one two-hour fight, 1st Armored Division artillery fired on 21 Iraqi artillery positions; that day U.S. counterfire came on average within six minutes of radar acquisition (Artillery Strong, 2018).\n- Shoot and scoot arrived with the M109A6 Paladin in 1993; the M109A7, named in 2015, uses the Bradley's engine, transmission and tracks.\n- March 2003: drones gave Marine artillery accurate targets after a sandstorm; 2015 doctrine says drones can feed near-real-time targeting information to counterfire.\n\nWhat matters more in the duel: better sensors, or faster guns? Tell us in the comments.\n\n[[CHAPTERS]]\n\nLinks\n- ATP 3-09.12 (U.S. Army, 2015): https://www.govinfo.gov/app/details/GOVPUB-D101-PURL-gpo130847\n- Dastrup, Artillery Strong (CSI Press, 2018): https://www.govinfo.gov/app/details/GOVPUB-D110-PURL-gpo90442\n- McKenney, Organizational History of Field Artillery (CMH, 2007): https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo89275\n- Organization of the AEF (CMH, 1988): https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo113323\n- Bureau of Standards annual report, FY 1919: https://www.govinfo.gov/app/details/GOVPUB-C13-f15a4040047d004d4a33e4851cc826fc\n- Congressional Record, July 31, 2009, E2108: https://www.govinfo.gov/content/pkg/CREC-2009-07-31/html/CREC-2009-07-31-pt1-PgE2108.htm\n\nPhotos and footage: U.S. Army via DVIDS; 1990-91 photos: U.S. Department of Defense, National Archives; WWI photos: U.S. Army Signal Corps, National Archives (other U.S. units, not the sound rangers). People quoted on screen are not pictured. Diagrams are not to scale.\n\nSources & credits:\n- U.S. Army Soldiers conduct the Artillery Gunnery Table VI — Video by Pfc. Gabriel Martinez, 100th Mobile Public Affairs Detachment | dvids:988369 | https://www.dvidshub.net/video/988369\n- B-Roll of 2-82 Field Artillery Regiment conducting Table 11-12 Qualifications 2025 — 2nd Bn, 82nd FA Regt, 1st Cav Div | dvids:991679 | https://www.dvidshub.net/video/991679\n- Battery A, 149th Field Artillery, firing first shell of the 42nd Division Artillery, Domjevin, France, 3/6/18 — Signal Corps, U.S.A. | nara:55176184 | https://catalog.archives.gov/id/55176184\n- American observation and listening post — Signal Corps | nara:86706670 | https://catalog.archives.gov/id/86706670\n- Mules hauling an American ammunition wagon stuck in the road, St. Baussant, east of St. Mihiel, France, Sept. 13, 1918 — Signal Corps, U.S.A. | nara:530743 | https://catalog.archives.gov/id/530743\n- \"The End of the War.\" A graphic record, Nov. 11, 1918, 11 A.M. — sound-ranging record, American front near the River Moselle — Signal Corps, U.S.A. | nara:405224147 | https://catalog.archives.gov/id/405224147\n- Signal Corps linemen stringing telephone wires to the front, Menil-la-Tour, France, Feb. 17, 1918 — Signal Corps, U.S.A. | nara:55175894 | https://catalog.archives.gov/id/55175894\n- nara:6463593 | https://catalog.archives.gov/id/6463593\n- nara:6474238 | https://catalog.archives.gov/id/6474238\n- Ivy Mass: 3-29 FA Paladin Final Training Exercise — 3rd Bn, 29th FA Regt, 4th Inf Div | dvids:1006934 | https://www.dvidshub.net/video/1006934\n- Paladin Live Fire 4-29 — III Armored Corps | dvids:1005278 | https://www.dvidshub.net/video/1005278\n- nara:6467193 | https://catalog.archives.gov/id/6467193\n- 1-9 Field Artillery conducts artillery live fire exercise in Lithuania — Video by Sgt. Bernabe Lopez, 3rd Infantry Division | dvids:902138 | https://www.dvidshub.net/video/902138\n- Data: National Archives 111-SC-92401\nThe appearance of U.S. Department of Defense (DoD) visual information does not imply or constitute DoD endorsement."
+}
