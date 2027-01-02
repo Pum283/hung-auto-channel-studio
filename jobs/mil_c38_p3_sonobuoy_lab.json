@@ -1,0 +1,216 @@
+{
+  "id": "mil_c38_p3_sonobuoy_lab",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "NASA AIRBORNE SCIENCE • P-3B",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFB300",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_c38_p3_sonobuoy_lab_bg.jpg",
+    "kicker": "NASA P-3B ORION",
+    "line1": "EX-NAVY PLANE",
+    "line2": "FLYING LAB",
+    "cta": "YES OR NO?",
+    "sub": "",
+    "bang": ""
+  },
+  "title": "A Sonobuoy Tube for Weather Probes: NASA's P-3",
+  "niche": "military",
+  "description": "NASA's P-3B Orion was a former U.S. Navy patrol aircraft, extensively modified by NASA for use as an airborne science laboratory and operated by the Wallops Flight Facility in Virginia. Per NASA's fact sheet, its pressurized sonobuoy launcher could deploy A-size sonobuoys and dropsondes, and its unpressurized bomb bay could be converted into experimenter ports via a custom fairing. It could fly 8 to 14 hours and carry payloads up to 14,700 pounds. Its first mission, in the early 1990s, was cryospheric research over the Arctic; from 2009 it flew annual Operation IceBridge flights to Greenland, and in 2010 it began DISCOVER-AQ, a 5-year campaign to study air quality over several major U.S. cities. It was also a test bed for new airborne and satellite instruments.\n\nShould old warplanes become labs? Comment YES or NO.\n\nSource: NASA Facts, \"NASA P-3B Airborne Science Laboratory,\" Goddard Space Flight Center, Wallops Flight Facility (undated, about 2010): https://www.nasa.gov/wp-content/uploads/2015/06/541828main_p-3bfactsheet.pdf\n\nFootage: NASA Goddard Space Flight Center b-roll, ORACLES campaign, Walvis Bay, Namibia, and over the Atlantic, Aug.–Sept. 2016 (images.nasa.gov), public domain. It does not show the sonobuoy launcher, the bomb bay, Wallops, or Arctic and Greenland flights. Use does not imply NASA or U.S. Navy endorsement.\n\n#p3orion #nasa #navy #usmilitary #Shorts",
+  "hashtags": [
+    "#p3orion",
+    "#nasa",
+    "#navy",
+    "#usmilitary",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "NASA P-3B ORION",
+        "title": "EX-NAVY PATROL PLANE",
+        "sub": "Modified as a science lab, per NASA Facts • shown: Namibia, 2016",
+        "color": "#FFB300"
+      },
+      "narration": "NASA's P-3 began as a Navy patrol plane.",
+      "goi_y_hinh": "SHOT 1 ĐỘNG: w38c6_02 P-3 cất cánh, Walvis Bay 30/08/2016"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_05.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SONOBUOY LAUNCHER",
+        "title": "DROPSONDES TOO",
+        "sub": "Sonobuoys and dropsondes, per NASA Facts • shown: aboard the P-3, 2016",
+        "color": "#00E5FF"
+      },
+      "narration": "Its sonobuoy tube could drop weather probes.",
+      "goi_y_hinh": "w38c6_04 giá máy đo trong khoang (phim KHÔNG có ống thả phao → nhãn chung)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_08.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "BOMB BAY",
+        "title": "SENSOR PORTS",
+        "sub": "Via a custom fairing, per NASA Facts • shown: Atlantic, 2016",
+        "color": "#00E5FF"
+      },
+      "narration": "Its bomb bay could hold sensors.",
+      "goi_y_hinh": "w38c6_05 khoang/máy đo khi bay (phim KHÔNG có khoang bom → nhãn chung)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_02.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HOME BASE",
+        "title": "WALLOPS, VIRGINIA",
+        "sub": "Wallops Flight Facility, per NASA Facts • shown: Namibia, 2016",
+        "color": "#FFFFFF"
+      },
+      "narration": "It flew from Wallops, Virginia.",
+      "goi_y_hinh": "w38c6_01 P-3 lăn bánh (Namibia 2016, không phải Wallops → nhãn ghi nơi thật)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_04.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PAYLOAD",
+        "title": "14,700 LB",
+        "sub": "Payloads up to 14,700 pounds, per NASA Facts • shown: aboard the P-3, 2016",
+        "color": "#FFB300"
+      },
+      "narration": "It could haul 14,700 pounds.",
+      "goi_y_hinh": "w38c6_06 khoang/buồng lái khi bay"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_09.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "ENDURANCE",
+        "title": "UP TO 14 HOURS",
+        "sub": "Flights of 8 to 14 hours, per NASA Facts • shown: Atlantic, 2016",
+        "color": "#FFB300"
+      },
+      "narration": "Flights could last up to 14 hours.",
+      "goi_y_hinh": "w38c6_08 GoPro cánh, bay thấp trên Đại Tây Dương"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_03.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FIRST MISSION",
+        "title": "ARCTIC, EARLY 1990s",
+        "sub": "Cryospheric research, per NASA Facts • shown: Namibia, 2016",
+        "color": "#FFFFFF"
+      },
+      "narration": "Its first missions studied Arctic ice.",
+      "goi_y_hinh": "w38c6_09 bay thấp trên biển (KHÔNG có băng → nhãn Atlantic/Namibia 2016)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_07.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "OPERATION ICEBRIDGE",
+        "title": "FROM 2009",
+        "sub": "Annual Greenland flights, per NASA Facts • shown: aboard the P-3, 2016",
+        "color": "#00E5FF"
+      },
+      "narration": "From 2009, it mapped Greenland for IceBridge.",
+      "goi_y_hinh": "w38c6_03 cất cánh góc khác (không có Greenland → nhãn nơi thật)"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_11.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "DISCOVER-AQ",
+        "title": "AIR OVER U.S. CITIES",
+        "sub": "A 5-year campaign from 2010, per NASA Facts • shown: Namibia, 2016",
+        "color": "#00E5FF"
+      },
+      "narration": "In 2010, it began tracking city air.",
+      "goi_y_hinh": "w38c6_07 khoang/buồng lái khi bay"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_13.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SCIENCE CREW",
+        "title": "VISITING SCIENTISTS",
+        "sub": "Universities and agencies, per NASA Facts • shown: Namibia, 2016",
+        "color": "#FFFFFF"
+      },
+      "narration": "Visiting scientists flew aboard.",
+      "goi_y_hinh": "w38c6_10 nhà khoa học rời máy bay, Walvis Bay"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_06.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TEST BED",
+        "title": "NEW INSTRUMENTS",
+        "sub": "Airborne and satellite, per NASA Facts • shown: aboard the P-3, 2016",
+        "color": "#FFB300"
+      },
+      "narration": "It also tested new satellite instruments.",
+      "goi_y_hinh": "w38c6_11 nhà khoa học/nhà chứa, Walvis Bay"
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c6_p3/w38c6_10.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR CALL",
+        "title": "MORE FLYING LABS?",
+        "sub": "Comment below • shown: Namibia, 2016",
+        "color": "#ff3b30"
+      },
+      "narration": "Should old warplanes become labs? Comment YES or NO.",
+      "goi_y_hinh": "w38c6_12 nhóm nhà khoa học áo phản quang họp sau chuyến bay, Walvis Bay (Săn nguồn 1: không có ER-2 trong khung). KHÔNG dùng w38c6_14: cùng take với w38c6_01 (cảnh 4)"
+    }
+  ]
+}
