@@ -1,0 +1,205 @@
+{
+  "id": "mil_c38_delaney_enlisted_navigator",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "MARINES • NASA",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#00E5FF",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_c38_delaney_enlisted_navigator_bg.jpg",
+    "kicker": "LUKE DELANEY",
+    "line1": "STARTED",
+    "line2": "ENLISTED",
+    "cta": "WHICH SEAT?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "He Joined the Marines as an Enlisted Navigator",
+  "niche": "military",
+  "description": "Luke Delaney enlisted in the Marine Corps in 1998 and was selected to be a KC-130 navigator. He went on to earn his Naval Aviator wings, fly combat sorties on two Afghanistan deployments, teach at the U.S. Naval Test Pilot School and, in October 2026, launch as pilot of NASA's SpaceX Crew-13 mission to the International Space Station.\n\nKey facts (NASA biography, read Jan. 1, 2027):\n- Enlisted in the Marine Corps in 1998; selected to be a KC-130 navigator after Naval Aircrew Candidate School.\n- December 2001: deployed to Afghanistan with Task Force 58 (Operation Enduring Freedom), where he was selected for the Marine Corps Enlisted Commissioning Education Program.\n- Naval Aviator wings in 2008; second Afghanistan deployment in November 2010.\n- Over 400 combat sorties and more than 550 combat flight hours; more than 3,900 flight hours on 48 models of jet, prop and rotary wing aircraft, including his NASA career.\n- Completed the U.S. Naval Test Pilot School in 2014; returned in 2018 as a test pilot instructor.\n- Retired from the Marine Corps in 2020 (Major, USMC, Ret.) and became a research pilot at NASA Langley.\n- Launched Oct. 1, 2026, as pilot of NASA's SpaceX Crew-13 mission.\n\nWhich seat was hardest to earn? Comment 1 to 6.\n\nSource: NASA biography, Luke Delaney: https://www.nasa.gov/people/nasa-astronaut-luke-delaney/\n\nFootage: NASA, public domain. No NASA, U.S. Marine Corps or DoD endorsement implied.",
+  "hashtags": [
+    "#usmilitary",
+    "#marines",
+    "#nasa",
+    "#astronaut",
+    "#crew13",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "LUKE DELANEY",
+        "title": "ENLISTED • 1998",
+        "sub": "Marine Corps, per NASA • shown: Crew-13 walkout, Oct. 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "In 1998, he enlisted in the Marine Corps."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_04.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEAT 1",
+        "title": "KC-130 NAVIGATOR",
+        "sub": "Per NASA • shown: a NASA T-38, Sept. 2026",
+        "color": "#ffe600"
+      },
+      "narration": "His first seat: navigator on a KC-130."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_13.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "TASK FORCE 58",
+        "title": "DEC. 2001",
+        "sub": "Afghanistan, per NASA • shown: Delaney at KSC, Sept. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "In December 2001, he deployed to Afghanistan."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_10.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2001",
+        "title": "OFFICER PROGRAM",
+        "sub": "Enlisted Commissioning Education Program, per NASA • shown: Crew-13, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "There, the Corps picked him to become an officer."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_02.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEAT 2",
+        "title": "PILOT'S WINGS",
+        "sub": "Naval Aviator wings, as a Marine, 2008, per NASA • shown: NASA T-38",
+        "color": "#ffe600"
+      },
+      "narration": "Seat two: Marine pilot's wings, 2008."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_06.mp4",
+      "clip_offset": 2.1,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SECOND TOUR",
+        "title": "NOV. 2010",
+        "sub": "Afghanistan, per NASA • shown: Delaney suit-up, Oct. 2026",
+        "color": "#ff3b30"
+      },
+      "narration": "In 2010, he went back to Afghanistan."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_03.mp4",
+      "clip_offset": 1.5,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "IN COMBAT",
+        "title": "400+ SORTIES",
+        "sub": "More than 550 combat flight hours, per NASA • shown: NASA T-38",
+        "color": "#ff3b30"
+      },
+      "narration": "He flew over 400 combat sorties."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_08.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEAT 3",
+        "title": "FLIGHT TEST",
+        "sub": "U.S. Naval Test Pilot School, per NASA • shown: Crew-13 launch, 2026",
+        "color": "#00e5ff"
+      },
+      "narration": "Seat three: test pilot, in 2014."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_14.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEAT 4",
+        "title": "INSTRUCTOR",
+        "sub": "Shown: Crew-13, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "In 2018, he went back to teach test pilots."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_15.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEAT 5",
+        "title": "NASA RESEARCH PILOT",
+        "sub": "NASA Langley, from 2020, per NASA • shown: NASA aircraft",
+        "color": "#00e5ff"
+      },
+      "narration": "He retired in 2020 to fly for NASA."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_07.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "SEAT 6 • OCT. 2026",
+        "title": "CREW-13 PILOT",
+        "sub": "NASA's SpaceX Crew-13, per NASA • shown: launch, Oct. 1, 2026",
+        "color": "#ffe600"
+      },
+      "narration": "In October 2026, he launched as pilot of Crew-13."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c5_delaney/w38c5_05.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK",
+        "title": "SEAT 1 TO 6?",
+        "sub": "Comment",
+        "color": "#ff3b30"
+      },
+      "narration": "Which seat was hardest to earn? Comment 1 to 6."
+    }
+  ]
+}
