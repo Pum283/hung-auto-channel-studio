@@ -18,7 +18,7 @@
   },
   "title": "Can a Tank's Radar Shield Stop Javelin?",
   "niche": "us_army_showdown",
-  "description": "April 6, 2003, Debecka Pass, northern Iraq: a small team of U.S. Army Green Berets and Kurdish fighters held off an Iraqi armored counterattack, with Javelin missiles doing much of the work.\nToday, tanks can fight back. Trophy active protection detects incoming missiles and fires interceptors at them. The Army planned to fit it to Abrams M1A2 SEPv2 and SEPv3 tanks, and in Army testing it intercepted most of the incoming threats, per the Pentagon's weapons testers (DOT&E). So what happens when the Army's top tank killer meets the shield on its own Abrams?\nMissile or shield? Comment JAVELIN or TROPHY.\n\nSources: ARSOF History, \"Debecka Crossroads\"; American Forces Press Service (2004); DOT&E annual reports (FY2020, FY2023).\nFootage: U.S. Army and U.S. Marine Corps via DVIDS (public domain; use does not imply DoD endorsement). Javelin scenes are training and live-fire exercises from 2022 to 2025, not the 2003 battle. The Trophy scenes are a 2020 photo of an Army Abrams fitted with Trophy; other tank scenes show M1A2 Abrams without Trophy.\n\n#javelin #trophyaps #abrams #usarmy #antitank #tanks #Shorts",
+  "description": "April 6, 2003, Debecka Pass, northern Iraq: a small team of U.S. Army Green Berets and Kurdish fighters held off an Iraqi armored counterattack, with Javelin missiles doing much of the work.\nToday, tanks can fight back. Trophy active protection detects incoming missiles and fires interceptors at them. The Army planned to fit it to Abrams M1A2 SEPv2 and SEPv3 tanks, and in Army testing it intercepted most of the incoming threats, per the Pentagon's weapons testers (DOT&E). So what happens when the Army's top tank killer meets the shield on its own Abrams?\nMissile or shield? Comment JAVELIN or TROPHY.\n\nSources: ARSOF History, \"Debecka Crossroads\"; American Forces Press Service (2004); DOT&E annual reports (FY2020, FY2023).\nFootage: U.S. Army and U.S. Marine Corps via DVIDS, and U.S. Army video by Spc. Froylan Grimaldo via Wikimedia Commons (public domain; use does not imply DoD endorsement). Javelin scenes are training and live-fire exercises from 2022 to 2025, not the 2003 battle. The Trophy scene is a 2020 photo of an Army Abrams fitted with Trophy; other tank scenes show Abrams without Trophy.\n\n#javelin #trophyaps #abrams #usarmy #antitank #tanks #Shorts",
   "hashtags": [
     "#javelin",
     "#trophyaps",
@@ -35,8 +35,8 @@
   "bgm_volume": 0.22,
   "shots": [
     {
-      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_01.mp4",
-      "clip_offset": 0.5,
+      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_10.mp4",
+      "clip_offset": 0.3,
       "framing": "clean_fill",
       "flash": true,
       "overlay": "card",
@@ -163,22 +163,22 @@
       "narration": "Sword versus shield, in a split second."
     },
     {
-      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_04.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_09.mp4",
+      "clip_offset": 0.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
       "data": {
         "kicker": "THE ARMY USES BOTH",
         "title": "JAVELIN + TROPHY",
-        "sub": "Javelin for infantry • Trophy on Abrams (2020 photo)",
+        "sub": "Javelin: infantry • Trophy: some Abrams • M1 shown, 2020",
         "color": "#00e5ff"
       },
       "narration": "The Army uses both: Javelin and Trophy."
     },
     {
-      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_01.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_11.mp4",
+      "clip_offset": 0.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "card",
@@ -191,8 +191,8 @@
       "narration": "So who wins this duel?"
     },
     {
-      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_06.mp4",
-      "clip_offset": 4.5,
+      "source_clip": "assets/fix_d2/mil_d27_javelin_vs_trophy_aps_2026/fix_12.mp4",
+      "clip_offset": 0.0,
       "framing": "clean_fill",
       "flash": false,
       "overlay": "stamp",
