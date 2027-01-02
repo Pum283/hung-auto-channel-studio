@@ -1,0 +1,204 @@
+{
+  "id": "mil_c38_moghbeli_cobra_crew7",
+  "engine": "viral_poster_v9",
+  "channel_id": "yt_us_mil_4",
+  "series_badge": "MARINES • NASA",
+  "framing": "clean_fill",
+  "fps": 60,
+  "accent_color": "#FFE600",
+  "poster_duration": 0.45,
+  "poster": {
+    "image": "assets/wave38/posters/mil_c38_moghbeli_cobra_crew7_bg.jpg",
+    "kicker": "JASMIN MOGHBELI",
+    "line1": "150 COMBAT",
+    "line2": "MISSIONS!",
+    "cta": "COBRA OR SPACE?",
+    "sub": "",
+    "bang": "!!"
+  },
+  "title": "From 150 Combat Missions to Space Commander",
+  "niche": "military",
+  "description": "Jasmin Moghbeli, a Marine Corps AH-1W Super Cobra pilot, has more than 150 combat missions. Then NASA picked her, and in 2023 she commanded NASA's SpaceX Crew-7 mission to the International Space Station.\n\nKey facts (NASA biography):\n- Commissioned as a second lieutenant in the U.S. Marine Corps in 2005; wings of gold as a Naval Aviator in 2008.\n- Flew the AH-1W Super Cobra with HMLA-367 \"Scarface\"; deployed to Afghanistan in 2009–2010, then with the 13th MEU (2011) and 31st MEU (2012).\n- Distinguished graduate of the U.S. Naval Test Pilot School; more than 2,000 hours in over 25 different aircraft.\n- Selected by NASA in June 2017.\n- Crew-7 commander: launched Aug. 26, 2023; 197 days aboard the station; 3,184 orbits; 84,434,094 miles; splashdown off Pensacola, Florida, March 12, 2024. Her first spaceflight.\n\nSuper Cobra or spacecraft? Comment COBRA or SPACE.\n\nSource: NASA biography, Jasmin Moghbeli: https://www.nasa.gov/people/jasmin-moghbeli/\n\nFootage: NASA (Kennedy Space Center, Johnson Space Center), public domain. No NASA, U.S. Marine Corps or DoD endorsement implied.",
+  "hashtags": [
+    "#usmilitary",
+    "#nasa",
+    "#astronaut",
+    "#supercobra",
+    "#Shorts"
+  ],
+  "format": "vertical_9x16",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+44%",
+  "bgm_volume": 0.22,
+  "shots": [
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_01.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": true,
+      "overlay": "card",
+      "data": {
+        "kicker": "JASMIN MOGHBELI",
+        "title": "150+ COMBAT MISSIONS",
+        "sub": "AH-1W Super Cobra pilot, per NASA • shown: Crew-7 launch, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "A Super Cobra pilot with over 150 combat missions."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_22.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW-7 • 2023",
+        "title": "COMMANDER",
+        "sub": "NASA's SpaceX Crew-7, per NASA • shown: Crew-7 training",
+        "color": "#00e5ff"
+      },
+      "narration": "Then she commanded a space mission."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_05.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2005",
+        "title": "SECOND LIEUTENANT",
+        "sub": "U.S. Marine Corps, per NASA • shown: boarding a NASA T-38",
+        "color": "#ffe600"
+      },
+      "narration": "Jasmin Moghbeli joined the Marines in 2005."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_26.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "2008",
+        "title": "NAVAL AVIATOR",
+        "sub": "Wings of gold, per NASA • shown: NASA film, 2023",
+        "color": "#00e5ff"
+      },
+      "narration": "Wings of gold: 2008."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_10.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HMLA-367 SCARFACE",
+        "title": "AH-1W SUPER COBRA",
+        "sub": "Flew with HMLA-367, per NASA • shown: NASA T-38",
+        "color": "#ff3b30"
+      },
+      "narration": "She flew Super Cobras."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_25.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "AFGHANISTAN",
+        "title": "2009–2010",
+        "sub": "Deployed with HMLA-367, per NASA • shown: NASA interview, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "Then Afghanistan, 2009 to 2010."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_28.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "PATUXENT RIVER",
+        "title": "TEST PILOT",
+        "sub": "U.S. Naval Test Pilot School, per NASA • shown: NASA T-38 cockpit",
+        "color": "#00e5ff"
+      },
+      "narration": "Then the Navy's test pilot school."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_27.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "FLIGHT TIME",
+        "title": "2,000 HOURS",
+        "sub": "In over 25 different aircraft, per NASA • shown: Crew-7 walkout, 2023",
+        "color": "#ffe600"
+      },
+      "narration": "2,000 hours in over 25 aircraft."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_11.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "JUNE 2017",
+        "title": "ASTRONAUT CANDIDATE",
+        "sub": "Selected by NASA, per NASA • shown: T-38 preflight check",
+        "color": "#00e5ff"
+      },
+      "narration": "NASA selected her in 2017."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_20.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "CREW-7",
+        "title": "197 DAYS",
+        "sub": "3,184 orbits, per NASA • shown: space station model",
+        "color": "#ffe600"
+      },
+      "narration": "On Crew-7: 197 days on the space station."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_23.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "HER FIRST SPACEFLIGHT",
+        "title": "84,434,094 MILES",
+        "sub": "Her mission total, per NASA • shown: Earth from the station",
+        "color": "#ff3b30"
+      },
+      "narration": "She traveled over 84 million miles."
+    },
+    {
+      "source_clip": "assets/wave38/pool_w38_c4_moghbeli/w38c4_12.mp4",
+      "clip_offset": 0.0,
+      "framing": "clean_fill",
+      "flash": false,
+      "overlay": "card",
+      "data": {
+        "kicker": "YOUR PICK",
+        "title": "COBRA OR SPACE?",
+        "sub": "Comment below • shown: Crew-7 water training",
+        "color": "#ff3b30"
+      },
+      "narration": "Super Cobra or spacecraft? Comment COBRA or SPACE."
+    }
+  ]
+}
