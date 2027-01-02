@@ -1,0 +1,1177 @@
+{
+  "id": "long_d14_reforger_airlift",
+  "engine": "long_16x9_v1",
+  "format": "horizontal_16x9",
+  "wave": "long_d14",
+  "channel_id": "yt_us_mil_1",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+12%",
+  "accent_color": "#FFC400",
+  "bgm_volume": 0.1,
+  "segment_sec": 75.0,
+  "niche": "military",
+  "title": "Every Year, the Army Rehearsed Flying a War to Germany",
+  "hashtags": [
+    "usarmy",
+    "reforger",
+    "coldwar",
+    "nato",
+    "militaryhistory"
+  ],
+  "description_intro": "REFORGER, short for Return of Forces to Germany, was the Army and Air Force exercise that practiced moving soldiers from the United States to Europe fast. This video follows it through a U.S. Air Force history and a 1978 Congressional Budget Office report, with photos from the exercises.\n\nKey points:\n- An Air Force history says the Army and the Air Force began yearly REFORGER exercises the year after NATO adopted flexible response; a 1978 CBO report calls it an annual NATO peacetime exercise.\n- The first REFORGER, early in 1969, moved 24,528 troops and nearly 1,660 tons of cargo.\n- Divisions slated for Europe had two sets of basic equipment: one at home, one pre-positioned in Germany (POMCUS).\n- In 1988 (Sept. 8 to Oct. 22), 17,378 soldiers were flown over; the CERTAIN CHALLENGE field exercise involved about 125,000 troops from five nations.\n- REFORGER was cancelled in 1989.\n\nStore a second set in Europe, or ship it when needed? Comment STORE or SHIP.\n[[CHAPTERS]]\n\nSources:\n- Defending the West: The United States Air Force and European Security, 1946-1998 (Air Force History and Museums Program, 1999): https://www.govinfo.gov/app/details/GOVPUB-D301-PURL-LPS47719\n- U.S. Air and Ground Conventional Forces for NATO: Mobility and Logistics Issues (Congressional Budget Office, 1978): https://www.govinfo.gov/app/details/GOVPUB-Y10-PURL-gpo14504\n- Photo captions: U.S. National Archives, Combined Military Service Digital Photographic Files (330-CFD)\n\nImages: U.S. military photos via the National Archives (public domain), listed below; years follow each photo's caption. Diagrams are not to scale. Use does not imply U.S. Army, U.S. Air Force or Department of Defense endorsement.\n\n[[SOURCES]]",
+  "chapters": [
+    {
+      "title": "Flying a war to Germany",
+      "card": false,
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_01.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: 82nd Airborne, C-141B, REFORGER '80 · DoD/NARA",
+          "narration": "Every year, the Army rehearsed flying a war to Germany. It called the exercise REFORGER.",
+          "source": {
+            "id": "nara:6346444",
+            "url": "https://catalog.archives.gov/id/6346444",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "The name stood for Return of Forces to Germany.",
+          "data": {
+            "title": "THE NAME",
+            "columns": [
+              "",
+              "STANDS FOR"
+            ],
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "RE-",
+                  "Return"
+                ],
+                "cue": "Return"
+              },
+              {
+                "cells": [
+                  "-FOR-",
+                  "of Forces"
+                ],
+                "cue": "Forces"
+              },
+              {
+                "cells": [
+                  "-GER",
+                  "to Germany"
+                ],
+                "cue": "Germany"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_02.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: troops in chemical gear debark a C-141, Luxembourg, REFORGER '80 · DoD/NARA",
+          "narration": "An Air Force history says the Army and the Air Force began yearly exercises known as REFORGER.",
+          "source": {
+            "id": "nara:6346407",
+            "url": "https://catalog.archives.gov/id/6346407",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "The goal: to practice the rapid transfer of soldiers to Europe.",
+          "data": {
+            "kicker": "THE PURPOSE",
+            "text": "to practice the rapid transfer of soldiers to Europe",
+            "who": "Defending the West",
+            "role": "U.S. Air Force history, 1999",
+            "source": "Defending the West, USAF History (1999)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_03.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: C-130 takeoff, Giessen, REFORGER '81 · DoD/NARA",
+          "narration": "A 1978 report by Congress's budget agency, the CBO, called it an annual NATO peacetime exercise.",
+          "source": {
+            "id": "nara:6363797",
+            "url": "https://catalog.archives.gov/id/6363797",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "We'll follow it from the first one in 1969, through the lean 1970s, to 1988, and to why it was cancelled in 1989.",
+          "data": {
+            "title": "COMING UP",
+            "kicker": "PER USAF HISTORY",
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "items": [
+              {
+                "when": "1969",
+                "text": "the first one",
+                "cue": "first"
+              },
+              {
+                "when": "1970s",
+                "text": "lean budgets, small scale",
+                "cue": "lean"
+              },
+              {
+                "when": "1988",
+                "text": "17,378 soldiers flown",
+                "cue": "1988"
+              },
+              {
+                "when": "1989",
+                "text": "cancelled",
+                "cue": "cancelled"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Why rehearse it?",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_04.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: troops in chemical gear wait for a flight, REFORGER '80 · DoD/NARA",
+          "narration": "REFORGER began the year after NATO adopted a strategy called flexible response.",
+          "source": {
+            "id": "nara:6346422",
+            "url": "https://catalog.archives.gov/id/6346422",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "The idea: in a crisis, divisions based in the United States would be moved to Europe, quickly.",
+          "data": {
+            "title": "THE PLAN",
+            "kicker": "IN A CRISIS",
+            "source": "Defending the West, USAF History (1999)",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "base",
+                "label": "U.S. home stations",
+                "x": 14,
+                "y": 66,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Europe",
+                "x": 86,
+                "y": 66,
+                "size": 80,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "tone": "gold",
+                "arrow": true,
+                "label": "rapid transfer",
+                "cue": "moved",
+                "lift": 18
+              }
+            ]
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "But a war would need more airlift than the Air Force had. So the plans, and the yearly exercises, used civilian airliners too.",
+          "data": {
+            "title": "NOT ENOUGH AIRLIFT",
+            "kicker": "PER USAF HISTORY",
+            "center": "AIRLIFT",
+            "on": "all",
+            "source": "Defending the West, USAF History (1999)",
+            "layers": [
+              {
+                "name": "MILITARY",
+                "range": "Air Force transports"
+              },
+              {
+                "name": "CIVILIAN",
+                "range": "airliners to supplement"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_05.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: U.S. Army troops aboard a C-130, REFORGER '85 · DoD/NARA",
+          "narration": "Soldiers rode military transports too, like this C-130 in 1985.",
+          "source": {
+            "id": "nara:6390228",
+            "url": "https://catalog.archives.gov/id/6390228",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The first one, 1969",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_06.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: CH-47 Chinook before flight, Giessen, REFORGER '81 · DoD/NARA",
+          "narration": "The first REFORGER, early in 1969, was on a large scale.",
+          "source": {
+            "id": "nara:6363826",
+            "url": "https://catalog.archives.gov/id/6363826",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Two brigades of the 24th Infantry Division, the 3rd Armored Cavalry Regiment and a number of small units went to Germany.",
+          "data": {
+            "title": "EARLY 1969",
+            "kicker": "PER USAF HISTORY",
+            "center": "1969",
+            "on": "all",
+            "source": "Defending the West, USAF History (1999)",
+            "layers": [
+              {
+                "name": "24TH INF",
+                "range": "two brigades"
+              },
+              {
+                "name": "3D ACR",
+                "range": "the regiment"
+              },
+              {
+                "name": "OTHERS",
+                "range": "small units"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "In all, 24,528 troops, and nearly 1,660 tons of cargo.",
+          "data": {
+            "title": "THE FIRST REFORGER",
+            "columns": [
+              "",
+              "EARLY 1969"
+            ],
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Troops",
+                  "24,528"
+                ],
+                "cue": "troops"
+              },
+              {
+                "cells": [
+                  "Cargo",
+                  "nearly 1,660 tons"
+                ],
+                "cue": "cargo"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_07.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: loading a C-130, Antwerp, REFORGER '80 · DoD/NARA",
+          "narration": "Moving people was one job. There remained the problem of equipment.",
+          "source": {
+            "id": "nara:6346402",
+            "url": "https://catalog.archives.gov/id/6346402",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "The equipment of even an infantry division, to say nothing of an armored one, would need so much aircraft capacity that rapid reinforcement plans were impracticable.",
+          "data": {
+            "title": "TOO MUCH TO FLY",
+            "kicker": "PER USAF HISTORY",
+            "center": "AIRLIFT",
+            "on": "all",
+            "source": "Defending the West, USAF History (1999)",
+            "layers": [
+              {
+                "name": "INFANTRY",
+                "range": "so much aircraft capacity"
+              },
+              {
+                "name": "ARMORED",
+                "range": "even more"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Two sets of everything",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_08.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Army convoy leaves the pier, Antwerp, REFORGER '80 · DoD/NARA",
+          "narration": "The Army's answer was to store a second set in Europe.",
+          "source": {
+            "id": "nara:6346401",
+            "url": "https://catalog.archives.gov/id/6346401",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Divisions slated for Europe had two sets of basic equipment: one kept at their home stations in the United States, the other pre-positioned in Germany.",
+          "data": {
+            "title": "TWO SETS",
+            "columns": [
+              "",
+              "BASIC EQUIPMENT"
+            ],
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Set one",
+                  "kept at home stations, U.S."
+                ],
+                "cue": "two sets"
+              },
+              {
+                "cells": [
+                  "Set two",
+                  "pre-positioned in Germany"
+                ],
+                "cue": "Germany"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "The Army's phrase for that stored equipment was POMCUS: pre-positioning of materiel configured to unit sets.",
+          "data": {
+            "kicker": "THE ARMY'S PHRASE",
+            "text": "POMCUS: pre-positioning of materiel configured to unit sets",
+            "who": "Congressional Budget Office",
+            "role": "1978 report",
+            "source": "CBO, NATO Mobility and Logistics Issues (1978)"
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "So soldiers could fly in and link up with equipment that was already waiting.",
+          "data": {
+            "title": "FLY IN, PICK UP",
+            "kicker": "THE IDEA",
+            "source": "Defending the West, USAF History (1999)",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "aircraft",
+                "label": "Soldiers, by air",
+                "x": 14,
+                "y": 66,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Stored equipment",
+                "x": 86,
+                "y": 66,
+                "size": 80,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "tone": "gold",
+                "arrow": true,
+                "label": "link up",
+                "cue": "link up",
+                "lift": 18
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_09.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: M60A3 on a girder bridge, Fulda, REFORGER '83 · DoD/NARA",
+          "narration": "The host nation helped too, the CBO report said.",
+          "source": {
+            "id": "nara:6388500",
+            "url": "https://catalog.archives.gov/id/6388500",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "It listed a full range of port and rail services; billeting, food and medical services; and convoy, fuel and limited maintenance support for U.S. vehicles.",
+          "data": {
+            "title": "HOST-NATION SUPPORT",
+            "columns": [
+              "",
+              "PER CBO, 1978"
+            ],
+            "reveal": "cue",
+            "source": "CBO, NATO Mobility and Logistics Issues (1978)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Ports and rail",
+                  "full range of services"
+                ],
+                "cue": "rail"
+              },
+              {
+                "cells": [
+                  "U.S. personnel",
+                  "billeting, food, medical"
+                ],
+                "cue": "food"
+              },
+              {
+                "cells": [
+                  "U.S. vehicles",
+                  "convoy, fuel, some maintenance"
+                ],
+                "cue": "fuel"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_10.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: M113s in Stockhusen, REFORGER '83 · DoD/NARA",
+          "narration": "Armored carriers then rolled through German towns during the exercise.",
+          "source": {
+            "id": "nara:6388907",
+            "url": "https://catalog.archives.gov/id/6388907",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Lean years, then new life",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_12.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: C-141B cargo airdrop, REFORGER '80 · DoD/NARA",
+          "narration": "Not every REFORGER was as big as the first.",
+          "source": {
+            "id": "nara:6346443",
+            "url": "https://catalog.archives.gov/id/6346443",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Later in the 1970s, when budgets were lean, REFORGER was on a small scale.",
+          "data": {
+            "title": "THE SCALE CHANGED",
+            "kicker": "PER USAF HISTORY",
+            "center": "REFORGER",
+            "on": "all",
+            "source": "Defending the West, USAF History (1999)",
+            "layers": [
+              {
+                "name": "1970s",
+                "range": "lean budgets, small scale"
+              },
+              {
+                "name": "1980s",
+                "range": "new life"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_13.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: 82nd Airborne troops, REFORGER '80 · DoD/NARA",
+          "narration": "In 1980, troops from the 82nd Airborne Division were dropped by parachute.",
+          "source": {
+            "id": "nara:6346669",
+            "url": "https://catalog.archives.gov/id/6346669",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_11.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Army bulldozer, Fort Riley, REFORGER '82 · DoD/NARA",
+          "narration": "Then the Reagan administration's emphasis on military strength gave REFORGER new life.",
+          "source": {
+            "id": "nara:6361849",
+            "url": "https://catalog.archives.gov/id/6361849",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_14.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: CH-47 Chinook, Giessen, REFORGER '81 · DoD/NARA",
+          "narration": "In 1981, a Chinook helicopter landed at Giessen Army Air Field.",
+          "source": {
+            "id": "nara:6363828",
+            "url": "https://catalog.archives.gov/id/6363828",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Many of these captions name Antwerp, the airport in Luxembourg, or bases in West Germany.",
+          "data": {
+            "title": "WHERE MANY WERE TAKEN",
+            "columns": [
+              "",
+              "PER NARA CAPTIONS"
+            ],
+            "reveal": "cue",
+            "source": "NARA photo captions, series 330-CFD",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Belgium",
+                  "Antwerp port and airport"
+                ],
+                "cue": "Antwerp"
+              },
+              {
+                "cells": [
+                  "Luxembourg",
+                  "the international airport"
+                ],
+                "cue": "Luxembourg"
+              },
+              {
+                "cells": [
+                  "West Germany",
+                  "Army and air bases"
+                ],
+                "cue": "West Germany"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_15.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: 4th Infantry Division decontamination drill, Ramstein, REFORGER '81 · DoD/NARA",
+          "narration": "At Ramstein Air Base, 4th Infantry Division soldiers went through chemical decontamination drills.",
+          "source": {
+            "id": "nara:6363836",
+            "url": "https://catalog.archives.gov/id/6363836",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "table",
+          "narration": "Chemical warfare gear shows up again and again in these captions: troops debarking in 1980, troops waiting for flights, and decontamination drills in 1981.",
+          "data": {
+            "title": "CHEMICAL GEAR, AGAIN AND AGAIN",
+            "columns": [
+              "",
+              "PER NARA CAPTIONS"
+            ],
+            "reveal": "cue",
+            "source": "NARA photo captions, series 330-CFD",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1980",
+                  "debarking a C-141"
+                ],
+                "cue": "captions"
+              },
+              {
+                "cells": [
+                  "1980",
+                  "waiting for flights"
+                ],
+                "cue": "waiting"
+              },
+              {
+                "cells": [
+                  "1981",
+                  "decontamination drills"
+                ],
+                "cue": "decontamination"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "1988, in detail",
+      "scenes": [
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_17.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: ambulances unloaded from a C-130, REFORGER '85 · DoD/NARA",
+          "narration": "The Air Force history gives the details for 1988.",
+          "source": {
+            "id": "nara:6390226",
+            "url": "https://catalog.archives.gov/id/6390226",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "timeline",
+          "narration": "That year, it ran from September 8 to October 22.",
+          "data": {
+            "title": "REFORGER 1988",
+            "kicker": "PER USAF HISTORY",
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "items": [
+              {
+                "when": "Sept. 8",
+                "text": "exercise begins",
+                "cue": "ran"
+              },
+              {
+                "when": "Oct. 22",
+                "text": "exercise ends",
+                "cue": "October"
+              }
+            ]
+          }
+        },
+        {
+          "type": "flight",
+          "narration": "C-5s, C-141s and contract airliners moved 17,378 soldiers and 449 tons of cargo to Belgium and West Germany.",
+          "data": {
+            "title": "THE 1988 AIRLIFT",
+            "kicker": "MILITARY AIRLIFT COMMAND",
+            "source": "Defending the West, USAF History (1999)",
+            "note": "Illustrative, not to scale",
+            "nodes": [
+              {
+                "id": "a",
+                "kind": "aircraft",
+                "label": "C-5s, C-141s, airliners",
+                "x": 14,
+                "y": 66,
+                "size": 80,
+                "pos": "down"
+              },
+              {
+                "id": "b",
+                "kind": "base",
+                "label": "Belgium, West Germany",
+                "x": 86,
+                "y": 66,
+                "size": 80,
+                "pos": "down"
+              }
+            ],
+            "paths": [
+              {
+                "from": "a",
+                "to": "b",
+                "shape": "arc",
+                "tone": "gold",
+                "arrow": true,
+                "label": "17,378 soldiers · 449 tons",
+                "cue": "17,378",
+                "lift": 18
+              }
+            ]
+          }
+        },
+        {
+          "type": "compare",
+          "narration": "That's fewer soldiers than the 24,528 who went in early 1969.",
+          "data": {
+            "title": "FIRST VS. 1988",
+            "metric": "Troops moved",
+            "unit": "",
+            "source": "Defending the West, USAF History (1999)",
+            "items": [
+              {
+                "name": "Early 1969",
+                "value": 24528,
+                "label": "24,528"
+              },
+              {
+                "name": "1988, by air",
+                "value": 17378,
+                "label": "17,378"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_18.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a U.S. Army soldier, REFORGER '85 · DoD/NARA",
+          "narration": "On arrival, the soldiers linked up with their pre-positioned equipment.",
+          "source": {
+            "id": "nara:6390229",
+            "url": "https://catalog.archives.gov/id/6390229",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "Then they joined CERTAIN CHALLENGE, a major field training exercise.",
+          "data": {
+            "title": "THEN, THE FIELD",
+            "kicker": "PER USAF HISTORY",
+            "center": "1988",
+            "on": "all",
+            "source": "Defending the West, USAF History (1999)",
+            "layers": [
+              {
+                "name": "MOVE",
+                "range": "REFORGER airlift"
+              },
+              {
+                "name": "FIELD",
+                "range": "CERTAIN CHALLENGE"
+              }
+            ]
+          }
+        },
+        {
+          "type": "table",
+          "narration": "It involved about 125,000 American, German, Canadian, French and Danish troops.",
+          "data": {
+            "title": "CERTAIN CHALLENGE, 1988",
+            "columns": [
+              "",
+              "PER USAF HISTORY"
+            ],
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "Troops",
+                  "about 125,000"
+                ],
+                "cue": "125,000"
+              },
+              {
+                "cells": [
+                  "Nations",
+                  "U.S., West Germany, Canada, France, Denmark"
+                ],
+                "cue": "American"
+              }
+            ]
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_19.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: Reforger Family Day briefing, Fort Hood, REFORGER '84 · DoD/NARA",
+          "narration": "Back home at Fort Hood in 1984, a company commander briefed soldiers' families on that year's exercise.",
+          "source": {
+            "id": "nara:6386256",
+            "url": "https://catalog.archives.gov/id/6386256",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_20.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: a Luxembourg soldier checks lunches, REFORGER '80 · DoD/NARA",
+          "narration": "Allies pitched in: in 1980, a Luxembourg soldier checked lunches for U.S. troops.",
+          "source": {
+            "id": "nara:6346405",
+            "url": "https://catalog.archives.gov/id/6346405",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The end of REFORGER",
+      "scenes": [
+        {
+          "type": "timeline",
+          "narration": "After 1988, REFORGER was cancelled in 1989.",
+          "data": {
+            "title": "THE END",
+            "kicker": "PER USAF HISTORY",
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "items": [
+              {
+                "when": "1988",
+                "text": "17,378 soldiers flown",
+                "cue": "1988"
+              },
+              {
+                "when": "1989",
+                "text": "cancelled",
+                "cue": "cancelled"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "narration": "The Air Force history says why: it was cancelled due to the rapidly improving international climate.",
+          "data": {
+            "kicker": "WHY IT ENDED",
+            "text": "due to the rapidly improving international climate",
+            "who": "Defending the West",
+            "role": "U.S. Air Force history, 1999",
+            "source": "Defending the West, USAF History (1999)"
+          }
+        },
+        {
+          "type": "clip",
+          "source_clip": "assets/wave38/pool_long_d14_reforger/rf_16.mp4",
+          "clip_offset": 0.0,
+          "label": "Shown: M60 bridge launcher, Fulda, REFORGER '83 · DoD/NARA",
+          "narration": "Later, exercises to practice reinforcing Europe did resume.",
+          "source": {
+            "id": "nara:6388502",
+            "url": "https://catalog.archives.gov/id/6388502",
+            "credit": "U.S. Department of Defense/NARA",
+            "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+          }
+        },
+        {
+          "type": "layers",
+          "narration": "But on a substantially smaller scale.",
+          "data": {
+            "title": "AFTERWARD",
+            "kicker": "PER USAF HISTORY",
+            "center": "EUROPE",
+            "on": "all",
+            "source": "Defending the West, USAF History (1999)",
+            "layers": [
+              {
+                "name": "AFTER",
+                "range": "substantially smaller"
+              },
+              {
+                "name": "BEFORE",
+                "range": "REFORGER"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The short version",
+      "scenes": [
+        {
+          "type": "table",
+          "narration": "REFORGER began big in 1969, relied on two sets of equipment, flew 17,378 soldiers in 1988, and was cancelled in 1989.",
+          "data": {
+            "title": "THE SHORT VERSION",
+            "columns": [
+              "",
+              "PER THE SOURCE"
+            ],
+            "reveal": "cue",
+            "source": "Defending the West, USAF History (1999)",
+            "widths": [
+              1.3,
+              1.9
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1969",
+                  "24,528 troops"
+                ],
+                "cue": "1969"
+              },
+              {
+                "cells": [
+                  "The trick",
+                  "two sets of equipment"
+                ],
+                "cue": "two sets"
+              },
+              {
+                "cells": [
+                  "1988",
+                  "17,378 flown in"
+                ],
+                "cue": "1988"
+              },
+              {
+                "cells": [
+                  "1989",
+                  "cancelled"
+                ],
+                "cue": "1989"
+              }
+            ]
+          }
+        },
+        {
+          "type": "stat",
+          "narration": "Keep a second set of equipment waiting in Europe, or ship it only when needed? Comment STORE or SHIP.",
+          "data": {
+            "kicker": "YOUR PICK",
+            "big": "?",
+            "label": "Comment STORE or SHIP",
+            "rows": [
+              {
+                "value": "STORE",
+                "label": "a second set waits in Europe"
+              },
+              {
+                "value": "SHIP",
+                "label": "send it only when needed"
+              }
+            ],
+            "source": "Defending the West, USAF History (1999)"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nara:6346444",
+      "url": "https://catalog.archives.gov/id/6346444",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346407",
+      "url": "https://catalog.archives.gov/id/6346407",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6363797",
+      "url": "https://catalog.archives.gov/id/6363797",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346422",
+      "url": "https://catalog.archives.gov/id/6346422",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6390228",
+      "url": "https://catalog.archives.gov/id/6390228",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6363826",
+      "url": "https://catalog.archives.gov/id/6363826",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346402",
+      "url": "https://catalog.archives.gov/id/6346402",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346401",
+      "url": "https://catalog.archives.gov/id/6346401",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6388500",
+      "url": "https://catalog.archives.gov/id/6388500",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6388907",
+      "url": "https://catalog.archives.gov/id/6388907",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346443",
+      "url": "https://catalog.archives.gov/id/6346443",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346669",
+      "url": "https://catalog.archives.gov/id/6346669",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6361849",
+      "url": "https://catalog.archives.gov/id/6361849",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6363828",
+      "url": "https://catalog.archives.gov/id/6363828",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6363836",
+      "url": "https://catalog.archives.gov/id/6363836",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6390226",
+      "url": "https://catalog.archives.gov/id/6390226",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6390229",
+      "url": "https://catalog.archives.gov/id/6390229",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6386256",
+      "url": "https://catalog.archives.gov/id/6386256",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6346405",
+      "url": "https://catalog.archives.gov/id/6346405",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    },
+    {
+      "id": "nara:6388502",
+      "url": "https://catalog.archives.gov/id/6388502",
+      "credit": "U.S. Department of Defense/NARA",
+      "license": "NARA catalog useRestriction.status = Unrestricted; Ảnh DoD (RG 330, 330-CFD), người chụp là quân nhân Mỹ theo NARA → tư liệu chính phủ Mỹ, public domain ở Mỹ."
+    }
+  ],
+  "data_sources": [
+    "Defending the West, USAF History (1999)",
+    "CBO, NATO Mobility and Logistics Issues (1978)",
+    "NARA photo captions, series 330-CFD"
+  ],
+  "short_spinoffs": [],
+  "thumbnail": {
+    "bg_image": "assets/long_thumbs/long_d14_reforger_airlift_bg.jpg",
+    "kicker": "REFORGER",
+    "line1": "FLY IN FAST",
+    "line2": "GEAR ALREADY WAITING",
+    "badge": "",
+    "note": "Thiết kế chọn ảnh + chữ; QA 2 duyệt 02/01 (xem_d md5 073bb12e). Bỏ «EVERY YEAR / A WAR REHEARSAL» vì lặp tiêu đề. Nền = NARA 330-CFD-DF-ST-82-04576 (MASTER SGT Paul J. Harrington, Reforger '80), C-141B + dù bên phải khối chữ; nguồn ở assets/long_thumbs/long_d14_reforger_airlift_bg.source.json. «fast» và POMCUS (trang bị để sẵn ở Đức) có trong mô tả. Không số trên bìa."
+  },
+  "sample": false,
+  "description": "REFORGER, short for Return of Forces to Germany, was the Army and Air Force exercise that practiced moving soldiers from the United States to Europe fast. This video follows it through a U.S. Air Force history and a 1978 Congressional Budget Office report, with photos from the exercises.\n\nKey points:\n- An Air Force history says the Army and the Air Force began yearly REFORGER exercises the year after NATO adopted flexible response; a 1978 CBO report calls it an annual NATO peacetime exercise.\n- The first REFORGER, early in 1969, moved 24,528 troops and nearly 1,660 tons of cargo.\n- Divisions slated for Europe had two sets of basic equipment: one at home, one pre-positioned in Germany (POMCUS).\n- In 1988 (Sept. 8 to Oct. 22), 17,378 soldiers were flown over; the CERTAIN CHALLENGE field exercise involved about 125,000 troops from five nations.\n- REFORGER was cancelled in 1989.\n\nStore a second set in Europe, or ship it when needed? Comment STORE or SHIP.\n[[CHAPTERS]]\n\nSources:\n- Defending the West: The United States Air Force and European Security, 1946-1998 (Air Force History and Museums Program, 1999): https://www.govinfo.gov/app/details/GOVPUB-D301-PURL-LPS47719\n- U.S. Air and Ground Conventional Forces for NATO: Mobility and Logistics Issues (Congressional Budget Office, 1978): https://www.govinfo.gov/app/details/GOVPUB-Y10-PURL-gpo14504\n- Photo captions: U.S. National Archives, Combined Military Service Digital Photographic Files (330-CFD)\n\nImages: U.S. military photos via the National Archives (public domain), listed below; years follow each photo's caption. Diagrams are not to scale. Use does not imply U.S. Army, U.S. Air Force or Department of Defense endorsement.\n\nSources & credits:\n- U.S. Department of Defense/NARA | nara:6346444 | https://catalog.archives.gov/id/6346444\n- U.S. Department of Defense/NARA | nara:6346407 | https://catalog.archives.gov/id/6346407\n- U.S. Department of Defense/NARA | nara:6363797 | https://catalog.archives.gov/id/6363797\n- U.S. Department of Defense/NARA | nara:6346422 | https://catalog.archives.gov/id/6346422\n- U.S. Department of Defense/NARA | nara:6390228 | https://catalog.archives.gov/id/6390228\n- U.S. Department of Defense/NARA | nara:6363826 | https://catalog.archives.gov/id/6363826\n- U.S. Department of Defense/NARA | nara:6346402 | https://catalog.archives.gov/id/6346402\n- U.S. Department of Defense/NARA | nara:6346401 | https://catalog.archives.gov/id/6346401\n- U.S. Department of Defense/NARA | nara:6388500 | https://catalog.archives.gov/id/6388500\n- U.S. Department of Defense/NARA | nara:6388907 | https://catalog.archives.gov/id/6388907\n- U.S. Department of Defense/NARA | nara:6346443 | https://catalog.archives.gov/id/6346443\n- U.S. Department of Defense/NARA | nara:6346669 | https://catalog.archives.gov/id/6346669\n- U.S. Department of Defense/NARA | nara:6361849 | https://catalog.archives.gov/id/6361849\n- U.S. Department of Defense/NARA | nara:6363828 | https://catalog.archives.gov/id/6363828\n- U.S. Department of Defense/NARA | nara:6363836 | https://catalog.archives.gov/id/6363836\n- U.S. Department of Defense/NARA | nara:6390226 | https://catalog.archives.gov/id/6390226\n- U.S. Department of Defense/NARA | nara:6390229 | https://catalog.archives.gov/id/6390229\n- U.S. Department of Defense/NARA | nara:6386256 | https://catalog.archives.gov/id/6386256\n- U.S. Department of Defense/NARA | nara:6346405 | https://catalog.archives.gov/id/6346405\n- U.S. Department of Defense/NARA | nara:6388502 | https://catalog.archives.gov/id/6388502\n- Data: Defending the West, USAF History (1999); CBO, NATO Mobility and Logistics Issues (1978); NARA photo captions, series 330-CFD"
+}
